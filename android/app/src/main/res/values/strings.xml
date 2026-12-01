@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hello,China</string>
+    <string name="title_activity_main">Hello,China</string>
+    <string name="package_name">com.hellochina.app</string>
+    <string name="custom_url_scheme">com.hellochina.app</string>
+</resources>

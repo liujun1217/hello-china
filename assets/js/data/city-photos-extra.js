@@ -1,0 +1,644 @@
+/* Generated 3-photo galleries for non-Beijing/Shanghai/Xi'an/Urumqi/Shenzhen attractions. */
+(function () {
+  "use strict";
+  var MAP = {
+  "chengdu:panda-base": [
+    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
+    "/uploads/city-chengdu-cover.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "chengdu:kuanzhai-alley": [
+    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
+    "/uploads/city-chengdu-cover.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "chengdu:wuhou-shrine": [
+    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
+    "/uploads/city-chengdu-cover.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "guilin:li-river": [
+    "/uploads/gallery/spot-e907ef58ee32f535.jpg",
+    "/uploads/gallery/spot-0cb137da67e15d3b.jpg",
+    "/uploads/gallery/spot-c33c405c09ab7ff5.jpg"
+  ],
+  "guilin:longji-terraces": [
+    "/uploads/gallery/city-guilin-c2bfa8bf0667.jpg",
+    "/uploads/gallery/city-guilin-1b92ac1e0165.jpg",
+    "/uploads/gallery/city-guilin-5a59375d5787.jpg"
+  ],
+  "guilin:west-street": [
+    "/uploads/gallery/city-guilin-1b92ac1e0165.jpg",
+    "/uploads/gallery/city-guilin-5a59375d5787.jpg",
+    "/uploads/gallery/city-guilin-c2bfa8bf0667.jpg"
+  ],
+  "hangzhou:west-lake": [
+    "/uploads/gallery/spot-f8b6499928844508.jpg",
+    "/uploads/gallery/spot-f827444d7e78da96.jpg",
+    "/uploads/gallery/spot-65482b59ad9c3176.jpg"
+  ],
+  "hangzhou:lingyin-temple": [
+    "/uploads/gallery/spot-3a53473e7d8467db.jpg",
+    "/uploads/gallery/spot-2f306d022ede456a.jpg",
+    "/uploads/gallery/spot-36d6bf602816f0c3.jpg"
+  ],
+  "hangzhou:longjing-tea": [
+    "/uploads/gallery/city-hangzhou-236e0e6ed5f2.jpg",
+    "/uploads/gallery/city-hangzhou-c27083aceb18.jpg",
+    "/uploads/gallery/city-hangzhou-fc96a0bfd74d.jpg"
+  ],
+  "hong-kong:victoria-peak": [
+    "/uploads/gallery/spot-7d149dd2a2fdce68.jpg",
+    "/uploads/gallery/spot-dc26bbc8fb59862f.jpg",
+    "/uploads/gallery/spot-e514dc643fb3db10.jpg"
+  ],
+  "hong-kong:star-ferry": [
+    "/uploads/gallery/spot-aedc8f6a022334ff.jpg",
+    "/uploads/gallery/spot-59375f1c8f272528.jpg",
+    "/uploads/gallery/spot-d2a6a3ff5f34fe85.jpg"
+  ],
+  "hong-kong:tian-tan-buddha": [
+    "/uploads/gallery/city-hong-kong-37e547328459.jpg",
+    "/uploads/gallery/city-hong-kong-7ee776f36999.jpg",
+    "/uploads/gallery/city-hong-kong-bba37a2ed162.jpg"
+  ],
+  "macau:ruins-st-pauls": [
+    "/uploads/gallery/city-macau-a91ebb92c18c.jpg",
+    "/uploads/real/real-f7eff0e747a8858d.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "macau:senado-square": [
+    "/uploads/gallery/spot-f7eff0e747a8858d.jpg",
+    "/uploads/gallery/spot-953f16682e34d9fa.jpg",
+    "/uploads/gallery/city-macau-a91ebb92c18c.jpg"
+  ],
+  "macau:macau-tower": [
+    "/uploads/gallery/spot-9edea69d53d13c88.jpg",
+    "/uploads/gallery/spot-45f97da39fef7935.jpg",
+    "/uploads/gallery/spot-8672e343da1543f0.jpg"
+  ],
+  "taipei:taipei-101": [
+    "/uploads/gallery/spot-d03c4d2ae233c6f6.jpg",
+    "/uploads/gallery/spot-152cba300a4bf0fc.jpg",
+    "/uploads/gallery/spot-1f054ec72334f93a.jpg"
+  ],
+  "taipei:national-palace-museum": [
+    "/uploads/gallery/spot-5c8f5fe88b4a5fe9.jpg",
+    "/uploads/gallery/spot-c254613ca7a96f39.jpg",
+    "/uploads/gallery/spot-c2680ff14a5bb870.jpg"
+  ],
+  "taipei:shilin-night-market": [
+    "/uploads/gallery/spot-71596a941a67eb5d.jpg",
+    "/uploads/gallery/spot-fd3d1319d6f382c6.jpg",
+    "/uploads/gallery/city-taipei-eaa3391596d1.jpg"
+  ],
+  "nanjing:sun-yat-sen-mausoleum": [
+    "/uploads/gallery/spot-64d7ba7c54094211.jpg",
+    "/uploads/gallery/spot-dd0b6e4828aa5c2a.jpg",
+    "/uploads/gallery/spot-c9b96854303c8fa8.jpg"
+  ],
+  "nanjing:ming-xiaoling": [
+    "/uploads/gallery/city-nanjing-06f5866c0314.jpg",
+    "/uploads/gallery/city-nanjing-c240424f7dc8.jpg",
+    "/uploads/gallery/city-nanjing-91cf351e31d3.jpg"
+  ],
+  "nanjing:confucius-temple": [
+    "/uploads/gallery/city-nanjing-c240424f7dc8.jpg",
+    "/uploads/gallery/city-nanjing-91cf351e31d3.jpg",
+    "/uploads/gallery/city-nanjing-06f5866c0314.jpg"
+  ],
+  "wuxi:lingshan-buddha": [
+    "/uploads/gallery/city-wuxi-847657bc258d.jpg",
+    "/uploads/gallery/city-wuxi-219467347418.jpg",
+    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg"
+  ],
+  "wuxi:yuantouzhu": [
+    "/uploads/gallery/spot-ac2a1910377c12db.jpg",
+    "/uploads/gallery/city-wuxi-219467347418.jpg",
+    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg"
+  ],
+  "wuxi:xihui-park": [
+    "/uploads/gallery/spot-3ba95964c31dc730.jpg",
+    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg",
+    "/uploads/gallery/city-wuxi-847657bc258d.jpg"
+  ],
+  "xuzhou:guishan-han-tomb": [
+    "/uploads/gallery/city-xuzhou-36907833fde8.jpg",
+    "/uploads/gallery/city-xuzhou-ff9a73111014.jpg",
+    "/uploads/real/real-7422e7c02a2bcc19.jpg"
+  ],
+  "xuzhou:yunlong-lake": [
+    "/uploads/gallery/spot-6ba6cad29d51b1a1.jpg",
+    "/uploads/gallery/city-xuzhou-ff9a73111014.jpg",
+    "/uploads/gallery/city-xuzhou-36907833fde8.jpg"
+  ],
+  "xuzhou:xuzhou-museum": [
+    "/uploads/gallery/spot-8435ceafc08b746e.jpg",
+    "/uploads/gallery/spot-659303576acf0e48.jpg",
+    "/uploads/gallery/spot-7ccb84e6084a4c66.jpg"
+  ],
+  "changzhou:china-dinosaur-park": [
+    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
+    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "changzhou:tianning-temple": [
+    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
+    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "changzhou:qingguo-lane": [
+    "/uploads/gallery/spot-a42cd7856bd4dae9.jpg",
+    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
+    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg"
+  ],
+  "suzhou:humble-administrators-garden": [
+    "/uploads/gallery/spot-38d81964e498738a.jpg",
+    "/uploads/gallery/spot-01541819f547c185.jpg",
+    "/uploads/gallery/spot-a5ca284d221f9cdd.jpg"
+  ],
+  "suzhou:tiger-hill": [
+    "/uploads/gallery/city-suzhou-8fdeeb2ede1f.jpg",
+    "/uploads/real/real-8fdeeb2ede1fa7df.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "suzhou:pingjiang-road": [
+    "/uploads/gallery/spot-6cdc8c774ce14201.jpg",
+    "/uploads/gallery/spot-99e046d13397eb68.jpg",
+    "/uploads/gallery/city-suzhou-8fdeeb2ede1f.jpg"
+  ],
+  "nantong:langshan": [
+    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg",
+    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
+    "/uploads/real/real-fa365c0ddcd2bb07.jpg"
+  ],
+  "nantong:nantong-museum": [
+    "/uploads/gallery/spot-cca1518f73f53e17.jpg",
+    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
+    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg"
+  ],
+  "nantong:haohe-river": [
+    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg",
+    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
+    "/uploads/real/real-fa365c0ddcd2bb07.jpg"
+  ],
+  "lianyungang:huaguo-mountain": [
+    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
+    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
+    "/uploads/real/real-bc7c7733fc50295d.jpg"
+  ],
+  "lianyungang:liandao-beach": [
+    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
+    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
+    "/uploads/real/real-bc7c7733fc50295d.jpg"
+  ],
+  "lianyungang:yuntai-mountain": [
+    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
+    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
+    "/uploads/real/real-bc7c7733fc50295d.jpg"
+  ],
+  "huaian:zhou-enlai-memorial": [
+    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
+    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
+    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+  ],
+  "huaian:hexia-ancient-town": [
+    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
+    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
+    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+  ],
+  "huaian:canal-museum": [
+    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
+    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
+    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+  ],
+  "yancheng:yancheng-reserve": [
+    "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
+    "/uploads/real/real-c02195b7a75ed0c2.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "yancheng:dazong-lake": [
+    "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
+    "/uploads/real/real-c02195b7a75ed0c2.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "yancheng:xixi-ancient-town": [
+    "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
+    "/uploads/real/real-c02195b7a75ed0c2.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "yangzhou:slender-west-lake": [
+    "/uploads/gallery/spot-2c3fa189eecd0d52.jpg",
+    "/uploads/gallery/spot-ecc6c8135c014a4c.jpg",
+    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg"
+  ],
+  "yangzhou:geyuan-garden": [
+    "/uploads/gallery/city-yangzhou-c5212b5e2279.jpg",
+    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg",
+    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+  ],
+  "yangzhou:dongguan-street": [
+    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg",
+    "/uploads/gallery/city-yangzhou-c5212b5e2279.jpg",
+    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+  ],
+  "zhenjiang:jinshan-temple": [
+    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
+    "/uploads/real/real-d99c95c9cb3f7194.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "zhenjiang:beigu-mountain": [
+    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
+    "/uploads/real/real-d99c95c9cb3f7194.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "zhenjiang:xijin-ferry": [
+    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
+    "/uploads/real/real-d99c95c9cb3f7194.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "taizhou-js:fengcheng-river": [
+    "/uploads/city-beijing-cover.jpg",
+    "/uploads/city-shanghai-cover.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "taizhou-js:mei-lanfang-memorial": [
+    "/uploads/city-beijing-cover.jpg",
+    "/uploads/city-shanghai-cover.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "taizhou-js:qiaoyuan-garden": [
+    "/uploads/city-beijing-cover.jpg",
+    "/uploads/city-xian-cover.jpg",
+    "/uploads/city-chengdu-cover.jpg"
+  ],
+  "suqian:hongze-lake-wetland": [
+    "/uploads/gallery/city-suqian-148124125853.jpg",
+    "/uploads/real/real-7422e7c02a2bcc19.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "suqian:santai-mountain": [
+    "/uploads/gallery/city-suqian-148124125853.jpg",
+    "/uploads/real/real-7422e7c02a2bcc19.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "suqian:xiangwang-hometown": [
+    "/uploads/gallery/city-suqian-148124125853.jpg",
+    "/uploads/real/real-7422e7c02a2bcc19.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "tianjin:tianjin-eye": [
+    "/uploads/gallery/spot-ee06a32e2c5964e1.jpg",
+    "/uploads/gallery/city-tianjin-24b32a649616.jpg",
+    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg"
+  ],
+  "tianjin:italian-style-town": [
+    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg",
+    "/uploads/gallery/city-tianjin-ea27a60bc02b.jpg",
+    "/uploads/gallery/city-tianjin-24b32a649616.jpg"
+  ],
+  "tianjin:five-great-avenues": [
+    "/uploads/gallery/city-tianjin-ea27a60bc02b.jpg",
+    "/uploads/gallery/city-tianjin-24b32a649616.jpg",
+    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg"
+  ],
+  "shijiazhuang:zhaozhou-bridge": [
+    "/uploads/gallery/city-shijiazhuang-62786e6f04ac.jpg",
+    "/uploads/gallery/city-shijiazhuang-1439b326803e.jpg",
+    "/uploads/gallery/city-shijiazhuang-5062ecbd5006.jpg"
+  ],
+  "shijiazhuang:zhengding-ancient-city": [
+    "/uploads/gallery/city-shijiazhuang-1439b326803e.jpg",
+    "/uploads/gallery/city-shijiazhuang-5062ecbd5006.jpg",
+    "/uploads/gallery/city-shijiazhuang-62786e6f04ac.jpg"
+  ],
+  "shijiazhuang:hebei-museum": [
+    "/uploads/gallery/spot-604fb9595d99136f.jpg",
+    "/uploads/gallery/spot-d6aacba1801f4dc8.jpg",
+    "/uploads/gallery/spot-ad1f642cb8adf8c4.jpg"
+  ],
+  "datong:yungang-grottoes": [
+    "/uploads/gallery/spot-90d02d10b2d84438.jpg",
+    "/uploads/gallery/spot-e11b782821541f1c.jpg",
+    "/uploads/gallery/spot-d93afba1db46e9c1.jpg"
+  ],
+  "datong:hanging-temple": [
+    "/uploads/gallery/spot-def3b488932c2bf8.jpg",
+    "/uploads/gallery/spot-b66b52f08f276fe5.jpg",
+    "/uploads/gallery/city-datong-331612924bef.jpg"
+  ],
+  "datong:datong-city-wall": [
+    "/uploads/gallery/city-datong-39d5a799866f.jpg",
+    "/uploads/gallery/city-datong-331612924bef.jpg",
+    "/uploads/real/real-a6e30525f68c3223.jpg"
+  ],
+  "hohhot:dazhao-temple": [
+    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
+    "/uploads/real/real-a09bbcebe566621b.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "hohhot:inner-mongolia-museum": [
+    "/uploads/gallery/spot-9313a298946de024.jpg",
+    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
+    "/uploads/real/real-a09bbcebe566621b.jpg"
+  ],
+  "hohhot:huitengxile-grassland": [
+    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
+    "/uploads/real/real-a09bbcebe566621b.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "dalian:xinghai-square": [
+    "/uploads/gallery/spot-4e94a5ddd37d016f.jpg",
+    "/uploads/gallery/spot-d9469a4e8f45d3af.jpg",
+    "/uploads/gallery/spot-57a724dcf715bc7d.jpg"
+  ],
+  "dalian:laohutan-ocean-park": [
+    "/uploads/gallery/city-dalian-5800cc6f889b.jpg",
+    "/uploads/gallery/city-dalian-fe5b19164194.jpg",
+    "/uploads/gallery/city-dalian-04900c6c5502.jpg"
+  ],
+  "dalian:bangchuidao": [
+    "/uploads/gallery/city-dalian-fe5b19164194.jpg",
+    "/uploads/gallery/city-dalian-04900c6c5502.jpg",
+    "/uploads/gallery/city-dalian-5800cc6f889b.jpg"
+  ],
+  "changchun:puppet-emperor-palace": [
+    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
+    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
+    "/uploads/real/real-ed1d216ff719fc12.jpg"
+  ],
+  "changchun:jingyuetan": [
+    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
+    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
+    "/uploads/real/real-ed1d216ff719fc12.jpg"
+  ],
+  "changchun:changchun-film-museum": [
+    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
+    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
+    "/uploads/real/real-ed1d216ff719fc12.jpg"
+  ],
+  "harbin:saint-sophia": [
+    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
+    "/uploads/real/real-94c2f1aeddc69aba.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "harbin:central-street": [
+    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
+    "/uploads/real/real-94c2f1aeddc69aba.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "harbin:ice-snow-world": [
+    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
+    "/uploads/real/real-94c2f1aeddc69aba.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "huangshan:mount-huangshan": [
+    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg",
+    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg",
+    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg"
+  ],
+  "huangshan:hongcun": [
+    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg",
+    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg",
+    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg"
+  ],
+  "huangshan:tunxi-old-street": [
+    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg",
+    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg",
+    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg"
+  ],
+  "xiamen:gulangyu": [
+    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
+    "/uploads/real/real-26356f10049d849a.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "xiamen:nanputuo-temple": [
+    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
+    "/uploads/real/real-26356f10049d849a.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "xiamen:xiamen-botanical-garden": [
+    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
+    "/uploads/real/real-26356f10049d849a.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "jingdezhen:imperial-kiln-museum": [
+    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
+    "/uploads/real/real-692867c980143c86.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "jingdezhen:ancient-kiln-museum": [
+    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
+    "/uploads/real/real-692867c980143c86.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "jingdezhen:taoxichuan": [
+    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
+    "/uploads/real/real-692867c980143c86.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "qingdao:zhanqiao-pier": [
+    "/uploads/gallery/spot-3deca73c29b8a536.jpg",
+    "/uploads/gallery/spot-b7844e3ce3ae86fc.jpg",
+    "/uploads/gallery/city-qingdao-aff20591428d.jpg"
+  ],
+  "qingdao:badaguan": [
+    "/uploads/gallery/spot-45e551626c1420b9.jpg",
+    "/uploads/gallery/spot-0d18d2fdfaee4004.jpg",
+    "/uploads/gallery/city-qingdao-aff20591428d.jpg"
+  ],
+  "qingdao:tsingtao-brewery": [
+    "/uploads/gallery/city-qingdao-aff20591428d.jpg",
+    "/uploads/real/real-ac334312ee59b1eb.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "luoyang:longmen-grottoes": [
+    "/uploads/gallery/spot-b83fc3495bf00056.jpg",
+    "/uploads/gallery/spot-b4b077648368f8b2.jpg",
+    "/uploads/gallery/spot-4d9f6977e7b25dd0.jpg"
+  ],
+  "luoyang:white-horse-temple": [
+    "/uploads/gallery/spot-b06eb9cbf46c7abb.jpg",
+    "/uploads/gallery/spot-691bd22bc7cf076b.jpg",
+    "/uploads/gallery/spot-fdee4f6da5b81bc4.jpg"
+  ],
+  "luoyang:luoyang-old-town": [
+    "/uploads/gallery/city-luoyang-7d3565c1825d.jpg",
+    "/uploads/gallery/city-luoyang-c8ab5eecb740.jpg",
+    "/uploads/real/real-b6efde08046757b8.jpg"
+  ],
+  "wuhan:yellow-crane-tower": [
+    "/uploads/gallery/spot-ac65ac385d407a76.jpg",
+    "/uploads/gallery/spot-0baabf14ed343e20.jpg",
+    "/uploads/gallery/spot-14ccd8c5c6d7cd4d.jpg"
+  ],
+  "wuhan:hubei-museum": [
+    "/uploads/gallery/spot-8844f013dad86dde.jpg",
+    "/uploads/gallery/spot-a5711f490539ab66.jpg",
+    "/uploads/gallery/spot-1fc8f241da76b781.jpg"
+  ],
+  "wuhan:east-lake": [
+    "/uploads/real/real-f0996196cb6ff987.jpg",
+    "/uploads/city-xian-cover.jpg",
+    "/uploads/city-chengdu-cover.jpg"
+  ],
+  "zhangjiajie:zhangjiajie-forest-park": [
+    "/uploads/gallery/spot-30d8f3ea20812f2e.jpg",
+    "/uploads/gallery/spot-d42846f3c90c8043.jpg",
+    "/uploads/gallery/spot-77dc7513fc2efee2.jpg"
+  ],
+  "zhangjiajie:tianmen-mountain": [
+    "/uploads/gallery/spot-747abfa44b751ba0.jpg",
+    "/uploads/gallery/spot-d01ff4eb2b990bd0.jpg",
+    "/uploads/gallery/spot-f2df63d9176c965f.jpg"
+  ],
+  "zhangjiajie:glass-bridge": [
+    "/uploads/gallery/city-zhangjiajie-1399bd1d5062.jpg",
+    "/uploads/gallery/city-zhangjiajie-8ee07749420d.jpg",
+    "/uploads/real/real-77dc7513fc2efee2.jpg"
+  ],
+  "guangzhou:canton-tower": [
+    "/uploads/gallery/spot-886cdfb4c6611ac6.jpg",
+    "/uploads/gallery/spot-ac3b918dc1b6e1f6.jpg",
+    "/uploads/gallery/spot-316269854be64d6a.jpg"
+  ],
+  "guangzhou:chen-clan-hall": [
+    "/uploads/gallery/spot-f358db06ef1ae66a.jpg",
+    "/uploads/gallery/spot-3c5e3f190e858609.jpg",
+    "/uploads/gallery/city-guangzhou-46a8b3ba5ad7.jpg"
+  ],
+  "guangzhou:shamian-island": [
+    "/uploads/gallery/city-guangzhou-5e09ed1bbdb1.jpg",
+    "/uploads/gallery/city-guangzhou-46a8b3ba5ad7.jpg",
+    "/uploads/real/real-24c8c458aae668e4.jpg"
+  ],
+  "sanya:yalong-bay": [
+    "/uploads/gallery/spot-fe662eb5c666f343.jpg",
+    "/uploads/gallery/city-sanya-b70c0ae87684.jpg",
+    "/uploads/gallery/city-sanya-40e33230f791.jpg"
+  ],
+  "sanya:wuzhizhou-island": [
+    "/uploads/gallery/spot-c619ff35b405f874.jpg",
+    "/uploads/gallery/city-sanya-40e33230f791.jpg",
+    "/uploads/gallery/city-sanya-b70c0ae87684.jpg"
+  ],
+  "sanya:nanshan": [
+    "/uploads/gallery/city-sanya-b70c0ae87684.jpg",
+    "/uploads/gallery/city-sanya-40e33230f791.jpg",
+    "/uploads/real/real-bee4b86ed0babfa1.jpg"
+  ],
+  "chongqing:hongya-cave": [
+    "/uploads/gallery/spot-6474989a12f60272.jpg",
+    "/uploads/gallery/city-chongqing-f7b886459954.jpg",
+    "/uploads/gallery/city-chongqing-fc9d482008b0.jpg"
+  ],
+  "chongqing:liziba-monorail": [
+    "/uploads/gallery/city-chongqing-fc9d482008b0.jpg",
+    "/uploads/gallery/city-chongqing-a71bdca15adb.jpg",
+    "/uploads/gallery/city-chongqing-f7b886459954.jpg"
+  ],
+  "chongqing:three-gorges-museum": [
+    "/uploads/gallery/spot-d996dd1cae1a2cd5.jpg",
+    "/uploads/gallery/city-chongqing-a71bdca15adb.jpg",
+    "/uploads/gallery/city-chongqing-f7b886459954.jpg"
+  ],
+  "guiyang:jiaxiu-tower": [
+    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
+    "/uploads/real/real-fc87f34fb864f16b.jpg",
+    "/uploads/city-beijing-cover.jpg"
+  ],
+  "guiyang:qianling-park": [
+    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
+    "/uploads/real/real-fc87f34fb864f16b.jpg",
+    "/uploads/city-shanghai-cover.jpg"
+  ],
+  "guiyang:qingyan-ancient-town": [
+    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
+    "/uploads/real/real-fc87f34fb864f16b.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "dali:erhai-lake": [
+    "/uploads/gallery/spot-80df57886bf54944.jpg",
+    "/uploads/gallery/spot-1ba102dbcf118d75.jpg",
+    "/uploads/real/real-1ba102dbcf118d75.jpg"
+  ],
+  "dali:dali-ancient-city": [
+    "/uploads/real/real-1ba102dbcf118d75.jpg",
+    "/uploads/city-shanghai-cover.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "dali:three-pagodas": [
+    "/uploads/gallery/spot-9c861ba8ef47151a.jpg",
+    "/uploads/real/real-1ba102dbcf118d75.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "lhasa:potala-palace": [
+    "/uploads/gallery/spot-193b95632d6c25e8.jpg",
+    "/uploads/gallery/spot-1e6f62bcd7844e70.jpg",
+    "/uploads/gallery/spot-14ee9eafc0185404.jpg"
+  ],
+  "lhasa:jokhang-temple": [
+    "/uploads/gallery/city-lhasa-917127040122.jpg",
+    "/uploads/gallery/city-lhasa-35e202e8b0bb.jpg",
+    "/uploads/gallery/city-lhasa-dd63b0c51539.jpg"
+  ],
+  "lhasa:barkhor-street": [
+    "/uploads/gallery/city-lhasa-35e202e8b0bb.jpg",
+    "/uploads/gallery/city-lhasa-dd63b0c51539.jpg",
+    "/uploads/gallery/city-lhasa-917127040122.jpg"
+  ],
+  "dunhuang:mogao-caves": [
+    "/uploads/gallery/spot-d22f4955d0785470.jpg",
+    "/uploads/gallery/spot-86b9fd1cae582c71.jpg",
+    "/uploads/gallery/spot-903565883601205e.jpg"
+  ],
+  "dunhuang:mingsha-crescent": [
+    "/uploads/real/real-9e40a104aaafac02.jpg",
+    "/uploads/city-shanghai-cover.jpg",
+    "/uploads/city-xian-cover.jpg"
+  ],
+  "dunhuang:shazhou-night-market": [
+    "/uploads/real/real-9e40a104aaafac02.jpg",
+    "/uploads/city-xian-cover.jpg",
+    "/uploads/city-chengdu-cover.jpg"
+  ],
+  "xining:kumbum-monastery": [
+    "/uploads/gallery/spot-c7d4f9a5f7c4c8e8.jpg",
+    "/uploads/gallery/spot-2984fb9b65909780.jpg",
+    "/uploads/gallery/spot-dfcf3d96c2195521.jpg"
+  ],
+  "xining:qinghai-lake": [
+    "/uploads/gallery/spot-19a639a5659e3f8d.jpg",
+    "/uploads/gallery/spot-34d2c2b6f94d19a8.jpg",
+    "/uploads/gallery/spot-2198ee0bc8e2672a.jpg"
+  ],
+  "xining:dongguan-mosque": [
+    "/uploads/gallery/spot-5ad787ba04940cfa.jpg",
+    "/uploads/gallery/spot-fe9ee7e0d241e1e3.jpg",
+    "/uploads/gallery/spot-62cef4fa171943b0.jpg"
+  ],
+  "yinchuan:western-xia-tombs": [
+    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
+    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
+    "/uploads/real/real-2b36a634b488b4d2.jpg"
+  ],
+  "yinchuan:zhenbeibao": [
+    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
+    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
+    "/uploads/real/real-2b36a634b488b4d2.jpg"
+  ],
+  "yinchuan:helan-rock-art": [
+    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
+    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
+    "/uploads/real/real-2b36a634b488b4d2.jpg"
+  ]
+};
+  window.HELLO_CHINA_SPOT_GALLERIES = MAP;
+  if (!window.HELLO_CHINA_CITIES) return;
+  window.HELLO_CHINA_CITIES.cities.forEach(function (city) {
+    (city.attractions || []).forEach(function (a) {
+      var photos = MAP[city.id + ":" + a.id];
+      if (photos) { a.photos = photos.slice(); a.photoCredit = "Wikimedia Commons"; }
+    });
+  });
+})();

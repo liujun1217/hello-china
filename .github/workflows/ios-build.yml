@@ -1,0 +1,69 @@
+name: iOS build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - "assets/**"
+      - "index.html"
+      - "sw.js"
+      - "capacitor.config.json"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "tools/build-web.mjs"
+      - ".github/workflows/ios-build.yml"
+
+jobs:
+  simulator:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.28.5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web assets
+        run: node tools/build-web.mjs
+
+      - name: Sync Capacitor iOS
+        run: npx cap sync ios
+
+      - name: Install CocoaPods
+        run: |
+          cd ios/App
+          pod install
+
+      - name: Build iOS Simulator app
+        run: |
+          cd ios/App
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package simulator artifact
+        run: |
+          cd ios/App/build/Build/Products/Debug-iphonesimulator
+          ditto -c -k --sequesterRsrc --keepParent App.app HelloChina-simulator.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HelloChina-simulator
+          path: ios/App/build/Build/Products/Debug-iphonesimulator/HelloChina-simulator.zip
+          if-no-files-found: error

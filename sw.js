@@ -1,0 +1,60 @@
+/* 你好中国 · Hello China — offline cache */
+const CACHE = "hello-china-v30";
+const ASSETS = [
+  "./",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./assets/css/style.css",
+  "./assets/js/config.js",
+  "./assets/js/app.js",
+  "./assets/js/art.js",
+  "./assets/js/data/i18n.js",
+  "./assets/js/data/phrases.js",
+  "./assets/js/data/cities.js",
+  "./assets/js/data/cities-extra.js",
+  "./assets/js/data/cities-extra2.js",
+  "./assets/js/data/cities-extra3.js",
+  "./assets/js/data/city-photos.js",
+  "./assets/js/data/city-photos-extra.js",
+  "./assets/img/icon-192.png",
+  "./assets/img/icon-512.png",
+  "./assets/img/apple-touch-icon.png",
+  "./assets/img/favicon-64.png"
+];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  // API responses must never be served from the cache.
+  const scope = self.location.pathname.replace(/\/sw\.js$/, "");
+  if (url.pathname.startsWith(scope + "/api/") || url.pathname.startsWith("/api/")) return;
+
+  event.respondWith(
+    caches.match(req, { ignoreSearch: true }).then((hit) => {
+      if (hit) return hit;
+      return fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});
+          return res;
+        })
+        .catch(() => caches.match("./index.html"));
+    })
+  );
+});

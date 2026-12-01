@@ -1,0 +1,19 @@
+.env
+node_modules/
+server/data/
+.shots/
+uploads/
+
+# Build outputs and signing secrets
+dist/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+ios/App/Pods/
+ios/App/build/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.log

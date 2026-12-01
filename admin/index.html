@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello,China · Operations</title>
+<link rel="icon" href="../assets/img/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="stylesheet" href="./admin.css?v=8">
+</head>
+<body>
+<div id="loginView" class="login-view">
+  <form class="login-card" id="loginForm" autocomplete="off" novalidate>
+    <div class="login-brand">
+      <span class="mark">你</span>
+      <div><b>Hello,China</b><small>Operations console</small></div>
+    </div>
+    <h1>Sign in</h1>
+    <p class="muted">Admin access only. Accounts are managed on the server.</p>
+    <label class="field"><span>Email</span><input id="loginEmail" type="email" autocomplete="username" value="admin@hellochina.app" placeholder="admin@hellochina.app"></label>
+    <label class="field"><span>Password</span><input id="loginPassword" type="password" autocomplete="new-password" placeholder="Enter admin password"></label>
+    <p class="form-error" id="loginError" hidden></p>
+    <button class="primary" type="submit">Sign in</button>
+    <p class="api-status" id="apiStatus">Checking API…</p>
+    <a class="back-link" href="../">← Back to app</a>
+  </form>
+</div>
+
+<div id="appView" hidden>
+  <aside class="sidebar">
+    <div class="side-brand"><span class="mark">你</span><div><b>Hello,China</b><small>Operations</small></div></div>
+    <nav id="nav">
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="users">Users</button>
+      <button data-view="subscriptions">Subscriptions</button>
+      <button data-view="translations">Translations</button>
+      <button data-view="cities">Cities</button>
+      <button data-view="emails">Emails</button>
+      <button data-view="audit">Audit</button>
+      <button data-view="security">Security</button>
+      <button data-view="settings">Settings</button>
+    </nav>
+    <div class="side-foot">
+      <a href="../" target="_blank" rel="noopener">Open app ↗</a>
+      <button id="logoutBtn" class="link">Sign out</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="viewTitle">Overview</h1>
+        <p id="viewSub" class="muted"></p>
+      </div>
+      <div class="top-actions">
+        <span id="adminEmail" class="who"></span>
+        <button id="refreshBtn" class="ghost">Refresh</button>
+      </div>
+    </header>
+    <main id="content" class="content"></main>
+  </div>
+</div>
+
+<div class="modal" id="cityModal" hidden>
+  <form class="modal-card" id="cityForm" autocomplete="off" novalidate>
+    <div class="modal-head">
+      <div><h2 id="cityModalTitle">Edit city</h2><p class="muted" id="cityModalSub"></p></div>
+      <button class="icon-btn" type="button" id="cityClose" aria-label="Close">×</button>
+    </div>
+    <div class="city-sections" id="citySections" role="tablist">
+      <button type="button" data-city-section="basics" class="active">Basics</button>
+      <button type="button" data-city-section="attractions">Attractions</button>
+      <button type="button" data-city-section="itinerary">Itinerary</button>
+      <button type="button" data-city-section="hotels">Hotels</button>
+    </div>
+    <div id="cityBasics">
+      <div class="city-tabs" id="cityTabs" role="tablist"></div>
+      <label class="field"><span>Chinese name</span><input id="cityZh" maxlength="30" dir="ltr"></label>
+      <label class="field"><span>City name</span><input id="cityName" maxlength="80"></label>
+      <label class="field"><span>Tagline</span><input id="cityTag" maxlength="160"></label>
+      <label class="field"><span>Introduction</span><textarea id="cityIntro" rows="5" maxlength="800"></textarea></label>
+      <div class="hero-editor">
+        <div class="photo-editor-head"><b>City cover photo</b>
+          <label class="mini upload-btn">Upload / replace<input id="cityHeroFile" type="file" accept="image/jpeg,image/png,image/webp" hidden></label>
+        </div>
+        <div class="hero-preview" id="cityHeroPreview"></div>
+        <div class="hero-actions">
+          <button type="button" class="mini danger" id="cityHeroRemove">Remove photo</button>
+        </div>
+        <label class="field"><span>Photo credit</span><input id="cityHeroCredit" maxlength="300"></label>
+      </div>
+    </div>
+    <div id="cityAttractions" hidden></div>
+    <div id="cityItinerary" hidden></div>
+    <div id="cityHotels" hidden></div>
+    <p class="form-error" id="cityError" hidden></p>
+    <div class="modal-actions">
+      <button type="button" class="ghost" id="cityCancel">Cancel</button>
+      <button type="submit" class="primary">Save content</button>
+    </div>
+  </form>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script>if (location.pathname.indexOf("/hello-china") === 0) window.HELLO_CHINA_API_BASE = "/hello-china";</script>
+<script src="./admin.js?v=8"></script>
+</body>
+</html>
