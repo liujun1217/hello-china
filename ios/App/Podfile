@@ -1,18 +1,17 @@
-require_relative '../../node_modules/.pnpm/@capacitor+ios@7.6.11_@capacitor+core@7.6.11/node_modules/@capacitor/ios/scripts/pods_helpers'
+require_relative '../../node_modules/@capacitor/ios/scripts/pods_helpers'
 
 platform :ios, '14.0'
 use_frameworks!
 
-# workaround to avoid Xcode caching of Pods that requires
-# Product -> Clean Build Folder after new Cordova plugins installed
-# Requires CocoaPods 1.6 or newer
+# Keep paths pointing at the pnpm symlinks instead of the hashed .pnpm store.
+# The hashed folder name can differ between machines, which breaks CI.
 install! 'cocoapods', :disable_input_output_paths => true
 
 def capacitor_pods
-  pod 'Capacitor', :path => '../../node_modules/.pnpm/@capacitor+ios@7.6.11_@capacitor+core@7.6.11/node_modules/@capacitor/ios'
-  pod 'CapacitorCordova', :path => '../../node_modules/.pnpm/@capacitor+ios@7.6.11_@capacitor+core@7.6.11/node_modules/@capacitor/ios'
-  pod 'CapacitorCommunitySpeechRecognition', :path => '../../node_modules/.pnpm/@capacitor-community+speech_ffbfb61f5fdde45e9148546fd7deeacf/node_modules/@capacitor-community/speech-recognition'
-  pod 'CapacitorCommunityTextToSpeech', :path => '../../node_modules/.pnpm/@capacitor-community+text-t_ebb2da3d9092af7a6448cbe56b97c951/node_modules/@capacitor-community/text-to-speech'
+  pod 'Capacitor', :path => '../../node_modules/@capacitor/ios'
+  pod 'CapacitorCordova', :path => '../../node_modules/@capacitor/ios'
+  pod 'CapacitorCommunitySpeechRecognition', :path => '../../node_modules/@capacitor-community/speech-recognition'
+  pod 'CapacitorCommunityTextToSpeech', :path => '../../node_modules/@capacitor-community/text-to-speech'
 end
 
 target 'App' do

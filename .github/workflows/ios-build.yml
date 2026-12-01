@@ -37,13 +37,18 @@ jobs:
       - name: Build web assets
         run: node tools/build-web.mjs
 
-      - name: Sync Capacitor iOS
-        run: npx cap sync ios
+      - name: Copy web assets to iOS
+        run: npx cap copy ios
 
       - name: Install CocoaPods
         run: |
           cd ios/App
-          pod install
+          pod install --verbose
+
+      - name: Show Xcode schemes
+        run: |
+          cd ios/App
+          xcodebuild -workspace App.xcworkspace -list
 
       - name: Build iOS Simulator app
         run: |
