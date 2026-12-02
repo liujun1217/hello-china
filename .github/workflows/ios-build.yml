@@ -42,8 +42,12 @@ jobs:
 
       - name: Install CocoaPods
         run: |
+          if ! command -v pod >/dev/null 2>&1; then
+            sudo gem install cocoapods --no-document
+          fi
+          pod --version
           cd ios/App
-          pod install --verbose
+          pod install --verbose --no-repo-update
 
       - name: Show Xcode schemes
         run: |
