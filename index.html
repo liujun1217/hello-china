@@ -161,6 +161,29 @@
   <button class="btn primary block" type="button" id="subBuy" data-action="buy">订阅</button>
 </div>
 
+<div class="map-full" id="mapFull" hidden>
+  <div class="map-full-backdrop" data-action="map-close"></div>
+  <div class="map-full-panel" role="dialog" aria-modal="true" aria-labelledby="mapFullTitle">
+    <div class="map-full-head">
+      <div>
+        <p class="eyebrow" id="mapFullKicker">CHINA MAP</p>
+        <h2 id="mapFullTitle">Explore China</h2>
+      </div>
+      <button class="map-full-close" id="mapFullClose" type="button" data-action="map-close" aria-label="Close map">×</button>
+    </div>
+    <div class="map-full-stage" id="mapFullStage"></div>
+    <div class="map-full-foot">
+      <p class="map-full-hint" id="mapFullHint"></p>
+      <div class="map-full-zoom" role="group" aria-label="Map zoom">
+        <button type="button" id="mapZoomOut" data-action="map-zoom-out" aria-label="Zoom out">−</button>
+        <span id="mapZoomLabel" dir="ltr">100%</span>
+        <button type="button" id="mapZoomIn" data-action="map-zoom-in" aria-label="Zoom in">+</button>
+        <button class="map-zoom-reset" type="button" data-action="map-reset" aria-label="Reset zoom">Reset</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="./assets/js/config.js"></script>

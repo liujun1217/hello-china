@@ -1232,6 +1232,7 @@
   }
 
   function go(name, id) {
+    closeMapFull();
     var target = "#/" + name + (id ? "/" + encodeURIComponent(id) : "");
     if (location.hash === target) { render(); return; }
     location.hash = target;
@@ -1246,6 +1247,7 @@
       back: '<path d="m15 18-6-6 6-6"/>',
       search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
       chevron: '<path d="m9 6 6 6-6 6"/>',
+      expand: '<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>',
       mic: '<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>',
       sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="7" cy="17" r="2.2"/>',
       spark: '<path d="M12 3v3.5M12 17.5V21M4.9 7.4l2.5 2.5M16.6 14.1l2.5 2.5M4.9 16.6l2.5-2.5M16.6 9.9l2.5-2.5"/><circle cx="12" cy="12" r="2.4"/>'
@@ -1584,7 +1586,7 @@
     };
   }
 
-  function chinaMapHTML() {
+  function chinaMapCanvasHTML() {
     var pins = CITIES.map(function (c) {
       var pos = mapPos(c.id);
       if (!pos) return "";
@@ -1598,6 +1600,13 @@
           '<span class="china-pin-label" aria-hidden="true">' + esc(label) + "</span>" +
         "</button>";
     }).join("");
+    return '<div class="china-map-canvas">' +
+      '<img src="assets/img/china-map.svg" alt="" loading="lazy" decoding="async">' +
+      '<div class="china-map-pins">' + pins + "</div>" +
+    "</div>";
+  }
+
+  function chinaMapHTML() {
     return '<section class="china-map-card" aria-labelledby="chinaMapTitle">' +
       '<div class="china-map-head">' +
         '<div>' +
@@ -1605,13 +1614,65 @@
           '<h2 class="china-map-title" id="chinaMapTitle">' + esc(t("spots.mapTitle")) + "</h2>" +
           '<p class="china-map-hint">' + esc(t("spots.mapHint")) + "</p>" +
         "</div>" +
-        '<span class="china-map-count">' + esc(t("spots.cities")) + " · " + CITIES.length + "</span>" +
+        '<div class="china-map-actions">' +
+          '<span class="china-map-count">' + esc(t("spots.cities")) + " · " + CITIES.length + "</span>" +
+          '<button class="china-map-full" type="button" data-action="map-full" aria-label="' + esc(t("spots.mapFull")) + '" title="' + esc(t("spots.mapFull")) + '">' + icon("expand") + "</button>" +
+        "</div>" +
       "</div>" +
-      '<div class="china-map-canvas">' +
-        '<img src="assets/img/china-map.svg" alt="" loading="lazy" decoding="async">' +
-        '<div class="china-map-pins">' + pins + "</div>" +
-      "</div>" +
+      chinaMapCanvasHTML() +
     "</section>";
+  }
+
+  var mapFullZoom = 1;
+  var mapFullReturnFocus = null;
+
+  function applyMapZoom() {
+    var stage = $("#mapFullStage");
+    var canvas = stage && stage.querySelector(".china-map-canvas");
+    var label = $("#mapZoomLabel");
+    if (canvas) canvas.style.width = (mapFullZoom * 100) + "%";
+    if (stage) stage.classList.toggle("zoomed", mapFullZoom > 1);
+    if (label) label.textContent = Math.round(mapFullZoom * 100) + "%";
+    var out = $("#mapZoomOut");
+    if (out) out.disabled = mapFullZoom <= 1;
+    var inc = $("#mapZoomIn");
+    if (inc) inc.disabled = mapFullZoom >= 3;
+  }
+
+  function openMapFull() {
+    var sheet = $("#mapFull");
+    if (!sheet) return;
+    mapFullReturnFocus = document.activeElement;
+    mapFullZoom = 1;
+    $("#mapFullKicker").textContent = t("spots.mapKicker");
+    $("#mapFullTitle").textContent = t("spots.mapTitle");
+    $("#mapFullHint").textContent = t("spots.mapFullHint");
+    var resetLabel = $("#mapFull .map-zoom-reset");
+    if (resetLabel) resetLabel.textContent = t("spots.mapReset");
+    var closeLabel = $("#mapFullClose");
+    if (closeLabel) closeLabel.setAttribute("aria-label", t("spots.mapClose"));
+    $("#mapFullStage").innerHTML = chinaMapCanvasHTML();
+    $("#mapFullStage").scrollTop = 0;
+    $("#mapFullStage").scrollLeft = 0;
+    sheet.hidden = false;
+    document.body.classList.add("map-open");
+    applyMapZoom();
+    var close = $("#mapFullClose");
+    if (close) close.focus();
+  }
+
+  function closeMapFull() {
+    var sheet = $("#mapFull");
+    if (!sheet || sheet.hidden) return;
+    sheet.hidden = true;
+    document.body.classList.remove("map-open");
+    if (mapFullReturnFocus && typeof mapFullReturnFocus.focus === "function") mapFullReturnFocus.focus();
+    mapFullReturnFocus = null;
+  }
+
+  function setMapZoom(next) {
+    mapFullZoom = Math.max(1, Math.min(3, next));
+    applyMapZoom();
   }
 
   function renderSpots() {
@@ -1991,6 +2052,7 @@
   document.addEventListener("click", function (e) {
     var navEl = e.target.closest("[data-nav]");
     if (navEl) {
+      closeMapFull();
       var dest = navEl.getAttribute("data-nav");
       if (dest === "scene") go("scene", navEl.getAttribute("data-scene"));
       else if (dest === "city") go("city", navEl.getAttribute("data-city"));
@@ -2132,6 +2194,12 @@
       return;
     }
 
+    if (action === "map-full") { openMapFull(); return; }
+    if (action === "map-close") { closeMapFull(); return; }
+    if (action === "map-zoom-in") { setMapZoom(mapFullZoom + 0.25); return; }
+    if (action === "map-zoom-out") { setMapZoom(mapFullZoom - 0.25); return; }
+    if (action === "map-reset") { setMapZoom(1); return; }
+
     if (action === "toggle") {
       var key = el.getAttribute("data-key");
       if (key === "pinyin") state.pinyin = !state.pinyin;
@@ -2228,6 +2296,7 @@
 
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
+      if ($("#mapFull") && !$("#mapFull").hidden) { closeMapFull(); return; }
       if (!$("#sheet").hidden || !$("#authSheet").hidden || !$("#subSheet").hidden ||
           !$("#resetSheet").hidden || !$("#deleteSheet").hidden) { hideSheets(); return; }
     }
