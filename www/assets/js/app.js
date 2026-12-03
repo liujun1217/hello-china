@@ -2324,25 +2324,46 @@
   var mapStage = $("#mapFullStage");
   if (mapStage) {
     var mapPinch = null;
+    var mapPan = null;
     mapStage.addEventListener("touchstart", function (e) {
       if (e.touches && e.touches.length === 2) {
+        mapPan = null;
         var dx = e.touches[0].clientX - e.touches[1].clientX;
         var dy = e.touches[0].clientY - e.touches[1].clientY;
         mapPinch = { dist: Math.max(1, Math.hypot(dx, dy)), zoom: mapFullZoom };
+      } else if (e.touches && e.touches.length === 1) {
+        mapPinch = null;
+        mapPan = {
+          x: e.touches[0].clientX, y: e.touches[0].clientY,
+          left: mapStage.scrollLeft, top: mapStage.scrollTop
+        };
       } else {
         mapPinch = null;
+        mapPan = null;
       }
     }, { passive: true });
     mapStage.addEventListener("touchmove", function (e) {
-      if (!mapPinch || !e.touches || e.touches.length !== 2) return;
-      e.preventDefault();
-      var dx = e.touches[0].clientX - e.touches[1].clientX;
-      var dy = e.touches[0].clientY - e.touches[1].clientY;
-      var dist = Math.max(1, Math.hypot(dx, dy));
-      setMapZoom(mapPinch.zoom * (dist / mapPinch.dist));
+      if (!e.touches) return;
+      if (mapPinch && e.touches.length === 2) {
+        e.preventDefault();
+        var dx = e.touches[0].clientX - e.touches[1].clientX;
+        var dy = e.touches[0].clientY - e.touches[1].clientY;
+        var dist = Math.max(1, Math.hypot(dx, dy));
+        setMapZoom(mapPinch.zoom * (dist / mapPinch.dist));
+        return;
+      }
+      if (mapPan && e.touches.length === 1) {
+        var mx = e.touches[0].clientX - mapPan.x;
+        var my = e.touches[0].clientY - mapPan.y;
+        if (Math.abs(mx) > 2 || Math.abs(my) > 2) {
+          e.preventDefault();
+          mapStage.scrollLeft = mapPan.left - mx;
+          mapStage.scrollTop = mapPan.top - my;
+        }
+      }
     }, { passive: false });
-    mapStage.addEventListener("touchend", function () { mapPinch = null; }, { passive: true });
-    mapStage.addEventListener("touchcancel", function () { mapPinch = null; }, { passive: true });
+    mapStage.addEventListener("touchend", function () { mapPinch = null; mapPan = null; }, { passive: true });
+    mapStage.addEventListener("touchcancel", function () { mapPinch = null; mapPan = null; }, { passive: true });
   }
 
   if (window.matchMedia) {
