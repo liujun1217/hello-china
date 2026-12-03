@@ -2321,6 +2321,30 @@
     render();
   });
 
+  var mapStage = $("#mapFullStage");
+  if (mapStage) {
+    var mapPinch = null;
+    mapStage.addEventListener("touchstart", function (e) {
+      if (e.touches && e.touches.length === 2) {
+        var dx = e.touches[0].clientX - e.touches[1].clientX;
+        var dy = e.touches[0].clientY - e.touches[1].clientY;
+        mapPinch = { dist: Math.max(1, Math.hypot(dx, dy)), zoom: mapFullZoom };
+      } else {
+        mapPinch = null;
+      }
+    }, { passive: true });
+    mapStage.addEventListener("touchmove", function (e) {
+      if (!mapPinch || !e.touches || e.touches.length !== 2) return;
+      e.preventDefault();
+      var dx = e.touches[0].clientX - e.touches[1].clientX;
+      var dy = e.touches[0].clientY - e.touches[1].clientY;
+      var dist = Math.max(1, Math.hypot(dx, dy));
+      setMapZoom(mapPinch.zoom * (dist / mapPinch.dist));
+    }, { passive: false });
+    mapStage.addEventListener("touchend", function () { mapPinch = null; }, { passive: true });
+    mapStage.addEventListener("touchcancel", function () { mapPinch = null; }, { passive: true });
+  }
+
   if (window.matchMedia) {
     var mq = window.matchMedia("(prefers-color-scheme: dark)");
     if (mq.addEventListener) mq.addEventListener("change", function () { if (state.theme === "auto") applyTheme(); });

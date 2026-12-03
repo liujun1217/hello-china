@@ -1193,6 +1193,7 @@ html[dir="rtl"] .tr-zh, html[dir="rtl"] .tr-pinyin, html[dir="rtl"] .tr-src { te
   background: linear-gradient(160deg, #fbf4ea 0%, #f2e5d5 100%);
   padding: 10px;
   -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
 }
 .map-full-stage.zoomed { align-items: flex-start; justify-content: flex-start; }
 .map-full-stage .china-map-canvas {
