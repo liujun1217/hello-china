@@ -1084,6 +1084,69 @@ html[dir="rtl"] .tr-zh, html[dir="rtl"] .tr-pinyin, html[dir="rtl"] .tr-src { te
 .field-note { margin-top: 10px; font-size: 11px; line-height: 1.6; color: var(--ink-faint); }
 
 /* ------------------------------------------------ city guides */
+.china-map-card {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(circle at 78% 18%, rgba(182, 72, 52, .10), transparent 34%),
+    radial-gradient(circle at 18% 88%, rgba(176, 138, 72, .10), transparent 38%),
+    var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.china-map-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.china-map-title { margin: 2px 0 0; font-size: 20px; letter-spacing: -.02em; }
+.china-map-hint { margin: 4px 0 0; color: var(--ink-soft); font-size: 12px; line-height: 1.5; }
+.china-map-count {
+  flex: 0 0 auto; padding: 5px 9px; border-radius: 999px;
+  background: var(--surface-2); color: var(--ink-faint);
+  font-size: 10.5px; font-weight: 700; white-space: nowrap;
+}
+.china-map-canvas {
+  position: relative; margin-top: 12px;
+  aspect-ratio: 1000 / 720;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #fbf4ea 0%, #f2e5d5 100%);
+}
+.china-map-canvas > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.china-map-pins { position: absolute; inset: 0; }
+.china-pin {
+  position: absolute; z-index: 1;
+  width: 24px; height: 24px; padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0; background: transparent; cursor: pointer;
+  display: grid; place-items: center;
+}
+.china-pin-dot {
+  display: block; width: 7px; height: 7px; border-radius: 50%;
+  background: #a84434; border: 1.5px solid #fff8ef;
+  box-shadow: 0 1px 4px rgba(76, 42, 28, .28);
+  transition: transform .16s, background .16s;
+}
+.china-pin.major { z-index: 2; }
+.china-pin.major .china-pin-dot { width: 10px; height: 10px; background: #8f2f22; border-width: 2px; }
+.china-pin-label {
+  position: absolute; left: 50%; bottom: calc(100% - 1px);
+  transform: translateX(-50%);
+  padding: 2px 5px; border-radius: 5px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  color: var(--ink-soft); font-size: 9.5px; font-weight: 700;
+  white-space: nowrap; pointer-events: none;
+  opacity: 0; box-shadow: 0 1px 4px rgba(76, 42, 28, .10);
+  transition: opacity .16s, color .16s;
+}
+.china-pin.major .china-pin-label { opacity: 1; }
+.china-pin[data-city="shanghai"] .china-pin-label {
+  left: calc(100% + 3px); bottom: 50%; transform: translateY(50%);
+}
+.china-pin:hover .china-pin-dot,
+.china-pin:focus-visible .china-pin-dot { transform: scale(1.45); background: var(--brand); }
+.china-pin:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 50%; }
+.china-pin:hover .china-pin-label,
+.china-pin:focus-visible .china-pin-label { opacity: 1; color: var(--brand); }
+
 .city-grid { display: grid; gap: 14px; margin-top: 20px; }
 .city-card {
   display: block; padding: 0;

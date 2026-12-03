@@ -1,5 +1,5 @@
 /* 你好中国 · Hello China — offline cache */
-const CACHE = "hello-china-v30";
+const CACHE = "hello-china-v31";
 const ASSETS = [
   "./",
   "./index.html",
@@ -19,7 +19,8 @@ const ASSETS = [
   "./assets/img/icon-192.png",
   "./assets/img/icon-512.png",
   "./assets/img/apple-touch-icon.png",
-  "./assets/img/favicon-64.png"
+  "./assets/img/favicon-64.png",
+  "./assets/img/china-map.svg"
 ];
 
 self.addEventListener("install", (event) => {

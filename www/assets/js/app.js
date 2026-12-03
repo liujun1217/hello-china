@@ -10,6 +10,8 @@
   var LANGS = UI.langs;
   var SCENES = DATA.scenes;
   var CITIES = CITY_DATA.cities;
+  var CITY_MAP = {"beijing":[116.4074,39.9042],"shanghai":[121.4737,31.2304],"xian":[108.9398,34.3416],"chengdu":[104.0665,30.5728],"guilin":[110.29,25.2736],"hangzhou":[120.1551,30.2741],"hong-kong":[114.1694,22.3193],"macau":[113.5439,22.1987],"taipei":[121.5654,25.033],"nanjing":[118.7969,32.0603],"wuxi":[120.3119,31.4912],"xuzhou":[117.1848,34.2618],"changzhou":[119.9741,31.8112],"suzhou":[120.5853,31.2989],"nantong":[120.8943,31.9802],"lianyungang":[119.2216,34.5967],"huaian":[119.0153,33.6104],"yancheng":[120.16,33.3477],"yangzhou":[119.4129,32.3942],"zhenjiang":[119.425,32.1878],"taizhou-js":[119.9229,32.4555],"suqian":[118.2752,33.9631],"tianjin":[117.2008,39.0842],"shijiazhuang":[114.5149,38.0428],"datong":[113.3001,40.0768],"hohhot":[111.7492,40.8426],"dalian":[121.6147,38.914],"changchun":[125.3235,43.8171],"harbin":[126.5349,45.8038],"huangshan":[118.337,29.7147],"xiamen":[118.0894,24.4798],"jingdezhen":[117.1784,29.2687],"qingdao":[120.3826,36.0671],"luoyang":[112.454,34.6197],"wuhan":[114.3055,30.5928],"zhangjiajie":[110.4792,29.1171],"guangzhou":[113.2644,23.1291],"sanya":[109.5119,18.2528],"chongqing":[106.5516,29.563],"guiyang":[106.6302,26.647],"dali":[100.2676,25.6065],"lhasa":[91.1409,29.6456],"dunhuang":[94.6619,40.1421],"xining":[101.7782,36.6171],"yinchuan":[106.2309,38.4872],"urumqi":[87.6168,43.8256],"shenzhen":[114.0579,22.5431]};
+  var MAP_MAJOR = { beijing: 1, shanghai: 1, chengdu: 1, urumqi: 1, lhasa: 1, harbin: 1 };
   var ALL = [];
   SCENES.forEach(function (s) {
     s.phrases.forEach(function (p) { p.sceneId = s.id; ALL.push(p); });
@@ -1572,6 +1574,46 @@
     "</button>";
   }
 
+
+  function mapPos(id) {
+    var p = CITY_MAP[id];
+    if (!p) return null;
+    return {
+      x: (((p[0] - 72) * 15.2 + 20) / 1000) * 100,
+      y: (((54.5 - p[1]) * 18 + 20) / 720) * 100
+    };
+  }
+
+  function chinaMapHTML() {
+    var pins = CITIES.map(function (c) {
+      var pos = mapPos(c.id);
+      if (!pos) return "";
+      var label = c.name[state.lang] || c.name.en || c.zh;
+      var major = !!MAP_MAJOR[c.id];
+      return '<button class="china-pin' + (major ? " major" : "") + '" type="button"' +
+        ' style="left:' + pos.x.toFixed(2) + '%;top:' + pos.y.toFixed(2) + '%"' +
+        ' data-nav="city" data-city="' + esc(c.id) + '"' +
+        ' aria-label="' + esc(label) + '">' +
+          '<span class="china-pin-dot" aria-hidden="true"></span>' +
+          '<span class="china-pin-label" aria-hidden="true">' + esc(label) + "</span>" +
+        "</button>";
+    }).join("");
+    return '<section class="china-map-card" aria-labelledby="chinaMapTitle">' +
+      '<div class="china-map-head">' +
+        '<div>' +
+          '<p class="eyebrow">' + esc(t("spots.mapKicker")) + "</p>" +
+          '<h2 class="china-map-title" id="chinaMapTitle">' + esc(t("spots.mapTitle")) + "</h2>" +
+          '<p class="china-map-hint">' + esc(t("spots.mapHint")) + "</p>" +
+        "</div>" +
+        '<span class="china-map-count">' + esc(t("spots.cities")) + " · " + CITIES.length + "</span>" +
+      "</div>" +
+      '<div class="china-map-canvas">' +
+        '<img src="assets/img/china-map.svg" alt="" loading="lazy" decoding="async">' +
+        '<div class="china-map-pins">' + pins + "</div>" +
+      "</div>" +
+    "</section>";
+  }
+
   function renderSpots() {
     $("#view").innerHTML = '' +
       '<div class="page-head">' +
@@ -1581,6 +1623,7 @@
           '<p class="page-sub">' + esc(t("spots.sub")) + "</p>" +
         "</div>" +
       "</div>" +
+      chinaMapHTML() +
       '<div class="city-grid">' + CITIES.map(cityCard).join("") + "</div>";
   }
 
