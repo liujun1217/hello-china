@@ -408,6 +408,7 @@ async function handleApi(req, res, url) {
         id: cityId, zh: body.zh, name: body.name, tag: body.tag, intro: body.intro,
         heroPhoto: body.heroPhoto, heroPhotoCredit: body.heroPhotoCredit,
         attractions: body.attractions, route: body.route, hotels: body.hotels,
+        foods: body.foods,
         adminId: admin.id
       });
       return json(res, 200, { city });

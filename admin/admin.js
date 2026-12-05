@@ -17,7 +17,8 @@
     cityLang: "en",
     citySection: "basics",
     cityAttrIndex: 0,
-    cityAttrLang: "en"
+    cityAttrLang: "en",
+    cityFoodIndex: 0
   };
   try { state.user = JSON.parse(localStorage.getItem(USER_KEY) || "null"); } catch (e) { state.user = null; }
 
@@ -493,7 +494,7 @@
     document.querySelectorAll("#citySections [data-city-section]").forEach(function (btn) {
       btn.classList.toggle("active", btn.getAttribute("data-city-section") === state.citySection);
     });
-    ["basics", "attractions", "itinerary", "hotels"].forEach(function (section) {
+    ["basics", "attractions", "itinerary", "hotels", "foods"].forEach(function (section) {
       var el = $("#city" + section.charAt(0).toUpperCase() + section.slice(1));
       if (el) el.hidden = section !== state.citySection;
     });
@@ -504,8 +505,10 @@
       renderAttractionsEditor();
     } else if (state.citySection === "itinerary") {
       renderItineraryEditor();
-    } else {
+    } else if (state.citySection === "hotels") {
       renderHotelsEditor();
+    } else {
+      renderFoodsEditor();
     }
   }
 
@@ -514,7 +517,8 @@
     if (state.citySection === "basics") syncCityFields();
     else if (state.citySection === "attractions") syncAttractionFields();
     else if (state.citySection === "itinerary") syncItineraryFromDom();
-    else syncHotelsFromDom();
+    else if (state.citySection === "hotels") syncHotelsFromDom();
+    else syncFoodsFromDom();
   }
 
   function setCitySection(section) {
@@ -703,6 +707,59 @@
     });
   }
 
+  function createFood() {
+    return { zh: "新美食", en: "New dish", desc: "Describe this local dish for visitors.", image: "" };
+  }
+
+  function renderFoodsEditor() {
+    var d = state.cityDraft;
+    if (!d) return;
+    d.foods = d.foods || [];
+    if (!d.foods.length) d.foods.push(createFood());
+    var idx = Math.min(Math.max(0, state.cityFoodIndex), d.foods.length - 1);
+    state.cityFoodIndex = idx;
+    var f = d.foods[idx];
+    var options = d.foods.map(function (x, i) {
+      return '<option value="' + i + '"' + (i === idx ? " selected" : "") + ">" +
+        esc(x.en || x.zh || "Dish " + (i + 1)) + "</option>";
+    }).join("");
+    $("#cityFoods").innerHTML =
+      '<div class="editor-toolbar"><label>Dish <select id="foodPick">' + options + "</select></label>" +
+        '<button type="button" class="mini" data-add-food>+ Add</button>' +
+        '<button type="button" class="mini danger" data-remove-food' + (d.foods.length <= 1 ? " disabled" : "") + ">Delete</button>" +
+      "</div>" +
+      '<div class="editor-two">' +
+        '<label class="field"><span>Chinese name</span><input id="foodZh" maxlength="60" value="' + esc(f.zh || "") + '"></label>' +
+        '<label class="field"><span>English name</span><input id="foodEn" maxlength="100" value="' + esc(f.en || "") + '"></label>' +
+      "</div>" +
+      '<label class="field"><span>Description</span><textarea id="foodDesc" rows="4" maxlength="800">' + esc(f.desc || "") + "</textarea></label>" +
+      '<label class="field"><span>Photo URL (optional)</span><input id="foodImage" maxlength="300" placeholder="/uploads/real/..." value="' + esc(f.image || "") + '"></label>' +
+      '<p class="muted editor-note">If no photo URL is set, the app uses a representative photo based on the dish type. Upload files in Attractions first and paste the resulting /uploads/... URL here.</p>';
+
+    $("#foodPick").addEventListener("change", function () {
+      syncFoodsFromDom();
+      state.cityFoodIndex = Number(this.value);
+      renderFoodsEditor();
+    });
+    ["foodZh", "foodEn", "foodDesc", "foodImage"].forEach(function (id) {
+      var el = $("#" + id);
+      if (el) el.addEventListener("input", syncFoodsFromDom);
+    });
+  }
+
+  function syncFoodsFromDom() {
+    var d = state.cityDraft;
+    var box = $("#cityFoods");
+    if (!d || !box || box.hidden || !$("#foodEn")) return;
+    d.foods = d.foods || [];
+    var f = d.foods[state.cityFoodIndex];
+    if (!f) return;
+    f.zh = $("#foodZh").value.trim();
+    f.en = $("#foodEn").value.trim();
+    f.desc = $("#foodDesc").value.trim();
+    f.image = $("#foodImage").value.trim();
+  }
+
   function renderHotelsEditor() {
     var d = state.cityDraft;
     if (!d) return;
@@ -762,6 +819,7 @@
     state.citySection = "basics";
     state.cityAttrIndex = 0;
     state.cityAttrLang = "en";
+    state.cityFoodIndex = 0;
     $("#cityError").hidden = true;
     $("#cityModalTitle").textContent = "Edit " + ((city.name && city.name.en) || city.id);
     $("#cityModalSub").textContent = city.zh + " · " + ((city.attractions || []).length) + " spots";
@@ -782,6 +840,7 @@
     syncAttractionFields();
     syncItineraryFromDom();
     syncHotelsFromDom();
+    syncFoodsFromDom();
     var d = state.cityDraft;
     var err = $("#cityError");
     err.hidden = true;
@@ -807,7 +866,7 @@
         body: {
           zh: d.zh, name: d.name, tag: d.tag, intro: d.intro,
           heroPhoto: d.heroPhoto, heroPhotoCredit: d.heroPhotoCredit,
-          attractions: d.attractions, route: d.route, hotels: d.hotels
+          attractions: d.attractions, route: d.route, hotels: d.hotels, foods: d.foods
         }
       });
       closeCityEditor();
@@ -929,6 +988,27 @@
   });
   $("#cityHotels").addEventListener("input", syncHotelsFromDom);
   $("#cityHotels").addEventListener("change", syncHotelsFromDom);
+
+  $("#cityFoods").addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    var d = state.cityDraft;
+    if (!d) return;
+    syncFoodsFromDom();
+    d.foods = d.foods || [];
+    if (btn.hasAttribute("data-add-food")) {
+      if (d.foods.length >= 60) return;
+      d.foods.push(createFood());
+      state.cityFoodIndex = d.foods.length - 1;
+    } else if (btn.hasAttribute("data-remove-food")) {
+      if (d.foods.length <= 1) return;
+      d.foods.splice(state.cityFoodIndex, 1);
+      state.cityFoodIndex = Math.min(state.cityFoodIndex, d.foods.length - 1);
+    } else {
+      return;
+    }
+    renderFoodsEditor();
+  });
 
   $("#cityTabs").addEventListener("click", function (e) {
     var btn = e.target.closest("[data-city-lang]");

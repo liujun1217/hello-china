@@ -1810,8 +1810,9 @@
 
   function foodCardHTML(f) {
     var kind = foodImageFor(f);
+    var src = f.image ? mediaURL(f.image) : mediaURL("/uploads/real/food-" + kind + ".jpg");
     return '<article class="food-card">' +
-      '<span class="food-photo"><img src="' + esc(mediaURL("/uploads/real/food-" + kind + ".jpg")) + '" alt="" loading="eager" decoding="async"></span>' +
+      '<span class="food-photo"><img src="' + esc(src) + '" alt="" loading="eager" decoding="async"></span>' +
       '<div class="food-body">' +
         '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
         '<p>' + esc(f.desc) + "</p>" +
@@ -1821,7 +1822,7 @@
   }
 
   function foodSectionHTML(c) {
-    var list = FOODS[c.id] || [];
+    var list = (c.foods && c.foods.length ? c.foods : FOODS[c.id]) || [];
     if (!list.length) return "";
     return '<section class="section food-section">' +
       '<div class="section-head"><h2>' + esc(t("spots.food")) + "</h2></div>" +

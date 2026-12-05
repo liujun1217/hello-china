@@ -712,11 +712,15 @@ export function createCore(options = {}) {
   try {
     const sandbox = { window: {} };
     vm.createContext(sandbox);
-    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "cities-extra6.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js", "city-photos-extra3.js"]) {
+    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "cities-extra6.js", "city-foods.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js", "city-photos-extra3.js"]) {
       const src = fs.readFileSync(path.join(root, "assets/js/data", file), "utf8");
       vm.runInContext(src, sandbox, { filename: file });
     }
     CITY_DEFAULTS = (sandbox.window.HELLO_CHINA_CITIES || {}).cities || [];
+    const FOOD_DEFAULTS = (sandbox.window.HELLO_CHINA_CITY_FOODS || {});
+    for (const city of CITY_DEFAULTS) {
+      if (city && !city.foods && FOOD_DEFAULTS[city.id]) city.foods = FOOD_DEFAULTS[city.id];
+    }
   } catch (err) {
     console.error("city guides load failed:", err.message);
   }
@@ -741,6 +745,10 @@ export function createCore(options = {}) {
       if (!existing.heroPhoto && city.heroPhoto) {
         existing.heroPhoto = city.heroPhoto;
         existing.heroPhotoCredit = city.heroPhotoCredit || "Pexels";
+        changed = true;
+      }
+      if ((!existing.foods || !existing.foods.length) && city.foods && city.foods.length) {
+        existing.foods = city.foods.slice();
         changed = true;
       }
       const defaults = new Map((city.attractions || []).map((a) => [a.id, a]));
@@ -893,7 +901,29 @@ export function createCore(options = {}) {
     });
   }
 
-  function updateCity({ id, zh, name, tag, intro, heroPhoto, heroPhotoCredit, attractions, route, hotels, adminId }) {
+  function cleanFoods(list) {
+    if (!Array.isArray(list) || list.length > 60) {
+      throw new AppError(400, "invalid_city_content", "Too many food entries");
+    }
+    return list.map((f) => {
+      f = f || {};
+      const item = {
+        zh: cleanCityText(f.zh, 60, "food Chinese name"),
+        en: cleanCityText(f.en, 100, "food name"),
+        desc: cleanCityText(f.desc, 800, "food description")
+      };
+      if (f.image) {
+        const image = String(f.image).trim();
+        if (!/^\/uploads\/(?:(?:gallery|real)\/)?[A-Za-z0-9._-]+$/.test(image)) {
+          throw new AppError(400, "invalid_city_content", "Invalid food image URL");
+        }
+        item.image = image;
+      }
+      return item;
+    });
+  }
+
+  function updateCity({ id, zh, name, tag, intro, heroPhoto, heroPhotoCredit, attractions, route, hotels, foods, adminId }) {
     const row = db.prepare("SELECT data FROM cities WHERE id = ?").get(id);
     if (!row) throw new AppError(404, "city_not_found");
     const data = JSON.parse(row.data);
@@ -921,6 +951,7 @@ export function createCore(options = {}) {
     if (attractions !== undefined) data.attractions = cleanAttractions(attractions, data.attractions);
     if (route !== undefined) data.route = cleanRoute(route, data.attractions);
     if (hotels !== undefined) data.hotels = cleanHotels(hotels);
+    if (foods !== undefined) data.foods = cleanFoods(foods);
 
     if (attractions !== undefined && route === undefined) {
       const ids = new Set(data.attractions.map((a) => a.id));
@@ -938,7 +969,8 @@ export function createCore(options = {}) {
       heroPhoto: heroPhoto !== undefined,
       attractions: attractions !== undefined,
       route: route !== undefined,
-      hotels: hotels !== undefined
+      hotels: hotels !== undefined,
+      foods: foods !== undefined
     });
     return data;
   }
