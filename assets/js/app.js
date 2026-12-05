@@ -1480,7 +1480,7 @@
       ? '<div class="sub-status"><b>' + esc(t("sub.sub")) + "</b><span>" +
           esc(t("sub.activeUntil", { date: sub.lastDay })) + "</span></div>"
       : '<div class="sub-status"><b>' + esc(t("sub.freePlan")) + "</b><span>" +
-          esc(user ? t("sub.freeNote", { n: dailyLimit }) : t("sub.guestNote", { n: guestLimit })) + "</span></div>";
+          esc(t("sub.freeNote")) + "</span></div>";
 
     var subPanel = '<div class="panel sub-panel">' +
       '<div class="panel-title">' + esc(t("sub.title")) + "</div>" +
