@@ -1793,10 +1793,30 @@
     "</article>";
   }
 
+  function foodImageFor(f) {
+    var text = ((f.en || "") + " " + (f.zh || "") + " " + (f.desc || "")).toLowerCase();
+    if (/dumpling|bao|xiaolong|wonton|jiaozi|dim sum|shumai|baozi/.test(text)) return "dumplings";
+    if (/noodle|mian|vermicelli|rice noodle|ramen|pasta/.test(text)) return "noodles";
+    if (/hotpot|hot pot|soup|broth|stew|boiled/.test(text)) return "hotpot";
+    if (/tea|wine|juice|drink|milk tea/.test(text)) return "tea";
+    if (/tofu|doufu/.test(text)) return "tofu";
+    if (/duck|goose/.test(text)) return "duck";
+    if (/fish|seafood|shrimp|crab|oyster|clam|shell|eel|squid/.test(text)) return "seafood";
+    if (/rice|sticky rice|fried rice/.test(text)) return "rice";
+    if (/cake|dessert|sweet|tart|ice|mooncake|pastry|pudding/.test(text)) return "dessert";
+    if (/duck|goose|pork|beef|lamb|chicken|meat|sausage|rib|skewer/.test(text)) return "meat";
+    return "meat";
+  }
+
   function foodCardHTML(f) {
+    var kind = foodImageFor(f);
     return '<article class="food-card">' +
-      '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
-      '<p>' + esc(f.desc) + "</p>" +
+      '<span class="food-photo"><img src="' + esc(mediaURL("/uploads/real/food-" + kind + ".jpg")) + '" alt="" loading="eager" decoding="async"></span>' +
+      '<div class="food-body">' +
+        '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
+        '<p>' + esc(f.desc) + "</p>" +
+        '<small class="food-credit">Pexels</small>' +
+      "</div>" +
     "</article>";
   }
 
