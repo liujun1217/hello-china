@@ -712,7 +712,7 @@ export function createCore(options = {}) {
   try {
     const sandbox = { window: {} };
     vm.createContext(sandbox);
-    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js"]) {
+    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "cities-extra6.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js"]) {
       const src = fs.readFileSync(path.join(root, "assets/js/data", file), "utf8");
       vm.runInContext(src, sandbox, { filename: file });
     }
@@ -744,6 +744,19 @@ export function createCore(options = {}) {
         changed = true;
       }
       const defaults = new Map((city.attractions || []).map((a) => [a.id, a]));
+      existing.attractions = existing.attractions || [];
+      const existingIds = new Set((existing.attractions || []).map((a) => a.id));
+      for (const spot of city.attractions || []) {
+        if (!existingIds.has(spot.id)) {
+          existing.attractions.push(spot);
+          existingIds.add(spot.id);
+          changed = true;
+        }
+      }
+      if (city.route && Array.isArray(existing.route) && city.route.length > existing.route.length) {
+        for (let i = existing.route.length; i < city.route.length; i++) existing.route.push(city.route[i]);
+        changed = true;
+      }
       for (const spot of existing.attractions || []) {
         const fallback = defaults.get(spot.id);
         if (fallback && (!spot.photos || !spot.photos.length) && fallback.photos && fallback.photos.length) {
