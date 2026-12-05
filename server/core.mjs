@@ -712,7 +712,7 @@ export function createCore(options = {}) {
   try {
     const sandbox = { window: {} };
     vm.createContext(sandbox);
-    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "city-photos.js", "city-photos-extra.js"]) {
+    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js"]) {
       const src = fs.readFileSync(path.join(root, "assets/js/data", file), "utf8");
       vm.runInContext(src, sandbox, { filename: file });
     }
@@ -726,9 +726,36 @@ export function createCore(options = {}) {
     const max = db.prepare("SELECT COALESCE(MAX(sort_order), -1) n FROM cities").get().n;
     let order = max + 1;
     for (const city of CITY_DEFAULTS) {
-      if (!city || !city.id || ids.has(city.id)) continue;
-      db.prepare("INSERT INTO cities(id,sort_order,data,updated_at) VALUES(?,?,?,?)")
-        .run(city.id, order++, JSON.stringify(city), nowIso());
+      if (!city || !city.id) continue;
+      if (!ids.has(city.id)) {
+        db.prepare("INSERT INTO cities(id,sort_order,data,updated_at) VALUES(?,?,?,?)")
+          .run(city.id, order++, JSON.stringify(city), nowIso());
+        continue;
+      }
+      // Fill photo fields for already-seeded cities without overwriting
+      // content that an administrator has edited.
+      const row = db.prepare("SELECT data FROM cities WHERE id = ?").get(city.id);
+      if (!row) continue;
+      const existing = JSON.parse(row.data);
+      let changed = false;
+      if (!existing.heroPhoto && city.heroPhoto) {
+        existing.heroPhoto = city.heroPhoto;
+        existing.heroPhotoCredit = city.heroPhotoCredit || "Pexels";
+        changed = true;
+      }
+      const defaults = new Map((city.attractions || []).map((a) => [a.id, a]));
+      for (const spot of existing.attractions || []) {
+        const fallback = defaults.get(spot.id);
+        if (fallback && (!spot.photos || !spot.photos.length) && fallback.photos && fallback.photos.length) {
+          spot.photos = fallback.photos.slice();
+          spot.photoCredit = fallback.photoCredit || "Pexels";
+          changed = true;
+        }
+      }
+      if (changed) {
+        db.prepare("UPDATE cities SET data = ?, updated_at = ? WHERE id = ?")
+          .run(JSON.stringify(existing), nowIso(), city.id);
+      }
     }
   })();
 

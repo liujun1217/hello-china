@@ -25,6 +25,7 @@ for (const rel of [
   "assets/js/data/cities-extra5.js",
   "assets/js/data/city-photos.js",
   "assets/js/data/city-photos-extra.js",
+  "assets/js/data/city-photos-extra2.js",
   "assets/js/art.js"
 ]) {
   const src = fs.readFileSync(path.join(ROOT, rel), "utf8");
