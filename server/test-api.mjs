@@ -118,13 +118,13 @@ try {
 
   /* ---------- city guides: public order + admin content/reorder ---------- */
   r = await api("/api/cities");
-  check(r.status === 200 && r.data.cities.length === 47 &&
+  check(r.status === 200 && r.data.cities.length === 53 &&
     r.data.cities[0].id === "beijing", "public city guides are seeded in order", r.data.cities.length);
   const originalCities = r.data.cities;
   const beijing = originalCities[0];
 
   r = await api("/api/admin/cities", { token: adminToken });
-  check(r.status === 200 && r.data.cities.length === 47, "admin lists city guides", r.status);
+  check(r.status === 200 && r.data.cities.length === 53, "admin lists city guides", r.status);
 
   const editedIntro = { ...beijing.intro, en: beijing.intro.en + " Updated by test." };
   r = await api("/api/admin/cities/beijing", {
