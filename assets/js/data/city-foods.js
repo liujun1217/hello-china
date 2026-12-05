@@ -1,0 +1,319 @@
+/* City-specific food introductions. English descriptions are intentionally
+   concise; Chinese dish names are shown alongside for ordering. */
+(function () {
+  "use strict";
+  function F(zh, en, desc) { return { zh: zh, en: en, desc: desc }; }
+  var M = {
+    beijing: [
+      F("北京烤鸭", "Peking duck", "Crisp lacquered duck carved at the table, served with thin pancakes, spring onion and sweet bean sauce."),
+      F("炸酱面", "Zhajiang noodles", "Springy noodles tossed with a savoury fermented bean sauce, cucumber and fresh vegetables."),
+      F("煎饼果子", "Jianbing", "A crisp savoury breakfast crepe with egg, herbs and a crunchy fried cracker inside.")
+    ],
+    shanghai: [
+      F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first."),
+      F("生煎包", "Shengjian bao", "Pan-fried pork buns with a crisp base and sesame-scallion topping."),
+      F("红烧肉", "Red-braised pork", "Sweet-savoury pork belly slow-cooked with soy and rock sugar until glossy.")
+    ],
+    xian: [
+      F("肉夹馍", "Roujiamo", "A Chinese-style pulled-pork sandwich in a warm flatbread, often called a Chinese hamburger."),
+      F("油泼面", "Biangbiang noodles", "Wide hand-pulled noodles with chilli, garlic and sizzling hot oil."),
+      F("羊肉泡馍", "Yangrou paomo", "Crumbled flatbread soaked in a rich lamb broth, eaten with pickled garlic.")
+    ],
+    chengdu: [
+      F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef."),
+      F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu."),
+      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables.")
+    ],
+    guilin: [
+      F("桂林米粉", "Guilin rice noodles", "Rice noodles with braised beef, crunchy peanuts and a savoury broth."),
+      F("啤酒鱼", "Beer fish", "Fresh river fish simmered with beer, tomato and chilli, a Yangshuo favourite."),
+      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich.")
+    ],
+    hangzhou: [
+      F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns."),
+      F("西湖醋鱼", "West Lake vinegar fish", "Poached river fish dressed with a sweet-sour vinegar sauce."),
+      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant.")
+    ],
+    "hong-kong": [
+      F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),
+      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze."),
+      F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.")
+    ],
+    macau: [
+      F("葡式蛋挞", "Portuguese egg tart", "Caramelised custard tart with a flaky base, best warm from the oven."),
+      F("猪扒包", "Pork chop bun", "A juicy pork chop in a crusty roll, Macau's favourite quick bite."),
+      F("非洲鸡", "African chicken", "Roast chicken in a rich coconut, chilli and peanut sauce."),
+    ],
+    taipei: [
+      F("牛肉面", "Beef noodle soup", "Tender beef and chewy noodles in a deep, spiced broth."),
+      F("蚵仔煎", "Oyster omelette", "Oysters, egg and greens in a soft starch omelette with sweet sauce."),
+      F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.")
+    ],
+    nanjing: [
+      F("盐水鸭", "Salted duck", "Cold sliced duck with a delicate salt-and-anise flavour."),
+      F("鸭血粉丝汤", "Duck blood vermicelli soup", "A warming bowl of glass noodles, duck blood, tofu and offal."),
+      F("南京汤包", "Nanjing soup dumplings", "Juicy pork dumplings with a rich broth inside.")
+    ],
+    wuxi: [
+      F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar."),
+      F("无锡小笼", "Wuxi xiaolongbao", "Sweeter, larger soup dumplings typical of Wuxi."),
+      F("太湖三白", "Taihu's three whites", "Fresh white fish and shrimp from Lake Tai, simply cooked.")
+    ],
+    xuzhou: [
+      F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge."),
+      F("把子肉", "Bazi pork", "Soy-braised pork belly served over rice, a local comfort food."),
+      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame.")
+    ],
+    changzhou: [
+      F("天目湖鱼头", "Tianmu Lake fish head", "A rich fish-head soup from Tianmu Lake, served with noodles."),
+      F("银丝面", "Silver-thread noodles", "Very fine noodles in a clear, savoury broth."),
+      F("常州大麻糕", "Changzhou sesame cake", "Flaky sweet or savoury pastry topped with sesame seeds.")
+    ],
+    suzhou: [
+      F("松鼠桂鱼", "Squirrel fish", "Sweet-and-sour deboned fish shaped like a squirrel, a Suzhou banquet classic."),
+      F("苏式汤面", "Suzhou noodles", "Fine noodles in a light broth with toppings such as braised pork or shrimp."),
+      F("生煎", "Shengjian", "Juicy pan-fried pork buns with a crisp sesame base.")
+    ],
+    nantong: [
+      F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached."),
+      F("文蛤", "Nantong clams", "Sweet local clams, usually steamed or added to soup."),
+      F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish.")
+    ],
+    lianyungang: [
+      F("豆丹", "Dou Dan", "A local seasonal speciality made from green soyabean caterpillars, usually stir-fried."),
+      F("板浦凉粉", "Banpu cold jelly", "Cool bean-starch jelly with garlic, vinegar and chilli."),
+      F("海鲜", "Coastal seafood", "Fresh prawns, crab and shellfish from the Yellow Sea, best simply steamed.")
+    ],
+    huaian: [
+      F("软兜长鱼", "Braised eel", "Tender rice-field eel in a glossy soy sauce, a Huai'an classic."),
+      F("平桥豆腐", "Pingqiao tofu", "Silky tofu in a delicate chicken broth with herbs."),
+      F("盱眙小龙虾", "Xuyi crayfish", "Spicy garlic crayfish, a summer favourite from nearby Xuyi.")
+    ],
+    yancheng: [
+      F("藕粉圆", "Lotus-starch balls", "Chewy translucent balls with a sweet sesame or nut filling."),
+      F("大纵湖螃蟹", "Dazong Lake crab", "Steamed freshwater crab with sweet roe, best in autumn."),
+      F("阜宁大糕", "Funing cake", "Soft, sweet rice cake with a delicate nutty flavour.")
+    ],
+    yangzhou: [
+      F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion."),
+      F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth."),
+      F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning.")
+    ],
+    zhenjiang: [
+      F("锅盖面", "Pot-cover noodles", "Noodles cooked under a wooden lid, served with a savoury broth."),
+      F("肴肉", "Yao rou", "Pressed, chilled pork terrine with a delicate salt-cured flavour."),
+      F("镇江香醋", "Zhenjiang vinegar", "Fragrant black vinegar used as a dip and seasoning across China.")
+    ],
+    "taizhou-js": [
+      F("烫干丝", "Taizhou dried tofu", "Fine shreds of dried tofu dressed with sesame oil and soy."),
+      F("鱼汤面", "Fish-soup noodles", "Noodles in a milky fish broth, a Taizhou breakfast staple."),
+      F("靖江蟹黄汤包", "Jingjiang crab soup dumpling", "A large dumpling filled with crab roe and hot soup.")
+    ],
+    suqian: [
+      F("车轮饼", "Wheel cake", "Round, crisp pastry with a sweet filling, shaped like a wheel."),
+      F("泗阳膘鸡", "Siyang pork terrine", "A local pressed meat dish served cold or in soup."),
+      F("洪泽湖螃蟹", "Hongze Lake crab", "Freshwater crab from Hongze Lake, steamed and eaten with ginger vinegar.")
+    ],
+    tianjin: [
+      F("狗不理包子", "Goubuli baozi", "Famous Tianjin pork buns with a juicy filling and pleated top."),
+      F("煎饼果子", "Jianbing guozi", "A savoury breakfast crepe with egg, scallion and a crisp fried cracker."),
+      F("耳朵眼炸糕", "Erduoyan fried cake", "Golden fried rice-flour cake with a sweet bean filling.")
+    ],
+    shijiazhuang: [
+      F("驴肉火烧", "Donkey-meat sandwich", "Shredded braised donkey meat in a crisp flatbread."),
+      F("缸炉烧饼", "Cylinder-oven sesame cake", "Crisp sesame bread baked against the wall of a cylindrical oven."),
+      F("正定八大碗", "Zhengding eight bowls", "A banquet of eight braised meat and vegetable dishes from nearby Zhengding.")
+    ],
+    datong: [
+      F("刀削面", "Knife-cut noodles", "Thick, chewy noodles shaved from a block of dough into boiling water."),
+      F("羊杂", "Lamb offal soup", "A warming bowl of lamb offal, tofu and chilli."),
+      F("黄糕", "Yellow rice cake", "Sticky steamed millet cake, often eaten with braised meat.")
+    ],
+    hohhot: [
+      F("烧麦", "Shaomai", "Open-topped lamb dumplings, a Hohhot breakfast speciality."),
+      F("手把肉", "Hand-held lamb", "Boiled lamb eaten with the hands, seasoned with salt and herbs."),
+      F("奶茶", "Milk tea", "Savoury Mongolian milk tea with a pinch of salt, served hot.")
+    ],
+    dalian: [
+      F("海鲜焖子", "Seafood menzi", "Fried starch jelly topped with fresh seafood and sesame sauce."),
+      F("铁板鱿鱼", "Grilled squid", "Tender squid grilled on a hot plate with chilli and cumin."),
+      F("海胆饺子", "Sea-urchin dumplings", "Delicate dumplings filled with sweet sea urchin and pork.")
+    ],
+    changchun: [
+      F("锅包肉", "Guo bao rou", "Crisp pork slices in a sweet-sour sauce, a Dongbei classic."),
+      F("熏肉大饼", "Smoked-meat pancake", "Thin pancake rolled around smoked pork and spring onion."),
+      F("长春蹄花丝", "Pig's-trotter shreds", "Cold shredded pork trotter with a springy, savoury texture.")
+    ],
+    harbin: [
+      F("红肠", "Harbin red sausage", "Smoky, garlicky sausage influenced by Russian charcuterie."),
+      F("锅包肉", "Guo bao rou", "Crisp sweet-sour pork, Harbin's most famous dish."),
+      F("大列巴", "Russian-style bread", "A large, dense sourdough loaf with a dark crust.")
+    ],
+    huangshan: [
+      F("臭鳜鱼", "Stinky mandarin fish", "Fermented mandarin fish with a pungent aroma and deep savoury flavour."),
+      F("毛豆腐", "Hairy tofu", "Fermented tofu with a fuzzy white mould, pan-fried until crisp."),
+      F("黄山烧饼", "Huangshan sesame cakes", "Small, crisp cakes filled with preserved vegetables and pork.")
+    ],
+    xiamen: [
+      F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth."),
+      F("海蛎煎", "Oyster omelette", "Oysters, egg and sweet potato starch fried into a crisp omelette."),
+      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard.")
+    ],
+    jingdezhen: [
+      F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce."),
+      F("碱水粑", "Alkaline rice cake", "Sliced rice cake stir-fried with pork and vegetables."),
+      F("瓷泥煨鸡", "Clay-baked chicken", "Chicken wrapped in lotus leaves and clay, then slow-baked.")
+    ],
+    qingdao: [
+      F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple."),
+      F("鲅鱼水饺", "Spanish-mackerel dumplings", "Juicy dumplings filled with minced mackerel and chives."),
+      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce.")
+    ],
+    luoyang: [
+      F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
+      F("牛肉汤", "Beef soup", "A rich beef-bone broth served with flatbread for breakfast."),
+      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers.")
+    ],
+    wuhan: [
+      F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),
+      F("豆皮", "Doupi", "A crisp rice-and-egg wrapper filled with glutinous rice and pork."),
+      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack.")
+    ],
+    zhangjiajie: [
+      F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli."),
+      F("腊肉", "Smoked pork", "Wood-smoked pork stir-fried with garlic shoots and chilli."),
+      F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil.")
+    ],
+    guangzhou: [
+      F("广式早茶", "Cantonese morning tea", "Dim sum with tea: har gow, siu mai, rice rolls and more."),
+      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and plum sauce."),
+      F("肠粉", "Rice rolls", "Silky rice-flour rolls filled with shrimp, beef or vegetables.")
+    ],
+    sanya: [
+      F("文昌鸡", "Wenchang chicken", "Tender poached chicken served with ginger-scallion sauce."),
+      F("和乐蟹", "Hele crab", "Steamed crab from Hainan's east coast, prized for its sweet roe."),
+      F("清补凉", "Qingbuliang", "A cooling dessert soup of coconut milk, beans, fruit and ice.")
+    ],
+    chongqing: [
+      F("重庆火锅", "Chongqing hotpot", "A fiery beef-tallow hotpot with numbing Sichuan pepper."),
+      F("重庆小面", "Chongqing noodles", "A simple but intense bowl of noodles with chilli oil and peanuts."),
+      F("酸辣粉", "Hot-and-sour noodles", "Chewy sweet-potato noodles in a sour, spicy broth.")
+    ],
+    guiyang: [
+      F("酸汤鱼", "Sour-soup fish", "River fish simmered in a tangy tomato-and-fermented-chilli broth."),
+      F("肠旺面", "Changwang noodles", "Noodles with pork intestine, blood curd and red chilli oil."),
+      F("丝娃娃", "Siwawa", "Thin rice wrappers filled with shredded vegetables and a sour dip.")
+    ],
+    dali: [
+      F("乳扇", "Rushan cheese", "Stretched cow's-milk cheese, grilled or fried and served with rose sugar."),
+      F("酸辣鱼", "Dali sour-spicy fish", "Fresh lake fish in a tangy chilli and tomato sauce."),
+      F("喜洲粑粑", "Xizhou baba", "A flaky flatbread from Xizhou, sweet or savoury.")
+    ],
+    lhasa: [
+      F("藏面", "Tibetan noodles", "Thick wheat noodles in a light beef broth, a Lhasa breakfast."),
+      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, warming at high altitude."),
+      F("牦牛肉", "Yak meat", "Lean, flavourful yak beef, often dried or stir-fried.")
+    ],
+    dunhuang: [
+      F("驴肉黄面", "Donkey-meat yellow noodles", "Chewy noodles with sliced donkey meat and a savoury sauce."),
+      F("杏皮水", "Apricot juice", "A sweet-sour chilled drink made from dried apricots."),
+      F("羊肉粉汤", "Lamb noodle soup", "A warming lamb broth with noodles, eaten with flatbread.")
+    ],
+    xining: [
+      F("手抓羊肉", "Hand-grabbed lamb", "Boiled lamb eaten with salt and garlic, a Qinghai staple."),
+      F("尕面片", "Ga mianpian", "Small hand-pinched noodle pieces in a vegetable and lamb broth."),
+      F("青海酸奶", "Qinghai yoghurt", "Thick, tangy set yoghurt, often served with a little sugar.")
+    ],
+    yinchuan: [
+      F("手抓羊肉", "Hand-grabbed lamb", "Tender Ningxia lamb boiled simply and eaten with salt."),
+      F("羊杂碎", "Lamb offal soup", "A hearty breakfast soup of lamb offal, chilli and coriander."),
+      F("枸杞", "Goji berries", "Sweet red berries from Ningxia, eaten dried or in tea.")
+    ],
+    urumqi: [
+      F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles."),
+      F("烤羊肉串", "Lamb skewers", "Cumin-and-chilli lamb skewers grilled over charcoal."),
+      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic.")
+    ],
+    shenzhen: [
+      F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic."),
+      F("客家盆菜", "Hakka basin dish", "A layered feast of pork, chicken, seafood and vegetables in one pot."),
+      F("潮汕牛肉火锅", "Chaoshan beef hotpot", "Fresh beef cuts cooked briefly in a clear broth.")
+    ],
+    lijiang: [
+      F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth."),
+      F("纳西烤鱼", "Naxi grilled fish", "Whole fish grilled with herbs and chilli, a Naxi speciality."),
+      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs.")
+    ],
+    kunming: [
+      F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table."),
+      F("汽锅鸡", "Steam-pot chicken", "Chicken steamed in a clay pot without added water, producing a clear broth."),
+      F("鲜花饼", "Flower cake", "Flaky pastry filled with rose-petal jam, a Yunnan gift favourite.")
+    ],
+    changsha: [
+      F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce."),
+      F("剁椒鱼头", "Fish head with chopped chilli", "Steamed fish head covered in fiery Hunan chilli."),
+      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup.")
+    ],
+    quanzhou: [
+      F("面线糊", "Mee sua soup", "Fine rice noodles in a thick seafood broth with oyster and pork."),
+      F("土笋冻", "Worm jelly", "A chilled jelly made from marine worms, served with soy and mustard."),
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.")
+    ],
+    pingyao: [
+      F("平遥牛肉", "Pingyao beef", "Salt-cured beef sliced thin, a local speciality since the Ming dynasty."),
+      F("碗托", "Wantuo", "Cool buckwheat jelly cut into strips and dressed with vinegar and chilli."),
+      F("栲栳栳", "Kaolaolao", "Steamed oat-flour rolls served with a tomato or meat sauce.")
+    ],
+    zhangye: [
+      F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce."),
+      F("牛肉小饭", "Beef rice", "Small rice-like pasta pieces in a rich beef broth."),
+      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea.")
+    ],
+    fuzhou: [
+      F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs."),
+      F("福州鱼丸", "Fuzhou fish balls", "Springy fish balls with a pork filling, served in soup."),
+      F("锅边糊", "Guobian hu", "Rice-milk pancakes scraped into a seafood broth, a breakfast favourite.")
+    ],
+    ningbo: [
+      F("宁波汤圆", "Ningbo tangyuan", "Glutinous rice balls filled with black sesame and sugar."),
+      F("宁波年糕", "Ningbo rice cake", "Chewy rice cakes stir-fried with pork and greens."),
+      F("海鲜", "Ningbo seafood", "Fresh crab, shrimp and clams from the East China Sea, simply cooked.")
+    ],
+    taiyuan: [
+      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce."),
+      F("过油肉", "Guoyou rou", "Sliced pork fried with wood-ear mushrooms and spring onion."),
+      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine.")
+    ],
+    hefei: [
+      F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze."),
+      F("三河米饺", "Sanhe rice dumplings", "Crisp rice-flour dumplings filled with pork and shrimp."),
+      F("小龙虾", "Crayfish", "Spicy garlic crayfish, a summer night-market favourite.")
+    ],
+    nanchang: [
+      F("南昌拌粉", "Nanchang mixed rice noodles", "Rice noodles tossed with pickles, peanuts, chilli and soy."),
+      F("瓦罐汤", "Clay-pot soup", "Slow-steamed soup in a small clay pot, often with pork and egg."),
+      F("藜蒿炒腊肉", "Artemisia with cured pork", "Springy wild greens stir-fried with smoky cured pork.")
+    ],
+    gaoyou: [
+      F("高邮咸鸭蛋", "Gaoyou salted duck eggs", "Rich salted eggs with a bright orange, oily yolk."),
+      F("蒲包肉", "Pu-bao pork", "Pork wrapped in reed leaves and braised, a local delicacy."),
+      F("高邮湖大闸蟹", "Gaoyou Lake crab", "Sweet freshwater crab from Gaoyou Lake, best steamed.")
+    ],
+    jiuzhaigou: [
+      F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli."),
+      F("青稞饼", "Highland barley cake", "A dense, nutty flatbread made from roasted barley flour."),
+      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple.")
+    ],
+    emeishan: [
+      F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
+      F("叶儿粑", "Leaf-wrapped rice cakes", "Glutinous rice cakes wrapped in leaves, filled with pork or sweet bean."),
+      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce.")
+    ],
+    wudangshan: [
+      F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic."),
+      F("郧阳三合汤", "Yunyang three-in-one soup", "A hearty broth with beef, dumplings and sweet-potato noodles."),
+      F("房县黄酒", "Fangxian yellow wine", "A sweet, low-alcohol rice wine from nearby Fangxian.")
+    ]
+  };
+  window.HELLO_CHINA_CITY_FOODS = M;
+})();

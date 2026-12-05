@@ -24,6 +24,7 @@ for (const rel of [
   "assets/js/data/cities-extra4.js",
   "assets/js/data/cities-extra5.js",
   "assets/js/data/cities-extra6.js",
+  "assets/js/data/city-foods.js",
   "assets/js/data/city-photos.js",
   "assets/js/data/city-photos-extra.js",
   "assets/js/data/city-photos-extra2.js",
@@ -168,6 +169,16 @@ for (const c of cities) {
       if (!c.attractions.some((a) => a.id === st.id)) fail(`City ${c.id} route references unknown stop ${st.id}`);
       if (["walk", "metro", "taxi"].indexOf(st.transport) === -1) fail(`City ${c.id} stop ${st.id} has bad transport`);
     }
+  }
+}
+
+/* ---------- city food introductions ---------- */
+const FOODS = (sandbox.window && sandbox.window.HELLO_CHINA_CITY_FOODS) || {};
+for (const c of cities) {
+  const list = FOODS[c.id];
+  if (!Array.isArray(list) || !list.length) fail(`City ${c.id} has no food introductions`);
+  for (const f of list || []) {
+    if (!f.zh || !f.en || !f.desc) fail(`City ${c.id} has an incomplete food entry`);
   }
 }
 

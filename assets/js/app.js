@@ -10,6 +10,7 @@
   var LANGS = UI.langs;
   var SCENES = DATA.scenes;
   var CITIES = CITY_DATA.cities;
+  var FOODS = window.HELLO_CHINA_CITY_FOODS || {};
   var CITY_MAP = {"beijing":[116.4074,39.9042],"shanghai":[121.4737,31.2304],"xian":[108.9398,34.3416],"chengdu":[104.0665,30.5728],"guilin":[110.29,25.2736],"hangzhou":[120.1551,30.2741],"hong-kong":[114.1694,22.3193],"macau":[113.5439,22.1987],"taipei":[121.5654,25.033],"nanjing":[118.7969,32.0603],"wuxi":[120.3119,31.4912],"xuzhou":[117.1848,34.2618],"changzhou":[119.9741,31.8112],"suzhou":[120.5853,31.2989],"nantong":[120.8943,31.9802],"lianyungang":[119.2216,34.5967],"huaian":[119.0153,33.6104],"yancheng":[120.16,33.3477],"yangzhou":[119.4129,32.3942],"zhenjiang":[119.425,32.1878],"taizhou-js":[119.9229,32.4555],"suqian":[118.2752,33.9631],"tianjin":[117.2008,39.0842],"shijiazhuang":[114.5149,38.0428],"datong":[113.3001,40.0768],"hohhot":[111.7492,40.8426],"dalian":[121.6147,38.914],"changchun":[125.3235,43.8171],"harbin":[126.5349,45.8038],"huangshan":[118.337,29.7147],"xiamen":[118.0894,24.4798],"jingdezhen":[117.1784,29.2687],"qingdao":[120.3826,36.0671],"luoyang":[112.454,34.6197],"wuhan":[114.3055,30.5928],"zhangjiajie":[110.4792,29.1171],"guangzhou":[113.2644,23.1291],"sanya":[109.5119,18.2528],"chongqing":[106.5516,29.563],"guiyang":[106.6302,26.647],"dali":[100.2676,25.6065],"lhasa":[91.1409,29.6456],"dunhuang":[94.6619,40.1421],"xining":[101.7782,36.6171],"yinchuan":[106.2309,38.4872],"urumqi":[87.6168,43.8256],"shenzhen":[114.0579,22.5431],"lijiang":[100.233,26.872],"kunming":[102.832,24.880],"changsha":[112.938,28.228],"quanzhou":[118.676,24.874],"pingyao":[112.176,37.189],"zhangye":[100.450,38.925],"fuzhou":[119.2965,26.0745],"ningbo":[121.5503,29.8746],"taiyuan":[112.5489,37.8706],"hefei":[117.2272,31.8206],"nanchang":[115.8582,28.6820],"gaoyou":[119.4431,32.7853],"jiuzhaigou":[103.9186,33.2520],"emeishan":[103.4844,29.6013],"wudangshan":[111.0045,32.4000]};
   var MAP_MAJOR = { beijing: 1, shanghai: 1, chengdu: 1, urumqi: 1, lhasa: 1, harbin: 1 };
   var ALL = [];
@@ -1792,6 +1793,23 @@
     "</article>";
   }
 
+  function foodCardHTML(f) {
+    return '<article class="food-card">' +
+      '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
+      '<p>' + esc(f.desc) + "</p>" +
+    "</article>";
+  }
+
+  function foodSectionHTML(c) {
+    var list = FOODS[c.id] || [];
+    if (!list.length) return "";
+    return '<section class="section food-section">' +
+      '<div class="section-head"><h2>' + esc(t("spots.food")) + "</h2></div>" +
+      '<p class="spots-note">' + esc(t("spots.foodNote")) + "</p>" +
+      '<div class="food-grid">' + list.map(foodCardHTML).join("") + "</div>" +
+    "</section>";
+  }
+
   function renderCity(id) {
     var c = cityById(id);
     if (!c) { go("spots"); return; }
@@ -1823,6 +1841,8 @@
         '<div class="section-head"><h2>' + esc(t("spots.attractions")) + "</h2></div>" +
         '<div class="spot-grid">' + c.attractions.map(function (a) { return spotCard(c, a); }).join("") + "</div>" +
       "</section>" +
+
+      foodSectionHTML(c) +
 
       '<section class="section">' +
         '<div class="section-head"><h2>' + esc(t("spots.route")) + "</h2></div>" +
