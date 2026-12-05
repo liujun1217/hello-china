@@ -261,13 +261,14 @@ try {
     method: "PUT", token: adminToken,
     body: { ...richCity, attractions: [...richCity.attractions, newSpot] }
   });
-  check(r.status === 200 && r.data.city.attractions.length === 4, "admin adds a new attraction", r.status);
+  const baseSpotCount = richCity.attractions.length;
+  check(r.status === 200 && r.data.city.attractions.length === baseSpotCount + 1, "admin adds a new attraction", r.status);
 
   r = await api("/api/admin/cities/beijing", {
     method: "PUT", token: adminToken,
     body: { ...richCity, attractions: richCity.attractions }
   });
-  check(r.status === 200 && r.data.city.attractions.length === 3, "admin deletes an attraction", r.status);
+  check(r.status === 200 && r.data.city.attractions.length === baseSpotCount, "admin deletes an attraction", r.status);
 
   r = await api("/api/admin/cities/beijing", {
     method: "PUT", token: adminToken,
