@@ -202,7 +202,12 @@
     huaian: [
       F("软兜长鱼", "Braised eel", "Tender rice-field eel in a glossy soy sauce, a Huai'an classic."),
       F("平桥豆腐", "Pingqiao tofu", "Silky tofu in a delicate chicken broth with herbs."),
-      F("盱眙小龙虾", "Xuyi crayfish", "Spicy garlic crayfish, a summer favourite from nearby Xuyi.")
+      F("盱眙小龙虾", "Xuyi crayfish", "Spicy garlic crayfish, a summer favourite from nearby Xuyi."),
+      F("淮安茶馓", "Huai'an chasan", "Thin, crisp fried dough rings, eaten as a snack or with tea.", "/uploads/real/bing-ha-chasan-2.jpg", "Bing Images"),
+      F("钦工肉圆", "Qingong meatballs", "Springy pork meatballs, often served in a clear soup.", "/uploads/real/bing-ha-meatball-1.jpg", "Bing Images"),
+      F("淮安蒲菜", "Huai'an reed shoots", "Tender reed shoots stir-fried or served in a light broth.", "/uploads/real/bing-ha-reed-2-clean.jpg", "Bing Images"),
+      F("淮饺", "Huai dumplings", "Small pork dumplings in a savoury soup, a Huai'an breakfast.", "/uploads/real/bing-ha-dumpling-1.jpg", "Bing Images"),
+      F("高沟捆蹄", "Gaogou pork roll", "Pork and skin rolled tight, braised and sliced cold.", "/uploads/real/bing-ha-porkroll-1.jpg", "Bing Images"),
     ],
     yancheng: [
       F("藕粉圆", "Lotus-starch balls", "Chewy translucent balls with a sweet sesame or nut filling."),
