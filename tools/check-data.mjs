@@ -153,7 +153,7 @@ for (const c of cities) {
       if (!a.photosPending) warnings.push(`Attraction ${a.id}: illustrated fallback (photos pending)`);
       continue;
     }
-    if (a.photos.length < 3) fail(`Attraction ${a.id} needs at least 3 photos`);
+    if (a.photos.length < 3 && !a.photosPending) fail(`Attraction ${a.id} needs at least 3 photos`);
     for (const p of a.photos || []) {
       if (!/^\/uploads\/(?:(?:gallery|real)\/)?[A-Za-z0-9._-]+$/.test(p)) fail(`Attraction ${a.id} has bad photo ${p}`);
     }

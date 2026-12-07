@@ -9,7 +9,7 @@
 
   city.attractions.push(
     {
-      id: "wukang-road", zh: "武康路", kind: "lane", palette: "jade", hours: 1.5, ticket: "free", photosPending: true,
+      id: "wukang-road", zh: "武康路", kind: "lane", palette: "jade", hours: 1.5, ticket: "free", photosPending: true, photos: ["/uploads/real/shanghai-wukang-1.jpg"], photoCredit: "User provided",
       name: {
         en: "Wukang Road", es: "Calle Wukang", ja: "武康路", ko: "우캉루",
         fr: "Rue Wukang", de: "Wukang-Straße", ru: "Улица Укан", ar: "شارع ووكانغ"
@@ -26,7 +26,7 @@
       }
     },
     {
-      id: "tianzifang", zh: "田子坊", kind: "lane", palette: "clay", hours: 1.5, ticket: "free", photosPending: true,
+      id: "tianzifang", zh: "田子坊", kind: "lane", palette: "clay", hours: 1.5, ticket: "free", photosPending: true, photos: ["/uploads/real/shanghai-tianzifang-1.jpg"], photoCredit: "User provided",
       name: {
         en: "Tianzifang", es: "Tianzifang", ja: "田子坊", ko: "톈쯔팡",
         fr: "Tianzifang", de: "Tianzifang", ru: "Тяньцзыфан", ar: "تيانزي فانغ"
@@ -43,7 +43,7 @@
       }
     },
     {
-      id: "shanghai-tower", zh: "上海中心", kind: "skyline", palette: "night", hours: 1.5, ticket: "¥180", photosPending: true,
+      id: "shanghai-tower", zh: "上海中心", kind: "skyline", palette: "night", hours: 1.5, ticket: "¥180", photosPending: true, photos: ["/uploads/real/shanghai-tower-1.jpg"], photoCredit: "User provided",
       name: {
         en: "Shanghai Tower", es: "Torre de Shanghái", ja: "上海中心", ko: "상하이 타워",
         fr: "Tour de Shanghai", de: "Shanghai Tower", ru: "Шанхайская башня", ar: "برج شنغهاي"
@@ -60,7 +60,7 @@
       }
     },
     {
-      id: "zhujiajiao", zh: "朱家角", kind: "water", palette: "jade", hours: 4, ticket: "free", photosPending: true,
+      id: "zhujiajiao", zh: "朱家角", kind: "water", palette: "jade", hours: 4, ticket: "free", photosPending: true, photos: ["/uploads/real/shanghai-zhujiajiao-1.jpg"], photoCredit: "User provided",
       name: {
         en: "Zhujiajiao", es: "Zhujiajiao", ja: "朱家角", ko: "주자자오",
         fr: "Zhujiajiao", de: "Zhujiajiao", ru: "Чжуцзяцзяо", ar: "تشوجياجياو"
@@ -77,7 +77,7 @@
       }
     },
     {
-      id: "shanghai-disneyland", zh: "上海迪士尼乐园", kind: "park", palette: "rose", hours: 8, ticket: "from ¥475", photosPending: true,
+      id: "shanghai-disneyland", zh: "上海迪士尼乐园", kind: "park", palette: "rose", hours: 8, ticket: "from ¥475", photosPending: true, photos: ["/uploads/real/shanghai-disney-1.jpg"], photoCredit: "User provided",
       name: {
         en: "Shanghai Disneyland", es: "Disneyland de Shanghái", ja: "上海ディズニーランド", ko: "상하이 디즈니랜드",
         fr: "Parc Disneyland de Shanghai", de: "Shanghai Disneyland", ru: "Шанхайский Диснейленд", ar: "ديزني لاند شنغهاي"
