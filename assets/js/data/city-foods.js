@@ -108,9 +108,17 @@
       F("花生糖", "Peanut candy", "Crunchy peanut brittle made with caramelised sugar, a Macau street sweet.", "/uploads/real/bing-mo-peanutcandy-1.jpg", "Bing Images"),
     ],
     taipei: [
-      F("牛肉面", "Beef noodle soup", "Tender beef and chewy noodles in a deep, spiced broth."),
-      F("蚵仔煎", "Oyster omelette", "Oysters, egg and greens in a soft starch omelette with sweet sauce."),
-      F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.")
+      F("牛肉面", "Beef noodle soup", "Tender beef and chewy noodles in a deep, spiced broth.", "/uploads/real/bing-tp-beefnoodle-2.jpg", "Bing Images"),
+      F("蚵仔煎", "Oyster omelette", "Oysters, egg and greens in a soft starch omelette with sweet sauce.", "/uploads/real/bing-tp-oyster-1.jpg", "Bing Images"),
+      F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.", "/uploads/real/bing-tp-shavedice-1.jpg", "Bing Images"),
+      F("小笼包", "Xiaolongbao", "Thin-skinned steamed pork dumplings filled with hot soup.", "/uploads/real/bing-tp-xiaolongbao-3.jpg", "Bing Images"),
+      F("卤肉饭", "Braised pork rice", "Minced pork braised in soy and five-spice, served over rice.", "/uploads/real/bing-tp-lurou-3.jpg", "Bing Images"),
+      F("珍珠奶茶", "Bubble tea", "Milk tea with chewy tapioca pearls, Taiwan's most famous drink.", "/uploads/real/bing-tp-bubbletea-3.jpg", "Bing Images"),
+      F("凤梨酥", "Pineapple cake", "A buttery pastry filled with sweet-tart pineapple jam.", "/uploads/real/bing-tp-pineapplecake-3.jpg", "Bing Images"),
+      F("大肠包小肠", "Sausage in sticky rice", "A grilled pork sausage wrapped in glutinous rice and pickles.", "/uploads/real/bing-tp-sausage-1.jpg", "Bing Images"),
+      F("盐酥鸡", "Popcorn chicken", "Crisp Taiwanese fried chicken bites with pepper and basil.", "/uploads/real/bing-tp-popcorn-2.jpg", "Bing Images"),
+      F("阿宗面线", "Oyster vermicelli", "A thick, savoury vermicelli soup with oysters and intestine.", "/uploads/real/bing-tp-vermicelli-3.jpg", "Bing Images"),
+      F("芋圆", "Taro balls", "Chewy taro and sweet-potato balls served in a sweet soup or shaved ice.", "/uploads/real/bing-tp-taro-1.jpg", "Bing Images"),
     ],
     nanjing: [
       F("盐水鸭", "Salted duck", "Cold sliced duck with a delicate salt-and-anise flavour.", "/uploads/real/bing-nj-yanshui-2.jpg", "Bing Images"),
