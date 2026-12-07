@@ -20,7 +20,15 @@
     shanghai: [
       F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first."),
       F("生煎包", "Shengjian bao", "Pan-fried pork buns with a crisp base and sesame-scallion topping."),
-      F("红烧肉", "Red-braised pork", "Sweet-savoury pork belly slow-cooked with soy and rock sugar until glossy.")
+      F("红烧肉", "Red-braised pork", "Sweet-savoury pork belly slow-cooked with soy and rock sugar until glossy."),
+      F("排骨年糕", "Pork chop with rice cakes", "A fried pork chop and chewy rice cakes under a sweet-savoury sauce."),
+      F("葱油拌面", "Scallion-oil noodles", "Springy noodles tossed in fragrant scallion oil and soy sauce."),
+      F("油爆虾", "Oil-braised shrimp", "Crisp river shrimp glazed with a sweet-salty soy sauce."),
+      F("白斩鸡", "White-cut chicken", "Poached chicken served cold with a ginger-scallion soy dip."),
+      F("腌笃鲜", "Yanduxian soup", "Spring bamboo shoots, fresh pork and cured ham simmered into a milky broth."),
+      F("蟹壳黄", "Xiekehuang pastry", "A flaky sesame-crusted pastry, available sweet or savoury."),
+      F("鲜肉月饼", "Fresh-pork mooncake", "A flaky mooncake filled with juicy pork, best eaten warm."),
+      F("青团", "Qingtuan", "A spring mugwort rice ball filled with sweet red-bean paste."),
     ],
     xian: [
       F("肉夹馍", "Roujiamo", "A Chinese-style pulled-pork sandwich in a warm flatbread, often called a Chinese hamburger."),
