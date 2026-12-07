@@ -448,7 +448,10 @@
     yinchuan: [
       F("手抓羊肉", "Hand-grabbed lamb", "Tender Ningxia lamb boiled simply and eaten with salt."),
       F("羊杂碎", "Lamb offal soup", "A hearty breakfast soup of lamb offal, chilli and coriander."),
-      F("枸杞", "Goji berries", "Sweet red berries from Ningxia, eaten dried or in tea.")
+      F("枸杞", "Goji berries", "Sweet red berries from Ningxia, eaten dried or in tea."),
+      F("羊肉臊子面", "Lamb saozi noodles", "Noodles in a rich lamb and vegetable sauce, a Ningxia staple.", "/uploads/real/bing-yc2-saozi-2.jpg", "Bing Images"),
+      F("烩小吃", "Yinchuan stewed snacks", "A bowl of tofu, meatballs, vermicelli and vegetables in broth.", "/uploads/real/bing-yc2-huixiaochi-2.jpg", "Bing Images"),
+      F("八宝茶", "Eight-treasure tea", "Sweet tea with goji, dates, longan and rock sugar, refilled endlessly.", "/uploads/real/bing-yc2-tea-2.jpg", "Bing Images"),
     ],
     urumqi: [
       F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles."),
