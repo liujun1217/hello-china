@@ -259,7 +259,12 @@
     tianjin: [
       F("狗不理包子", "Goubuli baozi", "Famous Tianjin pork buns with a juicy filling and pleated top."),
       F("煎饼果子", "Jianbing guozi", "A savoury breakfast crepe with egg, scallion and a crisp fried cracker."),
-      F("耳朵眼炸糕", "Erduoyan fried cake", "Golden fried rice-flour cake with a sweet bean filling.")
+      F("耳朵眼炸糕", "Erduoyan fried cake", "Golden fried rice-flour cake with a sweet bean filling."),
+      F("锅巴菜", "Guobacai", "Tianjin breakfast of chewy mung-bean sheets in a savoury sesame sauce.", "/uploads/real/bing-tj-guoba-2.jpg", "Bing Images"),
+      F("天津老豆腐", "Tianjin tofu pudding", "Silky tofu with a thick savoury gravy, sesame paste and chilli.", "/uploads/real/bing-tj-tofu-2.jpg", "Bing Images"),
+      F("天津麻花", "Tianjin mahua", "Twisted fried dough, crisp and lightly sweet, a classic snack.", "/uploads/real/bing-tj-mahua-3.jpg", "Bing Images"),
+      F("天津茶汤", "Tianjin tea soup", "A warm millet-flour soup topped with sesame, nuts and sugar.", "/uploads/real/bing-tj-teasoup-2.jpg", "Bing Images"),
+      F("天津捞面", "Tianjin noodles", "Noodles with a rich sauce and a spread of vegetable and meat toppings.", "/uploads/real/bing-tj-noodle-3.jpg", "Bing Images"),
     ],
     shijiazhuang: [
       F("驴肉火烧", "Donkey-meat sandwich", "Shredded braised donkey meat in a crisp flatbread."),
