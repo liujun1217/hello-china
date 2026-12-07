@@ -291,9 +291,17 @@
       F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic.")
     ],
     shenzhen: [
-      F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic."),
-      F("客家盆菜", "Hakka basin dish", "A layered feast of pork, chicken, seafood and vegetables in one pot."),
-      F("潮汕牛肉火锅", "Chaoshan beef hotpot", "Fresh beef cuts cooked briefly in a clear broth.")
+      F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic.", "/uploads/real/bing-sz-oyster-1.jpg", "Bing Images"),
+      F("客家盆菜", "Hakka basin dish", "A layered feast of pork, chicken, seafood and vegetables in one pot.", "/uploads/real/bing-sz-basin-1.jpg", "Bing Images"),
+      F("潮汕牛肉火锅", "Chaoshan beef hotpot", "Fresh beef cuts cooked briefly in a clear broth.", "/uploads/real/bing-sz-hotpot-2.jpg", "Bing Images"),
+      F("客家酿豆腐", "Hakka stuffed tofu", "Tofu pockets filled with minced pork and steamed or braised.", "/uploads/real/bing-sz-tofu-3.jpg", "Bing Images"),
+      F("梅菜扣肉", "Meicai pork", "Layered pork belly and preserved mustard greens, steamed until tender.", "/uploads/real/bing-sz-meicai-3.jpg", "Bing Images"),
+      F("潮汕牛肉丸", "Chaoshan beef balls", "Springy beef meatballs, served in soup or with a dipping sauce.", "/uploads/real/bing-sz-beefball-1.jpg", "Bing Images"),
+      F("潮汕砂锅粥", "Chaoshan claypot congee", "Rice porridge cooked in a clay pot with seafood, chicken or pork.", "/uploads/real/bing-sz-porridge-2.jpg", "Bing Images"),
+      F("公明烧鹅", "Gongming roast goose", "Crisp-skinned Cantonese roast goose from Gongming, served with plum sauce.", "/uploads/real/bing-sz-gongming-2.jpg", "Bing Images"),
+      F("光明乳鸽", "Guangming pigeon", "Small, tender roast pigeon, a Shenzhen local speciality.", "/uploads/real/bing-sz-pigeon-2.jpg", "Bing Images"),
+      F("南澳海胆", "Nanao sea urchin", "Fresh sea urchin from Nan'ao, often steamed with egg or eaten raw.", "/uploads/real/bing-sz-urchin-1.jpg", "Bing Images"),
+      F("龙岗黄酒鸡", "Longgang yellow-wine chicken", "Chicken simmered with ginger and sweet yellow rice wine, a Hakka comfort dish.", "/uploads/real/bing-sz-winechicken-1.jpg", "Bing Images"),
     ],
     lijiang: [
       F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth."),

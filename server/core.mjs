@@ -712,7 +712,7 @@ export function createCore(options = {}) {
   try {
     const sandbox = { window: {} };
     vm.createContext(sandbox);
-    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "cities-extra6.js", "cities-extra7.js", "cities-extra8.js", "cities-extra9.js", "cities-extra10.js", "cities-extra11.js", "cities-extra12.js", "city-foods.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js", "city-photos-extra3.js"]) {
+    for (const file of ["cities.js", "cities-extra.js", "cities-extra2.js", "cities-extra3.js", "cities-extra4.js", "cities-extra5.js", "cities-extra6.js", "cities-extra7.js", "cities-extra8.js", "cities-extra9.js", "cities-extra10.js", "cities-extra11.js", "cities-extra12.js", "cities-extra13.js", "city-foods.js", "city-photos.js", "city-photos-extra.js", "city-photos-extra2.js", "city-photos-extra3.js"]) {
       const src = fs.readFileSync(path.join(root, "assets/js/data", file), "utf8");
       vm.runInContext(src, sandbox, { filename: file });
     }
