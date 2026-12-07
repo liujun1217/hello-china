@@ -354,7 +354,10 @@
     luoyang: [
       F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
       F("牛肉汤", "Beef soup", "A rich beef-bone broth served with flatbread for breakfast."),
-      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers.")
+      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers."),
+      F("浆面条", "Jiang noodles", "Noodles in a tangy fermented bean-milk broth, a Luoyang comfort food.", "/uploads/real/bing-ly-jiang-3.jpg", "Bing Images"),
+      F("不翻汤", "Bofan soup", "A peppery soup with mung-bean pancake, tofu and vegetables.", "/uploads/real/bing-ly-bofan-1.jpg", "Bing Images"),
+      F("牡丹燕菜", "Peony yancai", "A banquet dish of shredded radish and broth shaped like a peony.", "/uploads/real/bing-ly-yan-1.jpg", "Bing Images"),
     ],
     wuhan: [
       F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),
