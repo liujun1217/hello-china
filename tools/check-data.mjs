@@ -24,6 +24,7 @@ for (const rel of [
   "assets/js/data/cities-extra4.js",
   "assets/js/data/cities-extra5.js",
   "assets/js/data/cities-extra6.js",
+  "assets/js/data/cities-extra7.js",
   "assets/js/data/city-foods.js",
   "assets/js/data/city-photos.js",
   "assets/js/data/city-photos-extra.js",
@@ -149,7 +150,7 @@ for (const c of cities) {
     if (!a.ticket) fail(`Attraction ${a.id} has no ticket info`);
     if (ART && !String(ART.svg(a.kind, a.palette)).startsWith("<svg")) fail(`Attraction ${a.id} art failed`);
     if (!a.photos || a.photos.length === 0) {
-      warnings.push(`Attraction ${a.id}: illustrated fallback (photos pending)`);
+      if (!a.photosPending) warnings.push(`Attraction ${a.id}: illustrated fallback (photos pending)`);
       continue;
     }
     if (a.photos.length < 3) fail(`Attraction ${a.id} needs at least 3 photos`);
