@@ -76,7 +76,7 @@
     ],
     "hong-kong": [
       F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),
-      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze."),
+      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze.", "/uploads/real/bing-gz-roastgoose-2.jpg", "Bing Images"),
       F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.")
     ],
     macau: [
@@ -233,9 +233,17 @@
       F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil.")
     ],
     guangzhou: [
-      F("广式早茶", "Cantonese morning tea", "Dim sum with tea: har gow, siu mai, rice rolls and more."),
+      F("广式早茶", "Cantonese morning tea", "Dim sum with tea: har gow, siu mai, rice rolls and more.", "/uploads/real/bing-gz-morningtea-3.jpg", "Bing Images"),
       F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and plum sauce."),
-      F("肠粉", "Rice rolls", "Silky rice-flour rolls filled with shrimp, beef or vegetables.")
+      F("肠粉", "Rice rolls", "Silky rice-flour rolls filled with shrimp, beef or vegetables.", "/uploads/real/bing-gz-ricerolls-1.jpg", "Bing Images"),
+      F("虾饺", "Har gow", "Steamed shrimp dumplings with a translucent wrapper, a dim sum classic.", "/uploads/real/bing-gz-hargow-3.jpg", "Bing Images"),
+      F("烧卖", "Siu mai", "Open-topped pork and shrimp dumplings, usually steamed in a bamboo basket.", "/uploads/real/bing-gz-siumai-2.jpg", "Bing Images"),
+      F("叉烧包", "Char siu bao", "Soft steamed buns filled with sweet barbecue pork.", "/uploads/real/bing-gz-charsiu-3.jpg", "Bing Images"),
+      F("凤爪", "Chicken feet", "Braised chicken feet with a soft, gelatinous texture and savoury sauce.", "/uploads/real/bing-gz-fengzhao-2.jpg", "Bing Images"),
+      F("煲仔饭", "Claypot rice", "Rice cooked in a clay pot with toppings such as sausage, chicken or preserved meat.", "/uploads/real/bing-gz-claypot-3.jpg", "Bing Images"),
+      F("云吞面", "Wonton noodles", "Thin egg noodles with pork-and-shrimp wontons in a light broth.", "/uploads/real/bing-gz-wonton-2.jpg", "Bing Images"),
+      F("双皮奶", "Double-skin milk", "A silky steamed milk custard, often served chilled with red beans or fruit.", "/uploads/real/bing-gz-shuangpi-1.jpg", "Bing Images"),
+      F("艇仔粥", "Sampan congee", "A smooth rice congee with fish, squid, peanuts, egg and spring onion.", "/uploads/real/bing-gz-congee-3.jpg", "Bing Images"),
     ],
     sanya: [
       F("文昌鸡", "Wenchang chicken", "Tender poached chicken served with ginger-scallion sauce."),
