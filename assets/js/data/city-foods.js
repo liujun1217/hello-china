@@ -222,7 +222,12 @@
     yangzhou: [
       F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion."),
       F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth."),
-      F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning.")
+      F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning."),
+      F("文思豆腐", "Wensi tofu", "Tofu cut into hair-thin shreds and served in a delicate clear soup.", "/uploads/real/bing-yz-wensi-2.jpg", "Bing Images"),
+      F("扬州老鹅", "Yangzhou salted goose", "Salted goose braised with spices, served cold and sliced.", "/uploads/real/bing-yz-goose-2.jpg", "Bing Images"),
+      F("三丁包", "Three-dice bun", "A steamed bun filled with diced pork, chicken and bamboo shoot.", "/uploads/real/bing-yz-bun-3.jpg", "Bing Images"),
+      F("翡翠烧卖", "Jade siu mai", "Green vegetable-filled dumplings with a translucent wrapper.", "/uploads/real/bing-yz-siumai-1.jpg", "Bing Images"),
+      F("千层油糕", "Layered oil cake", "A soft, flaky steamed cake brushed with lard and sugar.", "/uploads/real/bing-yz-cake-3.jpg", "Bing Images"),
     ],
     zhenjiang: [
       F("锅盖面", "Pot-cover noodles", "Noodles cooked under a wooden lid, served with a savoury broth."),
