@@ -346,7 +346,10 @@
     qingdao: [
       F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple."),
       F("鲅鱼水饺", "Spanish-mackerel dumplings", "Juicy dumplings filled with minced mackerel and chives."),
-      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce.")
+      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce."),
+      F("海菜凉粉", "Seaweed jelly", "A cool, translucent jelly made from seaweed, served with vinegar and garlic.", "/uploads/real/bing-qd-jelly-2.jpg", "Bing Images"),
+      F("青岛锅贴", "Qingdao potstickers", "Crisp-bottomed pork dumplings, a Qingdao snack staple.", "/uploads/real/bing-qd-guotie-3.jpg", "Bing Images"),
+      F("流亭猪蹄", "Liuting pig trotters", "Braised pig trotters with a sticky, savoury glaze.", "/uploads/real/bing-qd-trotter-2.jpg", "Bing Images"),
     ],
     luoyang: [
       F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
