@@ -516,7 +516,10 @@
     zhangye: [
       F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce."),
       F("牛肉小饭", "Beef rice", "Small rice-like pasta pieces in a rich beef broth."),
-      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea.")
+      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea."),
+      F("张掖臊面", "Zhangye saozi noodles", "Noodles in a thick minced-meat and vegetable sauce.", "/uploads/real/bing-zy-saozi-1.jpg", "Bing Images"),
+      F("羊肉粉皮面", "Lamb noodle soup", "Lamb broth with noodles and translucent bean-starch sheets.", "/uploads/real/bing-zy-lamb-3.jpg", "Bing Images"),
+      F("张掖酿皮", "Zhangye liangpi", "Cold wheat-starch noodles with chilli oil and vinegar.", "/uploads/real/bing-zy-liangpi-1.jpg", "Bing Images"),
     ],
     fuzhou: [
       F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs."),
