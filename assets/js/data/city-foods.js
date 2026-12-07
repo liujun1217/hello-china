@@ -287,7 +287,11 @@
     hohhot: [
       F("烧麦", "Shaomai", "Open-topped lamb dumplings, a Hohhot breakfast speciality."),
       F("手把肉", "Hand-held lamb", "Boiled lamb eaten with the hands, seasoned with salt and herbs."),
-      F("奶茶", "Milk tea", "Savoury Mongolian milk tea with a pinch of salt, served hot.")
+      F("奶茶", "Milk tea", "Savoury Mongolian milk tea with a pinch of salt, served hot."),
+      F("烤全羊", "Roast whole lamb", "A whole lamb roasted over fire, served at celebrations.", "/uploads/real/bing-hh-lamb-3.jpg", "Bing Images"),
+      F("蒙古奶酪", "Mongolian cheese", "Firm dried milk curds, eaten as a snack with tea.", "/uploads/real/bing-hh-cheese-2.jpg", "Bing Images"),
+      F("莜面", "Youmian", "Oat-flour noodles rolled into tubes and served with hot broth or sauce.", "/uploads/real/bing-hh-youmian-3.jpg", "Bing Images"),
+      F("焙子", "Hohhot baked bun", "A flaky layered wheat bun, eaten for breakfast with tea or soup.", "/uploads/real/bing-hh-bun-3.jpg", "Bing Images"),
     ],
     dalian: [
       F("海鲜焖子", "Seafood menzi", "Fried starch jelly topped with fresh seafood and sesame sauce."),
