@@ -232,7 +232,12 @@
     zhenjiang: [
       F("锅盖面", "Pot-cover noodles", "Noodles cooked under a wooden lid, served with a savoury broth."),
       F("肴肉", "Yao rou", "Pressed, chilled pork terrine with a delicate salt-cured flavour."),
-      F("镇江香醋", "Zhenjiang vinegar", "Fragrant black vinegar used as a dip and seasoning across China.")
+      F("镇江香醋", "Zhenjiang vinegar", "Fragrant black vinegar used as a dip and seasoning across China."),
+      F("蟹黄汤包", "Crab-roe soup dumpling", "A large steamed bun filled with pork, crab roe and hot soup.", "/uploads/real/bing-zj-crab-3.jpg", "Bing Images"),
+      F("东乡羊肉", "Dongxiang lamb", "Tender lamb braised in a rich, savoury sauce.", "/uploads/real/bing-zj-lamb-2.jpg", "Bing Images"),
+      F("扬中河豚", "Yangzhong pufferfish", "Pufferfish braised in soy and ginger, a local delicacy.", "/uploads/real/bing-zj-puffer-1.jpg", "Bing Images"),
+      F("句容草莓", "Jurong strawberry", "Sweet, juicy strawberries from Jurong, best in spring.", "/uploads/real/bing-zj-strawberry-2.jpg", "Bing Images"),
+      F("镇江糖醋蒜", "Zhenjiang sweet-sour garlic", "Pickled garlic bulbs in a sweet vinegar marinade.", "/uploads/real/bing-zj-garlic-1.jpg", "Bing Images"),
     ],
     "taizhou-js": [
       F("烫干丝", "Taizhou dried tofu", "Fine shreds of dried tofu dressed with sesame oil and soy."),
