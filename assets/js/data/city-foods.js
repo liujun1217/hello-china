@@ -278,7 +278,11 @@
     datong: [
       F("刀削面", "Knife-cut noodles", "Thick, chewy noodles shaved from a block of dough into boiling water."),
       F("羊杂", "Lamb offal soup", "A warming bowl of lamb offal, tofu and chilli."),
-      F("黄糕", "Yellow rice cake", "Sticky steamed millet cake, often eaten with braised meat.")
+      F("黄糕", "Yellow rice cake", "Sticky steamed millet cake, often eaten with braised meat."),
+      F("大同烧麦", "Datong shaomai", "Open-topped lamb dumplings, a Datong breakfast speciality.", "/uploads/real/bing-dt-shaomai-1.jpg", "Bing Images"),
+      F("浑源凉粉", "Hunyuan cold jelly", "Cool bean-starch jelly with vinegar, chilli and garlic.", "/uploads/real/bing-dt-jelly-2.jpg", "Bing Images"),
+      F("大同铜火锅", "Datong copper hotpot", "A charcoal copper pot layered with pork, tofu, vegetables and broth.", "/uploads/real/bing-dt-hotpot-3.jpg", "Bing Images"),
+      F("广灵豆腐干", "Guangling dried tofu", "Firm, savoury tofu slices, eaten as a snack or stir-fried.", "/uploads/real/bing-dt-tofu-1.jpg", "Bing Images"),
     ],
     hohhot: [
       F("烧麦", "Shaomai", "Open-topped lamb dumplings, a Hohhot breakfast speciality."),
