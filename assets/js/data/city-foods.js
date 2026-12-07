@@ -44,9 +44,9 @@
       F("冰峰汽水", "Bingfeng orange soda", "Xi'an's iconic local orange soda, the classic partner for roujiamo and noodles.", "/uploads/real/bing-xian-bingfeng-1.jpg", "Bing Images"),
     ],
     chengdu: [
-      F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef."),
-      F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu."),
-      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables."),
+      F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef.", "/uploads/real/bing-cd-mapo-3.jpg", "Bing Images"),
+      F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu.", "/uploads/real/bing-cd-hotpot-3.jpg", "Bing Images"),
+      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables.", "/uploads/real/bing-cd-dandan-2.jpg", "Bing Images"),
       F("夫妻肺片", "Couples' lung slices", "Thin slices of beef and offal in a numbing chilli-oil sauce with peanuts and coriander.", "/uploads/real/bing-cd-feipian-2-clean.jpg", "Bing Images"),
       F("钟水饺", "Zhong dumplings", "Pork dumplings dressed with sweet soy, garlic and chilli oil.", "/uploads/real/bing-cd-zhongshuijiao-1.jpg", "Bing Images"),
       F("龙抄手", "Long chaoshou", "Silky Sichuan wontons in a light, peppery broth.", "/uploads/real/bing-cd-longchaoshou-1.jpg", "Bing Images"),
