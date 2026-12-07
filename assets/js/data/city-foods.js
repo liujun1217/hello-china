@@ -531,7 +531,10 @@
     ningbo: [
       F("宁波汤圆", "Ningbo tangyuan", "Glutinous rice balls filled with black sesame and sugar."),
       F("宁波年糕", "Ningbo rice cake", "Chewy rice cakes stir-fried with pork and greens."),
-      F("海鲜", "Ningbo seafood", "Fresh crab, shrimp and clams from the East China Sea, simply cooked.")
+      F("海鲜", "Ningbo seafood", "Fresh crab, shrimp and clams from the East China Sea, simply cooked."),
+      F("红膏炝蟹", "Salted raw crab", "Raw swimming crab cured in salt and rice wine, served cold.", "/uploads/real/bing-nb-crab-1.jpg", "Bing Images"),
+      F("宁波油赞子", "Ningbo fried dough twists", "Crisp, lightly sweet fried dough twists, a local snack.", "/uploads/real/bing-nb-twist-2.jpg", "Bing Images"),
+      F("宁波灰汁团", "Ash-water rice balls", "Chewy rice balls made with alkaline ash water, served cool.", "/uploads/real/bing-nb-jelly-1.jpg", "Bing Images"),
     ],
     taiyuan: [
       F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce."),
