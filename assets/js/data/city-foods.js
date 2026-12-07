@@ -492,7 +492,10 @@
     changsha: [
       F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce."),
       F("剁椒鱼头", "Fish head with chopped chilli", "Steamed fish head covered in fiery Hunan chilli."),
-      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup.")
+      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup."),
+      F("口味虾", "Spicy crayfish", "Crayfish stir-fried with chilli, garlic and Hunan spices.", "/uploads/real/bing-cs-crayfish-3.jpg", "Bing Images"),
+      F("长沙米粉", "Changsha rice noodles", "Soft rice noodles in a pork or beef broth with pickles.", "/uploads/real/bing-cs-noodle-3.jpg", "Bing Images"),
+      F("姊妹团子", "Sister rice balls", "Steamed glutinous rice balls, one sweet and one savoury.", "/uploads/real/bing-cs-tuanzi-2.jpg", "Bing Images"),
     ],
     quanzhou: [
       F("面线糊", "Mee sua soup", "Fine rice noodles in a thick seafood broth with oyster and pork."),
