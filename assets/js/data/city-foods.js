@@ -134,9 +134,17 @@
       F("南京板鸭", "Nanjing pressed duck", "Salt-cured, pressed duck with a firm texture and deep savoury flavour.", "/uploads/real/bing-nj-banya-1.jpg", "Bing Images"),
     ],
     wuxi: [
-      F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar."),
-      F("无锡小笼", "Wuxi xiaolongbao", "Sweeter, larger soup dumplings typical of Wuxi."),
-      F("太湖三白", "Taihu's three whites", "Fresh white fish and shrimp from Lake Tai, simply cooked.")
+      F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar.", "/uploads/real/bing-wx-ribs-1.jpg", "Bing Images"),
+      F("无锡小笼", "Wuxi xiaolongbao", "Sweeter, larger soup dumplings typical of Wuxi.", "/uploads/real/bing-wx-xiaolong-1.jpg", "Bing Images"),
+      F("太湖三白", "Taihu's three whites", "Fresh white fish and shrimp from Lake Tai, simply cooked.", "/uploads/real/bing-wx-threewhites-3.jpg", "Bing Images"),
+      F("玉兰饼", "Yulan cake", "A crisp fried rice-flour cake filled with sweet or savoury filling.", "/uploads/real/bing-wx-yulan-1.jpg", "Bing Images"),
+      F("油面筋塞肉", "Stuffed gluten balls", "Fried gluten balls filled with pork and braised in a savoury sauce.", "/uploads/real/bing-wx-gluten-1.jpg", "Bing Images"),
+      F("无锡馄饨", "Wuxi wontons", "Thin-skinned pork wontons in a light, savoury broth.", "/uploads/real/bing-wx-wonton-3.jpg", "Bing Images"),
+      F("梅花糕", "Plum cake", "A soft rice-flour cake topped with red dates, nuts and sugar strands.", "/uploads/real/bing-wx-plumcake-1.jpg", "Bing Images"),
+      F("太湖银鱼炒蛋", "Silver-fish omelette", "Tiny Taihu silverfish stir-fried with egg, a local spring dish.", "/uploads/real/bing-wx-silverfish-3.jpg", "Bing Images"),
+      F("阳山水蜜桃", "Yangshan peach", "Juicy, fragrant peaches from Yangshan, best in summer.", "/uploads/real/bing-wx-peach-1.jpg", "Bing Images"),
+      F("宜兴乌米饭", "Yixing black rice", "Glutinous rice coloured with leaves, served sweet or savoury.", "/uploads/real/bing-wx-blackrice-3.jpg", "Bing Images"),
+      F("无锡糖芋头", "Sweet taro", "Small taro cooked in a sweet osmanthus syrup.", "/uploads/real/bing-wx-taro-1.jpg", "Bing Images"),
     ],
     xuzhou: [
       F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge."),
