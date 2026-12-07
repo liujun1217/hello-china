@@ -31,9 +31,17 @@
       F("青团", "Qingtuan", "A spring mugwort rice ball filled with sweet red-bean paste.", "/uploads/real/bing-qingtuan-1.jpg", "Bing Images"),
     ],
     xian: [
-      F("肉夹馍", "Roujiamo", "A Chinese-style pulled-pork sandwich in a warm flatbread, often called a Chinese hamburger."),
-      F("油泼面", "Biangbiang noodles", "Wide hand-pulled noodles with chilli, garlic and sizzling hot oil."),
-      F("羊肉泡馍", "Yangrou paomo", "Crumbled flatbread soaked in a rich lamb broth, eaten with pickled garlic.")
+      F("肉夹馍", "Roujiamo", "A Chinese-style pulled-pork sandwich in a warm flatbread, often called a Chinese hamburger.", "/uploads/real/bing-xian-roujiamo-3.jpg", "Bing Images"),
+      F("油泼面", "Biangbiang noodles", "Wide hand-pulled noodles with chilli, garlic and sizzling hot oil.", "/uploads/real/bing-xian-youpo-3.jpg", "Bing Images"),
+      F("羊肉泡馍", "Yangrou paomo", "Crumbled flatbread soaked in a rich lamb broth, eaten with pickled garlic.", "/uploads/real/bing-xian-paomo-1.jpg", "Bing Images"),
+      F("凉皮", "Liangpi", "Cool wheat or rice noodles dressed with chilli oil, vinegar, cucumber and sesame.", "/uploads/real/bing-xian-liangpi-1.jpg", "Bing Images"),
+      F("肉丸胡辣汤", "Meatball hulatang", "A peppery Xi'an breakfast soup with beef meatballs, vegetables and a thick, warming broth.", "/uploads/real/bing-xian-hulatang-2.jpg", "Bing Images"),
+      F("岐山臊子面", "Qishan saozi noodles", "Thin noodles in a sour-spicy broth with minced pork, egg, tofu and vegetables.", "/uploads/real/bing-xian-saozi-2.jpg", "Bing Images"),
+      F("葫芦头泡馍", "Hulutou paomo", "A richer paomo made with pork intestine and tripe in a deep, savoury broth.", "/uploads/real/bing-xian-hulutou-1.jpg", "Bing Images"),
+      F("甑糕", "Zenggao", "A sweet steamed cake of glutinous rice, red dates and kidney beans.", "/uploads/real/bing-xian-zenggao-1.jpg", "Bing Images"),
+      F("黄桂柿子饼", "Persimmon cake", "A soft, sweet cake made from persimmon and flour, often filled with sugar and nuts.", "/uploads/real/bing-xian-shizi-2.jpg", "Bing Images"),
+      F("酸汤水饺", "Sour-soup dumplings", "Beef or lamb dumplings served in a tangy, chilli-laced vinegar broth.", "/uploads/real/bing-xian-suantang-1.jpg", "Bing Images"),
+      F("冰峰汽水", "Bingfeng orange soda", "Xi'an's iconic local orange soda, the classic partner for roujiamo and noodles.", "/uploads/real/bing-xian-bingfeng-1.jpg", "Bing Images"),
     ],
     chengdu: [
       F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef."),
