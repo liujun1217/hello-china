@@ -192,7 +192,12 @@
     lianyungang: [
       F("豆丹", "Dou Dan", "A local seasonal speciality made from green soyabean caterpillars, usually stir-fried."),
       F("板浦凉粉", "Banpu cold jelly", "Cool bean-starch jelly with garlic, vinegar and chilli."),
-      F("海鲜", "Coastal seafood", "Fresh prawns, crab and shellfish from the Yellow Sea, best simply steamed.")
+      F("海鲜", "Coastal seafood", "Fresh prawns, crab and shellfish from the Yellow Sea, best simply steamed."),
+      F("花果山风鹅", "Huaguoshan wind-dried goose", "Cured goose air-dried until firm, then steamed or braised.", "/uploads/real/bing-lyg-goose-2.jpg", "Bing Images"),
+      F("赣榆煎饼", "Ganyu pancake", "A thin grain pancake rolled around vegetables, egg or seafood.", "/uploads/real/bing-lyg-pancake-3.jpg", "Bing Images"),
+      F("东海老淮猪", "Donghai Huai pork", "Slow-braised pork from a local black breed, rich and savoury.", "/uploads/real/bing-lyg-pork-2.jpg", "Bing Images"),
+      F("灌南小龙虾", "Guannan crayfish", "Spicy garlic crayfish, a summer night-market favourite.", "/uploads/real/bing-lyg-crayfish-2.jpg", "Bing Images"),
+      F("桃林烧鸡", "Taolin roast chicken", "A whole chicken braised and roasted with a fragrant spice rub.", "/uploads/real/bing-lyg-chicken-1.jpg", "Bing Images"),
     ],
     huaian: [
       F("软兜长鱼", "Braised eel", "Tender rice-field eel in a glossy soy sauce, a Huai'an classic."),
