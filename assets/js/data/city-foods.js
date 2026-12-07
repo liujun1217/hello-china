@@ -2,12 +2,12 @@
    concise; Chinese dish names are shown alongside for ordering. */
 (function () {
   "use strict";
-  function F(zh, en, desc) { return { zh: zh, en: en, desc: desc }; }
+  function F(zh, en, desc, image, credit) { var o = { zh: zh, en: en, desc: desc }; if (image) o.image = image; if (credit) o.credit = credit; return o; }
   var M = {
     beijing: [
       F("北京烤鸭", "Peking duck", "Crisp lacquered duck carved at the table, served with thin pancakes, spring onion and sweet bean sauce."),
       F("炸酱面", "Zhajiang noodles", "Springy noodles tossed with a savoury fermented bean sauce, cucumber and fresh vegetables."),
-      F("煎饼果子", "Jianbing", "A crisp savoury breakfast crepe with egg, herbs and a crunchy fried cracker inside.")
+      F("煎饼果子", "Jianbing", "A crisp savoury breakfast crepe with egg, herbs and a crunchy fried cracker inside.", "/uploads/real/food-jianbing.jpg", "Wikimedia Commons (CC BY 2.0)")
     ],
     shanghai: [
       F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first."),
