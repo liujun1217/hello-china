@@ -46,6 +46,7 @@ const ASSETS = [
   "./assets/js/data/cities-extra33.js",
   "./assets/js/data/cities-extra34.js",
   "./assets/js/data/cities-extra35.js",
+  "./assets/js/data/cities-extra36.js",
   "./assets/js/data/city-foods.js",
   "./assets/js/data/city-photos.js",
   "./assets/js/data/city-photos-extra.js",
