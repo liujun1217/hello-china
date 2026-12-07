@@ -171,7 +171,13 @@
     suzhou: [
       F("松鼠桂鱼", "Squirrel fish", "Sweet-and-sour deboned fish shaped like a squirrel, a Suzhou banquet classic."),
       F("苏式汤面", "Suzhou noodles", "Fine noodles in a light broth with toppings such as braised pork or shrimp."),
-      F("生煎", "Shengjian", "Juicy pan-fried pork buns with a crisp sesame base.")
+      F("生煎", "Shengjian", "Juicy pan-fried pork buns with a crisp sesame base."),
+      F("响油鳝糊", "Sizzling eel", "Shredded eel stir-fried in soy and topped with sizzling hot oil.", "/uploads/real/bing-su-eel-1.jpg", "Bing Images"),
+      F("蟹粉豆腐", "Crab-roe tofu", "Silken tofu simmered with crab roe and ginger in a rich sauce.", "/uploads/real/bing-su-crabtofu-2.jpg", "Bing Images"),
+      F("苏州糖粥", "Suzhou sweet congee", "Rice congee sweetened with red bean paste and osmanthus.", "/uploads/real/bing-su-congee-3.jpg", "Bing Images"),
+      F("酒酿饼", "Jiuniang cake", "A small fermented-rice cake, lightly sweet and pan-fried.", "/uploads/real/bing-su-winecake-1-clean.jpg", "Bing Images"),
+      F("苏式月饼", "Suzhou mooncake", "A flaky pastry mooncake with sweet or savoury filling.", "/uploads/real/bing-su-mooncake-1.jpg", "Bing Images"),
+      F("碧螺春虾仁", "Biluochun shrimp", "River shrimp stir-fried with fragrant Biluochun tea leaves.", "/uploads/real/bing-su-shrimp-3.jpg", "Bing Images"),
     ],
     nantong: [
       F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached."),
