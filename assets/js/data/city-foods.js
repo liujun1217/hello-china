@@ -296,7 +296,11 @@
     dalian: [
       F("海鲜焖子", "Seafood menzi", "Fried starch jelly topped with fresh seafood and sesame sauce."),
       F("铁板鱿鱼", "Grilled squid", "Tender squid grilled on a hot plate with chilli and cumin."),
-      F("海胆饺子", "Sea-urchin dumplings", "Delicate dumplings filled with sweet sea urchin and pork.")
+      F("海胆饺子", "Sea-urchin dumplings", "Delicate dumplings filled with sweet sea urchin and pork."),
+      F("咸鱼饼子", "Salted fish with corn pancakes", "Grilled salted fish served with crisp cornmeal pancakes.", "/uploads/real/bing-dl-fish-2.jpg", "Bing Images"),
+      F("东北铁锅炖", "Northeast iron-pot stew", "A bubbling iron pot of fish, ribs, tofu and vegetables.", "/uploads/real/bing-dl-stew-2.jpg", "Bing Images"),
+      F("大连樱桃", "Dalian cherries", "Sweet, dark cherries from Dalian, best in early summer.", "/uploads/real/bing-dl-cherry-2.jpg", "Bing Images"),
+      F("海肠捞饭", "Sea-intestine rice", "Rice topped with stir-fried sea intestine, chives and egg.", "/uploads/real/bing-dl-intestine-3.jpg", "Bing Images"),
     ],
     changchun: [
       F("锅包肉", "Guo bao rou", "Crisp pork slices in a sweet-sour sauce, a Dongbei classic."),
