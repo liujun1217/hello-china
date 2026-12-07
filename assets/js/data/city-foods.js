@@ -149,7 +149,13 @@
     xuzhou: [
       F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge."),
       F("把子肉", "Bazi pork", "Soy-braised pork belly served over rice, a local comfort food."),
-      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame.")
+      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame."),
+      F("徐州辣汤", "Xuzhou spicy soup", "A peppery breakfast soup with noodles, tofu skin and vegetables.", "/uploads/real/bing-xz-latang-1.jpg", "Bing Images"),
+      F("烙馍", "Luomo flatbread", "A thin, chewy griddle bread, often wrapped around meat and vegetables.", "/uploads/real/bing-xz-luomo-1.jpg", "Bing Images"),
+      F("小孩酥", "Xiaohaisu candy", "A crunchy peanut-and-sesame candy, a traditional Xuzhou sweet.", "/uploads/real/bing-xz-xiaohaisu-1.jpg", "Bing Images"),
+      F("羊方藏鱼", "Lamb with fish", "A traditional dish of fish stuffed inside lamb and slow-braised.", "/uploads/real/bing-xz-yangfang-2.jpg", "Bing Images"),
+      F("徐州烧烤", "Xuzhou barbecue", "Charcoal-grilled lamb skewers and offal, a popular late-night meal.", "/uploads/real/bing-xz-bbq-2.jpg", "Bing Images"),
+      F("八股油条", "Eight-strand youtiao", "A twisted fried dough stick, crisp outside and airy inside.", "/uploads/real/bing-xz-youtiao-3.jpg", "Bing Images"),
     ],
     changzhou: [
       F("天目湖鱼头", "Tianmu Lake fish head", "A rich fish-head soup from Tianmu Lake, served with noodles."),
