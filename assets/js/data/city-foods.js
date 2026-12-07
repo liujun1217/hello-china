@@ -417,7 +417,10 @@
     dali: [
       F("乳扇", "Rushan cheese", "Stretched cow's-milk cheese, grilled or fried and served with rose sugar."),
       F("酸辣鱼", "Dali sour-spicy fish", "Fresh lake fish in a tangy chilli and tomato sauce."),
-      F("喜洲粑粑", "Xizhou baba", "A flaky flatbread from Xizhou, sweet or savoury.")
+      F("喜洲粑粑", "Xizhou baba", "A flaky flatbread from Xizhou, sweet or savoury."),
+      F("白族土八碗", "Bai eight bowls", "A Bai banquet of eight stewed and steamed dishes.", "/uploads/real/bing-dali-eight-1.jpg", "Bing Images"),
+      F("凉鸡米线", "Cold chicken rice noodles", "Chilled rice noodles with shredded chicken, herbs and a tangy sauce.", "/uploads/real/bing-dali-noodle-3.jpg", "Bing Images"),
+      F("雕梅", "Carved plum", "A sweet-sour preserved plum, carved into flower shapes.", "/uploads/real/bing-dali-plum-2.jpg", "Bing Images"),
     ],
     lhasa: [
       F("藏面", "Tibetan noodles", "Thick wheat noodles in a light beef broth, a Lhasa breakfast."),
