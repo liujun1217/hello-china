@@ -269,7 +269,11 @@
     shijiazhuang: [
       F("驴肉火烧", "Donkey-meat sandwich", "Shredded braised donkey meat in a crisp flatbread."),
       F("缸炉烧饼", "Cylinder-oven sesame cake", "Crisp sesame bread baked against the wall of a cylindrical oven."),
-      F("正定八大碗", "Zhengding eight bowls", "A banquet of eight braised meat and vegetable dishes from nearby Zhengding.")
+      F("正定八大碗", "Zhengding eight bowls", "A banquet of eight braised meat and vegetable dishes from nearby Zhengding."),
+      F("金凤扒鸡", "Jinfeng braised chicken", "A whole chicken slow-braised in a fragrant soy-spice broth.", "/uploads/real/bing-sjz-chicken-2.jpg", "Bing Images"),
+      F("无极饸饹", "Wuji hele noodles", "Chewy buckwheat noodles served with a savoury sauce.", "/uploads/real/bing-sjz-hele-1.jpg", "Bing Images"),
+      F("赵县雪花梨", "Zhaoxian snow pear", "Crisp, juicy pears from Zhaoxian, best in autumn.", "/uploads/real/bing-sjz-pear-3.jpg", "Bing Images"),
+      F("藁城宫面", "Gaocheng palace noodles", "Very fine handmade noodles, served in a light broth.", "/uploads/real/bing-sjz-noodle-3.jpg", "Bing Images"),
     ],
     datong: [
       F("刀削面", "Knife-cut noodles", "Thick, chewy noodles shaved from a block of dough into boiling water."),
