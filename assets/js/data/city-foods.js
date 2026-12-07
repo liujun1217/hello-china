@@ -212,7 +212,12 @@
     yancheng: [
       F("藕粉圆", "Lotus-starch balls", "Chewy translucent balls with a sweet sesame or nut filling."),
       F("大纵湖螃蟹", "Dazong Lake crab", "Steamed freshwater crab with sweet roe, best in autumn."),
-      F("阜宁大糕", "Funing cake", "Soft, sweet rice cake with a delicate nutty flavour.")
+      F("阜宁大糕", "Funing cake", "Soft, sweet rice cake with a delicate nutty flavour."),
+      F("东台鱼汤面", "Dongtai fish-soup noodles", "Noodles in a milky fish broth, a Yancheng breakfast classic.", "/uploads/real/bing-yc-fishnoodle-3.jpg", "Bing Images"),
+      F("盐城鸡蛋饼", "Yancheng egg pancake", "A soft pancake folded around egg, scallion and sauce.", "/uploads/real/bing-yc-eggcake-2.jpg", "Bing Images"),
+      F("伍佑醉螺", "Wuyou drunken snails", "River snails cured in rice wine and soy, served cold.", "/uploads/real/bing-yc-snail-1.jpg", "Bing Images"),
+      F("滨海白首乌", "Binhai fleeceflower", "Sliced fleeceflower root, used in soups and health tonics.", "/uploads/real/bing-yc-fleece-1.jpg", "Bing Images"),
+      F("射阳大米", "Sheyang rice", "Fragrant local rice from the coastal plains, served steamed.", "/uploads/real/bing-yc-rice-2.jpg", "Bing Images"),
     ],
     yangzhou: [
       F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion."),
