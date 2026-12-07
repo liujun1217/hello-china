@@ -313,7 +313,11 @@
     harbin: [
       F("红肠", "Harbin red sausage", "Smoky, garlicky sausage influenced by Russian charcuterie."),
       F("锅包肉", "Guo bao rou", "Crisp sweet-sour pork, Harbin's most famous dish."),
-      F("大列巴", "Russian-style bread", "A large, dense sourdough loaf with a dark crust.")
+      F("大列巴", "Russian-style bread", "A large, dense sourdough loaf with a dark crust."),
+      F("杀猪菜", "Suancai pork stew", "Pork, blood sausage and pickled cabbage simmered together.", "/uploads/real/bing-hrb-stew-1.jpg", "Bing Images"),
+      F("马迭尔冰棍", "Madieer ice cream", "A creamy modern-style ice bar, a Harbin institution.", "/uploads/real/bing-hrb-icecream-1.jpg", "Bing Images"),
+      F("烤冷面", "Grilled cold noodles", "A chewy noodle sheet grilled with egg, sausage and sauce.", "/uploads/real/bing-hrb-coldnoodle-1.jpg", "Bing Images"),
+      F("哈尔滨啤酒", "Harbin beer", "China's oldest beer brand, a light lager best served cold.", "/uploads/real/bing-hrb-beer-2.jpg", "Bing Images"),
     ],
     huangshan: [
       F("臭鳜鱼", "Stinky mandarin fish", "Fermented mandarin fish with a pungent aroma and deep savoury flavour."),
