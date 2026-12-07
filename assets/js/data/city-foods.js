@@ -182,7 +182,12 @@
     nantong: [
       F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached."),
       F("文蛤", "Nantong clams", "Sweet local clams, usually steamed or added to soup."),
-      F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish.")
+      F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish."),
+      F("南通跳面", "Nantong jumping noodles", "Springy noodles made by bouncing the dough, served in a savoury broth.", "/uploads/real/bing-nt-noodles-1.jpg", "Bing Images"),
+      F("如皋董糖", "Rugao Dongtang candy", "A flaky, sweet peanut-and-sesame candy from Rugao.", "/uploads/real/bing-nt-dongtang-2.jpg", "Bing Images"),
+      F("海门山羊肉", "Haimen goat", "Tender goat meat braised with soy, ginger and chilli.", "/uploads/real/bing-nt-goat-2.jpg", "Bing Images"),
+      F("吕四海鲜", "Lüsi seafood", "Fresh fish, crab and shellfish from the Lüsi fishing port.", "/uploads/real/bing-nt-seafood-1.jpg", "Bing Images"),
+      F("石港腐乳", "Shigang fermented tofu", "A creamy, salty fermented bean curd, often eaten with rice or congee.", "/uploads/real/bing-nt-tofu-2.jpg", "Bing Images"),
     ],
     lianyungang: [
       F("豆丹", "Dou Dan", "A local seasonal speciality made from green soyabean caterpillars, usually stir-fried."),
