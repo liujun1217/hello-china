@@ -59,7 +59,14 @@
     guilin: [
       F("桂林米粉", "Guilin rice noodles", "Rice noodles with braised beef, crunchy peanuts and a savoury broth."),
       F("啤酒鱼", "Beer fish", "Fresh river fish simmered with beer, tomato and chilli, a Yangshuo favourite."),
-      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich.")
+      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich."),
+      F("恭城油茶", "Gongcheng oil tea", "A savoury tea soup with puffed rice, peanuts and spring onion, served with snacks.", "/uploads/real/bing-gl-oiltea-1.jpg", "Bing Images"),
+      F("桂林田螺", "Guilin river snails", "Spicy stir-fried river snails with chilli, garlic and perilla.", "/uploads/real/bing-gl-snail-1.jpg", "Bing Images"),
+      F("马蹄糕", "Water-chestnut cake", "A translucent, bouncy cake made with fresh water chestnut and sugar.", "/uploads/real/bing-gl-waterchestnut-2.jpg", "Bing Images"),
+      F("桂林松糕", "Guilin sponge cake", "A soft steamed rice cake with a light sweetness, often eaten for breakfast.", "/uploads/real/bing-gl-spongecake-2.jpg", "Bing Images"),
+      F("全州醋血鸭", "Quanzhou vinegar-blood duck", "Duck braised with vinegar and duck blood, a bold Guangxi country dish.", "/uploads/real/bing-gl-vinegarduck-2.jpg", "Bing Images"),
+      F("阳朔糍粑", "Yangshuo ciba", "Pounded glutinous rice cakes, grilled or fried and coated with sugar or soy.", "/uploads/real/bing-gl-ciba-3.jpg", "Bing Images"),
+      F("白果炖老鸭", "Ginkgo duck soup", "A clear, slow-cooked duck soup with ginkgo nuts and ginger.", "/uploads/real/bing-gl-ginkgo-3.jpg", "Bing Images"),
     ],
     hangzhou: [
       F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns.", "/uploads/real/bing-hz-dongpo-1.jpg", "Bing Images"),
