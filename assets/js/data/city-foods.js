@@ -18,9 +18,9 @@
       F("冰糖葫芦", "Tanghulu", "Skewers of hawthorn berries coated in a glossy, crackling sugar glaze.", "/uploads/real/beijing-tanghulu.jpg", "User provided"),
     ],
     shanghai: [
-      F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first."),
+      F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first.", "/uploads/real/bing-xiaolong-2.jpg", "Bing Images"),
       F("生煎包", "Shengjian bao", "Pan-fried pork buns with a crisp base and sesame-scallion topping."),
-      F("红烧肉", "Red-braised pork", "Sweet-savoury pork belly slow-cooked with soy and rock sugar until glossy."),
+      F("红烧肉", "Red-braised pork", "Sweet-savoury pork belly slow-cooked with soy and rock sugar until glossy.", "/uploads/real/bing-hongshao-3.jpg", "Bing Images"),
       F("排骨年糕", "Pork chop with rice cakes", "A fried pork chop and chewy rice cakes under a sweet-savoury sauce.", "/uploads/real/bing-paigu-2.jpg", "Bing Images"),
       F("葱油拌面", "Scallion-oil noodles", "Springy noodles tossed in fragrant scallion oil and soy sauce.", "/uploads/real/bing-congyou-2.jpg", "Bing Images"),
       F("油爆虾", "Oil-braised shrimp", "Crisp river shrimp glazed with a sweet-salty soy sauce.", "/uploads/real/bing-youbao-3.jpg", "Bing Images"),
