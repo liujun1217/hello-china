@@ -456,7 +456,9 @@
     urumqi: [
       F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles."),
       F("烤羊肉串", "Lamb skewers", "Cumin-and-chilli lamb skewers grilled over charcoal."),
-      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic.")
+      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic."),
+      F("拉条子", "Laghman", "Hand-pulled noodles topped with a rich lamb and vegetable sauce.", "/uploads/real/bing-wlmq-laghman-2.jpg", "Bing Images"),
+      F("酸奶疙瘩", "Dried yoghurt curds", "Hard, tangy dried yoghurt, a traditional nomadic snack.", "/uploads/real/bing-wlmq-yogurt-3.jpg", "Bing Images"),
     ],
     shenzhen: [
       F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic.", "/uploads/real/bing-sz-oyster-1.jpg", "Bing Images"),
