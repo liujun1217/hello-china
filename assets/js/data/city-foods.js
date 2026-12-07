@@ -251,7 +251,10 @@
     suqian: [
       F("车轮饼", "Wheel cake", "Round, crisp pastry with a sweet filling, shaped like a wheel."),
       F("泗阳膘鸡", "Siyang pork terrine", "A local pressed meat dish served cold or in soup."),
-      F("洪泽湖螃蟹", "Hongze Lake crab", "Freshwater crab from Hongze Lake, steamed and eaten with ginger vinegar.")
+      F("洪泽湖螃蟹", "Hongze Lake crab", "Freshwater crab from Hongze Lake, steamed and eaten with ginger vinegar."),
+      F("宿迁擀面皮", "Suqian cold noodles", "Chewy cold noodles with chilli oil, vinegar, cucumber and gluten.", "/uploads/real/bing-sq-noodle-1.jpg", "Bing Images"),
+      F("新袁羊肉", "Xinyuan lamb", "Tender lamb simmered in a milky, peppery broth.", "/uploads/real/bing-sq-lamb-2.jpg", "Bing Images"),
+      F("乾隆贡酥", "Qianlong tribute pastry", "A flaky sweet pastry with sesame and nut filling, a local gift snack.", "/uploads/real/bing-sq-pastry-2.jpg", "Bing Images"),
     ],
     tianjin: [
       F("狗不理包子", "Goubuli baozi", "Famous Tianjin pork buns with a juicy filling and pleated top."),
