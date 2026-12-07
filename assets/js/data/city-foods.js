@@ -425,7 +425,9 @@
     lhasa: [
       F("藏面", "Tibetan noodles", "Thick wheat noodles in a light beef broth, a Lhasa breakfast."),
       F("酥油茶", "Butter tea", "Salty tea churned with yak butter, warming at high altitude."),
-      F("牦牛肉", "Yak meat", "Lean, flavourful yak beef, often dried or stir-fried.")
+      F("牦牛肉", "Yak meat", "Lean, flavourful yak beef, often dried or stir-fried."),
+      F("藏式包子", "Tibetan momo", "Steamed dumplings filled with yak meat and onion.", "/uploads/real/bing-ls-momo-2.jpg", "Bing Images"),
+      F("糌粑", "Tsampa", "Roasted barley flour mixed with butter tea, a Tibetan staple.", "/uploads/real/bing-ls-tsampa-2.jpg", "Bing Images"),
     ],
     dunhuang: [
       F("驴肉黄面", "Donkey-meat yellow noodles", "Chewy noodles with sliced donkey meat and a savoury sauce."),
