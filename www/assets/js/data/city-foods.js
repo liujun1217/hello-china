@@ -62,9 +62,9 @@
       F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich.")
     ],
     hangzhou: [
-      F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns."),
-      F("西湖醋鱼", "West Lake vinegar fish", "Poached river fish dressed with a sweet-sour vinegar sauce."),
-      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant."),
+      F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns.", "/uploads/real/bing-hz-dongpo-1.jpg", "Bing Images"),
+      F("西湖醋鱼", "West Lake vinegar fish", "Poached river fish dressed with a sweet-sour vinegar sauce.", "/uploads/real/bing-hz-vinegarfish-1.jpg", "Bing Images"),
+      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant.", "/uploads/real/bing-hz-beggar-3.jpg", "Bing Images"),
       F("龙井虾仁", "Longjing shrimp", "River shrimp stir-fried with tender Longjing tea leaves.", "/uploads/real/bing-hz-longjingxiaren-3.jpg", "Bing Images"),
       F("片儿川", "Pian'erchuan noodles", "Hangzhou noodles with sliced pork, bamboo shoots and preserved greens.", "/uploads/real/bing-hz-pianer-1.jpg", "Bing Images"),
       F("虾爆鳝面", "Shrimp and eel noodles", "Noodles topped with crisp eel and fresh river shrimp in a savoury broth.", "/uploads/real/bing-hz-xiabaoshan-2.jpg", "Bing Images"),
@@ -90,9 +90,17 @@
       F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.")
     ],
     nanjing: [
-      F("盐水鸭", "Salted duck", "Cold sliced duck with a delicate salt-and-anise flavour."),
-      F("鸭血粉丝汤", "Duck blood vermicelli soup", "A warming bowl of glass noodles, duck blood, tofu and offal."),
-      F("南京汤包", "Nanjing soup dumplings", "Juicy pork dumplings with a rich broth inside.")
+      F("盐水鸭", "Salted duck", "Cold sliced duck with a delicate salt-and-anise flavour.", "/uploads/real/bing-nj-yanshui-2.jpg", "Bing Images"),
+      F("鸭血粉丝汤", "Duck blood vermicelli soup", "A warming bowl of glass noodles, duck blood, tofu and offal.", "/uploads/real/bing-nj-yaxue-3.jpg", "Bing Images"),
+      F("南京汤包", "Nanjing soup dumplings", "Juicy pork dumplings with a rich broth inside.", "/uploads/real/bing-nj-tangbao-2.jpg", "Bing Images"),
+      F("牛肉锅贴", "Beef potstickers", "Crisp-bottomed beef dumplings, a Nanjing breakfast favourite.", "/uploads/real/bing-nj-guotie-1.jpg", "Bing Images"),
+      F("皮肚面", "Pork-skin noodles", "Noodles with fried pork skin, meatballs, egg and vegetables in a savoury broth.", "/uploads/real/bing-nj-pidu-2.jpg", "Bing Images"),
+      F("桂花糖芋苗", "Osmanthus taro", "Soft taro pieces in a sweet osmanthus-scented syrup.", "/uploads/real/bing-nj-yumiao-2.jpg", "Bing Images"),
+      F("赤豆元宵", "Red-bean tangyuan", "Chewy glutinous rice balls in a warm sweet red-bean soup.", "/uploads/real/bing-nj-yuanxiao-3.jpg", "Bing Images"),
+      F("梅花糕", "Plum cake", "A soft rice-flour cake topped with red dates, nuts and colourful sugar strands.", "/uploads/real/bing-nj-meihua-1.jpg", "Bing Images"),
+      F("什锦豆腐涝", "Tofu pudding", "Silky tofu pudding with pickles, peanuts, coriander and chilli oil.", "/uploads/real/bing-nj-doufu-2.jpg", "Bing Images"),
+      F("南京烤鸭", "Nanjing roast duck", "Roast duck with crisp skin, often served with a sweet-savoury sauce.", "/uploads/real/bing-nj-kaoya-1.jpg", "Bing Images"),
+      F("南京板鸭", "Nanjing pressed duck", "Salt-cured, pressed duck with a firm texture and deep savoury flavour.", "/uploads/real/bing-nj-banya-1.jpg", "Bing Images"),
     ],
     wuxi: [
       F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar."),
