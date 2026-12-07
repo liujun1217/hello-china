@@ -330,7 +330,10 @@
     xiamen: [
       F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth."),
       F("海蛎煎", "Oyster omelette", "Oysters, egg and sweet potato starch fried into a crisp omelette."),
-      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard.")
+      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard."),
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.", "/uploads/real/bing-xm-duck-2.jpg", "Bing Images"),
+      F("花生汤", "Peanut soup", "A sweet, creamy soup of slow-cooked peanuts.", "/uploads/real/bing-xm-peanut-3.jpg", "Bing Images"),
+      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling filled with pork, mushroom and egg yolk.", "/uploads/real/bing-xm-zongzi-1.jpg", "Bing Images"),
     ],
     jingdezhen: [
       F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce."),
