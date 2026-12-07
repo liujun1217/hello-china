@@ -476,7 +476,10 @@
     lijiang: [
       F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth."),
       F("纳西烤鱼", "Naxi grilled fish", "Whole fish grilled with herbs and chilli, a Naxi speciality."),
-      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs.")
+      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs."),
+      F("丽江粑粑", "Lijiang baba", "A flaky layered pancake, sweet or savoury, baked on a griddle.", "/uploads/real/bing-lj-baba-2.jpg", "Bing Images"),
+      F("米灌肠", "Rice sausage", "Pork sausage stuffed with rice and blood, sliced and fried.", "/uploads/real/bing-lj-sausage-3.jpg", "Bing Images"),
+      F("牦牛酸奶", "Yak yoghurt", "Thick, tangy yoghurt often topped with honey and nuts.", "/uploads/real/bing-lj-yogurt-2.jpg", "Bing Images"),
     ],
     kunming: [
       F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table."),
