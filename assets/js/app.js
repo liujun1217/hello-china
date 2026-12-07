@@ -1802,6 +1802,7 @@
     if (/tofu|doufu/.test(text)) return "tofu";
     if (/duck|goose/.test(text)) return "duck";
     if (/fish|seafood|shrimp|crab|oyster|clam|shell|eel|squid/.test(text)) return "seafood";
+    if (/hawthorn|tanghulu|candied|glaze|red-bean|soybean flour|glutinous/.test(text)) return "dessert";
     if (/rice|sticky rice|fried rice/.test(text)) return "rice";
     if (/cake|dessert|sweet|tart|ice|mooncake|pastry|pudding/.test(text)) return "dessert";
     if (/duck|goose|pork|beef|lamb|chicken|meat|sausage|rib|skewer/.test(text)) return "meat";

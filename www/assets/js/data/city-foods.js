@@ -2,12 +2,20 @@
    concise; Chinese dish names are shown alongside for ordering. */
 (function () {
   "use strict";
-  function F(zh, en, desc) { return { zh: zh, en: en, desc: desc }; }
+  function F(zh, en, desc, image, credit) { var o = { zh: zh, en: en, desc: desc }; if (image) o.image = image; if (credit) o.credit = credit; return o; }
   var M = {
     beijing: [
       F("北京烤鸭", "Peking duck", "Crisp lacquered duck carved at the table, served with thin pancakes, spring onion and sweet bean sauce."),
       F("炸酱面", "Zhajiang noodles", "Springy noodles tossed with a savoury fermented bean sauce, cucumber and fresh vegetables."),
-      F("煎饼果子", "Jianbing", "A crisp savoury breakfast crepe with egg, herbs and a crunchy fried cracker inside.")
+      F("煎饼果子", "Jianbing", "A crisp savoury breakfast crepe with egg, herbs and a crunchy fried cracker inside.", "/uploads/real/food-jianbing.jpg", "Wikimedia Commons (CC BY 2.0)"),
+      F("卤煮火烧", "Luzhu huoshao", "A hearty bowl of pork offal, tofu and baked wheaten cake simmered in a rich, savoury broth."),
+      F("炒肝", "Chaogan", "A thick, savoury breakfast soup of pork liver and intestine, thickened with starch and served with baozi."),
+      F("爆肚", "Baodu", "Quick-boiled lamb or beef tripe served with a sesame-paste, garlic and chilli dip."),
+      F("豌豆黄", "Wandouhuang", "A smooth, lightly sweet pea-flour cake, a classic Beijing summer snack."),
+      F("驴打滚", "Lvdagun", "Glutinous rice rolled around red-bean paste and dusted with roasted soybean flour."),
+      F("铜锅涮肉", "Copper-pot lamb hotpot", "Thin slices of lamb quickly cooked in a clear copper-pot broth, dipped in sesame sauce."),
+      F("门钉肉饼", "Mending meat pie", "A thick, juicy pan-fried beef or lamb pie with a crisp, golden crust."),
+      F("冰糖葫芦", "Tanghulu", "Skewers of hawthorn berries coated in a glossy, crackling sugar glaze."),
     ],
     shanghai: [
       F("小笼包", "Xiaolongbao", "Thin-skinned steamed dumplings filled with pork and hot soup; bite a hole first."),
