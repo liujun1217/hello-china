@@ -64,7 +64,15 @@
     hangzhou: [
       F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns."),
       F("西湖醋鱼", "West Lake vinegar fish", "Poached river fish dressed with a sweet-sour vinegar sauce."),
-      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant.")
+      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant."),
+      F("龙井虾仁", "Longjing shrimp", "River shrimp stir-fried with tender Longjing tea leaves.", "/uploads/real/bing-hz-longjingxiaren-3.jpg", "Bing Images"),
+      F("片儿川", "Pian'erchuan noodles", "Hangzhou noodles with sliced pork, bamboo shoots and preserved greens.", "/uploads/real/bing-hz-pianer-1.jpg", "Bing Images"),
+      F("虾爆鳝面", "Shrimp and eel noodles", "Noodles topped with crisp eel and fresh river shrimp in a savoury broth.", "/uploads/real/bing-hz-xiabaoshan-2.jpg", "Bing Images"),
+      F("定胜糕", "Dingsheng cake", "A soft pink rice cake with a sweet bean filling, traditionally given for good luck.", "/uploads/real/bing-hz-dingsheng-2.jpg", "Bing Images"),
+      F("葱包桧", "Congbaohui", "A crisp pancake rolled around scallion and fried dough, brushed with sweet bean sauce.", "/uploads/real/bing-hz-congbao-3.jpg", "Bing Images"),
+      F("猫耳朵", "Mao'erduo", "Small ear-shaped noodles, stir-fried or served in soup with pork and vegetables.", "/uploads/real/bing-hz-maoerduo-2.jpg", "Bing Images"),
+      F("桂花糖藕", "Osmanthus lotus root", "Lotus root stuffed with glutinous rice, steamed and glazed with osmanthus syrup.", "/uploads/real/bing-hz-tangou-3.jpg", "Bing Images"),
+      F("杭州酱鸭", "Hangzhou soy duck", "Air-dried duck braised in soy and spices, served cold or warm.", "/uploads/real/bing-hz-jiangya-2.jpg", "Bing Images"),
     ],
     "hong-kong": [
       F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),

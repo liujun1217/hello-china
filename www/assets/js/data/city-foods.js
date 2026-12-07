@@ -44,9 +44,9 @@
       F("冰峰汽水", "Bingfeng orange soda", "Xi'an's iconic local orange soda, the classic partner for roujiamo and noodles.", "/uploads/real/bing-xian-bingfeng-1.jpg", "Bing Images"),
     ],
     chengdu: [
-      F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef."),
-      F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu."),
-      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables."),
+      F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef.", "/uploads/real/bing-cd-mapo-3.jpg", "Bing Images"),
+      F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu.", "/uploads/real/bing-cd-hotpot-3.jpg", "Bing Images"),
+      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables.", "/uploads/real/bing-cd-dandan-2.jpg", "Bing Images"),
       F("夫妻肺片", "Couples' lung slices", "Thin slices of beef and offal in a numbing chilli-oil sauce with peanuts and coriander.", "/uploads/real/bing-cd-feipian-2-clean.jpg", "Bing Images"),
       F("钟水饺", "Zhong dumplings", "Pork dumplings dressed with sweet soy, garlic and chilli oil.", "/uploads/real/bing-cd-zhongshuijiao-1.jpg", "Bing Images"),
       F("龙抄手", "Long chaoshou", "Silky Sichuan wontons in a light, peppery broth.", "/uploads/real/bing-cd-longchaoshou-1.jpg", "Bing Images"),
@@ -64,7 +64,15 @@
     hangzhou: [
       F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns."),
       F("西湖醋鱼", "West Lake vinegar fish", "Poached river fish dressed with a sweet-sour vinegar sauce."),
-      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant.")
+      F("叫花鸡", "Beggar's chicken", "Chicken wrapped in lotus leaves and clay, then baked until fragrant."),
+      F("龙井虾仁", "Longjing shrimp", "River shrimp stir-fried with tender Longjing tea leaves.", "/uploads/real/bing-hz-longjingxiaren-3.jpg", "Bing Images"),
+      F("片儿川", "Pian'erchuan noodles", "Hangzhou noodles with sliced pork, bamboo shoots and preserved greens.", "/uploads/real/bing-hz-pianer-1.jpg", "Bing Images"),
+      F("虾爆鳝面", "Shrimp and eel noodles", "Noodles topped with crisp eel and fresh river shrimp in a savoury broth.", "/uploads/real/bing-hz-xiabaoshan-2.jpg", "Bing Images"),
+      F("定胜糕", "Dingsheng cake", "A soft pink rice cake with a sweet bean filling, traditionally given for good luck.", "/uploads/real/bing-hz-dingsheng-2.jpg", "Bing Images"),
+      F("葱包桧", "Congbaohui", "A crisp pancake rolled around scallion and fried dough, brushed with sweet bean sauce.", "/uploads/real/bing-hz-congbao-3.jpg", "Bing Images"),
+      F("猫耳朵", "Mao'erduo", "Small ear-shaped noodles, stir-fried or served in soup with pork and vegetables.", "/uploads/real/bing-hz-maoerduo-2.jpg", "Bing Images"),
+      F("桂花糖藕", "Osmanthus lotus root", "Lotus root stuffed with glutinous rice, steamed and glazed with osmanthus syrup.", "/uploads/real/bing-hz-tangou-3.jpg", "Bing Images"),
+      F("杭州酱鸭", "Hangzhou soy duck", "Air-dried duck braised in soy and spices, served cold or warm.", "/uploads/real/bing-hz-jiangya-2.jpg", "Bing Images"),
     ],
     "hong-kong": [
       F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),
