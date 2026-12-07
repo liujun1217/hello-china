@@ -919,6 +919,7 @@ export function createCore(options = {}) {
         }
         item.image = image;
       }
+      if (f.credit) item.credit = String(f.credit).trim().slice(0, 120);
       return item;
     });
   }

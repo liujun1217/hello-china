@@ -1817,7 +1817,7 @@
       '<div class="food-body">' +
         '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
         '<p>' + esc(f.desc) + "</p>" +
-        '<small class="food-credit">Pexels</small>' +
+        '<small class="food-credit">' + esc(f.credit || "Pexels") + "</small>" +
       "</div>" +
     "</article>";
   }
