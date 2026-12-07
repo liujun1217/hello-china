@@ -500,7 +500,10 @@
     quanzhou: [
       F("面线糊", "Mee sua soup", "Fine rice noodles in a thick seafood broth with oyster and pork."),
       F("土笋冻", "Worm jelly", "A chilled jelly made from marine worms, served with soy and mustard."),
-      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.")
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish."),
+      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling with pork, mushroom, chestnut and egg yolk.", "/uploads/real/bing-qz-zongzi-2.jpg", "Bing Images"),
+      F("牛肉羹", "Beef soup", "A thick, peppery soup of minced beef and starch.", "/uploads/real/bing-qz-beef-2.jpg", "Bing Images"),
+      F("石花膏", "Stone-flower jelly", "A translucent seaweed jelly served chilled with syrup.", "/uploads/real/bing-qz-jelly-3.jpg", "Bing Images"),
     ],
     pingyao: [
       F("平遥牛肉", "Pingyao beef", "Salt-cured beef sliced thin, a local speciality since the Ming dynasty."),
