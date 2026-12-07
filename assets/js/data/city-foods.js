@@ -362,7 +362,10 @@
     wuhan: [
       F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),
       F("豆皮", "Doupi", "A crisp rice-and-egg wrapper filled with glutinous rice and pork."),
-      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack.")
+      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack."),
+      F("排骨藕汤", "Pork-rib lotus-root soup", "A milky, slow-cooked soup of pork ribs and lotus root.", "/uploads/real/bing-wh-soup-3.jpg", "Bing Images"),
+      F("武昌鱼", "Wuchang fish", "Freshwater bream steamed or braised with chilli and ginger.", "/uploads/real/bing-wh-fish-1.jpg", "Bing Images"),
+      F("面窝", "Mianwo", "A crisp, savoury rice-flour ring, a Wuhan breakfast favourite.", "/uploads/real/bing-wh-mianwo-1.jpg", "Bing Images"),
     ],
     zhangjiajie: [
       F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli."),
