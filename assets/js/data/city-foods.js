@@ -82,9 +82,17 @@
       F("杭州酱鸭", "Hangzhou soy duck", "Air-dried duck braised in soy and spices, served cold or warm.", "/uploads/real/bing-hz-jiangya-2.jpg", "Bing Images"),
     ],
     "hong-kong": [
-      F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),
-      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze.", "/uploads/real/bing-gz-roastgoose-2.jpg", "Bing Images"),
-      F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.")
+      F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea.", "/uploads/real/bing-hk-dimsum-3.jpg", "Bing Images"),
+      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze.", "/uploads/real/bing-gz-roastgoose-2.jpg", "Bing Images", "/uploads/real/bing-hk-roastgoose-2.jpg", "Bing Images"),
+      F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.", "/uploads/real/bing-hk-waffle-3.jpg", "Bing Images"),
+      F("菠萝包", "Pineapple bun", "A soft milk bun with a crackly sweet topping, often split and filled with butter.", "/uploads/real/bing-hk-pineapple-1.jpg", "Bing Images"),
+      F("蛋挞", "Egg tart", "A flaky pastry shell filled with silky baked egg custard.", "/uploads/real/bing-hk-eggtart-1.jpg", "Bing Images"),
+      F("云吞面", "Wonton noodles", "Thin egg noodles with pork-and-shrimp wontons in a light prawn broth.", "/uploads/real/bing-hk-wonton-2.jpg", "Bing Images"),
+      F("叉烧", "Char siu", "Cantonese barbecue pork with a sticky honey-soy glaze.", "/uploads/real/bing-hk-charsiu-2.jpg", "Bing Images"),
+      F("咖喱鱼蛋", "Curry fish balls", "Springy fish balls simmered in a fragrant curry sauce, a street-stall staple.", "/uploads/real/bing-hk-fishball-2.jpg", "Bing Images"),
+      F("煲仔饭", "Claypot rice", "Rice cooked in a clay pot with toppings such as sausage, chicken or preserved meat.", "/uploads/real/bing-hk-claypot-3.jpg", "Bing Images"),
+      F("丝袜奶茶", "Hong Kong milk tea", "Strong black tea blended with evaporated milk, served hot or iced.", "/uploads/real/bing-hk-milktea-3.jpg", "Bing Images"),
+      F("杨枝甘露", "Mango pomelo sago", "A chilled dessert of mango, pomelo, sago and coconut milk.", "/uploads/real/bing-hk-mango-3.jpg", "Bing Images"),
     ],
     macau: [
       F("葡式蛋挞", "Portuguese egg tart", "Caramelised custard tart with a flaky base, best warm from the oven."),
