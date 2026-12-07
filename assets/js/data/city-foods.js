@@ -539,7 +539,10 @@
     taiyuan: [
       F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce."),
       F("过油肉", "Guoyou rou", "Sliced pork fried with wood-ear mushrooms and spring onion."),
-      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine.")
+      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine."),
+      F("莜面栲栳栳", "Oat rolls", "Steamed oat-flour rolls served with a savoury dipping sauce.", "/uploads/real/bing-ty-oat-1.jpg", "Bing Images"),
+      F("太原羊杂割", "Taiyuan lamb offal soup", "A peppery broth of lamb offal, vermicelli and coriander.", "/uploads/real/bing-ty-offal-3.jpg", "Bing Images"),
+      F("山西老陈醋", "Shanxi aged vinegar", "Deep, mellow black vinegar aged for years, a Shanxi staple.", "/uploads/real/bing-ty-vinegar-3.jpg", "Bing Images"),
     ],
     hefei: [
       F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze."),
