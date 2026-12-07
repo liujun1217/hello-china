@@ -26,6 +26,7 @@ for (const rel of [
   "assets/js/data/cities-extra6.js",
   "assets/js/data/cities-extra7.js",
   "assets/js/data/cities-extra8.js",
+  "assets/js/data/cities-extra9.js",
   "assets/js/data/city-foods.js",
   "assets/js/data/city-photos.js",
   "assets/js/data/city-photos-extra.js",

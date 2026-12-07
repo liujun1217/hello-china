@@ -46,7 +46,15 @@
     chengdu: [
       F("麻婆豆腐", "Mapo tofu", "Silken tofu in a numbing, spicy chilli-bean sauce with minced beef."),
       F("四川火锅", "Sichuan hotpot", "A bubbling chilli-oil hotpot for dipping meat, vegetables and tofu."),
-      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables.")
+      F("担担面", "Dandan noodles", "Springy noodles with sesame paste, chilli oil, pork crumbs and preserved vegetables."),
+      F("夫妻肺片", "Couples' lung slices", "Thin slices of beef and offal in a numbing chilli-oil sauce with peanuts and coriander.", "/uploads/real/bing-cd-feipian-2-clean.jpg", "Bing Images"),
+      F("钟水饺", "Zhong dumplings", "Pork dumplings dressed with sweet soy, garlic and chilli oil.", "/uploads/real/bing-cd-zhongshuijiao-1.jpg", "Bing Images"),
+      F("龙抄手", "Long chaoshou", "Silky Sichuan wontons in a light, peppery broth.", "/uploads/real/bing-cd-longchaoshou-1.jpg", "Bing Images"),
+      F("赖汤圆", "Lai tangyuan", "Soft glutinous-rice balls filled with sweet black sesame paste.", "/uploads/real/bing-cd-laitangyuan-3.jpg", "Bing Images"),
+      F("甜水面", "Sweet-water noodles", "Thick, chewy noodles with sweet soy, chilli oil, garlic and peanuts.", "/uploads/real/bing-cd-tianshuimian-1.jpg", "Bing Images"),
+      F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, vegetables and offal dipped in a chilled chilli-oil broth.", "/uploads/real/bing-cd-bobobo-2.jpg", "Bing Images"),
+      F("兔头", "Rabbit head", "A Chengdu night-market favourite, braised with chilli, ginger and spices.", "/uploads/real/bing-cd-tutou-1.jpg", "Bing Images"),
+      F("回锅肉", "Twice-cooked pork", "Pork belly boiled then stir-fried with leeks and fermented bean sauce.", "/uploads/real/bing-cd-huiguorou-2.jpg", "Bing Images"),
     ],
     guilin: [
       F("桂林米粉", "Guilin rice noodles", "Rice noodles with braised beef, crunchy peanuts and a savoury broth."),
