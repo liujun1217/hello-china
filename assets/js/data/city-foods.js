@@ -147,9 +147,9 @@
       F("无锡糖芋头", "Sweet taro", "Small taro cooked in a sweet osmanthus syrup.", "/uploads/real/bing-wx-taro-1.jpg", "Bing Images"),
     ],
     xuzhou: [
-      F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge."),
-      F("把子肉", "Bazi pork", "Soy-braised pork belly served over rice, a local comfort food."),
-      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame."),
+      F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge.", "/uploads/real/bing-xz-digouji-1.jpg", "Bing Images"),
+      F("把子肉", "Bazi pork", "Soy-braised pork belly served over rice, a local comfort food.", "/uploads/real/bing-xz-bazi-1.jpg", "Bing Images"),
+      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame.", "/uploads/real/bing-xz-misandao-1.jpg", "Bing Images"),
       F("徐州辣汤", "Xuzhou spicy soup", "A peppery breakfast soup with noodles, tofu skin and vegetables.", "/uploads/real/bing-xz-latang-1.jpg", "Bing Images"),
       F("烙馍", "Luomo flatbread", "A thin, chewy griddle bread, often wrapped around meat and vegetables.", "/uploads/real/bing-xz-luomo-1.jpg", "Bing Images"),
       F("小孩酥", "Xiaohaisu candy", "A crunchy peanut-and-sesame candy, a traditional Xuzhou sweet.", "/uploads/real/bing-xz-xiaohaisu-1.jpg", "Bing Images"),
