@@ -8,8 +8,8 @@
 
   city.attractions.push(
     {
-      id: "nanjing-museum", zh: "南京博物院", kind: "palace", palette: "mist", hours: 3, ticket: "free", photosPending: true,
-      photos: ["/uploads/real/bing-nj-museum-3.jpg"], photoCredit: "Bing Images",
+      id: "nanjing-museum", zh: "南京博物院", kind: "palace", palette: "mist", hours: 3, ticket: "free",
+      photos: ["/uploads/real/nanjing-museum-1.jpg", "/uploads/real/nanjing-museum-2.jpg", "/uploads/real/nanjing-museum-3.jpg", "/uploads/real/nanjing-museum-4.jpg", "/uploads/real/nanjing-museum-5.jpg", "/uploads/real/nanjing-museum-6.jpg", "/uploads/real/nanjing-museum-7.jpg", "/uploads/real/nanjing-museum-8.jpg"], photoCredit: "User-provided",
       name: { en: "Nanjing Museum", es: "Museo de Nankín", ja: "南京博物院", ko: "난징 박물관", fr: "Musée de Nanjing", de: "Nanjing-Museum", ru: "Музей Нанкина", ar: "متحف نانجينغ" },
       blurb: {
         en: "One of China's largest museums, with galleries of bronze, porcelain, painting and Republican-era history.",
