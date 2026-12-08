@@ -433,19 +433,38 @@
     "/uploads/real/new-fourth-army-memorial-1.jpg", "/uploads/real/new-fourth-army-memorial-2.jpg"
   ],
   "yangzhou:slender-west-lake": [
-    "/uploads/gallery/spot-2c3fa189eecd0d52.jpg",
-    "/uploads/gallery/spot-ecc6c8135c014a4c.jpg",
-    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg"
+    "/uploads/real/slender-west-lake-1.jpg", "/uploads/real/slender-west-lake-2.jpg", "/uploads/real/slender-west-lake-3.jpg",
+    "/uploads/real/slender-west-lake-4.jpg", "/uploads/real/slender-west-lake-5.jpg", "/uploads/real/slender-west-lake-6.jpg",
+    "/uploads/real/slender-west-lake-7.jpg", "/uploads/real/slender-west-lake-8.jpg", "/uploads/real/slender-west-lake-9.jpg",
+    "/uploads/real/slender-west-lake-10.jpg"
   ],
   "yangzhou:geyuan-garden": [
-    "/uploads/gallery/city-yangzhou-c5212b5e2279.jpg",
-    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg",
-    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+    "/uploads/real/geyuan-garden-1.jpg", "/uploads/real/geyuan-garden-2.jpg", "/uploads/real/geyuan-garden-3.jpg",
+    "/uploads/real/geyuan-garden-4.jpg", "/uploads/real/geyuan-garden-5.jpg", "/uploads/real/geyuan-garden-6.jpg",
+    "/uploads/real/geyuan-garden-7.jpg", "/uploads/real/geyuan-garden-8.jpg", "/uploads/real/geyuan-garden-9.jpg",
+    "/uploads/real/geyuan-garden-10.jpg"
   ],
   "yangzhou:dongguan-street": [
-    "/uploads/gallery/city-yangzhou-f74ee36ecbc1.jpg",
-    "/uploads/gallery/city-yangzhou-c5212b5e2279.jpg",
-    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+    "/uploads/real/dongguan-street-1.jpg", "/uploads/real/dongguan-street-2.jpg", "/uploads/real/dongguan-street-3.jpg",
+    "/uploads/real/dongguan-street-4.jpg", "/uploads/real/dongguan-street-5.jpg", "/uploads/real/dongguan-street-6.jpg",
+    "/uploads/real/dongguan-street-7.jpg", "/uploads/real/dongguan-street-8.jpg", "/uploads/real/dongguan-street-9.jpg"
+  ],
+  "yangzhou:he-garden": [
+    "/uploads/real/he-garden-1.jpg", "/uploads/real/he-garden-2.jpg", "/uploads/real/he-garden-3.jpg",
+    "/uploads/real/he-garden-4.jpg", "/uploads/real/he-garden-5.jpg", "/uploads/real/he-garden-6.jpg",
+    "/uploads/real/he-garden-7.jpg", "/uploads/real/he-garden-8.jpg", "/uploads/real/he-garden-9.jpg",
+    "/uploads/real/he-garden-10.jpg"
+  ],
+  "yangzhou:daming-temple": [
+    "/uploads/real/daming-temple-1.jpg", "/uploads/real/daming-temple-2.jpg", "/uploads/real/daming-temple-3.jpg",
+    "/uploads/real/daming-temple-4.jpg", "/uploads/real/daming-temple-5.jpg", "/uploads/real/daming-temple-6.jpg",
+    "/uploads/real/daming-temple-7.jpg", "/uploads/real/daming-temple-8.jpg", "/uploads/real/daming-temple-9.jpg"
+  ],
+  "yangzhou:grand-canal-museum-yangzhou": [
+    "/uploads/real/grand-canal-museum-yangzhou-1.jpg", "/uploads/real/grand-canal-museum-yangzhou-2.jpg", "/uploads/real/grand-canal-museum-yangzhou-3.jpg",
+    "/uploads/real/grand-canal-museum-yangzhou-4.jpg", "/uploads/real/grand-canal-museum-yangzhou-5.jpg", "/uploads/real/grand-canal-museum-yangzhou-6.jpg",
+    "/uploads/real/grand-canal-museum-yangzhou-7.jpg", "/uploads/real/grand-canal-museum-yangzhou-8.jpg", "/uploads/real/grand-canal-museum-yangzhou-9.jpg",
+    "/uploads/real/grand-canal-museum-yangzhou-10.jpg"
   ],
   "zhenjiang:jinshan-temple": [
     "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
@@ -863,6 +882,7 @@
       if (city.id === "lianyungang" && ["huaguo-mountain", "liandao-beach", "yuntai-mountain", "kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "huaian" && ["zhou-enlai-memorial", "hexia-ancient-town", "canal-museum", "huaian-government-office", "qingjiangpu-canal", "hongze-lake"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "yancheng" && ["yancheng-reserve", "dazong-lake", "xixi-ancient-town", "holland-flower-sea", "huanghai-forest-park", "new-fourth-army-memorial"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "yangzhou" && ["slender-west-lake", "geyuan-garden", "dongguan-street", "he-garden", "daming-temple", "grand-canal-museum-yangzhou"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();
