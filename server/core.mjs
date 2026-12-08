@@ -824,8 +824,8 @@ export function createCore(options = {}) {
       const prev = old.get(id) || {};
       const photos = [];
       if (a.photos !== undefined) {
-        if (!Array.isArray(a.photos) || a.photos.length > 8) {
-          throw new AppError(400, "invalid_city_content", "An attraction can have up to 8 photos");
+        if (!Array.isArray(a.photos) || a.photos.length > 20) {
+          throw new AppError(400, "invalid_city_content", "An attraction can have up to 20 photos");
         }
         for (const url of a.photos) {
           if (typeof url !== "string" || !/^\/uploads\/(?:(?:gallery|real)\/)?[A-Za-z0-9._-]+$/.test(url)) {

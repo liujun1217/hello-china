@@ -96,6 +96,21 @@
         ru: "Буддийский культурный парк к югу от города с эффектным подземным дворцом и пагодой на холме.",
         ar: "حديقة ثقافية بوذية جنوب المدينة، بها قصر تحت الأرض لافت ومعبد على التل."
       }
+    },
+    {
+      id: "nanjing-massacre-memorial", zh: "侵华日军南京大屠杀遇难同胞纪念馆", kind: "palace", palette: "stone", hours: 3, ticket: "free",
+      photos: ["/uploads/real/nanjing-memorial-1.jpg", "/uploads/real/nanjing-memorial-2.jpg", "/uploads/real/nanjing-memorial-3.jpg", "/uploads/real/nanjing-memorial-4.jpg", "/uploads/real/nanjing-memorial-5.jpg", "/uploads/real/nanjing-memorial-6.jpg", "/uploads/real/nanjing-memorial-7.jpg", "/uploads/real/nanjing-memorial-8.jpg", "/uploads/real/nanjing-memorial-9.jpg", "/uploads/real/nanjing-memorial-10.jpg", "/uploads/real/nanjing-memorial-11.jpg", "/uploads/real/nanjing-memorial-12.jpg", "/uploads/real/nanjing-memorial-13.jpg", "/uploads/real/nanjing-memorial-14.jpg", "/uploads/real/nanjing-memorial-15.jpg", "/uploads/real/nanjing-memorial-16.jpg", "/uploads/real/nanjing-memorial-17.jpg", "/uploads/real/nanjing-memorial-18.jpg", "/uploads/real/nanjing-memorial-19.jpg", "/uploads/real/nanjing-memorial-20.jpg"], photoCredit: "China.com.cn",
+      name: { en: "Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders", es: "Memorial de las Víctimas de la Masacre de Nankín", ja: "侵華日軍南京大虐殺遇難同胞紀念館", ko: "난징대학살 희생자 기념관", fr: "Mémorial des victimes du massacre de Nankin", de: "Gedenkstätte für die Opfer des Nanjing-Massakers", ru: "Мемориальный комплекс жертв Нанкинской резни", ar: "نصب ضحايا مذبحة نانجينغ التذكاري" },
+      blurb: {
+        en: "A solemn memorial and museum documenting the 1937 Nanjing Massacre, with a sculpture square, testimony walls, exhibition halls and a peace park. Visitors are asked to keep quiet and respectful.",
+        es: "Un memorial y museo solemne que documenta la Masacre de Nankín de 1937, con plaza de esculturas, muros de testimonios, salas de exposición y parque de la paz. Se pide silencio y respeto.",
+        ja: "1937年の南京大虐殺を伝える厳粛な記念館。彫刻広場、証言の壁、展示室、平和公園があります。静粛と敬意が求められます。",
+        ko: "1937년 난징대학살을 기록한 엄숙한 기념관. 조각 광장, 증언의 벽, 전시실, 평화 공원이 있습니다. 정숙과 존중이 요구됩니다.",
+        fr: "Un mémorial et musée solennel consacré au massacre de Nankin de 1937, avec place de sculptures, murs de témoignages, salles d'exposition et parc de la paix. Le silence et le respect sont demandés.",
+        de: "Eine würdige Gedenkstätte und ein Museum zum Nanjing-Massaker von 1937 mit Skulpturenplatz, Zeugenmauern, Ausstellungshallen und Friedenspark. Besucher werden um Ruhe und Respekt gebeten.",
+        ru: "Торжественный мемориал и музей, посвящённый Нанкинской резне 1937 года: площадь скульптур, стены свидетельств, выставочные залы и парк мира. Посетителей просят соблюдать тишину и уважение.",
+        ar: "نصب تذكاري ومتحف مهيب يوثق مذبحة نانجينغ عام 1937، بساحة منحوتات وجدران شهادات وقاعات عرض وحديقة سلام. يُطلب من الزوار الهدوء والاحترام."
+      }
     }
   );
 
@@ -114,6 +129,7 @@
       { id: "confucius-temple", hours: 2, transport: "metro" },
       { id: "laomendong", hours: 1.5, transport: "walk" }
     ] },
-    { stops: [{ id: "niushoushan", hours: 3, transport: "taxi" }] }
+    { stops: [{ id: "niushoushan", hours: 3, transport: "taxi" }] },
+    { stops: [{ id: "nanjing-massacre-memorial", hours: 3, transport: "metro" }] }
   ];
 })();

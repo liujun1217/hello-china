@@ -570,7 +570,7 @@
               '<button type="button" data-remove-photo="' + esc(url) + '" aria-label="Remove photo">×</button></div>';
           }).join("") +
         "</div>" +
-        '<p class="muted editor-note">JPEG / PNG / WebP · max 8 MB each · up to 8 photos. First photo is the cover.</p>' +
+        '<p class="muted editor-note">JPEG / PNG / WebP · max 8 MB each · up to 20 photos. First photo is the cover.</p>' +
       "</div>" +
       '<label class="field"><span>Photo credit</span><input id="attrCredit" maxlength="300" value="' + esc(a.photoCredit || "") + '"></label>' +
       '<p class="muted editor-note">New attractions start with English placeholders. Switch language tabs to translate before publishing.</p>';
