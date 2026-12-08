@@ -158,3 +158,112 @@
     ] }
   ];
 })();
+/* Suzhou expansion: five more attractions and a four-day route. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "suzhou";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "zhouzhuang", zh: "周庄古镇", kind: "water", palette: "jade", hours: 3, ticket: "¥100",
+      photos: ["/uploads/real/zhouzhuang-1.jpg", "/uploads/real/zhouzhuang-2.jpg", "/uploads/real/zhouzhuang-3.jpg", "/uploads/real/zhouzhuang-4.jpg", "/uploads/real/zhouzhuang-5.jpg", "/uploads/real/zhouzhuang-6.jpg", "/uploads/real/zhouzhuang-7.jpg", "/uploads/real/zhouzhuang-8.jpg", "/uploads/real/zhouzhuang-9.jpg", "/uploads/real/zhouzhuang-10.jpg"], photoCredit: "360 Images",
+      name: { en: "Zhouzhuang", es: "Zhouzhuang", ja: "周庄", ko: "저우좡", fr: "Zhouzhuang", de: "Zhouzhuang", ru: "Чжоучжуан", ar: "تشوتشوانغ" },
+      blurb: {
+        en: "China's best-known canal town, with the Double Bridge, Shen Hall, boat rides and lantern-lit evening lanes.",
+        es: "El pueblo de canales más famoso de China, con el Puente Doble, la Sala Shen, paseos en barco y callejones iluminados por la noche.",
+        ja: "中国で最も知られる水郷。双橋、沈庁、ボート遊び、灯籠の夜の路地があります。",
+        ko: "중국에서 가장 유명한 수향. 쌍교, 선청, 보트, 등불 밤 골목이 있습니다.",
+        fr: "La ville d'eau la plus célèbre de Chine, avec le Double Pont, la salle Shen, des promenades en bateau et des ruelles illuminées le soir.",
+        de: "Chinas bekannteste Kanaltstadt mit der Doppelbrücke, der Shen-Halle, Bootsfahrten und abends beleuchteten Gassen.",
+        ru: "Самый известный канальный городок Китая: Двойной мост, зал Шэнь, прогулки на лодках и освещённые вечером переулки.",
+        ar: "أشهر بلدة قنوات في الصين، بالجسر المزدوج وقاعة شين ورحلات القوارب وأزقة مضاءة بالفوانيس ليلاً."
+      }
+    },
+    {
+      id: "lion-grove-garden", zh: "狮子林", kind: "garden", palette: "stone", hours: 1.5, ticket: "¥40",
+      photos: ["/uploads/real/lion-grove-garden-1.jpg", "/uploads/real/lion-grove-garden-2.jpg", "/uploads/real/lion-grove-garden-3.jpg", "/uploads/real/lion-grove-garden-4.jpg", "/uploads/real/lion-grove-garden-5.jpg", "/uploads/real/lion-grove-garden-6.jpg", "/uploads/real/lion-grove-garden-7.jpg", "/uploads/real/lion-grove-garden-8.jpg", "/uploads/real/lion-grove-garden-9.jpg", "/uploads/real/lion-grove-garden-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Lion Grove Garden", es: "Jardín del Bosque de Leones", ja: "獅子林", ko: "사자림", fr: "Jardin de la Forêt des Lions", de: "Löwenwald-Garten", ru: "Сад Львиной рощи", ar: "حديقة غابة الأسود" },
+      blurb: {
+        en: "A Yuan-dynasty garden famous for its labyrinth of Taihu rockeries, caves, bridges and pavilions.",
+        es: "Un jardín de la dinastía Yuan famoso por su laberinto de rocallas de Taihu, cuevas, puentes y pabellones.",
+        ja: "太湖石の迷路のような築山、洞窟、橋、東屋で知られる元代の庭園。",
+        ko: "타이후석 미로와 동굴, 다리, 정자로 유명한 원나라 정원.",
+        fr: "Un jardin de la dynastie Yuan célèbre pour son labyrinthe de rocailles de Taihu, ses grottes, ponts et pavillons.",
+        de: "Ein Garten aus der Yuan-Dynastie, berühmt für sein Labyrinth aus Taihu-Felsen, Höhlen, Brücken und Pavillons.",
+        ru: "Сад эпохи Юань, знаменитый лабиринтом скал Тайху, гротами, мостами и павильонами.",
+        ar: "حديقة من عهد يوان تشتهر بمتاهة صخور تايهو وكهوفها وجسورها وأجنحتها."
+      }
+    },
+    {
+      id: "hanshan-temple", zh: "寒山寺", kind: "temple", palette: "clay", hours: 1.5, ticket: "¥20",
+      photos: ["/uploads/real/hanshan-temple-1.jpg", "/uploads/real/hanshan-temple-2.jpg", "/uploads/real/hanshan-temple-3.jpg", "/uploads/real/hanshan-temple-4.jpg", "/uploads/real/hanshan-temple-5.jpg", "/uploads/real/hanshan-temple-6.jpg", "/uploads/real/hanshan-temple-7.jpg", "/uploads/real/hanshan-temple-8.jpg", "/uploads/real/hanshan-temple-9.jpg", "/uploads/real/hanshan-temple-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Hanshan Temple", es: "Templo Hanshan", ja: "寒山寺", ko: "한산사", fr: "Temple Hanshan", de: "Hanshan-Tempel", ru: "Храм Ханьшань", ar: "معبد هانشان" },
+      blurb: {
+        en: "A riverside Buddhist temple linked to the poem 'A Night Mooring by Maple Bridge', with a bell tower and old canal setting.",
+        es: "Un templo budista junto al río vinculado al poema 'Amarre nocturno junto al Puente del Arce', con campanario y entorno de canal.",
+        ja: "「楓橋夜泊」の詩で知られる川辺の仏教寺院。鐘楼と運河の風景があります。",
+        ko: "시 '풍교야박'으로 알려진 강변 불교 사원. 종루와 운하 풍경이 있습니다.",
+        fr: "Un temple bouddhiste au bord de la rivière, associé au poème « Amarrage nocturne près du pont des Érables », avec clocher et canal.",
+        de: "Ein buddhistischer Tempel am Fluss, verbunden mit dem Gedicht „Nächtliches Anlegen an der Ahornbrücke“, mit Glockenturm und Kanal.",
+        ru: "Буддийский храм у реки, связанный со стихотворением «Ночная стоянка у Кленового моста», с колокольней и каналом.",
+        ar: "معبد بوذي على ضفة النهر يرتبط بقصيدة «الرسو الليلي عند جسر القيقب»، ببرج جرس وقناة قديمة."
+      }
+    },
+    {
+      id: "jinji-lake", zh: "金鸡湖", kind: "water", palette: "dusk", hours: 2, ticket: "free",
+      photos: ["/uploads/real/jinji-lake-1.jpg", "/uploads/real/jinji-lake-2.jpg", "/uploads/real/jinji-lake-3.jpg", "/uploads/real/jinji-lake-4.jpg", "/uploads/real/jinji-lake-5.jpg", "/uploads/real/jinji-lake-6.jpg", "/uploads/real/jinji-lake-7.jpg", "/uploads/real/jinji-lake-8.jpg", "/uploads/real/jinji-lake-9.jpg", "/uploads/real/jinji-lake-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Jinji Lake", es: "Lago Jinji", ja: "金鶏湖", ko: "진지호", fr: "Lac Jinji", de: "Jinji-See", ru: "Озеро Цзиньцзи", ar: "بحيرة جينجي" },
+      blurb: {
+        en: "Suzhou's modern lakefront with skyline views, lakeside promenades, boat rides and evening light shows.",
+        es: "El paseo lacustre moderno de Suzhou, con vistas al horizonte, paseos, barcos y espectáculos de luz nocturnos.",
+        ja: "蘇州の現代的な湖畔。高層ビルの眺め、遊歩道、ボート、夜のライトショーがあります。",
+        ko: "쑤저우의 현대적 호숫가. 스카이라인 전망, 산책로, 보트, 야간 라이트쇼가 있습니다.",
+        fr: "Le front de lac moderne de Suzhou, avec vues sur les gratte-ciel, promenades, bateaux et spectacles de lumière.",
+        de: "Suzhous moderne Seepromenade mit Skyline-Blick, Spazierwegen, Booten und abendlichen Lichtshows.",
+        ru: "Современная набережная Сучжоу с видом на небоскрёбы, прогулками, лодками и вечерними световыми шоу.",
+        ar: "واجهة بحيرة حديثة في سوتشو بإطلالات على الأفق وممرات وقوارب وعروض ضوئية مسائية."
+      }
+    },
+    {
+      id: "master-of-nets-garden", zh: "网师园", kind: "garden", palette: "jade", hours: 1.5, ticket: "¥40",
+      photos: ["/uploads/real/master-of-nets-garden-1.jpg", "/uploads/real/master-of-nets-garden-2.jpg", "/uploads/real/master-of-nets-garden-3.jpg", "/uploads/real/master-of-nets-garden-4.jpg", "/uploads/real/master-of-nets-garden-5.jpg", "/uploads/real/master-of-nets-garden-6.jpg", "/uploads/real/master-of-nets-garden-7.jpg", "/uploads/real/master-of-nets-garden-8.jpg", "/uploads/real/master-of-nets-garden-9.jpg", "/uploads/real/master-of-nets-garden-10.jpg"], photoCredit: "360 Images",
+      name: { en: "Master of the Nets Garden", es: "Jardín del Maestro de las Redes", ja: "網師園", ko: "왕스위안", fr: "Jardin du Maître des Filets", de: "Garten des Netzmeisters", ru: "Сад Мастера Сетей", ar: "حديقة سيد الشباك" },
+      blurb: {
+        en: "A compact classical garden with a central pond, elegant halls and famous evening performances.",
+        es: "Un jardín clásico compacto con estanque central, salones elegantes y famosas actuaciones nocturnas.",
+        ja: "中央の池、優雅な殿舎、有名な夜の公演がある小さな古典園林。",
+        ko: "중앙 연못, 우아한 전각, 유명한 야간 공연이 있는 작은 고전 정원.",
+        fr: "Un jardin classique compact avec un étang central, des salles élégantes et de célèbres spectacles du soir.",
+        de: "Ein kompakter klassischer Garten mit zentralem Teich, eleganten Hallen und berühmten Abendvorführungen.",
+        ru: "Компактный классический сад с центральным прудом, изящными залами и знаменитыми вечерними представлениями.",
+        ar: "حديقة كلاسيكية صغيرة ببركة مركزية وقاعات أنيقة وعروض مسائية شهيرة."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "humble-administrators-garden", hours: 2.5, transport: "walk" },
+      { id: "lion-grove-garden", hours: 1.5, transport: "walk" },
+      { id: "suzhou-museum", hours: 2, transport: "walk" },
+      { id: "pingjiang-road", hours: 2, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "lingering-garden", hours: 1.5, transport: "taxi" },
+      { id: "tiger-hill", hours: 2.5, transport: "taxi" },
+      { id: "shantang-street", hours: 2, transport: "taxi" },
+      { id: "hanshan-temple", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "tongli-ancient-town", hours: 3, transport: "taxi" },
+      { id: "zhouzhuang", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "master-of-nets-garden", hours: 1.5, transport: "taxi" },
+      { id: "jinji-lake", hours: 2, transport: "taxi" }
+    ] }
+  ];
+})();

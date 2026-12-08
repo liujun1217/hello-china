@@ -253,19 +253,46 @@
     "/uploads/real/changzhou-museum-4.jpg", "/uploads/real/changzhou-museum-5.jpg", "/uploads/real/changzhou-museum-6.jpg"
   ],
   "suzhou:humble-administrators-garden": [
-    "/uploads/gallery/spot-38d81964e498738a.jpg",
-    "/uploads/gallery/spot-01541819f547c185.jpg",
-    "/uploads/gallery/spot-a5ca284d221f9cdd.jpg"
+    "/uploads/real/humble-administrators-garden-1.jpg", "/uploads/real/humble-administrators-garden-2.jpg", "/uploads/real/humble-administrators-garden-3.jpg",
+    "/uploads/real/humble-administrators-garden-4.jpg", "/uploads/real/humble-administrators-garden-5.jpg", "/uploads/real/humble-administrators-garden-6.jpg",
+    "/uploads/real/humble-administrators-garden-7.jpg", "/uploads/real/humble-administrators-garden-8.jpg", "/uploads/real/humble-administrators-garden-9.jpg",
+    "/uploads/real/humble-administrators-garden-10.jpg"
   ],
   "suzhou:tiger-hill": [
-    "/uploads/gallery/city-suzhou-8fdeeb2ede1f.jpg",
-    "/uploads/real/real-8fdeeb2ede1fa7df.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/tiger-hill-1.jpg", "/uploads/real/tiger-hill-2.jpg", "/uploads/real/tiger-hill-3.jpg",
+    "/uploads/real/tiger-hill-4.jpg", "/uploads/real/tiger-hill-5.jpg", "/uploads/real/tiger-hill-6.jpg",
+    "/uploads/real/tiger-hill-7.jpg", "/uploads/real/tiger-hill-8.jpg", "/uploads/real/tiger-hill-9.jpg",
+    "/uploads/real/tiger-hill-10.jpg"
   ],
   "suzhou:pingjiang-road": [
-    "/uploads/gallery/spot-6cdc8c774ce14201.jpg",
-    "/uploads/gallery/spot-99e046d13397eb68.jpg",
-    "/uploads/gallery/city-suzhou-8fdeeb2ede1f.jpg"
+    "/uploads/real/pingjiang-road-1.jpg", "/uploads/real/pingjiang-road-2.jpg", "/uploads/real/pingjiang-road-3.jpg",
+    "/uploads/real/pingjiang-road-4.jpg", "/uploads/real/pingjiang-road-5.jpg", "/uploads/real/pingjiang-road-6.jpg",
+    "/uploads/real/pingjiang-road-7.jpg", "/uploads/real/pingjiang-road-8.jpg", "/uploads/real/pingjiang-road-9.jpg",
+    "/uploads/real/pingjiang-road-10.jpg"
+  ],
+  "suzhou:lingering-garden": [
+    "/uploads/real/lingering-garden-1.jpg", "/uploads/real/lingering-garden-2.jpg", "/uploads/real/lingering-garden-3.jpg",
+    "/uploads/real/lingering-garden-4.jpg", "/uploads/real/lingering-garden-5.jpg", "/uploads/real/lingering-garden-6.jpg",
+    "/uploads/real/lingering-garden-7.jpg", "/uploads/real/lingering-garden-8.jpg", "/uploads/real/lingering-garden-9.jpg",
+    "/uploads/real/lingering-garden-10.jpg"
+  ],
+  "suzhou:suzhou-museum": [
+    "/uploads/real/suzhou-museum-1.jpg", "/uploads/real/suzhou-museum-2.jpg", "/uploads/real/suzhou-museum-3.jpg",
+    "/uploads/real/suzhou-museum-4.jpg", "/uploads/real/suzhou-museum-5.jpg", "/uploads/real/suzhou-museum-6.jpg",
+    "/uploads/real/suzhou-museum-7.jpg", "/uploads/real/suzhou-museum-8.jpg", "/uploads/real/suzhou-museum-9.jpg",
+    "/uploads/real/suzhou-museum-10.jpg"
+  ],
+  "suzhou:shantang-street": [
+    "/uploads/real/shantang-street-1.jpg", "/uploads/real/shantang-street-2.jpg", "/uploads/real/shantang-street-3.jpg",
+    "/uploads/real/shantang-street-4.jpg", "/uploads/real/shantang-street-5.jpg", "/uploads/real/shantang-street-6.jpg",
+    "/uploads/real/shantang-street-7.jpg", "/uploads/real/shantang-street-8.jpg", "/uploads/real/shantang-street-9.jpg",
+    "/uploads/real/shantang-street-10.jpg"
+  ],
+  "suzhou:tongli-ancient-town": [
+    "/uploads/real/tongli-ancient-town-1.jpg", "/uploads/real/tongli-ancient-town-2.jpg", "/uploads/real/tongli-ancient-town-3.jpg",
+    "/uploads/real/tongli-ancient-town-4.jpg", "/uploads/real/tongli-ancient-town-5.jpg", "/uploads/real/tongli-ancient-town-6.jpg",
+    "/uploads/real/tongli-ancient-town-7.jpg", "/uploads/real/tongli-ancient-town-8.jpg", "/uploads/real/tongli-ancient-town-9.jpg",
+    "/uploads/real/tongli-ancient-town-10.jpg"
   ],
   "nantong:langshan": [
     "/uploads/gallery/city-nantong-3b872a1c93d2.jpg",
@@ -753,6 +780,7 @@
       if (city.id === "wuxi" && a.id === "xihui-park") a.photoCredit = "Bing Images";
       if (city.id === "xuzhou" && ["guishan-han-tomb", "yunlong-lake", "xuzhou-museum", "hubushan", "pengzu-garden", "shizishan-chu-tomb", "panan-lake-wetland", "yunlong-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "changzhou" && ["china-dinosaur-park", "tianning-temple", "qingguo-lane", "yancheng-spring-autumn", "fantawild-changzhou", "tianmu-lake", "changzhou-museum"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "suzhou" && ["humble-administrators-garden", "tiger-hill", "pingjiang-road", "lingering-garden", "suzhou-museum", "shantang-street", "tongli-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();
