@@ -1343,3 +1343,106 @@
     ] }
   ];
 })();
+
+/* Dalian expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "dalian";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "sunasia-ocean-world", zh: "圣亚海洋世界", kind: "water", palette: "mist", hours: 3, ticket: "¥190", photos: [], photosPending: true,
+      name: { en: "Sunasia Ocean World", es: "Sunasia Ocean World", ja: "聖亜海洋世界", ko: "선아시아 오션월드", fr: "Sunasia Ocean World", de: "Sunasia Ocean World", ru: "Океанариум Sunasia", ar: "عالم المحيط سوناسيا" },
+      blurb: {
+        en: "An aquarium complex on the Xinghai waterfront with an underwater tunnel, penguin hall and dolphin shows.",
+        es: "Un complejo de acuarios en el paseo de Xinghai con túnel submarino, sala de pingüinos y espectáculos de delfines.",
+        ja: "星海広場の水族館。海中トンネル、ペンギン館、イルカショーがあります。",
+        ko: "싱하이 해안의 아쿠아리움. 해저 터널, 펭귄관, 돌고래 쇼가 있습니다.",
+        fr: "Un complexe d'aquariums sur le front de mer de Xinghai avec tunnel sous-marin, pavillon des pingouins et spectacles de dauphins.",
+        de: "Ein Aquariumkomplex an der Xinghai-Promenade mit Unterwassertunnel, Pinguinhalle und Delfinshows.",
+        ru: "Аквариумный комплекс на набережной Синхай с подводным туннелем, павильоном пингвинов и шоу дельфинов.",
+        ar: "مجمع أحواض سمك على واجهة شينغهاي بنفق تحت الماء وقاعة بطاريق وعروض دلافين."
+      }
+    },
+    {
+      id: "discoveryland", zh: "发现王国", kind: "palace", palette: "dusk", hours: 5, ticket: "¥260", photos: [], photosPending: true,
+      name: { en: "Discoveryland Dalian", es: "Discoveryland Dalian", ja: "ディスカバリーランド", ko: "디스커버리랜드", fr: "Discoveryland Dalian", de: "Discoveryland Dalian", ru: "Дискавериленд Далянь", ar: "ديسكفري لاند داليان" },
+      blurb: {
+        en: "A large theme park at Jinshitan with roller coasters, water rides, parades and evening fireworks.",
+        es: "Un gran parque temático en Jinshitan con montañas rusas, atracciones acuáticas, desfiles y fuegos artificiales.",
+        ja: "金石灘の大型テーマパーク。ジェットコースター、ウォーターライド、パレード、夜の花火があります。",
+        ko: "진스탄의 대형 테마파크. 롤러코스터, 물놀이, 퍼레이드, 야간 불꽃놀이가 있습니다.",
+        fr: "Un grand parc à thème à Jinshitan avec montagnes russes, attractions aquatiques, parades et feux d'artifice.",
+        de: "Ein großer Freizeitpark in Jinshitan mit Achterbahnen, Wasserbahnen, Paraden und Abendfeuerwerk.",
+        ru: "Большой тематический парк в Цзиньшитане с американскими горками, водными аттракционами, парадами и фейерверками.",
+        ar: "حديقة موضوعية كبيرة في جينشيتان بأفعوانيات وألعاب مائية ومواكب وألعاب نارية مسائية."
+      }
+    },
+    {
+      id: "dalian-forest-zoo", zh: "大连森林动物园", kind: "park", palette: "jade", hours: 4, ticket: "¥120", photos: [], photosPending: true,
+      name: { en: "Dalian Forest Zoo", es: "Zoológico Forestal de Dalian", ja: "大連森林動物園", ko: "다롄 삼림동물원", fr: "Zoo forestier de Dalian", de: "Dalian-Waldzoo", ru: "Лесной зоопарк Даляня", ar: "حديقة حيوان داليان الحرجية" },
+      blurb: {
+        en: "A hillside zoo in the Baiyun area with pandas, big cats, bear enclosures and a cable car over the forest.",
+        es: "Un zoológico en la colina de Baiyun con pandas, grandes felinos, osos y un teleférico sobre el bosque.",
+        ja: "白雲地区の丘の動物園。パンダ、大型ネコ科、クマ、森のロープウェイがあります。",
+        ko: "바이윈 지역 언덕 동물원. 판다, 대형 고양이과, 곰, 숲 위 케이블카가 있습니다.",
+        fr: "Un zoo sur les collines de Baiyun avec pandas, félins, ours et téléphérique au-dessus de la forêt.",
+        de: "Ein Zoo am Hang in Baiyun mit Pandas, Großkatzen, Bären und einer Seilbahn über den Wald.",
+        ru: "Зоопарк на склоне в районе Байюнь с пандами, крупными кошками, медведями и канатной дорогой над лесом.",
+        ar: "حديقة حيوان على تل في منطقة بايون بالباندا والقطط الكبيرة والدببة وتلفريك فوق الغابة."
+      }
+    },
+    {
+      id: "russian-street", zh: "俄罗斯风情街", kind: "lane", palette: "clay", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Russian Style Street", es: "Calle de Estilo Ruso", ja: "ロシア風情街", ko: "러시아 거리", fr: "Rue de style russe", de: "Russische Straße", ru: "Улица в русском стиле", ar: "شارع الطراز الروسي" },
+      blurb: {
+        en: "A historic street of Russian-era buildings near the port, with domes, brick facades and souvenir shops.",
+        es: "Una calle histórica de edificios de la era rusa cerca del puerto, con cúpulas, fachadas de ladrillo y tiendas de recuerdos.",
+        ja: "港近くのロシア時代の建物が残る通り。ドーム、れんがの外観、土産店があります。",
+        ko: "항구 근처 러시아 시대 건물이 남은 거리. 돔, 벽돌 외관, 기념품점이 있습니다.",
+        fr: "Une rue historique de bâtiments de l'époque russe près du port, avec dômes, façades en brique et boutiques de souvenirs.",
+        de: "Eine historische Straße mit Gebäuden aus der russischen Zeit nahe dem Hafen, mit Kuppeln, Ziegelfassaden und Souvenirläden.",
+        ru: "Историческая улица с домами русской эпохи у порта: купола, кирпичные фасады и сувенирные лавки.",
+        ar: "شارع تاريخي بمبانٍ من العهد الروسي قرب الميناء، بقباب وواجهات طوبية ومتاجر هدايا."
+      }
+    },
+    {
+      id: "bingyugou", zh: "冰峪沟", kind: "canyon", palette: "jade", hours: 4, ticket: "¥120", photos: [], photosPending: true,
+      name: { en: "Bingyugou", es: "Bingyugou", ja: "冰峪溝", ko: "빙위거우", fr: "Bingyugou", de: "Bingyugou", ru: "Бинъюйгоу", ar: "بينغيوغو" },
+      blurb: {
+        en: "A limestone gorge in Zhuanghe with clear streams, forested cliffs, boat rides and summer waterfalls.",
+        es: "Una garganta de piedra caliza en Zhuanghe con arroyos claros, acantilados boscosos, paseos en barco y cascadas de verano.",
+        ja: "荘河の石灰岩峡谷。清流、森の崖、ボート、夏の滝があります。",
+        ko: "좡허의 석회암 협곡. 맑은 계곡, 숲 절벽, 보트, 여름 폭포가 있습니다.",
+        fr: "Une gorge calcaire à Zhuanghe avec ruisseaux clairs, falaises boisées, bateaux et cascades estivales.",
+        de: "Eine Kalksteinschlucht in Zhuanghe mit klaren Bächen, bewaldeten Klippen, Bootstouren und Sommerwasserfällen.",
+        ru: "Известняковое ущелье в Чжуанхэ с чистыми ручьями, лесистыми скалами, лодками и летними водопадами.",
+        ar: "وادٍ من الحجر الجيري في تشوانغه بجداول صافية وجروف مشجرة ورحلات قوارب وشلالات صيفية."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "xinghai-square", hours: 1.5, transport: "walk" },
+      { id: "sunasia-ocean-world", hours: 3, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "laohutan-ocean-park", hours: 3, transport: "taxi" },
+      { id: "bangchuidao", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "jinshitan", hours: 4, transport: "taxi" },
+      { id: "discoveryland", hours: 5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "dalian-forest-zoo", hours: 4, transport: "taxi" },
+      { id: "russian-street", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [{ id: "lushun", hours: 3, transport: "taxi" }] },
+    { stops: [{ id: "bingyugou", hours: 4, transport: "taxi" }] }
+  ];
+})();
