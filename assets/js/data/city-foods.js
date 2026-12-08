@@ -58,8 +58,8 @@
     ],
     guilin: [
       F("桂林米粉", "Guilin rice noodles", "Rice noodles with braised beef, crunchy peanuts and a savoury broth."),
-      F("啤酒鱼", "Beer fish", "Fresh river fish simmered with beer, tomato and chilli, a Yangshuo favourite."),
-      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich."),
+      F("啤酒鱼", "Beer fish", "Fresh river fish simmered with beer, tomato and chilli, a Yangshuo favourite.", "/uploads/real/guilin-beer-fish.jpg", "360 Images"),
+      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich.", "/uploads/real/guilin-taro-pork.jpg", "360 Images"),
       F("恭城油茶", "Gongcheng oil tea", "A savoury tea soup with puffed rice, peanuts and spring onion, served with snacks.", "/uploads/real/bing-gl-oiltea-1.jpg", "Bing Images"),
       F("桂林田螺", "Guilin river snails", "Spicy stir-fried river snails with chilli, garlic and perilla.", "/uploads/real/bing-gl-snail-1.jpg", "Bing Images"),
       F("马蹄糕", "Water-chestnut cake", "A translucent, bouncy cake made with fresh water chestnut and sugar.", "/uploads/real/bing-gl-waterchestnut-2.jpg", "Bing Images"),
