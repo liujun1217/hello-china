@@ -103,9 +103,14 @@
     "/uploads/gallery/spot-c9b96854303c8fa8.jpg"
   ],
   "nanjing:ming-xiaoling": [
-    "/uploads/gallery/city-nanjing-06f5866c0314.jpg",
-    "/uploads/gallery/city-nanjing-c240424f7dc8.jpg",
-    "/uploads/gallery/city-nanjing-91cf351e31d3.jpg"
+    "/uploads/real/ming-xiaoling-1.jpg",
+    "/uploads/real/ming-xiaoling-2.jpg",
+    "/uploads/real/ming-xiaoling-3.jpg",
+    "/uploads/real/ming-xiaoling-4.jpg",
+    "/uploads/real/ming-xiaoling-5.jpg",
+    "/uploads/real/ming-xiaoling-6.jpg",
+    "/uploads/real/ming-xiaoling-7.jpg",
+    "/uploads/real/ming-xiaoling-8.jpg"
   ],
   "nanjing:confucius-temple": [
     "/uploads/gallery/city-nanjing-c240424f7dc8.jpg",
@@ -651,6 +656,7 @@
       if (city.id === "macau" && a.id === "senado-square") a.photoCredit = "User-provided";
       if (city.id === "taipei" && a.id === "taipei-101") a.photoCredit = "User-provided";
       if (city.id === "taipei" && a.id === "national-palace-museum") a.photoCredit = "User-provided";
+      if (city.id === "nanjing" && a.id === "ming-xiaoling") a.photoCredit = "User-provided";
     });
   });
 })();
