@@ -99,6 +99,7 @@ for (const rel of [
   "assets/js/data/cities-extra79.js",
   "assets/js/data/cities-extra80.js",
   "assets/js/data/cities-extra81.js",
+  "assets/js/data/cities-extra82.js",
   "assets/js/data/city-foods.js",
   "assets/js/data/city-photos.js",
   "assets/js/data/city-photos-extra.js",
