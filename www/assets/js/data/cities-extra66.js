@@ -702,3 +702,58 @@
     { stops: [{ id: "tiaozi-wetland", hours: 2, transport: "taxi" }] }
   ];
 })();
+/* Taizhou expansion: Qinhu wetland and Qintong old town. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "taizhou-js";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "qinhu-wetland", zh: "溱湖国家湿地公园", kind: "water", palette: "jade", hours: 3, ticket: "¥80",
+      photos: ["/uploads/real/qinhu-1.jpg", "/uploads/real/qinhu-2.jpg", "/uploads/real/qinhu-3.jpg"], photoCredit: "China News Service",
+      name: { en: "Qinhu National Wetland Park", es: "Parque Nacional de Humedales de Qinhu", ja: "溱湖国家湿地公園", ko: "친후 국가습지공원", fr: "Parc national de zones humides de Qinhu", de: "Qinhu-Nationalfeuchtpark", ru: "Национальный парк водно-болотных угодий Циньху", ar: "حديقة تشينهو الوطنية للأراضي الرطبة" },
+      blurb: {
+        en: "A large wetland of reed beds, lakes and islands near Jiangyan, with boat rides and a milu deer reserve.",
+        es: "Un gran humedal de cañaverales, lagos e islas cerca de Jiangyan, con paseos en barco y una reserva de ciervos milu.",
+        ja: "姜堰近郊の葦原、湖、島からなる大湿地。ボート遊びと麋鹿保護区があります。",
+        ko: "장옌 근교의 갈대밭, 호수, 섬으로 이루어진 대습지. 보트와 미루사슴 보호구가 있습니다.",
+        fr: "Une vaste zone humide de roseaux, lacs et îles près de Jiangyan, avec bateaux et réserve de cerfs milu.",
+        de: "Ein großes Feuchtgebiet aus Schilf, Seen und Inseln bei Jiangyan mit Bootstouren und einem Milu-Reservat.",
+        ru: "Обширные водно-болотные угодья из тростника, озёр и островов близ Цзянъяня с лодками и заповедником милу.",
+        ar: "أراضٍ رطبة واسعة من القصب والبحيرات والجزر قرب جيانغيان، برحلات قوارب ومحمية لغزال ملو."
+      }
+    },
+    {
+      id: "qintong-ancient-town", zh: "溱潼古镇", kind: "water", palette: "clay", hours: 2, ticket: "¥40",
+      photos: ["/uploads/real/qintong-1.jpg", "/uploads/real/qintong-2.jpg", "/uploads/real/qintong-3.jpg"], photoCredit: "China News Service",
+      name: { en: "Qintong Ancient Town", es: "Ciudad Antigua de Qintong", ja: "溱潼古鎮", ko: "친퉁 고진", fr: "Vieille ville de Qintong", de: "Altstadt Qintong", ru: "Древний город Циньтун", ar: "بلدة تشينتونغ القديمة" },
+      blurb: {
+        en: "A water-ringed old town of Ming and Qing houses, stone lanes, bridges and old wells beside Qinhu Lake.",
+        es: "Una antigua villa rodeada de agua con casas Ming y Qing, callejones de piedra, puentes y pozos junto al lago Qinhu.",
+        ja: "水に囲まれた古い町。明・清の家屋、石畳の路地、橋、古井戸が溱湖のほとりにあります。",
+        ko: "물에 둘러싸인 옛 마을. 명·청 가옥, 돌길, 다리, 오래된 우물이 친후호 옆에 있습니다.",
+        fr: "Une vieille ville entourée d'eau avec maisons Ming et Qing, ruelles de pierre, ponts et vieux puits au bord du lac Qinhu.",
+        de: "Eine von Wasser umschlossene Altstadt mit Häusern aus Ming und Qing, Steingassen, Brücken und alten Brunnen am Qinhu-See.",
+        ru: "Окружённый водой старый городок с домами эпох Мин и Цин, каменными переулками, мостами и колодцами у озера Циньху.",
+        ar: "بلدة قديمة تحيط بها المياه بمنازل مينغ وتشينغ وأزقة حجرية وجسور وآبار قديمة بجانب بحيرة تشينهو."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "fengcheng-river", hours: 1.5, transport: "walk" },
+      { id: "mei-lanfang-memorial", hours: 1.5, transport: "walk" },
+      { id: "qiaoyuan-garden", hours: 1.5, transport: "walk" }
+    ] },
+    { stops: [{ id: "taizhou-old-street", hours: 1.5, transport: "taxi" }] },
+    { stops: [{ id: "xinghua-qianduo", hours: 3, transport: "taxi" }] },
+    { stops: [
+      { id: "qinhu-wetland", hours: 3, transport: "taxi" },
+      { id: "qintong-ancient-town", hours: 2, transport: "taxi" }
+    ] }
+  ];
+})();
