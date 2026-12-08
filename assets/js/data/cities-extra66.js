@@ -1136,3 +1136,107 @@
     ] }
   ];
 })();
+
+/* Tianjin expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "tianjin";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "panshan", zh: "盘山", kind: "mountain", palette: "jade", hours: 4, ticket: "¥78", photos: [], photosPending: true,
+      name: { en: "Panshan", es: "Monte Pan", ja: "盤山", ko: "판산", fr: "Mont Pan", de: "Pan-Berg", ru: "Гора Паньшань", ar: "جبل بانشان" },
+      blurb: {
+        en: "A mountain of granite peaks, pine forest, temples and stone inscriptions east of Tianjin, popular for day hikes.",
+        es: "Una montaña de picos de granito, pinos, templos e inscripciones al este de Tianjin, popular para excursiones.",
+        ja: "天津東部の花崗岩の峰、松林、寺、石刻の山。日帰りハイキングに人気です。",
+        ko: "톈진 동쪽의 화강암 봉우리, 소나무숲, 사원, 석각의 산. 당일 등산으로 인기 있습니다.",
+        fr: "Une montagne de pics de granit, pins, temples et inscriptions à l'est de Tianjin, prisée pour les randonnées.",
+        de: "Ein Berg aus Granitgipfeln, Kiefernwald, Tempeln und Steininschriften östlich von Tianjin, beliebt für Tageswanderungen.",
+        ru: "Гора гранитных пиков, сосен, храмов и наскальных надписей к востоку от Тяньцзиня, популярна для однодневных походов.",
+        ar: "جبل من قمم الغرانيت وغابات الصنوبر والمعابد والنقوش شرق تيانجين، شهير لرحلات المشي اليومية."
+      }
+    },
+    {
+      id: "huangyaguan", zh: "黄崖关长城", kind: "mountain", palette: "stone", hours: 3, ticket: "¥70", photos: [], photosPending: true,
+      name: { en: "Huangyaguan Great Wall", es: "Gran Muralla de Huangyaguan", ja: "黄崖関長城", ko: "황야관 만리장성", fr: "Grande Muraille de Huangyaguan", de: "Huangyaguan-Große Mauer", ru: "Великая стена Хуанъягуань", ar: "سور الصين العظيم في هوانغيا" },
+      blurb: {
+        en: "A dramatic restored section of the Great Wall in Jizhou, with steep watchtowers, a water pass and mountain views.",
+        es: "Un tramo restaurado y espectacular de la Gran Muralla en Jizhou, con torres empinadas, un paso de agua y vistas de montaña.",
+        ja: "薊州の復元された長城。急な望楼、水関、山の眺めがあります。",
+        ko: "지저우의 복원된 만리장성. 가파른 망루, 수문, 산 전망이 있습니다.",
+        fr: "Une section restaurée spectaculaire de la Grande Muraille à Jizhou, avec tours escarpées, passe d'eau et vues montagneuses.",
+        de: "Ein eindrucksvoller restaurierter Abschnitt der Großen Mauer in Jizhou mit steilen Wachtürmen, Wasserpass und Bergblick.",
+        ru: "Впечатляющий восстановленный участок Великой стены в Цзичжоу с крутыми башнями, водным проходом и горными видами.",
+        ar: "جزء مرمم ومهيب من سور الصين العظيم في جيتشو بأبراج شديدة الانحدار وممر مائي وإطلالات جبلية."
+      }
+    },
+    {
+      id: "national-maritime-museum", zh: "国家海洋博物馆", kind: "palace", palette: "mist", hours: 2.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "National Maritime Museum of China", es: "Museo Marítimo Nacional de China", ja: "中国国家海洋博物館", ko: "중국 국가해양박물관", fr: "Musée maritime national de Chine", de: "Nationales Meeresmuseum Chinas", ru: "Национальный морской музей Китая", ar: "المتحف البحري الوطني الصيني" },
+      blurb: {
+        en: "A large museum on the Binhai coast covering ocean science, maritime history, ships and marine life.",
+        es: "Un gran museo en la costa de Binhai sobre ciencia oceánica, historia marítima, barcos y vida marina.",
+        ja: "浜海新区の海岸にある大型博物館。海洋科学、海事史、船、海洋生物を扱います。",
+        ko: "빈하이 해안의 대형 박물관. 해양 과학, 해사 역사, 선박, 해양 생물을 다룹니다.",
+        fr: "Un grand musée sur la côte de Binhai consacré aux sciences de la mer, à l'histoire maritime, aux navires et à la vie marine.",
+        de: "Ein großes Museum an der Binhai-Küste zu Meereswissenschaft, Seefahrtsgeschichte, Schiffen und Meeresleben.",
+        ru: "Большой музей на побережье Биньхай о науке о море, морской истории, кораблях и морской жизни.",
+        ar: "متحف كبير على ساحل بينهاي يغطي علوم المحيطات والتاريخ البحري والسفن والحياة البحرية."
+      }
+    },
+    {
+      id: "yangliuqing", zh: "杨柳青古镇", kind: "water", palette: "clay", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Yangliuqing Ancient Town", es: "Ciudad Antigua de Yangliuqing", ja: "楊柳青古鎮", ko: "양류칭 고진", fr: "Vieille ville de Yangliuqing", de: "Altstadt Yangliuqing", ru: "Древний город Янлюцин", ar: "بلدة يانغليوتشينغ القديمة" },
+      blurb: {
+        en: "A canal town west of Tianjin known for New Year woodblock prints, Shi family mansion and old streets.",
+        es: "Una villa del canal al oeste de Tianjin conocida por sus estampas de Año Nuevo, la mansión Shi y sus calles antiguas.",
+        ja: "天津西郊の運河町。年画、石家大院、古い通りで知られます。",
+        ko: "톈진 서쪽의 운하 마을. 새해 목판화, 스자 대원, 옛 거리로 유명합니다.",
+        fr: "Une ville du canal à l'ouest de Tianjin, connue pour ses estampes du Nouvel An, le manoir Shi et ses vieilles rues.",
+        de: "Eine Kanalstadt westlich von Tianjin, bekannt für Neujahrs-Holzdrucke, das Shi-Anwesen und alte Straßen.",
+        ru: "Канальный городок к западу от Тяньцзиня, известный новогодними ксилографиями, усадьбой Ши и старыми улицами.",
+        ar: "بلدة قنوات غرب تيانجين تشتهر بمطبوعات العام الجديد وقصر شي والشوارع القديمة."
+      }
+    },
+    {
+      id: "binhai-library", zh: "滨海图书馆", kind: "palace", palette: "mist", hours: 1, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Binhai Library", es: "Biblioteca de Binhai", ja: "浜海図書館", ko: "빈하이 도서관", fr: "Bibliothèque de Binhai", de: "Binhai-Bibliothek", ru: "Библиотека Биньхай", ar: "مكتبة بينهاي" },
+      blurb: {
+        en: "A striking modern library with a giant white spherical auditorium and terraced book walls, a Tianjin photo spot.",
+        es: "Una llamativa biblioteca moderna con una gran esfera blanca y muros de libros escalonados, un lugar fotogénico de Tianjin.",
+        ja: "巨大な白い球体と階段状の書棚が印象的な現代図書館。天津の撮影スポットです。",
+        ko: "거대한 흰 구체와 계단식 서가가 인상적인 현대 도서관. 톈진의 사진 명소입니다.",
+        fr: "Une bibliothèque moderne spectaculaire avec une immense sphère blanche et des murs de livres en gradins, un lieu photo de Tianjin.",
+        de: "Eine markante moderne Bibliothek mit riesiger weißer Kugel und terrassierten Bücherwänden, ein Fotomotiv in Tianjin.",
+        ru: "Эффектная современная библиотека с огромной белой сферой и террасными книжными стенами, фотоместо Тяньцзиня.",
+        ar: "مكتبة حديثة لافتة بقاعة كروية بيضاء ضخمة وجدران كتب مدرجة، من مواقع التصوير في تيانجين."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "tianjin-eye", hours: 2, transport: "walk" },
+      { id: "italian-style-town", hours: 2, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "five-great-avenues", hours: 2, transport: "walk" },
+      { id: "porcelain-house", hours: 1.5, transport: "walk" },
+      { id: "ancient-culture-street", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "tianjin-museum", hours: 2, transport: "taxi" },
+      { id: "binhai-library", hours: 1, transport: "taxi" },
+      { id: "national-maritime-museum", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "huangyaguan", hours: 3, transport: "taxi" },
+      { id: "panshan", hours: 4, transport: "taxi" }
+    ] },
+    { stops: [{ id: "yangliuqing", hours: 2, transport: "taxi" }] }
+  ];
+})();
