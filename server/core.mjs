@@ -809,8 +809,8 @@ export function createCore(options = {}) {
   }
 
   function cleanAttractions(list, oldList) {
-    if (!Array.isArray(list) || list.length < 1 || list.length > 12) {
-      throw new AppError(400, "invalid_city_content", "A city needs 1–12 attractions");
+    if (!Array.isArray(list) || list.length < 1 || list.length > 20) {
+      throw new AppError(400, "invalid_city_content", "A city needs 1–20 attractions");
     }
     const old = new Map((oldList || []).map((a) => [a.id, a]));
     const seen = new Set();

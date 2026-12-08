@@ -81,6 +81,81 @@
         ru: "Огромный бамбуковый лес с тропами, канатной дорогой и видом с холмов, примерно в часе от Уси.",
         ar: "غابة خيزران واسعة بممرات مشي وتلفريك وإطلالات من التلال، على بعد نحو ساعة من ووشي."
       }
+    },
+    {
+      id: "three-kingdoms-city", zh: "三国城·水浒城", kind: "palace", palette: "clay", hours: 4, ticket: "¥130",
+      photos: ["/uploads/real/three-kingdoms-city-1.jpg", "/uploads/real/three-kingdoms-city-2.jpg", "/uploads/real/three-kingdoms-city-3.jpg", "/uploads/real/three-kingdoms-city-4.jpg", "/uploads/real/three-kingdoms-city-5.jpg", "/uploads/real/three-kingdoms-city-6.jpg", "/uploads/real/three-kingdoms-city-7.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Three Kingdoms City & Water Margin City", es: "Ciudad de los Tres Reinos y del Margen del Agua", ja: "三国城・水滸城", ko: "삼국성·수호성", fr: "Cité des Trois Royaumes et du Bord de l'Eau", de: "Drei-Reiche-Stadt und Wasserrand-Stadt", ru: "Город Троецарствия и Город «Речных заводей»", ar: "مدينة الممالك الثلاث ومدينة حافة الماء" },
+      blurb: {
+        en: "Two adjacent CCTV studio parks recreating Three Kingdoms and Water Margin sets, with palace gates, battle shows, horse performances and Taihu views.",
+        es: "Dos parques de estudios de CCTV contiguos que recrean decorados de los Tres Reinos y del Margen del Agua, con puertas palaciegas, espectáculos de batalla, caballos y vistas al lago Taihu.",
+        ja: "三国志と水滸伝のセットを再現したCCTV撮影所公園。宮殿門、合戦ショー、馬術公演、太湖の眺めがあります。",
+        ko: "삼국지와 수호전 세트를 재현한 CCTV 촬영소 공원. 궁궐 문, 전투 쇼, 말 공연, 타이후 전망이 있습니다.",
+        fr: "Deux parcs de studios CCTV recréant les décors des Trois Royaumes et du Bord de l'Eau, avec portes palatiales, spectacles de bataille, chevaux et vues sur le lac Taihu.",
+        de: "Zwei benachbarte CCTV-Studioparks mit Kulissen zu den Drei Reichen und zum Wasserrand, mit Palasttoren, Schlachtshows, Pferdevorführungen und Blick auf den Taihu-See.",
+        ru: "Два соседних студийных парка CCTV с декорациями Троецарствия и «Речных заводей»: дворцовые ворота, батальные шоу, лошади и виды на озеро Тайху.",
+        ar: "منتزها استوديو متجاوران يعيدان بناء ديكورات الممالك الثلاث وحافة الماء، ببوابات قصور وعروض معارك وعروض خيول وإطلالات على بحيرة تايهو."
+      }
+    },
+    {
+      id: "li-garden", zh: "蠡园", kind: "garden", palette: "jade", hours: 1.5, ticket: "¥45",
+      photos: ["/uploads/real/li-garden-1.jpg", "/uploads/real/li-garden-2.jpg", "/uploads/real/li-garden-3.jpg", "/uploads/real/li-garden-4.jpg", "/uploads/real/li-garden-5.jpg", "/uploads/real/li-garden-6.jpg", "/uploads/real/li-garden-7.jpg", "/uploads/real/li-garden-8.jpg", "/uploads/real/li-garden-9.jpg", "/uploads/real/li-garden-10.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Li Garden", es: "Jardín Li", ja: "蠡園", ko: "리위안", fr: "Jardin Li", de: "Li-Garten", ru: "Сад Ли", ar: "حديقة لي" },
+      blurb: {
+        en: "A classical Jiangnan garden on the shores of Taihu, with causeways, pavilions, rockeries and spring peach blossom.",
+        es: "Un jardín clásico de Jiangnan a orillas del lago Taihu, con calzadas, pabellones, rocallas y flores de melocotón en primavera.",
+        ja: "太湖畔の江南古典園林。堤道、東屋、築山、春の桃の花があります。",
+        ko: "타이후 호숫가의 강남 고전 정원. 제방, 정자, 기암, 봄 복사꽃이 있습니다.",
+        fr: "Un jardin classique du Jiangnan au bord du lac Taihu, avec chaussées, pavillons, rocailles et pêchers en fleurs au printemps.",
+        de: "Ein klassischer Jiangnan-Garten am Ufer des Taihu-Sees mit Dämmen, Pavillons, Felsgrotten und Frühlingspfirsichblüten.",
+        ru: "Классический сад Цзяннани на берегу Тайху с дамбами, павильонами, скалами и весенним цветением персиков.",
+        ar: "حديقة جيانغنان كلاسيكية على ضفاف بحيرة تايهو، بجسور وأجنحة وصخور وزهور خوخ ربيعية."
+      }
+    },
+    {
+      id: "shanjuan-cave", zh: "善卷洞", kind: "canyon", palette: "stone", hours: 2.5, ticket: "¥110",
+      photos: ["/uploads/real/shanjuan-cave-1.jpg", "/uploads/real/shanjuan-cave-2.jpg", "/uploads/real/shanjuan-cave-3.jpg", "/uploads/real/shanjuan-cave-4.jpg", "/uploads/real/shanjuan-cave-5.jpg", "/uploads/real/shanjuan-cave-6.jpg"], photoCredit: "Bing Images",
+      name: { en: "Shanjuan Cave", es: "Cueva Shanjuan", ja: "善巻洞", ko: "산쥐안 동굴", fr: "Grotte de Shanjuan", de: "Shanjuan-Höhle", ru: "Пещера Шаньцзюань", ar: "كهف شانجوان" },
+      blurb: {
+        en: "A large limestone cave in Yixing with colourful lighting, underground boat rides and a hilltop temple.",
+        es: "Una gran cueva de piedra caliza en Yixing con iluminación de colores, paseos en barco subterráneos y un templo en la colina.",
+        ja: "宜興の大きな石灰岩洞窟。彩色照明、地下遊覧船、丘の上の寺があります。",
+        ko: "이싱의 큰 석회암 동굴. 화려한 조명, 지하 보트, 언덕 위 사원이 있습니다.",
+        fr: "Une grande grotte calcaire à Yixing avec éclairage coloré, promenades en bateau souterrain et temple sur la colline.",
+        de: "Eine große Kalksteinhöhle in Yixing mit farbiger Beleuchtung, unterirdischen Bootsfahrten und einem Tempel auf dem Hügel.",
+        ru: "Большая известняковая пещера в Исине с цветной подсветкой, подземными лодочными прогулками и храмом на холме.",
+        ar: "كهف حجري كبير في ييشينغ بإضاءة ملونة ورحلات قوارب تحت الأرض ومعبد على التل."
+      }
+    },
+    {
+      id: "wuxi-museum", zh: "无锡博物院", kind: "palace", palette: "mist", hours: 2, ticket: "free",
+      photos: ["/uploads/real/wuxi-museum-1.jpg", "/uploads/real/wuxi-museum-2.jpg", "/uploads/real/wuxi-museum-3.jpg", "/uploads/real/wuxi-museum-4.jpg", "/uploads/real/wuxi-museum-5.jpg", "/uploads/real/wuxi-museum-6.jpg", "/uploads/real/wuxi-museum-7.jpg", "/uploads/real/wuxi-museum-8.jpg", "/uploads/real/wuxi-museum-9.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Wuxi Museum", es: "Museo de Wuxi", ja: "無錫博物院", ko: "우시 박물관", fr: "Musée de Wuxi", de: "Wuxi-Museum", ru: "Музей Уси", ar: "متحف ووشي" },
+      blurb: {
+        en: "A modern museum covering Wuxi's history, canal culture, ceramics and modern art, with free admission.",
+        es: "Un museo moderno sobre la historia de Wuxi, la cultura del canal, la cerámica y el arte moderno, con entrada gratuita.",
+        ja: "無錫の歴史、運河文化、陶磁器、近代美術を扱う近代博物館。入場無料です。",
+        ko: "우시의 역사, 운하 문화, 도자기, 현대 미술을 다루는 현대 박물관. 무료 입장.",
+        fr: "Un musée moderne consacré à l'histoire de Wuxi, à la culture du canal, à la céramique et à l'art moderne, entrée gratuite.",
+        de: "Ein modernes Museum zu Wuxis Geschichte, Kanal Kultur, Keramik und moderner Kunst, mit freiem Eintritt.",
+        ru: "Современный музей истории Уси, канальной культуры, керамики и современного искусства, вход бесплатный.",
+        ar: "متحف حديث يغطي تاريخ ووشي وثقافة القناة والخزف والفن الحديث، والدخول مجاني."
+      }
+    },
+    {
+      id: "meili-town", zh: "梅里古镇", kind: "lane", palette: "clay", hours: 2, ticket: "free",
+      photos: ["/uploads/real/meili-town-1.jpg", "/uploads/real/meili-town-2.jpg", "/uploads/real/meili-town-3.jpg", "/uploads/real/meili-town-4.jpg", "/uploads/real/meili-town-5.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Meili Ancient Town", es: "Ciudad Antigua de Meili", ja: "梅里古鎮", ko: "메이리 고진", fr: "Vieille ville de Meili", de: "Altstadt Meili", ru: "Древний город Мэйли", ar: "بلدة ميلي القديمة" },
+      blurb: {
+        en: "A canal town in Wuxi's Meicun area, linked to Taibo and the origins of Wu culture, with Taibo Temple and old bridges.",
+        es: "Un pueblo de canales en la zona de Meicun, vinculado a Taibo y a los orígenes de la cultura Wu, con el Templo Taibo y puentes antiguos.",
+        ja: "無錫・梅村エリアの水郷。泰伯と呉文化の発祥にゆかりがあり、泰伯廟と古橋があります。",
+        ko: "우시 메이춘 지역의 수향. 태백과 오 문화의 기원과 연결되며 태백묘와 옛 다리가 있습니다.",
+        fr: "Une ville d'eau du secteur de Meicun, liée à Taibo et aux origines de la culture Wu, avec le temple Taibo et de vieux ponts.",
+        de: "Eine Kanaltstadt im Gebiet Meicun, verbunden mit Taibo und den Ursprüngen der Wu-Kultur, mit Taibo-Tempel und alten Brücken.",
+        ru: "Канальный городок в районе Мэйцунь, связанный с Тайбо и истоками культуры У, с храмом Тайбо и старыми мостами.",
+        ar: "بلدة قنوات في منطقة مييتسون، ترتبط بتايبو وأصول ثقافة وو، بمعبد تايبو وجسور قديمة."
+      }
     }
   );
 
@@ -91,6 +166,7 @@
     ] },
     { stops: [
       { id: "yuantouzhu", hours: 3, transport: "taxi" },
+      { id: "li-garden", hours: 1.5, transport: "walk" },
       { id: "nanchang-street", hours: 1.5, transport: "taxi" }
     ] },
     { stops: [
@@ -98,6 +174,14 @@
       { id: "huishan-ancient-town", hours: 2, transport: "walk" },
       { id: "dangkou-ancient-town", hours: 2, transport: "taxi" }
     ] },
-    { stops: [{ id: "yixing-bamboo-sea", hours: 4, transport: "taxi" }] }
+    { stops: [{ id: "yixing-bamboo-sea", hours: 4, transport: "taxi" }] },
+    { stops: [
+      { id: "three-kingdoms-city", hours: 4, transport: "taxi" },
+      { id: "meili-town", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "shanjuan-cave", hours: 2.5, transport: "taxi" },
+      { id: "wuxi-museum", hours: 2, transport: "taxi" }
+    ] }
   ];
 })();
