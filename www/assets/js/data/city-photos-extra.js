@@ -82,9 +82,9 @@
     "/uploads/gallery/spot-8672e343da1543f0.jpg"
   ],
   "taipei:taipei-101": [
-    "/uploads/gallery/spot-d03c4d2ae233c6f6.jpg",
-    "/uploads/gallery/spot-152cba300a4bf0fc.jpg",
-    "/uploads/gallery/spot-1f054ec72334f93a.jpg"
+    "/uploads/real/taipei-101-1.jpg",
+    "/uploads/real/taipei-101-2.jpg",
+    "/uploads/real/taipei-101-3.jpg"
   ],
   "taipei:national-palace-museum": [
     "/uploads/gallery/spot-5c8f5fe88b4a5fe9.jpg",
@@ -648,6 +648,7 @@
       if (city.id === "hong-kong" && a.id === "tian-tan-buddha") a.photoCredit = "User-provided";
       if (city.id === "macau" && a.id === "ruins-st-pauls") a.photoCredit = "User-provided";
       if (city.id === "macau" && a.id === "senado-square") a.photoCredit = "User-provided";
+      if (city.id === "taipei" && a.id === "taipei-101") a.photoCredit = "User-provided";
     });
   });
 })();
