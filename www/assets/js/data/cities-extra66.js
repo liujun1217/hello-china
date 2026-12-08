@@ -1547,3 +1547,108 @@
     { stops: [{ id: "jimo-ancient-town", hours: 2, transport: "taxi" }] }
   ];
 })();
+
+/* Xiamen expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "xiamen";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "zengcuoan", zh: "曾厝垵", kind: "lane", palette: "dusk", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Zengcuoan Village", es: "Aldea Zengcuoan", ja: "曽厝垵", ko: "정춰안", fr: "Village de Zengcuoan", de: "Dorf Zengcuoan", ru: "Деревня Цзэнцуоань", ar: "قرية تسنغتسوآن" },
+      blurb: {
+        en: "A seaside village of narrow lanes, old temples, guesthouses and street-food stalls behind the Ring Road.",
+        es: "Un pueblo costero de callejones, templos antiguos, casas de huéspedes y puestos de comida tras la carretera circular.",
+        ja: "環島路の裏手にある海辺の村。細い路地、古寺、ゲストハウス、屋台があります。",
+        ko: "환도로 뒤편의 해변 마을. 좁은 골목, 오래된 사원, 게스트하우스, 길거리 음식이 있습니다.",
+        fr: "Un village côtier aux ruelles étroites, vieux temples, maisons d'hôtes et stands de nourriture derrière la route circulaire.",
+        de: "Ein Küstendorf mit engen Gassen, alten Tempeln, Pensionen und Straßenimbissen hinter der Ringstraße.",
+        ru: "Прибрежная деревня с узкими переулками, старыми храмами, гостевыми домами и уличной едой за кольцевой дорогой.",
+        ar: "قرية ساحلية بأزقة ضيقة ومعابد قديمة وبيوت ضيافة وأكشاك طعام خلف الطريق الدائري."
+      }
+    },
+    {
+      id: "hulishan-fort", zh: "胡里山炮台", kind: "palace", palette: "stone", hours: 1.5, ticket: "¥25", photos: [], photosPending: true,
+      name: { en: "Hulishan Fort", es: "Fuerte de Hulishan", ja: "胡里山砲台", ko: "후리산 포대", fr: "Fort de Hulishan", de: "Fort Hulishan", ru: "Форт Хулишань", ar: "حصن هولشان" },
+      blurb: {
+        en: "A late-Qing coastal fort with a giant Krupp cannon, barracks, ramparts and sea views toward Kinmen.",
+        es: "Un fuerte costero de finales de Qing con un enorme cañón Krupp, cuarteles, murallas y vistas al mar hacia Kinmen.",
+        ja: "清末の海岸要塞。巨大なクルップ砲、兵舎、城壁、金門方面の海の眺めがあります。",
+        ko: "청 말 해안 요새. 거대한 크루프 포, 병영, 성벽, 진먼 방향 바다 전망이 있습니다.",
+        fr: "Un fort côtier de la fin des Qing avec un énorme canon Krupp, casernes, remparts et vues vers Kinmen.",
+        de: "Ein Küstenfort der späten Qing-Zeit mit riesiger Krupp-Kanone, Kasernen, Wällen und Blick auf Kinmen.",
+        ru: "Береговой форт поздней Цин с огромной пушкой Круппа, казармами, валами и видом на Цзиньмэнь.",
+        ar: "حصن ساحلي من أواخر تشينغ بمدفع كروب ضخم وثكنات وأسوار وإطلالات على كينمن."
+      }
+    },
+    {
+      id: "xiamen-university", zh: "厦门大学", kind: "garden", palette: "jade", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Xiamen University", es: "Universidad de Xiamen", ja: "厦門大学", ko: "샤먼대학", fr: "Université de Xiamen", de: "Universität Xiamen", ru: "Университет Сямэня", ar: "جامعة شيامن" },
+      blurb: {
+        en: "A seaside campus known for red-roofed Minnan buildings, lake gardens and views over Baicheng Beach.",
+        es: "Un campus junto al mar conocido por sus edificios Minnan de tejados rojos, jardines con lago y vistas a la playa de Baicheng.",
+        ja: "海辺のキャンパス。赤い屋根の閩南建築、湖の庭園、白城浜の眺めで知られます。",
+        ko: "해변 캠퍼스. 붉은 지붕의 민난 건축, 호수 정원, 바이청 해변 전망으로 유명합니다.",
+        fr: "Un campus en bord de mer connu pour ses bâtiments Minnan à toits rouges, ses jardins et ses vues sur la plage de Baicheng.",
+        de: "Ein Campus am Meer, bekannt für rot gedeckte Minnan-Gebäude, Seegärten und Blick auf den Baicheng-Strand.",
+        ru: "Приморский кампус с краснокрышими зданиями Миньнань, садами у озера и видом на пляж Байчэн.",
+        ar: "حرم جامعي ساحلي يشتهر بمبانٍ مينانية بأسطح حمراء وحدائق بحيرات وإطلالات على شاطئ بايتشنغ."
+      }
+    },
+    {
+      id: "xiamen-garden-expo", zh: "厦门园博苑", kind: "garden", palette: "jade", hours: 2.5, ticket: "¥60", photos: [], photosPending: true,
+      name: { en: "Xiamen Garden Expo Park", es: "Parque de la Expo de Jardines de Xiamen", ja: "厦門園博苑", ko: "샤먼 원림박람원", fr: "Parc de l'expo des jardins de Xiamen", de: "Xiamen-Gartenexpo-Park", ru: "Парк садовой выставки Сямэня", ar: "حديقة معرض حدائق شيامن" },
+      blurb: {
+        en: "A large garden expo park on Xinglin Bay with themed gardens, water features and a bridge-linked island layout.",
+        es: "Un gran parque de expo de jardines en la bahía de Xinglin con jardines temáticos, fuentes y una isla unida por puentes.",
+        ja: "杏林湾の大規模園芸公園。テーマ庭園、水景、橋で結ばれた島の配置があります。",
+        ko: "싱린만의 대형 정원박람공원. 테마 정원, 수경, 다리로 연결된 섬 배치가 있습니다.",
+        fr: "Un grand parc d'expo horticole dans la baie de Xinglin avec jardins thématiques, plans d'eau et île reliée par des ponts.",
+        de: "Ein großer Gartenexpo-Park an der Xinglin-Bucht mit Themengärten, Wasserspielen und einer über Brücken verbundenen Insel.",
+        ru: "Большой парк садовой выставки в бухте Синлинь с тематическими садами, водоёмами и островом, соединённым мостами.",
+        ar: "حديقة معرض حدائق كبيرة في خليج شينغلين بحدائق موضوعية ومسطحات مائية وجزيرة تربطها جسور."
+      }
+    },
+    {
+      id: "fangte-xiamen", zh: "厦门方特梦幻王国", kind: "palace", palette: "dusk", hours: 5, ticket: "¥300", photos: [], photosPending: true,
+      name: { en: "Xiamen Fantawild Dreamland", es: "Fantawild Dreamland de Xiamen", ja: "厦門ファンタワイルド", ko: "샤먼 판타와일드", fr: "Fantawild Dreamland de Xiamen", de: "Xiamen Fantawild Dreamland", ru: "Фантавильд Сямэнь", ar: "فانتاويلد شيامن" },
+      blurb: {
+        en: "A large theme park with Chinese mythology dark rides, roller coasters, water rides and family shows.",
+        es: "Un gran parque temático con atracciones de mitología china, montañas rusas, atracciones acuáticas y espectáculos familiares.",
+        ja: "中国神話のダークライド、ジェットコースター、ウォーターライド、ファミリーショーの大型テーマパーク。",
+        ko: "중국 신화 다크라이드, 롤러코스터, 물놀이, 가족 공연이 있는 대형 테마파크.",
+        fr: "Un grand parc à thème avec attractions sur la mythologie chinoise, montagnes russes, attractions aquatiques et spectacles familiaux.",
+        de: "Ein großer Freizeitpark mit Dark Rides zur chinesischen Mythologie, Achterbahnen, Wasserbahnen und Familienshows.",
+        ru: "Большой тематический парк с аттракционами по китайской мифологии, американскими горками, водными аттракционами и семейными шоу.",
+        ar: "حديقة موضوعية كبيرة بألعاب أسطورية صينية وأفعوانيات وألعاب مائية وعروض عائلية."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "gulangyu", hours: 5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "nanputuo-temple", hours: 1.5, transport: "walk" },
+      { id: "xiamen-university", hours: 1.5, transport: "walk" },
+      { id: "hulishan-fort", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "xiamen-botanical-garden", hours: 3, transport: "taxi" },
+      { id: "zengcuoan", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "island-ring-road", hours: 2, transport: "taxi" },
+      { id: "jimei-school-village", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "xiamen-garden-expo", hours: 2.5, transport: "taxi" },
+      { id: "fangte-xiamen", hours: 5, transport: "taxi" }
+    ] }
+  ];
+})();
