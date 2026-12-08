@@ -295,19 +295,22 @@
     "/uploads/real/tongli-ancient-town-10.jpg"
   ],
   "nantong:langshan": [
-    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg",
-    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
-    "/uploads/real/real-fa365c0ddcd2bb07.jpg"
+    "/uploads/real/langshan-1.jpg", "/uploads/real/langshan-2.jpg", "/uploads/real/langshan-3.jpg",
+    "/uploads/real/langshan-4.jpg", "/uploads/real/langshan-5.jpg", "/uploads/real/langshan-6.jpg",
+    "/uploads/real/langshan-7.jpg", "/uploads/real/langshan-8.jpg", "/uploads/real/langshan-9.jpg",
+    "/uploads/real/langshan-10.jpg"
   ],
   "nantong:nantong-museum": [
-    "/uploads/gallery/spot-cca1518f73f53e17.jpg",
-    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
-    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg"
+    "/uploads/real/nantong-museum-1.jpg", "/uploads/real/nantong-museum-2.jpg", "/uploads/real/nantong-museum-3.jpg",
+    "/uploads/real/nantong-museum-4.jpg", "/uploads/real/nantong-museum-5.jpg", "/uploads/real/nantong-museum-6.jpg",
+    "/uploads/real/nantong-museum-7.jpg", "/uploads/real/nantong-museum-8.jpg", "/uploads/real/nantong-museum-9.jpg",
+    "/uploads/real/nantong-museum-10.jpg"
   ],
   "nantong:haohe-river": [
-    "/uploads/gallery/city-nantong-3b872a1c93d2.jpg",
-    "/uploads/gallery/city-nantong-0ef3ea56c09b.jpg",
-    "/uploads/real/real-fa365c0ddcd2bb07.jpg"
+    "/uploads/real/haohe-river-1.jpg", "/uploads/real/haohe-river-2.jpg", "/uploads/real/haohe-river-3.jpg",
+    "/uploads/real/haohe-river-4.jpg", "/uploads/real/haohe-river-5.jpg", "/uploads/real/haohe-river-6.jpg",
+    "/uploads/real/haohe-river-7.jpg", "/uploads/real/haohe-river-8.jpg", "/uploads/real/haohe-river-9.jpg",
+    "/uploads/real/haohe-river-10.jpg"
   ],
   "nantong:nantong-wildlife-park": [
     "/uploads/real/nantong-wildlife-park-1.jpg", "/uploads/real/nantong-wildlife-park-2.jpg", "/uploads/real/nantong-wildlife-park-3.jpg",
@@ -802,7 +805,7 @@
       if (city.id === "xuzhou" && ["guishan-han-tomb", "yunlong-lake", "xuzhou-museum", "hubushan", "pengzu-garden", "shizishan-chu-tomb", "panan-lake-wetland", "yunlong-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "changzhou" && ["china-dinosaur-park", "tianning-temple", "qingguo-lane", "yancheng-spring-autumn", "fantawild-changzhou", "tianmu-lake", "changzhou-museum"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "suzhou" && ["humble-administrators-garden", "tiger-hill", "pingjiang-road", "lingering-garden", "suzhou-museum", "shantang-street", "tongli-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
-      if (city.id === "nantong" && ["nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
     });
   });
 })();
