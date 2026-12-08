@@ -334,19 +334,22 @@
     "/uploads/real/qidong-yuantuojiao-7.jpg", "/uploads/real/qidong-yuantuojiao-8.jpg", "/uploads/real/qidong-yuantuojiao-9.jpg"
   ],
   "lianyungang:huaguo-mountain": [
-    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
-    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
-    "/uploads/real/real-bc7c7733fc50295d.jpg"
+    "/uploads/real/huaguoshan-1.jpg", "/uploads/real/huaguoshan-2.jpg", "/uploads/real/huaguoshan-3.jpg",
+    "/uploads/real/huaguoshan-4.jpg", "/uploads/real/huaguoshan-5.jpg", "/uploads/real/huaguoshan-6.jpg",
+    "/uploads/real/huaguoshan-7.jpg", "/uploads/real/huaguoshan-8.jpg", "/uploads/real/huaguoshan-9.jpg",
+    "/uploads/real/huaguoshan-10.jpg"
   ],
   "lianyungang:liandao-beach": [
-    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
-    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
-    "/uploads/real/real-bc7c7733fc50295d.jpg"
+    "/uploads/real/liandao-beach-1.jpg", "/uploads/real/liandao-beach-2.jpg", "/uploads/real/liandao-beach-3.jpg",
+    "/uploads/real/liandao-beach-4.jpg", "/uploads/real/liandao-beach-5.jpg", "/uploads/real/liandao-beach-6.jpg",
+    "/uploads/real/liandao-beach-7.jpg", "/uploads/real/liandao-beach-8.jpg", "/uploads/real/liandao-beach-9.jpg",
+    "/uploads/real/liandao-beach-10.jpg"
   ],
   "lianyungang:yuntai-mountain": [
-    "/uploads/gallery/city-lianyungang-2089ec710305.jpg",
-    "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
-    "/uploads/real/real-bc7c7733fc50295d.jpg"
+    "/uploads/real/yuntai-mountain-1.jpg", "/uploads/real/yuntai-mountain-2.jpg", "/uploads/real/yuntai-mountain-3.jpg",
+    "/uploads/real/yuntai-mountain-4.jpg", "/uploads/real/yuntai-mountain-5.jpg", "/uploads/real/yuntai-mountain-6.jpg",
+    "/uploads/real/yuntai-mountain-7.jpg", "/uploads/real/yuntai-mountain-8.jpg", "/uploads/real/yuntai-mountain-9.jpg",
+    "/uploads/real/yuntai-mountain-10.jpg"
   ],
   "lianyungang:kongwang-mountain": [
     "/uploads/real/kongwang-mountain-1.jpg", "/uploads/real/kongwang-mountain-2.jpg", "/uploads/real/kongwang-mountain-3.jpg",
@@ -820,7 +823,7 @@
       if (city.id === "changzhou" && ["china-dinosaur-park", "tianning-temple", "qingguo-lane", "yancheng-spring-autumn", "fantawild-changzhou", "tianmu-lake", "changzhou-museum"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "suzhou" && ["humble-administrators-garden", "tiger-hill", "pingjiang-road", "lingering-garden", "suzhou-museum", "shantang-street", "tongli-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
-      if (city.id === "lianyungang" && ["kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "lianyungang" && ["huaguo-mountain", "liandao-beach", "yuntai-mountain", "kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
     });
   });
 })();
