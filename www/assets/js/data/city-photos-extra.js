@@ -123,9 +123,24 @@
     "/uploads/real/confucius-temple-8.jpg"
   ],
   "wuxi:lingshan-buddha": [
-    "/uploads/gallery/city-wuxi-847657bc258d.jpg",
-    "/uploads/gallery/city-wuxi-219467347418.jpg",
-    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg"
+    "/uploads/real/lingshan-buddha-1.jpg",
+    "/uploads/real/lingshan-buddha-2.jpg",
+    "/uploads/real/lingshan-buddha-3.jpg",
+    "/uploads/real/lingshan-buddha-4.jpg",
+    "/uploads/real/lingshan-buddha-5.jpg",
+    "/uploads/real/lingshan-buddha-6.jpg",
+    "/uploads/real/lingshan-buddha-7.jpg",
+    "/uploads/real/lingshan-buddha-8.jpg",
+    "/uploads/real/lingshan-buddha-9.jpg",
+    "/uploads/real/lingshan-buddha-10.jpg",
+    "/uploads/real/lingshan-buddha-11.jpg",
+    "/uploads/real/lingshan-buddha-12.jpg",
+    "/uploads/real/lingshan-buddha-13.jpg",
+    "/uploads/real/lingshan-buddha-14.jpg",
+    "/uploads/real/lingshan-buddha-15.jpg",
+    "/uploads/real/lingshan-buddha-16.jpg",
+    "/uploads/real/lingshan-buddha-17.jpg",
+    "/uploads/real/lingshan-buddha-18.jpg"
   ],
   "wuxi:yuantouzhu": [
     "/uploads/gallery/spot-ac2a1910377c12db.jpg",
@@ -663,6 +678,7 @@
       if (city.id === "taipei" && a.id === "national-palace-museum") a.photoCredit = "User-provided";
       if (city.id === "nanjing" && a.id === "ming-xiaoling") a.photoCredit = "User-provided";
       if (city.id === "nanjing" && a.id === "confucius-temple") a.photoCredit = "User-provided";
+      if (city.id === "wuxi" && a.id === "lingshan-buddha") a.photoCredit = "User-provided";
     });
   });
 })();
