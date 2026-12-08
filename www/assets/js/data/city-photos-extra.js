@@ -87,9 +87,10 @@
     "/uploads/real/taipei-101-3.jpg"
   ],
   "taipei:national-palace-museum": [
-    "/uploads/gallery/spot-5c8f5fe88b4a5fe9.jpg",
-    "/uploads/gallery/spot-c254613ca7a96f39.jpg",
-    "/uploads/gallery/spot-c2680ff14a5bb870.jpg"
+    "/uploads/real/national-palace-museum-1.jpg",
+    "/uploads/real/national-palace-museum-2.jpg",
+    "/uploads/real/national-palace-museum-3.jpg",
+    "/uploads/real/national-palace-museum-4.jpg"
   ],
   "taipei:shilin-night-market": [
     "/uploads/gallery/spot-71596a941a67eb5d.jpg",
@@ -649,6 +650,7 @@
       if (city.id === "macau" && a.id === "ruins-st-pauls") a.photoCredit = "User-provided";
       if (city.id === "macau" && a.id === "senado-square") a.photoCredit = "User-provided";
       if (city.id === "taipei" && a.id === "taipei-101") a.photoCredit = "User-provided";
+      if (city.id === "taipei" && a.id === "national-palace-museum") a.photoCredit = "User-provided";
     });
   });
 })();
