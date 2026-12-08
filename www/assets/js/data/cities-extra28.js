@@ -23,8 +23,8 @@
       }
     },
     {
-      id: "maoshan", zh: "茅山", kind: "mountain", palette: "mist", hours: 4, ticket: "¥100", photosPending: true,
-      photos: ["/uploads/real/bing-zj-maoshan-3.jpg"], photoCredit: "Bing Images",
+      id: "maoshan", zh: "茅山", kind: "mountain", palette: "mist", hours: 4, ticket: "¥100",
+      photos: ["/uploads/real/maoshan-1.jpg", "/uploads/real/maoshan-2.jpg", "/uploads/real/maoshan-3.jpg", "/uploads/real/maoshan-4.jpg", "/uploads/real/maoshan-5.jpg", "/uploads/real/maoshan-6.jpg"], photoCredit: "Bing Images",
       name: { en: "Mount Mao", es: "Monte Mao", ja: "茅山", ko: "마오산", fr: "Mont Mao", de: "Mao-Berg", ru: "Гора Маошань", ar: "جبل ماو" },
       blurb: {
         en: "A Taoist mountain in Jurong with temples, forest trails and views over the Jiangnan countryside.",
