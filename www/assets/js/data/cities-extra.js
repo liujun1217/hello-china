@@ -160,7 +160,7 @@
       ),
       kind: "lanes", palette: "gold",
       attractions: [
-        { id: "ruins-st-pauls", zh: "大三巴牌坊", name: N("Ruins of St. Paul's", "大三巴牌坊", "大三巴牌坊", "성 바울 성당 유적"), kind: "lanes", palette: "gold", hours: 2, ticket: "Free", blurb: B.landmark },
+        { id: "ruins-st-pauls", zh: "大三巴牌坊", name: N("Ruins of St. Paul's", "大三巴牌坊", "大三巴牌坊", "성 바울 성당 유적"), kind: "lanes", palette: "gold", hours: 2, ticket: "Free", blurb: B.landmark, photosPending: true },
         { id: "senado-square", zh: "议事亭前地", name: N("Senado Square", "议事亭前地", "議事亭前地", "세나도 광장"), kind: "lanes", palette: "earth", hours: 2, ticket: "Free", blurb: B.oldtown },
         { id: "macau-tower", zh: "澳门旅游塔", name: N("Macau Tower", "澳门旅游塔", "マカオタワー", "마카오 타워"), kind: "skyline", palette: "dusk", hours: 2, ticket: "MOP$165", blurb: B.view }
       ],

@@ -68,9 +68,8 @@
     "/uploads/real/tian-tan-buddha-4.jpg"
   ],
   "macau:ruins-st-pauls": [
-    "/uploads/gallery/city-macau-a91ebb92c18c.jpg",
-    "/uploads/real/real-f7eff0e747a8858d.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/ruins-st-pauls-1.jpg",
+    "/uploads/real/ruins-st-pauls-2.jpg"
   ],
   "macau:senado-square": [
     "/uploads/gallery/spot-f7eff0e747a8858d.jpg",
@@ -647,6 +646,7 @@
       if (city.id === "guilin" && (a.id === "longji-terraces" || a.id === "west-street")) a.photoCredit = "User-provided";
       if (city.id === "hangzhou" && a.id === "longjing-tea") a.photoCredit = "User-provided";
       if (city.id === "hong-kong" && a.id === "tian-tan-buddha") a.photoCredit = "User-provided";
+      if (city.id === "macau" && a.id === "ruins-st-pauls") a.photoCredit = "User-provided";
     });
   });
 })();
