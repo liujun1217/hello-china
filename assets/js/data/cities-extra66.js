@@ -859,3 +859,280 @@
     { stops: [{ id: "zaohe-ancient-town", hours: 2, transport: "taxi" }] }
   ];
 })();
+
+/* Zhenjiang expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "zhenjiang";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "jiaoshan", zh: "焦山", kind: "mountain", palette: "jade", hours: 2.5, ticket: "¥65", photos: [], photosPending: true,
+      name: { en: "Jiaoshan", es: "Monte Jiao", ja: "焦山", ko: "자오산", fr: "Mont Jiao", de: "Jiao-Berg", ru: "Гора Цзяошань", ar: "جبل جياوشان" },
+      blurb: {
+        en: "A forested island in the Yangtze with Dinghui Temple, cliff inscriptions and a famous steles forest.",
+        es: "Una isla boscosa en el Yangtsé con el Templo Dinghui, inscripciones rupestres y un famoso bosque de estelas.",
+        ja: "長江の森の島。定慧寺、摩崖石刻、有名な碑林があります。",
+        ko: "양쯔강의 숲섬. 딩후이사, 마애석각, 유명한 비림이 있습니다.",
+        fr: "Une île boisée du Yangtsé avec le temple Dinghui, des inscriptions rupestres et une célèbre forêt de stèles.",
+        de: "Eine bewaldete Insel im Jangtse mit Dinghui-Tempel, Felsinschriften und berühmtem Stelenwald.",
+        ru: "Лесистый остров на Янцзы с храмом Динхуэй, наскальными надписями и знаменитым лесом стел.",
+        ar: "جزيرة حرجية في نهر اليانغتسي بمعبد دينغهوي ونقوش صخرية وغابة شواهد شهيرة."
+      }
+    },
+    {
+      id: "baohua-mountain", zh: "宝华山", kind: "mountain", palette: "jade", hours: 3, ticket: "¥50", photos: [], photosPending: true,
+      name: { en: "Baohua Mountain", es: "Monte Baohua", ja: "宝華山", ko: "바오화산", fr: "Mont Baohua", de: "Baohua-Berg", ru: "Гора Баохуа", ar: "جبل باوهوا" },
+      blurb: {
+        en: "A Buddhist mountain in Jurong with Longchang Temple, forest trails and views over the Yangtze plain.",
+        es: "Una montaña budista en Jurong con el Templo Longchang, senderos forestales y vistas a la llanura del Yangtsé.",
+        ja: "句容の仏教の山。隆昌寺、森の道、長江平野の眺めがあります。",
+        ko: "쥐룽의 불교 산. 룽창사, 숲길, 양쯔강 평원 전망이 있습니다.",
+        fr: "Une montagne bouddhiste à Jurong avec le temple Longchang, des sentiers forestiers et des vues sur la plaine du Yangtsé.",
+        de: "Ein buddhistischer Berg in Jurong mit Longchang-Tempel, Waldwegen und Blick auf die Jangtse-Ebene.",
+        ru: "Буддийская гора в Цзюжуне с храмом Лунчан, лесными тропами и видом на равнину Янцзы.",
+        ar: "جبل بوذي في جورونغ بمعبد لونغتشانغ وممرات غابات وإطلالات على سهل اليانغتسي."
+      }
+    },
+    {
+      id: "nanshan-zhenjiang", zh: "南山风景区", kind: "mountain", palette: "jade", hours: 2.5, ticket: "¥40", photos: [], photosPending: true,
+      name: { en: "Nanshan Scenic Area", es: "Área Escénica de Nanshan", ja: "南山風景区", ko: "난산 풍경구", fr: "Site de Nanshan", de: "Nanshan-Landschaftsgebiet", ru: "Живописный район Наньшань", ar: "منطقة نانشان السياحية" },
+      blurb: {
+        en: "Rolling green hills south of the city with temples, bamboo groves, tea fields and walking trails.",
+        es: "Colinas verdes al sur de la ciudad con templos, bambúes, campos de té y senderos.",
+        ja: "市南部の緑の丘。寺、竹林、茶畑、遊歩道があります。",
+        ko: "도시 남쪽의 푸른 언덕. 사원, 대나무숲, 찻밭, 산책로가 있습니다.",
+        fr: "Des collines verdoyantes au sud de la ville avec temples, bambous, théiers et sentiers.",
+        de: "Grüne Hügel südlich der Stadt mit Tempeln, Bambushainen, Teefeldern und Wanderwegen.",
+        ru: "Зелёные холмы к югу от города с храмами, бамбуковыми рощами, чайными полями и тропами.",
+        ar: "تلال خضراء جنوب المدينة بمعابد وغابات خيزران وحقول شاي وممرات مشي."
+      }
+    },
+    {
+      id: "vinegar-museum", zh: "中国醋文化博物馆", kind: "palace", palette: "earth", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "China Vinegar Culture Museum", es: "Museo de la Cultura del Vinagre de China", ja: "中国酢文化博物館", ko: "중국 식초문화 박물관", fr: "Musée chinois de la culture du vinaigre", de: "China-Essigkultur-Museum", ru: "Музей культуры уксуса Китая", ar: "متحف ثقافة الخل الصيني" },
+      blurb: {
+        en: "A museum of Zhenjiang aromatic vinegar, with traditional workshops, fermentation jars and tasting displays.",
+        es: "Un museo del vinagre aromático de Zhenjiang, con talleres tradicionales, tinajas de fermentación y degustaciones.",
+        ja: "鎮江香醋の博物館。伝統的な工房、発酵甕、試食展示があります。",
+        ko: "전장 향초 박물관. 전통 작업장, 발효 항아리, 시식 전시가 있습니다.",
+        fr: "Un musée du vinaigre aromatique de Zhenjiang, avec ateliers traditionnels, jarres de fermentation et dégustations.",
+        de: "Ein Museum des Zhenjiang-Würzessigs mit traditionellen Werkstätten, Gärfässern und Verkostung.",
+        ru: "Музей ароматического уксуса Чжэньцзяна с традиционными мастерскими, чанами брожения и дегустацией.",
+        ar: "متحف خل تشنغجيانغ العطري بورش تقليدية وأوعية تخمير ومعروضات تذوق."
+      }
+    },
+    {
+      id: "mifu-park", zh: "米芾书法公园", kind: "garden", palette: "stone", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Mi Fu Calligraphy Park", es: "Parque de Caligrafía Mi Fu", ja: "米芾書法公園", ko: "미불 서예공원", fr: "Parc de calligraphie Mi Fu", de: "Mi-Fu-Kalligrafiepark", ru: "Парк каллиграфии Ми Фу", ar: "حديقة مي فو للخط" },
+      blurb: {
+        en: "A landscaped park celebrating the Song calligrapher Mi Fu, with stone inscriptions, pavilions and wooded paths.",
+        es: "Un parque ajardinado dedicado al calígrafo Song Mi Fu, con inscripciones en piedra, pabellones y senderos.",
+        ja: "宋の書家・米芾を記念する公園。石碑、東屋、森の小道があります。",
+        ko: "송나라 서예가 미불을 기리는 공원. 석비, 정자, 숲길이 있습니다.",
+        fr: "Un parc paysager consacré au calligraphe Song Mi Fu, avec inscriptions sur pierre, pavillons et sentiers boisés.",
+        de: "Ein Landschaftspark zu Ehren des Song-Kalligrafen Mi Fu mit Steininschriften, Pavillons und Waldwegen.",
+        ru: "Ландшафтный парк в честь сунского каллиграфа Ми Фу с каменными надписями, павильонами и лесными тропами.",
+        ar: "حديقة منسقة تحتفي بخطاط سونغ مي فو بنقوش حجرية وأجنحة وممرات مشجرة."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "jinshan-temple", hours: 2, transport: "taxi" },
+      { id: "xijin-ferry", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "beigu-mountain", hours: 2, transport: "taxi" },
+      { id: "jiaoshan", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "nanshan-zhenjiang", hours: 2.5, transport: "taxi" },
+      { id: "mifu-park", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "baohua-mountain", hours: 3, transport: "taxi" },
+      { id: "vinegar-museum", hours: 1.5, transport: "taxi" }
+    ] }
+  ];
+})();
+
+/* Yangzhou expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "yangzhou";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "hanling-museum", zh: "汉陵苑", kind: "palace", palette: "earth", hours: 2, ticket: "¥45", photos: [], photosPending: true,
+      name: { en: "Hanling Museum", es: "Museo Hanling", ja: "漢陵苑", ko: "한링 박물관", fr: "Musée Hanling", de: "Hanling-Museum", ru: "Музей Ханьлин", ar: "متحف هانلينغ" },
+      blurb: {
+        en: "A museum and tomb park of the Western Han Guangling kings, with a reconstructed 'yellow gut' wooden tomb.",
+        es: "Un museo y parque funerario de los reyes Guangling de Han Occidental, con una tumba de madera reconstruida.",
+        ja: "前漢・広陵王の墓園と博物館。復元された木槨墓があります。",
+        ko: "전한 광릉왕의 묘원과 박물관. 복원된 목곽묘가 있습니다.",
+        fr: "Un musée et parc funéraire des rois Guangling des Han occidentaux, avec une tombe en bois reconstituée.",
+        de: "Ein Museum und Grabbpark der westlichen Han-Könige von Guangling mit rekonstruiertem Holz grab.",
+        ru: "Музей и погребальный парк западноханьских ванов Гуанлин с реконструированной деревянной гробницей.",
+        ar: "متحف وحديقة أضرحة لملوك غوانغلينغ من هان الغربية بضريح خشبي معاد بناؤه."
+      }
+    },
+    {
+      id: "yangzhou-museum", zh: "扬州双博馆", kind: "palace", palette: "mist", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Yangzhou Museum & Block-Printing Museum", es: "Museo de Yangzhou y Museo de Impresión", ja: "揚州双博館", ko: "양저우 쌍박물관", fr: "Musée de Yangzhou et musée de l'imprimerie", de: "Yangzhou-Museum und Blockdruck-Museum", ru: "Музей Янчжоу и музей ксилографии", ar: "متحف يانغتشو ومتحف الطباعة" },
+      blurb: {
+        en: "Two museums in one: Yangzhou's history and the Chinese block-printing museum, with fine crafts and woodblocks.",
+        es: "Dos museos en uno: la historia de Yangzhou y el museo chino de impresión, con artesanía y bloques de madera.",
+        ja: "揚州の歴史と中国木版印刷博物館の二館。工芸品と木版があります。",
+        ko: "양저우 역사와 중국 목판인쇄 박물관이 함께 있는 복합 박물관. 공예품과 목판이 있습니다.",
+        fr: "Deux musées en un : l'histoire de Yangzhou et le musée chinois de l'imprimerie, avec artisanat et bois gravés.",
+        de: "Zwei Museen in einem: Yangzhous Geschichte und das chinesische Blockdruckmuseum mit Kunsthandwerk und Holzstöcken.",
+        ru: "Два музея в одном: история Янчжоу и музей китайской ксилографии с ремёслами и досками.",
+        ar: "متحفان في واحد: تاريخ يانغتشو ومتحف الطباعة الصيني بالحرف اليدوية والقوالب الخشبية."
+      }
+    },
+    {
+      id: "zhuyu-bay", zh: "茱萸湾风景区", kind: "garden", palette: "jade", hours: 2.5, ticket: "¥45", photos: [], photosPending: true,
+      name: { en: "Zhuyu Bay Scenic Area", es: "Área Escénica de la Bahía Zhuyu", ja: "茱萸湾風景区", ko: "주위완 풍경구", fr: "Site de la baie Zhuyu", de: "Zhuyu-Bucht-Landschaftsgebiet", ru: "Живописный район залива Чжуюй", ar: "منطقة خليج تشويو السياحية" },
+      blurb: {
+        en: "A riverside park and animal zone at the meeting of the Grand Canal and ancient Shaobo lake, popular with families.",
+        es: "Un parque junto al río y zona de animales en la confluencia del Gran Canal y el antiguo lago Shaobo, popular entre familias.",
+        ja: "大運河と古い邵伯湖が交わる川辺の公園と動物園。家族連れに人気です。",
+        ko: "대운하와 옛 사오보호가 만나는 강변 공원과 동물원. 가족에게 인기 있습니다.",
+        fr: "Un parc fluvial et une zone animalière à la rencontre du Grand Canal et de l'ancien lac Shaobo, apprécié des familles.",
+        de: "Ein Flusspark und Tierbereich am Zusammenfluss von Großem Kanal und altem Shaobo-See, beliebt bei Familien.",
+        ru: "Прибрежный парк и зона животных у слияния Великого канала и старого озера Шаобо, популярен у семей.",
+        ar: "حديقة نهرية ومنطقة حيوانات عند التقاء القناة الكبرى وبحيرة شاوبو القديمة، شهيرة لدى العائلات."
+      }
+    },
+    {
+      id: "shaobo-ancient-town", zh: "邵伯古镇", kind: "water", palette: "clay", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Shaobo Ancient Town", es: "Ciudad Antigua de Shaobo", ja: "邵伯古鎮", ko: "사오보 고진", fr: "Vieille ville de Shaobo", de: "Altstadt Shaobo", ru: "Древний город Шаобо", ar: "بلدة شاوبو القديمة" },
+      blurb: {
+        en: "A Grand Canal town of stone lanes, old wharves, temples and braised-goose restaurants beside Shaobo Lake.",
+        es: "Una villa del Gran Canal con callejones de piedra, antiguos muelles, templos y restaurantes de ganso estofado junto al lago Shaobo.",
+        ja: "大運河の町。石畳の路地、古い船着き場、寺、邵伯湖の煮ガチョウ料理店があります。",
+        ko: "대운하 마을. 돌길, 옛 부두, 사원, 사오보호의 조린 거위 식당이 있습니다.",
+        fr: "Une ville du Grand Canal avec ruelles de pierre, vieux quais, temples et restaurants d'oie braisée au bord du lac Shaobo.",
+        de: "Eine Stadt am Großen Kanal mit Steingassen, alten Kais, Tempeln und Gänsebraten-Restaurants am Shaobo-See.",
+        ru: "Городок Великого канала с каменными переулками, старыми пристанями, храмами и ресторанами тушёного гуся у озера Шаобо.",
+        ar: "بلدة على القناة الكبرى بأزقة حجرية وأرصفة قديمة ومعابد ومطاعم أوز مطهو بجانب بحيرة شاوبو."
+      }
+    },
+    {
+      id: "sui-yangdi-tomb", zh: "隋炀帝陵遗址公园", kind: "palace", palette: "stone", hours: 1.5, ticket: "¥30", photos: [], photosPending: true,
+      name: { en: "Sui Emperor Yangdi Tomb Site Park", es: "Parque del Sitio de la Tumba del Emperador Yangdi", ja: "隋煬帝陵遺跡公園", ko: "수 양제릉 유적공원", fr: "Parc du site de la tombe de l'empereur Sui Yangdi", de: "Sui-Kaiser-Yangdi-Grabstättenpark", ru: "Парк гробницы суйского императора Ян-ди", ar: "حديقة موقع ضريح الإمبراطور يانغدي" },
+      blurb: {
+        en: "The excavated tomb complex of Emperor Yang of Sui, with a museum on the canal emperor and early Tang history.",
+        es: "El complejo funerario excavado del emperador Yang de Sui, con un museo sobre el emperador del canal y la historia Tang temprana.",
+        ja: "隋の煬帝の墓域。運河の皇帝と初唐史の博物館があります。",
+        ko: "수 양제의 발굴된 묘역. 운하 황제와 초당 역사 박물관이 있습니다.",
+        fr: "Le complexe funéraire fouillé de l'empereur Yang de Sui, avec un musée sur l'empereur du canal et les débuts des Tang.",
+        de: "Die ausgegrabene Grabanlage Kaiser Yangs von Sui mit Museum zum Kanal kaiser und zur frühen Tang-Zeit.",
+        ru: "Раскопанный погребальный комплекс суйского императора Ян-ди с музеем о «канальном» императоре и раннем Тан.",
+        ar: "مجمع ضريح الإمبراطور يانغ من سوي المكتشف، بمتحف عن إمبراطور القناة وتاريخ تانغ المبكر."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "slender-west-lake", hours: 3, transport: "walk" },
+      { id: "geyuan-garden", hours: 1.5, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "dongguan-street", hours: 2, transport: "walk" },
+      { id: "he-garden", hours: 1.5, transport: "walk" },
+      { id: "yangzhou-museum", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "daming-temple", hours: 2, transport: "taxi" },
+      { id: "hanling-museum", hours: 2, transport: "taxi" },
+      { id: "sui-yangdi-tomb", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "zhuyu-bay", hours: 2.5, transport: "taxi" },
+      { id: "shaobo-ancient-town", hours: 2, transport: "taxi" }
+    ] }
+  ];
+})();
+
+/* Taizhou expansion: three text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "taizhou-js";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "lizhong-water-forest", zh: "李中水上森林", kind: "water", palette: "jade", hours: 2.5, ticket: "¥60", photos: [], photosPending: true,
+      name: { en: "Lizhong Water Forest", es: "Bosque Acuático de Lizhong", ja: "李中水上森林", ko: "리중 수상 숲", fr: "Forêt aquatique de Lizhong", de: "Lizhong-Wasserwald", ru: "Водный лес Личжун", ar: "غابة ليتشونغ المائية" },
+      blurb: {
+        en: "A flooded forest of metasequoia and bamboo near Xinghua, explored by wooden boardwalks and small boats.",
+        es: "Un bosque inundado de metasecuoyas y bambú cerca de Xinghua, recorrido por pasarelas y pequeñas embarcaciones.",
+        ja: "興化近郊のメタセコイアと竹の水没林。木道と小船で巡ります。",
+        ko: "싱화 근교의 물에 잠긴 메타세쿼이아와 대나무 숲. 나무 산책로와 작은 배로 둘러봅니다.",
+        fr: "Une forêt inondée de métaséquoias et de bambous près de Xinghua, à parcourir par passerelles et petits bateaux.",
+        de: "Ein überfluteter Wald aus Urweltmammutbäumen und Bambus bei Xinghua, erschlossen durch Stege und kleine Boote.",
+        ru: "Затопленный лес метасеквой и бамбука близ Синхуа с деревянными настилами и лодками.",
+        ar: "غابة مغمورة من الميتاسكويا والخيزران قرب شينغهوا، تُستكشف بممرات خشبية وقوارب صغيرة."
+      }
+    },
+    {
+      id: "guangxiao-temple", zh: "光孝寺", kind: "temple", palette: "clay", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Guangxiao Temple", es: "Templo Guangxiao", ja: "光孝寺", ko: "광샤오사", fr: "Temple Guangxiao", de: "Guangxiao-Tempel", ru: "Храм Гуансяо", ar: "معبد غوانغشياو" },
+      blurb: {
+        en: "An ancient Buddhist temple in central Taizhou with a Song-style hall, stone pagoda and quiet courtyards.",
+        es: "Un antiguo templo budista en el centro de Taizhou con una sala de estilo Song, pagoda de piedra y patios tranquilos.",
+        ja: "泰州中心部の古刹。宋風の堂宇、石塔、静かな中庭があります。",
+        ko: "타이저우 중심의 고찰. 송나라 양식 전각, 석탑, 조용한 안뜰이 있습니다.",
+        fr: "Un ancien temple bouddhiste au centre de Taizhou avec une salle de style Song, une pagode de pierre et des cours calmes.",
+        de: "Ein alter buddhistischer Tempel im Zentrum von Taizhou mit Song-Halle, Steinpagode und stillen Höfen.",
+        ru: "Древний буддийский храм в центре Тайчжоу с залом в стиле Сун, каменной пагодой и тихими дворами.",
+        ar: "معبد بوذي قديم وسط تايتشو بقاعة على طراز سونغ وباغودا حجرية وأفنية هادئة."
+      }
+    },
+    {
+      id: "taizhou-museum", zh: "泰州博物馆", kind: "palace", palette: "mist", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Taizhou Museum", es: "Museo de Taizhou", ja: "泰州博物館", ko: "타이저우 박물관", fr: "Musée de Taizhou", de: "Taizhou-Museum", ru: "Музей Тайчжоу", ar: "متحف تايتشو" },
+      blurb: {
+        en: "A modern city museum presenting Taizhou's salt, canal and opera heritage, with a noted Han tomb collection.",
+        es: "Un museo municipal moderno sobre la herencia de sal, canal y ópera de Taizhou, con una destacada colección de tumbas Han.",
+        ja: "泰州の塩、運河、戯曲の遺産を紹介する近代博物館。漢墓コレクションで知られます。",
+        ko: "타이저우의 소금, 운하, 연극 유산을 소개하는 현대 박물관. 한나라 묘 컬렉션으로 유명합니다.",
+        fr: "Un musée municipal moderne sur le patrimoine du sel, du canal et de l'opéra de Taizhou, avec une collection de tombes Han.",
+        de: "Ein modernes Stadtmuseum zum Salz-, Kanal- und Opernerbe von Taizhou mit bedeutender Han-Gräber-Sammlung.",
+        ru: "Современный городской музей соли, каналов и оперы Тайчжоу с известной коллекцией ханьских гробниц.",
+        ar: "متحف مدينة حديث يقدم تراث الملح والقناة والأوبرا في تايتشو، بمجموعة بارزة من مقابر هان."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "fengcheng-river", hours: 1.5, transport: "walk" },
+      { id: "mei-lanfang-memorial", hours: 1.5, transport: "walk" },
+      { id: "qiaoyuan-garden", hours: 1.5, transport: "walk" }
+    ] },
+    { stops: [{ id: "taizhou-old-street", hours: 1.5, transport: "taxi" }] },
+    { stops: [{ id: "xinghua-qianduo", hours: 3, transport: "taxi" }] },
+    { stops: [
+      { id: "qinhu-wetland", hours: 3, transport: "taxi" },
+      { id: "qintong-ancient-town", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "lizhong-water-forest", hours: 2.5, transport: "taxi" },
+      { id: "guangxiao-temple", hours: 1.5, transport: "taxi" },
+      { id: "taizhou-museum", hours: 1.5, transport: "taxi" }
+    ] }
+  ];
+})();
