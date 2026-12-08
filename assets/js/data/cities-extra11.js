@@ -114,6 +114,9 @@
     }
   );
 
+  var memorialIndex = city.attractions.findIndex(function (a) { return a.id === "nanjing-massacre-memorial"; });
+  if (memorialIndex > 0) city.attractions.unshift(city.attractions.splice(memorialIndex, 1)[0]);
+
   city.route = [
     { stops: [
       { id: "sun-yat-sen-mausoleum", hours: 2, transport: "taxi" },
