@@ -143,9 +143,26 @@
     "/uploads/real/lingshan-buddha-18.jpg"
   ],
   "wuxi:yuantouzhu": [
-    "/uploads/gallery/spot-ac2a1910377c12db.jpg",
-    "/uploads/gallery/city-wuxi-219467347418.jpg",
-    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg"
+    "/uploads/real/yuantouzhu-photo-1.jpg",
+    "/uploads/real/yuantouzhu-photo-2.jpg",
+    "/uploads/real/yuantouzhu-photo-3.jpg",
+    "/uploads/real/yuantouzhu-photo-4.jpg",
+    "/uploads/real/yuantouzhu-photo-5.jpg",
+    "/uploads/real/yuantouzhu-photo-6.jpg",
+    "/uploads/real/yuantouzhu-photo-7.jpg",
+    "/uploads/real/yuantouzhu-photo-8.jpg",
+    "/uploads/real/yuantouzhu-photo-9.jpg",
+    "/uploads/real/yuantouzhu-photo-10.jpg",
+    "/uploads/real/yuantouzhu-photo-11.jpg",
+    "/uploads/real/yuantouzhu-photo-12.jpg",
+    "/uploads/real/yuantouzhu-photo-13.jpg",
+    "/uploads/real/yuantouzhu-photo-14.jpg",
+    "/uploads/real/yuantouzhu-photo-15.jpg",
+    "/uploads/real/yuantouzhu-photo-16.jpg",
+    "/uploads/real/yuantouzhu-photo-17.jpg",
+    "/uploads/real/yuantouzhu-photo-18.jpg",
+    "/uploads/real/yuantouzhu-photo-19.jpg",
+    "/uploads/real/yuantouzhu-photo-20.jpg"
   ],
   "wuxi:xihui-park": [
     "/uploads/gallery/spot-3ba95964c31dc730.jpg",
@@ -679,6 +696,7 @@
       if (city.id === "nanjing" && a.id === "ming-xiaoling") a.photoCredit = "User-provided";
       if (city.id === "nanjing" && a.id === "confucius-temple") a.photoCredit = "User-provided";
       if (city.id === "wuxi" && a.id === "lingshan-buddha") a.photoCredit = "User-provided";
+      if (city.id === "wuxi" && a.id === "yuantouzhu") a.photoCredit = "Bing Images";
     });
   });
 })();
