@@ -59,7 +59,14 @@
     guilin: [
       F("桂林米粉", "Guilin rice noodles", "Rice noodles with braised beef, crunchy peanuts and a savoury broth."),
       F("啤酒鱼", "Beer fish", "Fresh river fish simmered with beer, tomato and chilli, a Yangshuo favourite."),
-      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich.")
+      F("荔浦芋扣肉", "Taro pork", "Layered pork belly and fluffy taro steamed until tender and rich."),
+      F("恭城油茶", "Gongcheng oil tea", "A savoury tea soup with puffed rice, peanuts and spring onion, served with snacks.", "/uploads/real/bing-gl-oiltea-1.jpg", "Bing Images"),
+      F("桂林田螺", "Guilin river snails", "Spicy stir-fried river snails with chilli, garlic and perilla.", "/uploads/real/bing-gl-snail-1.jpg", "Bing Images"),
+      F("马蹄糕", "Water-chestnut cake", "A translucent, bouncy cake made with fresh water chestnut and sugar.", "/uploads/real/bing-gl-waterchestnut-2.jpg", "Bing Images"),
+      F("桂林松糕", "Guilin sponge cake", "A soft steamed rice cake with a light sweetness, often eaten for breakfast.", "/uploads/real/bing-gl-spongecake-2.jpg", "Bing Images"),
+      F("全州醋血鸭", "Quanzhou vinegar-blood duck", "Duck braised with vinegar and duck blood, a bold Guangxi country dish.", "/uploads/real/bing-gl-vinegarduck-2.jpg", "Bing Images"),
+      F("阳朔糍粑", "Yangshuo ciba", "Pounded glutinous rice cakes, grilled or fried and coated with sugar or soy.", "/uploads/real/bing-gl-ciba-3.jpg", "Bing Images"),
+      F("白果炖老鸭", "Ginkgo duck soup", "A clear, slow-cooked duck soup with ginkgo nuts and ginger.", "/uploads/real/bing-gl-ginkgo-3.jpg", "Bing Images"),
     ],
     hangzhou: [
       F("东坡肉", "Dongpo pork", "Caramelised pork belly named after poet Su Dongpo, best with steamed buns.", "/uploads/real/bing-hz-dongpo-1.jpg", "Bing Images"),
@@ -75,19 +82,43 @@
       F("杭州酱鸭", "Hangzhou soy duck", "Air-dried duck braised in soy and spices, served cold or warm.", "/uploads/real/bing-hz-jiangya-2.jpg", "Bing Images"),
     ],
     "hong-kong": [
-      F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea."),
-      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze.", "/uploads/real/bing-gz-roastgoose-2.jpg", "Bing Images"),
-      F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.")
+      F("点心", "Dim sum", "Bite-sized steamed and fried snacks, from har gow to siu mai, served with tea.", "/uploads/real/bing-hk-dimsum-3.jpg", "Bing Images"),
+      F("烧鹅", "Roast goose", "Cantonese roast goose with crisp skin and a glossy five-spice glaze.", "/uploads/real/bing-gz-roastgoose-2.jpg", "Bing Images", "/uploads/real/bing-hk-roastgoose-2.jpg", "Bing Images"),
+      F("鸡蛋仔", "Egg waffles", "Bubble-shaped waffles, crisp outside and soft inside, a classic street snack.", "/uploads/real/bing-hk-waffle-3.jpg", "Bing Images"),
+      F("菠萝包", "Pineapple bun", "A soft milk bun with a crackly sweet topping, often split and filled with butter.", "/uploads/real/bing-hk-pineapple-1.jpg", "Bing Images"),
+      F("蛋挞", "Egg tart", "A flaky pastry shell filled with silky baked egg custard.", "/uploads/real/bing-hk-eggtart-1.jpg", "Bing Images"),
+      F("云吞面", "Wonton noodles", "Thin egg noodles with pork-and-shrimp wontons in a light prawn broth.", "/uploads/real/bing-hk-wonton-2.jpg", "Bing Images"),
+      F("叉烧", "Char siu", "Cantonese barbecue pork with a sticky honey-soy glaze.", "/uploads/real/bing-hk-charsiu-2.jpg", "Bing Images"),
+      F("咖喱鱼蛋", "Curry fish balls", "Springy fish balls simmered in a fragrant curry sauce, a street-stall staple.", "/uploads/real/bing-hk-fishball-2.jpg", "Bing Images"),
+      F("煲仔饭", "Claypot rice", "Rice cooked in a clay pot with toppings such as sausage, chicken or preserved meat.", "/uploads/real/bing-hk-claypot-3.jpg", "Bing Images"),
+      F("丝袜奶茶", "Hong Kong milk tea", "Strong black tea blended with evaporated milk, served hot or iced.", "/uploads/real/bing-hk-milktea-3.jpg", "Bing Images"),
+      F("杨枝甘露", "Mango pomelo sago", "A chilled dessert of mango, pomelo, sago and coconut milk.", "/uploads/real/bing-hk-mango-3.jpg", "Bing Images"),
     ],
     macau: [
-      F("葡式蛋挞", "Portuguese egg tart", "Caramelised custard tart with a flaky base, best warm from the oven."),
-      F("猪扒包", "Pork chop bun", "A juicy pork chop in a crusty roll, Macau's favourite quick bite."),
-      F("非洲鸡", "African chicken", "Roast chicken in a rich coconut, chilli and peanut sauce."),
+      F("葡式蛋挞", "Portuguese egg tart", "Caramelised custard tart with a flaky base, best warm from the oven.", "/uploads/real/bing-mo-eggtart-1.jpg", "Bing Images"),
+      F("猪扒包", "Pork chop bun", "A juicy pork chop in a crusty roll, Macau's favourite quick bite.", "/uploads/real/bing-mo-porkbun-3.jpg", "Bing Images"),
+      F("非洲鸡", "African chicken", "Roast chicken in a rich coconut, chilli and peanut sauce.", "/uploads/real/bing-mo-african-3.jpg", "Bing Images"),
+      F("水蟹粥", "Crab congee", "A silky rice congee with fresh crab, ginger and spring onion.", "/uploads/real/bing-mo-crabcongee-3.jpg", "Bing Images"),
+      F("葡国鸡", "Portuguese chicken", "Chicken baked with coconut milk, turmeric, potato and olives.", "/uploads/real/bing-mo-portuguese-1.jpg", "Bing Images"),
+      F("马介休球", "Bacalhau balls", "Crisp salt-cod and potato croquettes, a Portuguese-Macanese classic.", "/uploads/real/bing-mo-bacalhau-3.jpg", "Bing Images"),
+      F("木糠布丁", "Serradura", "A chilled layered dessert of whipped cream and crumbled biscuits.", "/uploads/real/bing-mo-serradura-1.jpg", "Bing Images"),
+      F("杏仁饼", "Almond cake", "A crisp, crumbly almond cookie, Macau's most popular souvenir snack.", "/uploads/real/bing-mo-almond-2.jpg", "Bing Images"),
+      F("澳门肉干", "Macau jerky", "Sweet-savoury dried pork or beef, grilled and sold by weight.", "/uploads/real/bing-mo-jerky-1.jpg", "Bing Images"),
+      F("大菜糕", "Agar jelly", "A cool, translucent jelly made from agar, often flavoured with coconut or fruit.", "/uploads/real/bing-mo-agar-1.jpg", "Bing Images"),
+      F("花生糖", "Peanut candy", "Crunchy peanut brittle made with caramelised sugar, a Macau street sweet.", "/uploads/real/bing-mo-peanutcandy-1.jpg", "Bing Images"),
     ],
     taipei: [
-      F("牛肉面", "Beef noodle soup", "Tender beef and chewy noodles in a deep, spiced broth."),
-      F("蚵仔煎", "Oyster omelette", "Oysters, egg and greens in a soft starch omelette with sweet sauce."),
-      F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.")
+      F("牛肉面", "Beef noodle soup", "Tender beef and chewy noodles in a deep, spiced broth.", "/uploads/real/bing-tp-beefnoodle-2.jpg", "Bing Images"),
+      F("蚵仔煎", "Oyster omelette", "Oysters, egg and greens in a soft starch omelette with sweet sauce.", "/uploads/real/bing-tp-oyster-1.jpg", "Bing Images"),
+      F("刨冰", "Shaved ice", "Mounds of ice with fruit, beans and condensed milk, perfect in summer.", "/uploads/real/bing-tp-shavedice-1.jpg", "Bing Images"),
+      F("小笼包", "Xiaolongbao", "Thin-skinned steamed pork dumplings filled with hot soup.", "/uploads/real/bing-tp-xiaolongbao-3.jpg", "Bing Images"),
+      F("卤肉饭", "Braised pork rice", "Minced pork braised in soy and five-spice, served over rice.", "/uploads/real/bing-tp-lurou-3.jpg", "Bing Images"),
+      F("珍珠奶茶", "Bubble tea", "Milk tea with chewy tapioca pearls, Taiwan's most famous drink.", "/uploads/real/bing-tp-bubbletea-3.jpg", "Bing Images"),
+      F("凤梨酥", "Pineapple cake", "A buttery pastry filled with sweet-tart pineapple jam.", "/uploads/real/bing-tp-pineapplecake-3.jpg", "Bing Images"),
+      F("大肠包小肠", "Sausage in sticky rice", "A grilled pork sausage wrapped in glutinous rice and pickles.", "/uploads/real/bing-tp-sausage-1.jpg", "Bing Images"),
+      F("盐酥鸡", "Popcorn chicken", "Crisp Taiwanese fried chicken bites with pepper and basil.", "/uploads/real/bing-tp-popcorn-2.jpg", "Bing Images"),
+      F("阿宗面线", "Oyster vermicelli", "A thick, savoury vermicelli soup with oysters and intestine.", "/uploads/real/bing-tp-vermicelli-3.jpg", "Bing Images"),
+      F("芋圆", "Taro balls", "Chewy taro and sweet-potato balls served in a sweet soup or shaved ice.", "/uploads/real/bing-tp-taro-1.jpg", "Bing Images"),
     ],
     nanjing: [
       F("盐水鸭", "Salted duck", "Cold sliced duck with a delicate salt-and-anise flavour.", "/uploads/real/bing-nj-yanshui-2.jpg", "Bing Images"),
@@ -103,134 +134,246 @@
       F("南京板鸭", "Nanjing pressed duck", "Salt-cured, pressed duck with a firm texture and deep savoury flavour.", "/uploads/real/bing-nj-banya-1.jpg", "Bing Images"),
     ],
     wuxi: [
-      F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar."),
-      F("无锡小笼", "Wuxi xiaolongbao", "Sweeter, larger soup dumplings typical of Wuxi."),
-      F("太湖三白", "Taihu's three whites", "Fresh white fish and shrimp from Lake Tai, simply cooked.")
+      F("无锡酱排骨", "Wuxi braised ribs", "Sweet, sticky pork ribs slow-braised in soy and sugar.", "/uploads/real/bing-wx-ribs-1.jpg", "Bing Images"),
+      F("无锡小笼", "Wuxi xiaolongbao", "Sweeter, larger soup dumplings typical of Wuxi.", "/uploads/real/bing-wx-xiaolong-1.jpg", "Bing Images"),
+      F("太湖三白", "Taihu's three whites", "Fresh white fish and shrimp from Lake Tai, simply cooked.", "/uploads/real/bing-wx-threewhites-3.jpg", "Bing Images"),
+      F("玉兰饼", "Yulan cake", "A crisp fried rice-flour cake filled with sweet or savoury filling.", "/uploads/real/bing-wx-yulan-1.jpg", "Bing Images"),
+      F("油面筋塞肉", "Stuffed gluten balls", "Fried gluten balls filled with pork and braised in a savoury sauce.", "/uploads/real/bing-wx-gluten-1.jpg", "Bing Images"),
+      F("无锡馄饨", "Wuxi wontons", "Thin-skinned pork wontons in a light, savoury broth.", "/uploads/real/bing-wx-wonton-3.jpg", "Bing Images"),
+      F("梅花糕", "Plum cake", "A soft rice-flour cake topped with red dates, nuts and sugar strands.", "/uploads/real/bing-wx-plumcake-1.jpg", "Bing Images"),
+      F("太湖银鱼炒蛋", "Silver-fish omelette", "Tiny Taihu silverfish stir-fried with egg, a local spring dish.", "/uploads/real/bing-wx-silverfish-3.jpg", "Bing Images"),
+      F("阳山水蜜桃", "Yangshan peach", "Juicy, fragrant peaches from Yangshan, best in summer.", "/uploads/real/bing-wx-peach-1.jpg", "Bing Images"),
+      F("宜兴乌米饭", "Yixing black rice", "Glutinous rice coloured with leaves, served sweet or savoury.", "/uploads/real/bing-wx-blackrice-3.jpg", "Bing Images"),
+      F("无锡糖芋头", "Sweet taro", "Small taro cooked in a sweet osmanthus syrup.", "/uploads/real/bing-wx-taro-1.jpg", "Bing Images"),
     ],
     xuzhou: [
       F("地锅鸡", "Earth-pot chicken", "Chicken braised in a heavy pot with flatbread strips around the edge."),
       F("把子肉", "Bazi pork", "Soy-braised pork belly served over rice, a local comfort food."),
-      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame.")
+      F("蜜三刀", "Misandao pastry", "Sweet fried pastry wedges glazed with syrup and sesame."),
+      F("徐州辣汤", "Xuzhou spicy soup", "A peppery breakfast soup with noodles, tofu skin and vegetables.", "/uploads/real/bing-xz-latang-1.jpg", "Bing Images"),
+      F("烙馍", "Luomo flatbread", "A thin, chewy griddle bread, often wrapped around meat and vegetables.", "/uploads/real/bing-xz-luomo-1.jpg", "Bing Images"),
+      F("小孩酥", "Xiaohaisu candy", "A crunchy peanut-and-sesame candy, a traditional Xuzhou sweet.", "/uploads/real/bing-xz-xiaohaisu-1.jpg", "Bing Images"),
+      F("羊方藏鱼", "Lamb with fish", "A traditional dish of fish stuffed inside lamb and slow-braised.", "/uploads/real/bing-xz-yangfang-2.jpg", "Bing Images"),
+      F("徐州烧烤", "Xuzhou barbecue", "Charcoal-grilled lamb skewers and offal, a popular late-night meal.", "/uploads/real/bing-xz-bbq-2.jpg", "Bing Images"),
+      F("八股油条", "Eight-strand youtiao", "A twisted fried dough stick, crisp outside and airy inside.", "/uploads/real/bing-xz-youtiao-3.jpg", "Bing Images"),
     ],
     changzhou: [
       F("天目湖鱼头", "Tianmu Lake fish head", "A rich fish-head soup from Tianmu Lake, served with noodles."),
       F("银丝面", "Silver-thread noodles", "Very fine noodles in a clear, savoury broth."),
-      F("常州大麻糕", "Changzhou sesame cake", "Flaky sweet or savoury pastry topped with sesame seeds.")
+      F("常州大麻糕", "Changzhou sesame cake", "Flaky sweet or savoury pastry topped with sesame seeds."),
+      F("常州萝卜干", "Changzhou pickled radish", "Crisp, savoury pickled radish strips, a local breakfast side.", "/uploads/real/bing-cz-radish-2.jpg", "Bing Images"),
+      F("溧阳扎肝", "Liyang zhagan", "Pork, liver and tofu skin tied together and braised in soy sauce.", "/uploads/real/bing-cz-zhagan-1.jpg", "Bing Images"),
+      F("常州糟扣肉", "Changzhou fermented pork", "Pork belly steamed with fermented rice wine lees until tender.", "/uploads/real/bing-cz-zaokou-3.jpg", "Bing Images"),
+      F("横山桥百叶", "Hengshanqiao tofu skin", "Silky tofu skin strips served in a savoury broth or stir-fry.", "/uploads/real/bing-cz-baiye-1.jpg", "Bing Images"),
+      F("焦溪羊肉", "Jiaoxi lamb", "Tender lamb slow-cooked in a clear, warming soup.", "/uploads/real/bing-cz-lamb-1.jpg", "Bing Images"),
+      F("常州虾饼", "Changzhou shrimp cake", "A crisp fried cake studded with small river shrimp.", "/uploads/real/bing-cz-shrimp-2.jpg", "Bing Images"),
     ],
     suzhou: [
       F("松鼠桂鱼", "Squirrel fish", "Sweet-and-sour deboned fish shaped like a squirrel, a Suzhou banquet classic."),
       F("苏式汤面", "Suzhou noodles", "Fine noodles in a light broth with toppings such as braised pork or shrimp."),
-      F("生煎", "Shengjian", "Juicy pan-fried pork buns with a crisp sesame base.")
+      F("生煎", "Shengjian", "Juicy pan-fried pork buns with a crisp sesame base."),
+      F("响油鳝糊", "Sizzling eel", "Shredded eel stir-fried in soy and topped with sizzling hot oil.", "/uploads/real/bing-su-eel-1.jpg", "Bing Images"),
+      F("蟹粉豆腐", "Crab-roe tofu", "Silken tofu simmered with crab roe and ginger in a rich sauce.", "/uploads/real/bing-su-crabtofu-2.jpg", "Bing Images"),
+      F("苏州糖粥", "Suzhou sweet congee", "Rice congee sweetened with red bean paste and osmanthus.", "/uploads/real/bing-su-congee-3.jpg", "Bing Images"),
+      F("酒酿饼", "Jiuniang cake", "A small fermented-rice cake, lightly sweet and pan-fried.", "/uploads/real/bing-su-winecake-1-clean.jpg", "Bing Images"),
+      F("苏式月饼", "Suzhou mooncake", "A flaky pastry mooncake with sweet or savoury filling.", "/uploads/real/bing-su-mooncake-1.jpg", "Bing Images"),
+      F("碧螺春虾仁", "Biluochun shrimp", "River shrimp stir-fried with fragrant Biluochun tea leaves.", "/uploads/real/bing-su-shrimp-3.jpg", "Bing Images"),
     ],
     nantong: [
       F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached."),
       F("文蛤", "Nantong clams", "Sweet local clams, usually steamed or added to soup."),
-      F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish.")
+      F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish."),
+      F("南通跳面", "Nantong jumping noodles", "Springy noodles made by bouncing the dough, served in a savoury broth.", "/uploads/real/bing-nt-noodles-1.jpg", "Bing Images"),
+      F("如皋董糖", "Rugao Dongtang candy", "A flaky, sweet peanut-and-sesame candy from Rugao.", "/uploads/real/bing-nt-dongtang-2.jpg", "Bing Images"),
+      F("海门山羊肉", "Haimen goat", "Tender goat meat braised with soy, ginger and chilli.", "/uploads/real/bing-nt-goat-2.jpg", "Bing Images"),
+      F("吕四海鲜", "Lüsi seafood", "Fresh fish, crab and shellfish from the Lüsi fishing port.", "/uploads/real/bing-nt-seafood-1.jpg", "Bing Images"),
+      F("石港腐乳", "Shigang fermented tofu", "A creamy, salty fermented bean curd, often eaten with rice or congee.", "/uploads/real/bing-nt-tofu-2.jpg", "Bing Images"),
     ],
     lianyungang: [
       F("豆丹", "Dou Dan", "A local seasonal speciality made from green soyabean caterpillars, usually stir-fried."),
       F("板浦凉粉", "Banpu cold jelly", "Cool bean-starch jelly with garlic, vinegar and chilli."),
-      F("海鲜", "Coastal seafood", "Fresh prawns, crab and shellfish from the Yellow Sea, best simply steamed.")
+      F("海鲜", "Coastal seafood", "Fresh prawns, crab and shellfish from the Yellow Sea, best simply steamed."),
+      F("花果山风鹅", "Huaguoshan wind-dried goose", "Cured goose air-dried until firm, then steamed or braised.", "/uploads/real/bing-lyg-goose-2.jpg", "Bing Images"),
+      F("赣榆煎饼", "Ganyu pancake", "A thin grain pancake rolled around vegetables, egg or seafood.", "/uploads/real/bing-lyg-pancake-3.jpg", "Bing Images"),
+      F("东海老淮猪", "Donghai Huai pork", "Slow-braised pork from a local black breed, rich and savoury.", "/uploads/real/bing-lyg-pork-2.jpg", "Bing Images"),
+      F("灌南小龙虾", "Guannan crayfish", "Spicy garlic crayfish, a summer night-market favourite.", "/uploads/real/bing-lyg-crayfish-2.jpg", "Bing Images"),
+      F("桃林烧鸡", "Taolin roast chicken", "A whole chicken braised and roasted with a fragrant spice rub.", "/uploads/real/bing-lyg-chicken-1.jpg", "Bing Images"),
     ],
     huaian: [
       F("软兜长鱼", "Braised eel", "Tender rice-field eel in a glossy soy sauce, a Huai'an classic."),
       F("平桥豆腐", "Pingqiao tofu", "Silky tofu in a delicate chicken broth with herbs."),
-      F("盱眙小龙虾", "Xuyi crayfish", "Spicy garlic crayfish, a summer favourite from nearby Xuyi.")
+      F("盱眙小龙虾", "Xuyi crayfish", "Spicy garlic crayfish, a summer favourite from nearby Xuyi."),
+      F("淮安茶馓", "Huai'an chasan", "Thin, crisp fried dough rings, eaten as a snack or with tea.", "/uploads/real/bing-ha-chasan-2.jpg", "Bing Images"),
+      F("钦工肉圆", "Qingong meatballs", "Springy pork meatballs, often served in a clear soup.", "/uploads/real/bing-ha-meatball-1.jpg", "Bing Images"),
+      F("淮安蒲菜", "Huai'an reed shoots", "Tender reed shoots stir-fried or served in a light broth.", "/uploads/real/bing-ha-reed-2-clean.jpg", "Bing Images"),
+      F("淮饺", "Huai dumplings", "Small pork dumplings in a savoury soup, a Huai'an breakfast.", "/uploads/real/bing-ha-dumpling-1.jpg", "Bing Images"),
+      F("高沟捆蹄", "Gaogou pork roll", "Pork and skin rolled tight, braised and sliced cold.", "/uploads/real/bing-ha-porkroll-1.jpg", "Bing Images"),
     ],
     yancheng: [
       F("藕粉圆", "Lotus-starch balls", "Chewy translucent balls with a sweet sesame or nut filling."),
       F("大纵湖螃蟹", "Dazong Lake crab", "Steamed freshwater crab with sweet roe, best in autumn."),
-      F("阜宁大糕", "Funing cake", "Soft, sweet rice cake with a delicate nutty flavour.")
+      F("阜宁大糕", "Funing cake", "Soft, sweet rice cake with a delicate nutty flavour."),
+      F("东台鱼汤面", "Dongtai fish-soup noodles", "Noodles in a milky fish broth, a Yancheng breakfast classic.", "/uploads/real/bing-yc-fishnoodle-3.jpg", "Bing Images"),
+      F("盐城鸡蛋饼", "Yancheng egg pancake", "A soft pancake folded around egg, scallion and sauce.", "/uploads/real/bing-yc-eggcake-2.jpg", "Bing Images"),
+      F("伍佑醉螺", "Wuyou drunken snails", "River snails cured in rice wine and soy, served cold.", "/uploads/real/bing-yc-snail-1.jpg", "Bing Images"),
+      F("滨海白首乌", "Binhai fleeceflower", "Sliced fleeceflower root, used in soups and health tonics.", "/uploads/real/bing-yc-fleece-1.jpg", "Bing Images"),
+      F("射阳大米", "Sheyang rice", "Fragrant local rice from the coastal plains, served steamed.", "/uploads/real/bing-yc-rice-2.jpg", "Bing Images"),
     ],
     yangzhou: [
       F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion."),
       F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth."),
-      F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning.")
+      F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning."),
+      F("文思豆腐", "Wensi tofu", "Tofu cut into hair-thin shreds and served in a delicate clear soup.", "/uploads/real/bing-yz-wensi-2.jpg", "Bing Images"),
+      F("扬州老鹅", "Yangzhou salted goose", "Salted goose braised with spices, served cold and sliced.", "/uploads/real/bing-yz-goose-2.jpg", "Bing Images"),
+      F("三丁包", "Three-dice bun", "A steamed bun filled with diced pork, chicken and bamboo shoot.", "/uploads/real/bing-yz-bun-3.jpg", "Bing Images"),
+      F("翡翠烧卖", "Jade siu mai", "Green vegetable-filled dumplings with a translucent wrapper.", "/uploads/real/bing-yz-siumai-1.jpg", "Bing Images"),
+      F("千层油糕", "Layered oil cake", "A soft, flaky steamed cake brushed with lard and sugar.", "/uploads/real/bing-yz-cake-3.jpg", "Bing Images"),
     ],
     zhenjiang: [
       F("锅盖面", "Pot-cover noodles", "Noodles cooked under a wooden lid, served with a savoury broth."),
       F("肴肉", "Yao rou", "Pressed, chilled pork terrine with a delicate salt-cured flavour."),
-      F("镇江香醋", "Zhenjiang vinegar", "Fragrant black vinegar used as a dip and seasoning across China.")
+      F("镇江香醋", "Zhenjiang vinegar", "Fragrant black vinegar used as a dip and seasoning across China."),
+      F("蟹黄汤包", "Crab-roe soup dumpling", "A large steamed bun filled with pork, crab roe and hot soup.", "/uploads/real/bing-zj-crab-3.jpg", "Bing Images"),
+      F("东乡羊肉", "Dongxiang lamb", "Tender lamb braised in a rich, savoury sauce.", "/uploads/real/bing-zj-lamb-2.jpg", "Bing Images"),
+      F("扬中河豚", "Yangzhong pufferfish", "Pufferfish braised in soy and ginger, a local delicacy.", "/uploads/real/bing-zj-puffer-1.jpg", "Bing Images"),
+      F("句容草莓", "Jurong strawberry", "Sweet, juicy strawberries from Jurong, best in spring.", "/uploads/real/bing-zj-strawberry-2.jpg", "Bing Images"),
+      F("镇江糖醋蒜", "Zhenjiang sweet-sour garlic", "Pickled garlic bulbs in a sweet vinegar marinade.", "/uploads/real/bing-zj-garlic-1.jpg", "Bing Images"),
     ],
     "taizhou-js": [
       F("烫干丝", "Taizhou dried tofu", "Fine shreds of dried tofu dressed with sesame oil and soy."),
       F("鱼汤面", "Fish-soup noodles", "Noodles in a milky fish broth, a Taizhou breakfast staple."),
-      F("靖江蟹黄汤包", "Jingjiang crab soup dumpling", "A large dumpling filled with crab roe and hot soup.")
+      F("靖江蟹黄汤包", "Jingjiang crab soup dumpling", "A large dumpling filled with crab roe and hot soup."),
+      F("黄桥烧饼", "Huangqiao sesame cake", "A crisp, flaky sesame cake, sweet or savoury.", "/uploads/real/bing-tz-huangqiao-2.jpg", "Bing Images"),
+      F("溱湖八鲜", "Qinhu eight delicacies", "A seasonal spread of fish, shrimp, crab and water vegetables from Qinhu Lake.", "/uploads/real/bing-tz-eight-1.jpg", "Bing Images"),
+      F("兴化醉蟹", "Xinghua drunken crab", "Freshwater crab cured in rice wine and soy, served cold.", "/uploads/real/bing-tz-crab-1.jpg", "Bing Images"),
+      F("靖江肉脯", "Jingjiang pork jerky", "Sweet-savoury dried pork slices, a local snack.", "/uploads/real/bing-tz-jerky-2.jpg", "Bing Images"),
     ],
     suqian: [
       F("车轮饼", "Wheel cake", "Round, crisp pastry with a sweet filling, shaped like a wheel."),
       F("泗阳膘鸡", "Siyang pork terrine", "A local pressed meat dish served cold or in soup."),
-      F("洪泽湖螃蟹", "Hongze Lake crab", "Freshwater crab from Hongze Lake, steamed and eaten with ginger vinegar.")
+      F("洪泽湖螃蟹", "Hongze Lake crab", "Freshwater crab from Hongze Lake, steamed and eaten with ginger vinegar."),
+      F("宿迁擀面皮", "Suqian cold noodles", "Chewy cold noodles with chilli oil, vinegar, cucumber and gluten.", "/uploads/real/bing-sq-noodle-1.jpg", "Bing Images"),
+      F("新袁羊肉", "Xinyuan lamb", "Tender lamb simmered in a milky, peppery broth.", "/uploads/real/bing-sq-lamb-2.jpg", "Bing Images"),
+      F("乾隆贡酥", "Qianlong tribute pastry", "A flaky sweet pastry with sesame and nut filling, a local gift snack.", "/uploads/real/bing-sq-pastry-2.jpg", "Bing Images"),
     ],
     tianjin: [
       F("狗不理包子", "Goubuli baozi", "Famous Tianjin pork buns with a juicy filling and pleated top."),
       F("煎饼果子", "Jianbing guozi", "A savoury breakfast crepe with egg, scallion and a crisp fried cracker."),
-      F("耳朵眼炸糕", "Erduoyan fried cake", "Golden fried rice-flour cake with a sweet bean filling.")
+      F("耳朵眼炸糕", "Erduoyan fried cake", "Golden fried rice-flour cake with a sweet bean filling."),
+      F("锅巴菜", "Guobacai", "Tianjin breakfast of chewy mung-bean sheets in a savoury sesame sauce.", "/uploads/real/bing-tj-guoba-2.jpg", "Bing Images"),
+      F("天津老豆腐", "Tianjin tofu pudding", "Silky tofu with a thick savoury gravy, sesame paste and chilli.", "/uploads/real/bing-tj-tofu-2.jpg", "Bing Images"),
+      F("天津麻花", "Tianjin mahua", "Twisted fried dough, crisp and lightly sweet, a classic snack.", "/uploads/real/bing-tj-mahua-3.jpg", "Bing Images"),
+      F("天津茶汤", "Tianjin tea soup", "A warm millet-flour soup topped with sesame, nuts and sugar.", "/uploads/real/bing-tj-teasoup-2.jpg", "Bing Images"),
+      F("天津捞面", "Tianjin noodles", "Noodles with a rich sauce and a spread of vegetable and meat toppings.", "/uploads/real/bing-tj-noodle-3.jpg", "Bing Images"),
     ],
     shijiazhuang: [
       F("驴肉火烧", "Donkey-meat sandwich", "Shredded braised donkey meat in a crisp flatbread."),
       F("缸炉烧饼", "Cylinder-oven sesame cake", "Crisp sesame bread baked against the wall of a cylindrical oven."),
-      F("正定八大碗", "Zhengding eight bowls", "A banquet of eight braised meat and vegetable dishes from nearby Zhengding.")
+      F("正定八大碗", "Zhengding eight bowls", "A banquet of eight braised meat and vegetable dishes from nearby Zhengding."),
+      F("金凤扒鸡", "Jinfeng braised chicken", "A whole chicken slow-braised in a fragrant soy-spice broth.", "/uploads/real/bing-sjz-chicken-2.jpg", "Bing Images"),
+      F("无极饸饹", "Wuji hele noodles", "Chewy buckwheat noodles served with a savoury sauce.", "/uploads/real/bing-sjz-hele-1.jpg", "Bing Images"),
+      F("赵县雪花梨", "Zhaoxian snow pear", "Crisp, juicy pears from Zhaoxian, best in autumn.", "/uploads/real/bing-sjz-pear-3.jpg", "Bing Images"),
+      F("藁城宫面", "Gaocheng palace noodles", "Very fine handmade noodles, served in a light broth.", "/uploads/real/bing-sjz-noodle-3.jpg", "Bing Images"),
     ],
     datong: [
       F("刀削面", "Knife-cut noodles", "Thick, chewy noodles shaved from a block of dough into boiling water."),
       F("羊杂", "Lamb offal soup", "A warming bowl of lamb offal, tofu and chilli."),
-      F("黄糕", "Yellow rice cake", "Sticky steamed millet cake, often eaten with braised meat.")
+      F("黄糕", "Yellow rice cake", "Sticky steamed millet cake, often eaten with braised meat."),
+      F("大同烧麦", "Datong shaomai", "Open-topped lamb dumplings, a Datong breakfast speciality.", "/uploads/real/bing-dt-shaomai-1.jpg", "Bing Images"),
+      F("浑源凉粉", "Hunyuan cold jelly", "Cool bean-starch jelly with vinegar, chilli and garlic.", "/uploads/real/bing-dt-jelly-2.jpg", "Bing Images"),
+      F("大同铜火锅", "Datong copper hotpot", "A charcoal copper pot layered with pork, tofu, vegetables and broth.", "/uploads/real/bing-dt-hotpot-3.jpg", "Bing Images"),
+      F("广灵豆腐干", "Guangling dried tofu", "Firm, savoury tofu slices, eaten as a snack or stir-fried.", "/uploads/real/bing-dt-tofu-1.jpg", "Bing Images"),
     ],
     hohhot: [
       F("烧麦", "Shaomai", "Open-topped lamb dumplings, a Hohhot breakfast speciality."),
       F("手把肉", "Hand-held lamb", "Boiled lamb eaten with the hands, seasoned with salt and herbs."),
-      F("奶茶", "Milk tea", "Savoury Mongolian milk tea with a pinch of salt, served hot.")
+      F("奶茶", "Milk tea", "Savoury Mongolian milk tea with a pinch of salt, served hot."),
+      F("烤全羊", "Roast whole lamb", "A whole lamb roasted over fire, served at celebrations.", "/uploads/real/bing-hh-lamb-3.jpg", "Bing Images"),
+      F("蒙古奶酪", "Mongolian cheese", "Firm dried milk curds, eaten as a snack with tea.", "/uploads/real/bing-hh-cheese-2.jpg", "Bing Images"),
+      F("莜面", "Youmian", "Oat-flour noodles rolled into tubes and served with hot broth or sauce.", "/uploads/real/bing-hh-youmian-3.jpg", "Bing Images"),
+      F("焙子", "Hohhot baked bun", "A flaky layered wheat bun, eaten for breakfast with tea or soup.", "/uploads/real/bing-hh-bun-3.jpg", "Bing Images"),
     ],
     dalian: [
       F("海鲜焖子", "Seafood menzi", "Fried starch jelly topped with fresh seafood and sesame sauce."),
       F("铁板鱿鱼", "Grilled squid", "Tender squid grilled on a hot plate with chilli and cumin."),
-      F("海胆饺子", "Sea-urchin dumplings", "Delicate dumplings filled with sweet sea urchin and pork.")
+      F("海胆饺子", "Sea-urchin dumplings", "Delicate dumplings filled with sweet sea urchin and pork."),
+      F("咸鱼饼子", "Salted fish with corn pancakes", "Grilled salted fish served with crisp cornmeal pancakes.", "/uploads/real/bing-dl-fish-2.jpg", "Bing Images"),
+      F("东北铁锅炖", "Northeast iron-pot stew", "A bubbling iron pot of fish, ribs, tofu and vegetables.", "/uploads/real/bing-dl-stew-2.jpg", "Bing Images"),
+      F("大连樱桃", "Dalian cherries", "Sweet, dark cherries from Dalian, best in early summer.", "/uploads/real/bing-dl-cherry-2.jpg", "Bing Images"),
+      F("海肠捞饭", "Sea-intestine rice", "Rice topped with stir-fried sea intestine, chives and egg.", "/uploads/real/bing-dl-intestine-3.jpg", "Bing Images"),
     ],
     changchun: [
       F("锅包肉", "Guo bao rou", "Crisp pork slices in a sweet-sour sauce, a Dongbei classic."),
       F("熏肉大饼", "Smoked-meat pancake", "Thin pancake rolled around smoked pork and spring onion."),
-      F("长春蹄花丝", "Pig's-trotter shreds", "Cold shredded pork trotter with a springy, savoury texture.")
+      F("长春蹄花丝", "Pig's-trotter shreds", "Cold shredded pork trotter with a springy, savoury texture."),
+      F("鸡汤豆腐串", "Chicken-soup tofu skewers", "Tofu skin skewers simmered in a light chicken broth.", "/uploads/real/bing-cc-tofu-2.jpg", "Bing Images"),
+      F("长春炒粉", "Changchun fried starch noodles", "Chewy starch noodles stir-fried with vegetables and chilli.", "/uploads/real/bing-cc-chaofen-1.jpg", "Bing Images"),
+      F("东北乱炖", "Northeast mixed stew", "A hearty stew of pork, potato, corn, beans and vegetables.", "/uploads/real/bing-cc-stew-1.jpg", "Bing Images"),
     ],
     harbin: [
       F("红肠", "Harbin red sausage", "Smoky, garlicky sausage influenced by Russian charcuterie."),
       F("锅包肉", "Guo bao rou", "Crisp sweet-sour pork, Harbin's most famous dish."),
-      F("大列巴", "Russian-style bread", "A large, dense sourdough loaf with a dark crust.")
+      F("大列巴", "Russian-style bread", "A large, dense sourdough loaf with a dark crust."),
+      F("杀猪菜", "Suancai pork stew", "Pork, blood sausage and pickled cabbage simmered together.", "/uploads/real/bing-hrb-stew-1.jpg", "Bing Images"),
+      F("马迭尔冰棍", "Madieer ice cream", "A creamy modern-style ice bar, a Harbin institution.", "/uploads/real/bing-hrb-icecream-1.jpg", "Bing Images"),
+      F("烤冷面", "Grilled cold noodles", "A chewy noodle sheet grilled with egg, sausage and sauce.", "/uploads/real/bing-hrb-coldnoodle-1.jpg", "Bing Images"),
+      F("哈尔滨啤酒", "Harbin beer", "China's oldest beer brand, a light lager best served cold.", "/uploads/real/bing-hrb-beer-2.jpg", "Bing Images"),
     ],
     huangshan: [
       F("臭鳜鱼", "Stinky mandarin fish", "Fermented mandarin fish with a pungent aroma and deep savoury flavour."),
       F("毛豆腐", "Hairy tofu", "Fermented tofu with a fuzzy white mould, pan-fried until crisp."),
-      F("黄山烧饼", "Huangshan sesame cakes", "Small, crisp cakes filled with preserved vegetables and pork.")
+      F("黄山烧饼", "Huangshan sesame cakes", "Small, crisp cakes filled with preserved vegetables and pork."),
+      F("徽州刀板香", "Huizhou cured pork", "Cured pork belly sliced and steamed, a Huizhou classic.", "/uploads/real/bing-hs-pork-1.jpg", "Bing Images"),
+      F("问政山笋", "Wenzheng bamboo shoots", "Tender spring bamboo shoots, stir-fried or braised with ham.", "/uploads/real/bing-hs-bamboo-1.jpg", "Bing Images"),
+      F("石头粿", "Stone cake", "A flat rice-flour cake grilled on a stone slab, with savoury filling.", "/uploads/real/bing-hs-cake-3.jpg", "Bing Images"),
     ],
     xiamen: [
       F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth."),
       F("海蛎煎", "Oyster omelette", "Oysters, egg and sweet potato starch fried into a crisp omelette."),
-      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard.")
+      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard."),
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.", "/uploads/real/bing-xm-duck-2.jpg", "Bing Images"),
+      F("花生汤", "Peanut soup", "A sweet, creamy soup of slow-cooked peanuts.", "/uploads/real/bing-xm-peanut-3.jpg", "Bing Images"),
+      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling filled with pork, mushroom and egg yolk.", "/uploads/real/bing-xm-zongzi-1.jpg", "Bing Images"),
     ],
     jingdezhen: [
       F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce."),
       F("碱水粑", "Alkaline rice cake", "Sliced rice cake stir-fried with pork and vegetables."),
-      F("瓷泥煨鸡", "Clay-baked chicken", "Chicken wrapped in lotus leaves and clay, then slow-baked.")
+      F("瓷泥煨鸡", "Clay-baked chicken", "Chicken wrapped in lotus leaves and clay, then slow-baked."),
+      F("景德镇板鸡", "Jingdezhen pressed chicken", "Poached chicken pressed firm and sliced, served cold with chilli dip.", "/uploads/real/bing-jd-chicken-1.jpg", "Bing Images"),
+      F("饺子粑", "Jiaozi ba", "Steamed rice-flour dumplings filled with tofu, radish or pork.", "/uploads/real/bing-jd-jiaozi-1.jpg", "Bing Images"),
+      F("油条包麻糍", "Youtiao with rice cake", "Crisp fried dough wrapped around chewy glutinous rice cake and sugar.", "/uploads/real/bing-jd-youtiao-2.jpg", "Bing Images"),
     ],
     qingdao: [
       F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple."),
       F("鲅鱼水饺", "Spanish-mackerel dumplings", "Juicy dumplings filled with minced mackerel and chives."),
-      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce.")
+      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce."),
+      F("海菜凉粉", "Seaweed jelly", "A cool, translucent jelly made from seaweed, served with vinegar and garlic.", "/uploads/real/bing-qd-jelly-2.jpg", "Bing Images"),
+      F("青岛锅贴", "Qingdao potstickers", "Crisp-bottomed pork dumplings, a Qingdao snack staple.", "/uploads/real/bing-qd-guotie-3.jpg", "Bing Images"),
+      F("流亭猪蹄", "Liuting pig trotters", "Braised pig trotters with a sticky, savoury glaze.", "/uploads/real/bing-qd-trotter-2.jpg", "Bing Images"),
     ],
     luoyang: [
       F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
       F("牛肉汤", "Beef soup", "A rich beef-bone broth served with flatbread for breakfast."),
-      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers.")
+      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers."),
+      F("浆面条", "Jiang noodles", "Noodles in a tangy fermented bean-milk broth, a Luoyang comfort food.", "/uploads/real/bing-ly-jiang-3.jpg", "Bing Images"),
+      F("不翻汤", "Bofan soup", "A peppery soup with mung-bean pancake, tofu and vegetables.", "/uploads/real/bing-ly-bofan-1.jpg", "Bing Images"),
+      F("牡丹燕菜", "Peony yancai", "A banquet dish of shredded radish and broth shaped like a peony.", "/uploads/real/bing-ly-yan-1.jpg", "Bing Images"),
     ],
     wuhan: [
       F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),
       F("豆皮", "Doupi", "A crisp rice-and-egg wrapper filled with glutinous rice and pork."),
-      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack.")
+      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack."),
+      F("排骨藕汤", "Pork-rib lotus-root soup", "A milky, slow-cooked soup of pork ribs and lotus root.", "/uploads/real/bing-wh-soup-3.jpg", "Bing Images"),
+      F("武昌鱼", "Wuchang fish", "Freshwater bream steamed or braised with chilli and ginger.", "/uploads/real/bing-wh-fish-1.jpg", "Bing Images"),
+      F("面窝", "Mianwo", "A crisp, savoury rice-flour ring, a Wuhan breakfast favourite.", "/uploads/real/bing-wh-mianwo-1.jpg", "Bing Images"),
     ],
     zhangjiajie: [
       F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli."),
       F("腊肉", "Smoked pork", "Wood-smoked pork stir-fried with garlic shoots and chilli."),
-      F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil.")
+      F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil."),
+      F("血豆腐", "Blood tofu", "Pork blood curd stir-fried with garlic shoots and chilli.", "/uploads/real/bing-zjj-blood-1.jpg", "Bing Images"),
+      F("酸鱼", "Sour fish", "Fish fermented with rice and chilli, then fried or steamed.", "/uploads/real/bing-zjj-sourfish-2.jpg", "Bing Images"),
+      F("社饭", "She rice", "A spring rice dish with wild herbs, bacon and peanuts.", "/uploads/real/bing-zjj-she-2.jpg", "Bing Images"),
     ],
     guangzhou: [
       F("广式早茶", "Cantonese morning tea", "Dim sum with tea: har gow, siu mai, rice rolls and more.", "/uploads/real/bing-gz-morningtea-3.jpg", "Bing Images"),
@@ -266,37 +409,56 @@
     guiyang: [
       F("酸汤鱼", "Sour-soup fish", "River fish simmered in a tangy tomato-and-fermented-chilli broth."),
       F("肠旺面", "Changwang noodles", "Noodles with pork intestine, blood curd and red chilli oil."),
-      F("丝娃娃", "Siwawa", "Thin rice wrappers filled with shredded vegetables and a sour dip.")
+      F("丝娃娃", "Siwawa", "Thin rice wrappers filled with shredded vegetables and a sour dip."),
+      F("豆腐圆子", "Tofu balls", "Crisp fried tofu balls filled with a soft, savoury centre.", "/uploads/real/bing-gy-tofuball-2.jpg", "Bing Images"),
+      F("恋爱豆腐果", "Grilled tofu pockets", "Grilled tofu pockets stuffed with chilli, herbs and pickles.", "/uploads/real/bing-gy-lianai-1.jpg", "Bing Images"),
+      F("糕粑稀饭", "Gaoba porridge", "A sweet porridge of rice, bean paste, nuts and dried fruit.", "/uploads/real/bing-gy-gaoba-2.jpg", "Bing Images"),
     ],
     dali: [
       F("乳扇", "Rushan cheese", "Stretched cow's-milk cheese, grilled or fried and served with rose sugar."),
       F("酸辣鱼", "Dali sour-spicy fish", "Fresh lake fish in a tangy chilli and tomato sauce."),
-      F("喜洲粑粑", "Xizhou baba", "A flaky flatbread from Xizhou, sweet or savoury.")
+      F("喜洲粑粑", "Xizhou baba", "A flaky flatbread from Xizhou, sweet or savoury."),
+      F("白族土八碗", "Bai eight bowls", "A Bai banquet of eight stewed and steamed dishes.", "/uploads/real/bing-dali-eight-1.jpg", "Bing Images"),
+      F("凉鸡米线", "Cold chicken rice noodles", "Chilled rice noodles with shredded chicken, herbs and a tangy sauce.", "/uploads/real/bing-dali-noodle-3.jpg", "Bing Images"),
+      F("雕梅", "Carved plum", "A sweet-sour preserved plum, carved into flower shapes.", "/uploads/real/bing-dali-plum-2.jpg", "Bing Images"),
     ],
     lhasa: [
       F("藏面", "Tibetan noodles", "Thick wheat noodles in a light beef broth, a Lhasa breakfast."),
       F("酥油茶", "Butter tea", "Salty tea churned with yak butter, warming at high altitude."),
-      F("牦牛肉", "Yak meat", "Lean, flavourful yak beef, often dried or stir-fried.")
+      F("牦牛肉", "Yak meat", "Lean, flavourful yak beef, often dried or stir-fried."),
+      F("藏式包子", "Tibetan momo", "Steamed dumplings filled with yak meat and onion.", "/uploads/real/bing-ls-momo-2.jpg", "Bing Images"),
+      F("糌粑", "Tsampa", "Roasted barley flour mixed with butter tea, a Tibetan staple.", "/uploads/real/bing-ls-tsampa-2.jpg", "Bing Images"),
     ],
     dunhuang: [
       F("驴肉黄面", "Donkey-meat yellow noodles", "Chewy noodles with sliced donkey meat and a savoury sauce."),
       F("杏皮水", "Apricot juice", "A sweet-sour chilled drink made from dried apricots."),
-      F("羊肉粉汤", "Lamb noodle soup", "A warming lamb broth with noodles, eaten with flatbread.")
+      F("羊肉粉汤", "Lamb noodle soup", "A warming lamb broth with noodles, eaten with flatbread."),
+      F("胡羊焖饼", "Braised lamb with flatbread", "Lamb stewed with spices and topped with soaked flatbread.", "/uploads/real/bing-dh-lamb-2.jpg", "Bing Images"),
+      F("敦煌酿皮", "Dunhuang liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and cucumber.", "/uploads/real/bing-dh-liangpi-1.jpg", "Bing Images"),
+      F("沙葱牛肉饼", "Sand-onion beef pie", "A crisp fried pie filled with beef and wild sand onion.", "/uploads/real/bing-dh-pie-2.jpg", "Bing Images"),
     ],
     xining: [
       F("手抓羊肉", "Hand-grabbed lamb", "Boiled lamb eaten with salt and garlic, a Qinghai staple."),
       F("尕面片", "Ga mianpian", "Small hand-pinched noodle pieces in a vegetable and lamb broth."),
-      F("青海酸奶", "Qinghai yoghurt", "Thick, tangy set yoghurt, often served with a little sugar.")
+      F("青海酸奶", "Qinghai yoghurt", "Thick, tangy set yoghurt, often served with a little sugar."),
+      F("酿皮", "Liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and garlic.", "/uploads/real/bing-xn-liangpi-1.jpg", "Bing Images"),
+      F("甜醅", "Tianpei", "Sweet fermented oats, served chilled as a snack or dessert.", "/uploads/real/bing-xn-tianpei-1.jpg", "Bing Images"),
+      F("烤羊肉串", "Lamb skewers", "Cumin-dusted lamb skewers grilled over charcoal.", "/uploads/real/bing-xn-skewer-3.jpg", "Bing Images"),
     ],
     yinchuan: [
       F("手抓羊肉", "Hand-grabbed lamb", "Tender Ningxia lamb boiled simply and eaten with salt."),
       F("羊杂碎", "Lamb offal soup", "A hearty breakfast soup of lamb offal, chilli and coriander."),
-      F("枸杞", "Goji berries", "Sweet red berries from Ningxia, eaten dried or in tea.")
+      F("枸杞", "Goji berries", "Sweet red berries from Ningxia, eaten dried or in tea."),
+      F("羊肉臊子面", "Lamb saozi noodles", "Noodles in a rich lamb and vegetable sauce, a Ningxia staple.", "/uploads/real/bing-yc2-saozi-2.jpg", "Bing Images"),
+      F("烩小吃", "Yinchuan stewed snacks", "A bowl of tofu, meatballs, vermicelli and vegetables in broth.", "/uploads/real/bing-yc2-huixiaochi-2.jpg", "Bing Images"),
+      F("八宝茶", "Eight-treasure tea", "Sweet tea with goji, dates, longan and rock sugar, refilled endlessly.", "/uploads/real/bing-yc2-tea-2.jpg", "Bing Images"),
     ],
     urumqi: [
       F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles."),
       F("烤羊肉串", "Lamb skewers", "Cumin-and-chilli lamb skewers grilled over charcoal."),
-      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic.")
+      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic."),
+      F("拉条子", "Laghman", "Hand-pulled noodles topped with a rich lamb and vegetable sauce.", "/uploads/real/bing-wlmq-laghman-2.jpg", "Bing Images"),
+      F("酸奶疙瘩", "Dried yoghurt curds", "Hard, tangy dried yoghurt, a traditional nomadic snack.", "/uploads/real/bing-wlmq-yogurt-3.jpg", "Bing Images"),
     ],
     shenzhen: [
       F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic.", "/uploads/real/bing-sz-oyster-1.jpg", "Bing Images"),
@@ -314,72 +476,110 @@
     lijiang: [
       F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth."),
       F("纳西烤鱼", "Naxi grilled fish", "Whole fish grilled with herbs and chilli, a Naxi speciality."),
-      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs.")
+      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs."),
+      F("丽江粑粑", "Lijiang baba", "A flaky layered pancake, sweet or savoury, baked on a griddle.", "/uploads/real/bing-lj-baba-2.jpg", "Bing Images"),
+      F("米灌肠", "Rice sausage", "Pork sausage stuffed with rice and blood, sliced and fried.", "/uploads/real/bing-lj-sausage-3.jpg", "Bing Images"),
+      F("牦牛酸奶", "Yak yoghurt", "Thick, tangy yoghurt often topped with honey and nuts.", "/uploads/real/bing-lj-yogurt-2.jpg", "Bing Images"),
     ],
     kunming: [
       F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table."),
       F("汽锅鸡", "Steam-pot chicken", "Chicken steamed in a clay pot without added water, producing a clear broth."),
-      F("鲜花饼", "Flower cake", "Flaky pastry filled with rose-petal jam, a Yunnan gift favourite.")
+      F("鲜花饼", "Flower cake", "Flaky pastry filled with rose-petal jam, a Yunnan gift favourite."),
+      F("菌子火锅", "Mushroom hotpot", "A fragrant broth poached with wild Yunnan mushrooms.", "/uploads/real/bing-km-mushroom-2.jpg", "Bing Images"),
+      F("宜良烤鸭", "Yiliang roast duck", "Crisp-skinned roast duck from Yiliang, served with pancakes.", "/uploads/real/bing-km-duck-1.jpg", "Bing Images"),
+      F("官渡粑粑", "Guandu baba", "A pan-fried wheat-flour flatbread with sweet or savoury filling.", "/uploads/real/bing-km-baba-1.jpg", "Bing Images"),
     ],
     changsha: [
       F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce."),
       F("剁椒鱼头", "Fish head with chopped chilli", "Steamed fish head covered in fiery Hunan chilli."),
-      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup.")
+      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup."),
+      F("口味虾", "Spicy crayfish", "Crayfish stir-fried with chilli, garlic and Hunan spices.", "/uploads/real/bing-cs-crayfish-3.jpg", "Bing Images"),
+      F("长沙米粉", "Changsha rice noodles", "Soft rice noodles in a pork or beef broth with pickles.", "/uploads/real/bing-cs-noodle-3.jpg", "Bing Images"),
+      F("姊妹团子", "Sister rice balls", "Steamed glutinous rice balls, one sweet and one savoury.", "/uploads/real/bing-cs-tuanzi-2.jpg", "Bing Images"),
     ],
     quanzhou: [
       F("面线糊", "Mee sua soup", "Fine rice noodles in a thick seafood broth with oyster and pork."),
       F("土笋冻", "Worm jelly", "A chilled jelly made from marine worms, served with soy and mustard."),
-      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.")
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish."),
+      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling with pork, mushroom, chestnut and egg yolk.", "/uploads/real/bing-qz-zongzi-2.jpg", "Bing Images"),
+      F("牛肉羹", "Beef soup", "A thick, peppery soup of minced beef and starch.", "/uploads/real/bing-qz-beef-2.jpg", "Bing Images"),
+      F("石花膏", "Stone-flower jelly", "A translucent seaweed jelly served chilled with syrup.", "/uploads/real/bing-qz-jelly-3.jpg", "Bing Images"),
     ],
     pingyao: [
       F("平遥牛肉", "Pingyao beef", "Salt-cured beef sliced thin, a local speciality since the Ming dynasty."),
       F("碗托", "Wantuo", "Cool buckwheat jelly cut into strips and dressed with vinegar and chilli."),
-      F("栲栳栳", "Kaolaolao", "Steamed oat-flour rolls served with a tomato or meat sauce.")
+      F("栲栳栳", "Kaolaolao", "Steamed oat-flour rolls served with a tomato or meat sauce."),
+      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved straight into boiling water, served with rich sauce.", "/uploads/real/bing-py-knife-1.jpg", "Bing Images"),
+      F("平遥长山药", "Pingyao yam", "Long, slender yams braised or steamed, a local specialty.", "/uploads/real/bing-py-yam-2.jpg", "Bing Images"),
+      F("沙棘汁", "Sea-buckthorn juice", "A tart orange juice from wild sea-buckthorn berries.", "/uploads/real/bing-py-juice-1.jpg", "Bing Images"),
     ],
     zhangye: [
       F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce."),
       F("牛肉小饭", "Beef rice", "Small rice-like pasta pieces in a rich beef broth."),
-      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea.")
+      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea."),
+      F("张掖臊面", "Zhangye saozi noodles", "Noodles in a thick minced-meat and vegetable sauce.", "/uploads/real/bing-zy-saozi-1.jpg", "Bing Images"),
+      F("羊肉粉皮面", "Lamb noodle soup", "Lamb broth with noodles and translucent bean-starch sheets.", "/uploads/real/bing-zy-lamb-3.jpg", "Bing Images"),
+      F("张掖酿皮", "Zhangye liangpi", "Cold wheat-starch noodles with chilli oil and vinegar.", "/uploads/real/bing-zy-liangpi-1.jpg", "Bing Images"),
     ],
     fuzhou: [
       F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs."),
       F("福州鱼丸", "Fuzhou fish balls", "Springy fish balls with a pork filling, served in soup."),
-      F("锅边糊", "Guobian hu", "Rice-milk pancakes scraped into a seafood broth, a breakfast favourite.")
+      F("锅边糊", "Guobian hu", "Rice-milk pancakes scraped into a seafood broth, a breakfast favourite."),
+      F("荔枝肉", "Lychee pork", "Crisp pork pieces in a sweet-sour sauce shaped like lychees.", "/uploads/real/bing-fz-lychee-3.jpg", "Bing Images"),
+      F("芋泥", "Taro paste", "Silky sweet taro puree, often served warm at banquets.", "/uploads/real/bing-fz-taro-3.jpg", "Bing Images"),
     ],
     ningbo: [
       F("宁波汤圆", "Ningbo tangyuan", "Glutinous rice balls filled with black sesame and sugar."),
       F("宁波年糕", "Ningbo rice cake", "Chewy rice cakes stir-fried with pork and greens."),
-      F("海鲜", "Ningbo seafood", "Fresh crab, shrimp and clams from the East China Sea, simply cooked.")
+      F("海鲜", "Ningbo seafood", "Fresh crab, shrimp and clams from the East China Sea, simply cooked."),
+      F("红膏炝蟹", "Salted raw crab", "Raw swimming crab cured in salt and rice wine, served cold.", "/uploads/real/bing-nb-crab-1.jpg", "Bing Images"),
+      F("宁波油赞子", "Ningbo fried dough twists", "Crisp, lightly sweet fried dough twists, a local snack.", "/uploads/real/bing-nb-twist-2.jpg", "Bing Images"),
+      F("宁波灰汁团", "Ash-water rice balls", "Chewy rice balls made with alkaline ash water, served cool.", "/uploads/real/bing-nb-jelly-1.jpg", "Bing Images"),
     ],
     taiyuan: [
       F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce."),
       F("过油肉", "Guoyou rou", "Sliced pork fried with wood-ear mushrooms and spring onion."),
-      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine.")
+      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine."),
+      F("莜面栲栳栳", "Oat rolls", "Steamed oat-flour rolls served with a savoury dipping sauce.", "/uploads/real/bing-ty-oat-1.jpg", "Bing Images"),
+      F("太原羊杂割", "Taiyuan lamb offal soup", "A peppery broth of lamb offal, vermicelli and coriander.", "/uploads/real/bing-ty-offal-3.jpg", "Bing Images"),
+      F("山西老陈醋", "Shanxi aged vinegar", "Deep, mellow black vinegar aged for years, a Shanxi staple.", "/uploads/real/bing-ty-vinegar-3.jpg", "Bing Images"),
     ],
     hefei: [
       F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze."),
       F("三河米饺", "Sanhe rice dumplings", "Crisp rice-flour dumplings filled with pork and shrimp."),
-      F("小龙虾", "Crayfish", "Spicy garlic crayfish, a summer night-market favourite.")
+      F("小龙虾", "Crayfish", "Spicy garlic crayfish, a summer night-market favourite."),
+      F("吴山贡鹅", "Wushan tribute goose", "Braised goose with a rich, peppery master sauce.", "/uploads/real/bing-hf-goose-2.jpg", "Bing Images"),
+      F("庐州小笼", "Luzhou xiaolong", "Thin-skinned steamed pork buns with a juicy filling.", "/uploads/real/bing-hf-xiaolong-2.jpg", "Bing Images"),
     ],
     nanchang: [
       F("南昌拌粉", "Nanchang mixed rice noodles", "Rice noodles tossed with pickles, peanuts, chilli and soy."),
       F("瓦罐汤", "Clay-pot soup", "Slow-steamed soup in a small clay pot, often with pork and egg."),
-      F("藜蒿炒腊肉", "Artemisia with cured pork", "Springy wild greens stir-fried with smoky cured pork.")
+      F("藜蒿炒腊肉", "Artemisia with cured pork", "Springy wild greens stir-fried with smoky cured pork."),
+      F("南昌炒粉", "Nanchang fried rice noodles", "Rice noodles wok-fried with pork, greens and chilli.", "/uploads/real/bing-nc-fried-2.jpg", "Bing Images"),
+      F("白糖糕", "Sugar cake", "Soft steamed rice cakes dusted with white sugar.", "/uploads/real/bing-nc-sugar-1.jpg", "Bing Images"),
+      F("军山湖大闸蟹", "Junshan Lake crab", "Sweet freshwater crab from Junshan Lake, steamed with ginger.", "/uploads/real/bing-nc-crab-2.jpg", "Bing Images"),
     ],
     gaoyou: [
       F("高邮咸鸭蛋", "Gaoyou salted duck eggs", "Rich salted eggs with a bright orange, oily yolk."),
       F("蒲包肉", "Pu-bao pork", "Pork wrapped in reed leaves and braised, a local delicacy."),
-      F("高邮湖大闸蟹", "Gaoyou Lake crab", "Sweet freshwater crab from Gaoyou Lake, best steamed.")
+      F("高邮湖大闸蟹", "Gaoyou Lake crab", "Sweet freshwater crab from Gaoyou Lake, best steamed."),
+      F("高邮汪豆腐", "Gaoyou Wang tofu", "Silky tofu simmered in a rich, savoury sauce with herbs.", "/uploads/real/bing-gy2-tofu-2.jpg", "Bing Images"),
+      F("界首茶干", "Jieshou dried tofu", "Firm, smoked tofu slices served as a snack or with tea.", "/uploads/real/bing-gy2-dried-1.jpg", "Bing Images"),
+      F("高邮阳春面", "Gaoyou plain noodles", "Thin noodles in a clear spring-onion and lard broth.", "/uploads/real/bing-gy2-noodle-1.jpg", "Bing Images"),
     ],
     jiuzhaigou: [
       F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli."),
       F("青稞饼", "Highland barley cake", "A dense, nutty flatbread made from roasted barley flour."),
-      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple.")
+      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple."),
+      F("洋芋糍粑", "Potato ciba", "Pounded potato cakes pan-fried until crisp outside and soft within.", "/uploads/real/bing-jzg-potato-1.jpg", "Bing Images"),
+      F("羌族搅团", "Qiang stir", "A thick corn or buckwheat porridge served with chilli and pickles.", "/uploads/real/bing-jzg-qiang-2.jpg", "Bing Images"),
+      F("荞麦面", "Buckwheat noodles", "Earthy buckwheat noodles served cold or in a hot broth.", "/uploads/real/bing-jzg-buckwheat-3.jpg", "Bing Images"),
     ],
     emeishan: [
       F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
       F("叶儿粑", "Leaf-wrapped rice cakes", "Glutinous rice cakes wrapped in leaves, filled with pork or sweet bean."),
-      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce.")
+      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce."),
+      F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, liver and vegetables in a chilli-oil broth.", "/uploads/real/bing-ems-bobo-2.jpg", "Bing Images"),
     ],
     wudangshan: [
       F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic."),
