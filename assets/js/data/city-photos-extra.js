@@ -29,9 +29,10 @@
     "/uploads/real/longji-terraces-4.jpg"
   ],
   "guilin:west-street": [
-    "/uploads/gallery/city-guilin-1b92ac1e0165.jpg",
-    "/uploads/gallery/city-guilin-5a59375d5787.jpg",
-    "/uploads/gallery/city-guilin-c2bfa8bf0667.jpg"
+    "/uploads/real/west-street-1.jpg",
+    "/uploads/real/west-street-2.jpg",
+    "/uploads/real/west-street-3.jpg",
+    "/uploads/real/west-street-4.jpg"
   ],
   "hangzhou:west-lake": [
     "/uploads/gallery/spot-f8b6499928844508.jpg",
@@ -640,7 +641,7 @@
     (city.attractions || []).forEach(function (a) {
       var photos = MAP[city.id + ":" + a.id];
       if (photos) { a.photos = photos.slice(); a.photoCredit = "Wikimedia Commons"; }
-      if (city.id === "guilin" && a.id === "longji-terraces") a.photoCredit = "User-provided";
+      if (city.id === "guilin" && (a.id === "longji-terraces" || a.id === "west-street")) a.photoCredit = "User-provided";
     });
   });
 })();
