@@ -225,19 +225,32 @@
     "/uploads/real/yunlong-mountain-10.jpg"
   ],
   "changzhou:china-dinosaur-park": [
-    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
-    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/china-dinosaur-park-1.jpg", "/uploads/real/china-dinosaur-park-2.jpg", "/uploads/real/china-dinosaur-park-3.jpg",
+    "/uploads/real/china-dinosaur-park-4.jpg", "/uploads/real/china-dinosaur-park-5.jpg"
   ],
   "changzhou:tianning-temple": [
-    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
-    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/tianning-temple-1.jpg", "/uploads/real/tianning-temple-2.jpg", "/uploads/real/tianning-temple-3.jpg",
+    "/uploads/real/tianning-temple-4.jpg", "/uploads/real/tianning-temple-5.jpg", "/uploads/real/tianning-temple-6.jpg"
   ],
   "changzhou:qingguo-lane": [
-    "/uploads/gallery/spot-a42cd7856bd4dae9.jpg",
-    "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
-    "/uploads/real/real-4c9c4ffe4eeaf9fa.jpg"
+    "/uploads/real/qingguo-lane-1.jpg", "/uploads/real/qingguo-lane-2.jpg", "/uploads/real/qingguo-lane-3.jpg",
+    "/uploads/real/qingguo-lane-4.jpg", "/uploads/real/qingguo-lane-5.jpg", "/uploads/real/qingguo-lane-6.jpg"
+  ],
+  "changzhou:yancheng-spring-autumn": [
+    "/uploads/real/yancheng-spring-autumn-1.jpg", "/uploads/real/yancheng-spring-autumn-2.jpg", "/uploads/real/yancheng-spring-autumn-3.jpg",
+    "/uploads/real/yancheng-spring-autumn-4.jpg", "/uploads/real/yancheng-spring-autumn-5.jpg", "/uploads/real/yancheng-spring-autumn-6.jpg"
+  ],
+  "changzhou:fantawild-changzhou": [
+    "/uploads/real/fantawild-changzhou-1.jpg", "/uploads/real/fantawild-changzhou-2.jpg", "/uploads/real/fantawild-changzhou-3.jpg",
+    "/uploads/real/fantawild-changzhou-4.jpg", "/uploads/real/fantawild-changzhou-5.jpg", "/uploads/real/fantawild-changzhou-6.jpg"
+  ],
+  "changzhou:tianmu-lake": [
+    "/uploads/real/tianmu-lake-1.jpg", "/uploads/real/tianmu-lake-2.jpg", "/uploads/real/tianmu-lake-3.jpg",
+    "/uploads/real/tianmu-lake-4.jpg", "/uploads/real/tianmu-lake-5.jpg", "/uploads/real/tianmu-lake-6.jpg"
+  ],
+  "changzhou:changzhou-museum": [
+    "/uploads/real/changzhou-museum-1.jpg", "/uploads/real/changzhou-museum-2.jpg", "/uploads/real/changzhou-museum-3.jpg",
+    "/uploads/real/changzhou-museum-4.jpg", "/uploads/real/changzhou-museum-5.jpg", "/uploads/real/changzhou-museum-6.jpg"
   ],
   "suzhou:humble-administrators-garden": [
     "/uploads/gallery/spot-38d81964e498738a.jpg",
@@ -739,6 +752,7 @@
       if (city.id === "wuxi" && a.id === "yuantouzhu") a.photoCredit = "Bing Images";
       if (city.id === "wuxi" && a.id === "xihui-park") a.photoCredit = "Bing Images";
       if (city.id === "xuzhou" && ["guishan-han-tomb", "yunlong-lake", "xuzhou-museum", "hubushan", "pengzu-garden", "shizishan-chu-tomb", "panan-lake-wetland", "yunlong-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "changzhou" && ["china-dinosaur-park", "tianning-temple", "qingguo-lane", "yancheng-spring-autumn", "fantawild-changzhou", "tianmu-lake", "changzhou-museum"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();
