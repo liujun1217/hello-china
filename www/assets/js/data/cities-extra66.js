@@ -1446,3 +1446,104 @@
     { stops: [{ id: "bingyugou", hours: 4, transport: "taxi" }] }
   ];
 })();
+
+/* Qingdao expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "qingdao";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "qingdao-olympic-sailing", zh: "青岛奥林匹克帆船中心", kind: "water", palette: "dusk", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Qingdao Olympic Sailing Center", es: "Centro Olímpico de Vela de Qingdao", ja: "青島オリンピック帆船センター", ko: "칭다오 올림픽 요트센터", fr: "Centre olympique de voile de Qingdao", de: "Qingdao Olympisches Segelzentrum", ru: "Олимпийский парусный центр Циндао", ar: "مركز تشينغداو الأولمبي للإبحار" },
+      blurb: {
+        en: "The 2008 Olympic sailing marina, now a waterfront promenade with yachts, bars and views over Fushan Bay.",
+        es: "El puerto deportivo olímpico de 2008, hoy un paseo marítimo con yates, bares y vistas a la bahía de Fushan.",
+        ja: "2008年五輪のセーリング会場。現在はヨット、バー、浮山湾の眺めがある海辺の遊歩道です。",
+        ko: "2008년 올림픽 요트 경기장. 지금은 요트, 바, 푸산만 전망이 있는 해변 산책로입니다.",
+        fr: "Le port olympique de voile de 2008, aujourd'hui promenade en bord de mer avec yachts, bars et vues sur la baie de Fushan.",
+        de: "Der olympische Segelhafen von 2008, heute eine Uferpromenade mit Yachten, Bars und Blick auf die Fushan-Bucht.",
+        ru: "Олимпийская парусная марина 2008 года, ныне набережная с яхтами, барами и видом на бухту Фушань.",
+        ar: "مرسى الإبحار الأولمبي 2008، أصبح الآن ممشى بحرياً بيخوت وحانات وإطلالات على خليج فوشان."
+      }
+    },
+    {
+      id: "qingdao-underwater-world", zh: "青岛海底世界", kind: "water", palette: "mist", hours: 2, ticket: "¥150", photos: [], photosPending: true,
+      name: { en: "Qingdao Underwater World", es: "Mundo Submarino de Qingdao", ja: "青島海底世界", ko: "칭다오 해저세계", fr: "Monde sous-marin de Qingdao", de: "Qingdao-Unterwasserwelt", ru: "Подводный мир Циндао", ar: "عالم تشينغداو تحت الماء" },
+      blurb: {
+        en: "An aquarium at Huiquan Bay with a long underwater tunnel, jellyfish hall, seal pool and daily feeding shows.",
+        es: "Un acuario en la bahía de Huiquan con un largo túnel submarino, sala de medusas, foca y espectáculos de alimentación.",
+        ja: "匯泉湾の水族館。長い海中トンネル、クラゲ館、アザラシ池、毎日の給餌ショーがあります。",
+        ko: "후이취안만의 아쿠아리움. 긴 해저 터널, 해파리관, 물개 풀, 매일 먹이쇼가 있습니다.",
+        fr: "Un aquarium dans la baie de Huiquan avec un long tunnel sous-marin, pavillon des méduses, bassin de phoques et nourrissages.",
+        de: "Ein Aquarium an der Huiquan-Bucht mit langem Unterwassertunnel, Quallenhalle, Robbenbecken und täglichen Fütterungen.",
+        ru: "Аквариум в бухте Хуэйцюань с длинным подводным туннелем, залом медуз, бассейном тюленей и кормлениями.",
+        ar: "أكواريوم في خليج هويتشيوان بنفق تحت الماء طويل وقاعة قناديل وبركة فقمة وعروض إطعام يومية."
+      }
+    },
+    {
+      id: "xiaoyushan", zh: "小鱼山", kind: "mountain", palette: "jade", hours: 1, ticket: "¥15", photos: [], photosPending: true,
+      name: { en: "Xiaoyushan", es: "Xiaoyushan", ja: "小魚山", ko: "샤오위산", fr: "Xiaoyushan", de: "Xiaoyushan", ru: "Сяоюйшань", ar: "شياويوشان" },
+      blurb: {
+        en: "A small hill park with a three-storey viewing pavilion over the red roofs, church spires and bays of the old town.",
+        es: "Un pequeño parque en una colina con un pabellón de tres pisos sobre los tejados rojos, campanarios y bahías del casco antiguo.",
+        ja: "旧市街の赤い屋根、教会の尖塔、湾を見下ろす三層の展望閣がある小高い公園。",
+        ko: "옛 시가지의 붉은 지붕, 교회 첨탑, 만을 내려다보는 3층 전망각이 있는 작은 언덕 공원.",
+        fr: "Un petit parc sur une colline avec un pavillon d'observation à trois étages sur les toits rouges, clochers et baies de la vieille ville.",
+        de: "Ein kleiner Hügelpark mit dreistöckigem Aussichtspavillon über rote Dächer, Kirchtürme und Buchten der Altstadt.",
+        ru: "Небольшой холм-парк с трёхэтажной смотровой беседкой над красными крышами, колокольнями и бухтами старого города.",
+        ar: "حديقة تل صغيرة بجناح مشاهدة من ثلاث طبقات يطل على الأسطح الحمراء وأبراج الكنائس وخليجات البلدة القديمة."
+      }
+    },
+    {
+      id: "jinshatan-qingdao", zh: "金沙滩", kind: "water", palette: "jade", hours: 2.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Jinshatan Beach", es: "Playa de Jinshatan", ja: "金砂灘", ko: "진사탄 해변", fr: "Plage de Jinshatan", de: "Jinshatan-Strand", ru: "Пляж Цзиньшатань", ar: "شاطئ جينشاتان" },
+      blurb: {
+        en: "A long golden-sand beach in Huangdao with gentle waves, beach sports and a broad promenade.",
+        es: "Una larga playa de arena dorada en Huangdao con olas suaves, deportes de playa y un amplio paseo.",
+        ja: "黄島の長い黄金色の砂浜。穏やかな波、ビーチスポーツ、広い遊歩道があります。",
+        ko: "황다오의 긴 황금빛 모래 해변. 잔잔한 파도, 비치 스포츠, 넓은 산책로가 있습니다.",
+        fr: "Une longue plage de sable doré à Huangdao avec vagues douces, sports de plage et large promenade.",
+        de: "Ein langer Goldsandstrand in Huangdao mit sanften Wellen, Strandsport und breiter Promenade.",
+        ru: "Длинный золотистый пляж в Хуандао с мягкими волнами, пляжным спортом и широкой набережной.",
+        ar: "شاطئ رملي ذهبي طويل في هوانغداو بأمواج هادئة ورياضات شاطئية وممشى واسع."
+      }
+    },
+    {
+      id: "jimo-ancient-town", zh: "即墨古城", kind: "lane", palette: "clay", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Jimo Ancient Town", es: "Ciudad Antigua de Jimo", ja: "即墨古城", ko: "지모 고성", fr: "Vieille ville de Jimo", de: "Altstadt Jimo", ru: "Древний город Цзимо", ar: "بلدة جيمو القديمة" },
+      blurb: {
+        en: "A rebuilt old county town with city gates, Confucian temple, lanes and night food streets north of Qingdao.",
+        es: "Una antigua capital de condado reconstruida con puertas, templo confuciano, callejones y calles de comida nocturnas al norte de Qingdao.",
+        ja: "青島北の再建された古い県城。城門、孔子廟、路地、夜の屋台街があります。",
+        ko: "칭다오 북쪽의 복원된 옛 현성. 성문, 공자묘, 골목, 야시장 거리가 있습니다.",
+        fr: "Une ancienne ville de comté reconstruite avec portes, temple confucéen, ruelles et rues de nourriture nocturnes au nord de Qingdao.",
+        de: "Eine wiederaufgebaute alte Kreisstadt mit Stadttoren, Konfuzius-Tempel, Gassen und nächtlichen Essensstraßen nördlich von Qingdao.",
+        ru: "Восстановленный старый уездный город с воротами, храмом Конфуция, переулками и ночными гастроулицами к северу от Циндао.",
+        ar: "بلدة مقاطعة قديمة أعيد بناؤها ببوابات ومعبد كونفوشيوس وأزقة وشوارع طعام ليلية شمال تشينغداو."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "zhanqiao-pier", hours: 1.5, transport: "walk" },
+      { id: "st-michaels-cathedral", hours: 1, transport: "walk" },
+      { id: "xiaoyushan", hours: 1, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "badaguan", hours: 2, transport: "walk" },
+      { id: "qingdao-underwater-world", hours: 2, transport: "taxi" },
+      { id: "qingdao-olympic-sailing", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "tsingtao-brewery", hours: 1.5, transport: "taxi" },
+      { id: "jinshatan-qingdao", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [{ id: "laoshan", hours: 5, transport: "taxi" }] },
+    { stops: [{ id: "jimo-ancient-town", hours: 2, transport: "taxi" }] }
+  ];
+})();
