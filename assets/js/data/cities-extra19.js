@@ -23,8 +23,8 @@
       }
     },
     {
-      id: "nanchang-street", zh: "南长街", kind: "lane", palette: "night", hours: 1.5, ticket: "free", photosPending: true,
-      photos: ["/uploads/real/bing-wx-nanchang-2.jpg"], photoCredit: "Bing Images",
+      id: "nanchang-street", zh: "南长街", kind: "lane", palette: "night", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/nanchang-street-1.jpg", "/uploads/real/nanchang-street-2.jpg", "/uploads/real/nanchang-street-3.jpg", "/uploads/real/nanchang-street-4.jpg", "/uploads/real/nanchang-street-5.jpg", "/uploads/real/nanchang-street-6.jpg", "/uploads/real/nanchang-street-7.jpg", "/uploads/real/nanchang-street-8.jpg", "/uploads/real/nanchang-street-9.jpg", "/uploads/real/nanchang-street-10.jpg", "/uploads/real/nanchang-street-11.jpg", "/uploads/real/nanchang-street-12.jpg", "/uploads/real/nanchang-street-13.jpg", "/uploads/real/nanchang-street-14.jpg", "/uploads/real/nanchang-street-15.jpg", "/uploads/real/nanchang-street-16.jpg", "/uploads/real/nanchang-street-17.jpg", "/uploads/real/nanchang-street-18.jpg", "/uploads/real/nanchang-street-19.jpg", "/uploads/real/nanchang-street-20.jpg"], photoCredit: "Bing Images",
       name: { en: "Nanchang Street", es: "Calle Nanchang", ja: "南長街", ko: "난창 거리", fr: "Rue Nanchang", de: "Nanchang-Straße", ru: "Улица Наньчан", ar: "شارع نانتشانغ" },
       blurb: {
         en: "A canal-side historic street of whitewashed houses, bridges, teahouses and evening food stalls.",
@@ -38,8 +38,8 @@
       }
     },
     {
-      id: "huishan-ancient-town", zh: "惠山古镇", kind: "lane", palette: "clay", hours: 2, ticket: "free", photosPending: true,
-      photos: ["/uploads/real/bing-wx-huishan-2.jpg"], photoCredit: "Bing Images",
+      id: "huishan-ancient-town", zh: "惠山古镇", kind: "lane", palette: "clay", hours: 2, ticket: "free",
+      photos: ["/uploads/real/huishan-town-1.jpg", "/uploads/real/huishan-town-2.jpg", "/uploads/real/huishan-town-3.jpg", "/uploads/real/huishan-town-4.jpg", "/uploads/real/huishan-town-5.jpg", "/uploads/real/huishan-town-6.jpg", "/uploads/real/huishan-town-7.jpg", "/uploads/real/huishan-town-8.jpg", "/uploads/real/huishan-town-9.jpg", "/uploads/real/huishan-town-10.jpg", "/uploads/real/huishan-town-11.jpg", "/uploads/real/huishan-town-12.jpg", "/uploads/real/huishan-town-13.jpg", "/uploads/real/huishan-town-14.jpg", "/uploads/real/huishan-town-15.jpg", "/uploads/real/huishan-town-16.jpg", "/uploads/real/huishan-town-17.jpg", "/uploads/real/huishan-town-18.jpg", "/uploads/real/huishan-town-19.jpg", "/uploads/real/huishan-town-20.jpg"], photoCredit: "Bing Images",
       name: { en: "Huishan Ancient Town", es: "Ciudad Antigua de Huishan", ja: "恵山古鎮", ko: "후이산 고진", fr: "Vieille ville de Huishan", de: "Altstadt Huishan", ru: "Древний город Хуэйшань", ar: "بلدة هويشان القديمة" },
       blurb: {
         en: "A cluster of temples, ancestral halls and old lanes at the foot of Huishan, famous for clay figurines.",
@@ -53,8 +53,8 @@
       }
     },
     {
-      id: "dangkou-ancient-town", zh: "荡口古镇", kind: "water", palette: "jade", hours: 2, ticket: "free", photosPending: true,
-      photos: ["/uploads/real/bing-wx-dangkou-1.jpg"], photoCredit: "Bing Images",
+      id: "dangkou-ancient-town", zh: "荡口古镇", kind: "water", palette: "jade", hours: 2, ticket: "free",
+      photos: ["/uploads/real/dangkou-town-1.jpg", "/uploads/real/dangkou-town-2.jpg", "/uploads/real/dangkou-town-3.jpg", "/uploads/real/dangkou-town-4.jpg", "/uploads/real/dangkou-town-5.jpg", "/uploads/real/dangkou-town-6.jpg", "/uploads/real/dangkou-town-7.jpg", "/uploads/real/dangkou-town-8.jpg", "/uploads/real/dangkou-town-9.jpg", "/uploads/real/dangkou-town-10.jpg", "/uploads/real/dangkou-town-11.jpg", "/uploads/real/dangkou-town-12.jpg", "/uploads/real/dangkou-town-13.jpg", "/uploads/real/dangkou-town-14.jpg", "/uploads/real/dangkou-town-15.jpg", "/uploads/real/dangkou-town-16.jpg", "/uploads/real/dangkou-town-17.jpg", "/uploads/real/dangkou-town-18.jpg", "/uploads/real/dangkou-town-19.jpg", "/uploads/real/dangkou-town-20.jpg"], photoCredit: "Bing Images",
       name: { en: "Dangkou Ancient Town", es: "Ciudad Antigua de Dangkou", ja: "蕩口古鎮", ko: "당커우 고진", fr: "Vieille ville de Dangkou", de: "Altstadt Dangkou", ru: "Древний город Данкоу", ar: "بلدة دانغكو القديمة" },
       blurb: {
         en: "A quiet canal town of stone bridges, old residences and small museums, less crowded than Suzhou's water towns.",
@@ -68,8 +68,8 @@
       }
     },
     {
-      id: "yixing-bamboo-sea", zh: "宜兴竹海", kind: "mountain", palette: "jade", hours: 4, ticket: "¥90", photosPending: true,
-      photos: ["/uploads/real/bing-wx-bamboo-2.jpg"], photoCredit: "Bing Images",
+      id: "yixing-bamboo-sea", zh: "宜兴竹海", kind: "mountain", palette: "jade", hours: 4, ticket: "¥90",
+      photos: ["/uploads/real/bamboo-sea-1.jpg", "/uploads/real/bamboo-sea-2.jpg", "/uploads/real/bamboo-sea-3.jpg", "/uploads/real/bamboo-sea-4.jpg", "/uploads/real/bamboo-sea-5.jpg", "/uploads/real/bamboo-sea-6.jpg", "/uploads/real/bamboo-sea-7.jpg", "/uploads/real/bamboo-sea-8.jpg", "/uploads/real/bamboo-sea-9.jpg", "/uploads/real/bamboo-sea-10.jpg", "/uploads/real/bamboo-sea-11.jpg", "/uploads/real/bamboo-sea-12.jpg", "/uploads/real/bamboo-sea-13.jpg", "/uploads/real/bamboo-sea-14.jpg", "/uploads/real/bamboo-sea-15.jpg", "/uploads/real/bamboo-sea-16.jpg", "/uploads/real/bamboo-sea-17.jpg", "/uploads/real/bamboo-sea-18.jpg", "/uploads/real/bamboo-sea-19.jpg", "/uploads/real/bamboo-sea-20.jpg"], photoCredit: "Bing Images",
       name: { en: "Yixing Bamboo Sea", es: "Mar de Bambú de Yixing", ja: "宜興竹海", ko: "이싱 죽해", fr: "Mer de bambous de Yixing", de: "Yixing-Bambusmeer", ru: "Бамбуковое море Исин", ar: "بحر الخيزران في ييشينغ" },
       blurb: {
         en: "A vast bamboo forest with walking trails, cable cars and hilltop views, about an hour from Wuxi.",
