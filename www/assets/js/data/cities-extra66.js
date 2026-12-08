@@ -486,3 +486,109 @@
     { stops: [{ id: "donghai-crystal-city", hours: 1.5, transport: "taxi" }] }
   ];
 })();
+/* Huai'an expansion: five more attractions and a five-day route. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "huaian";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "wuchengen-residence", zh: "吴承恩故居", kind: "garden", palette: "clay", hours: 1.5, ticket: "¥40",
+      photos: ["/uploads/real/wuchengen-residence-1.jpg", "/uploads/real/wuchengen-residence-2.jpg", "/uploads/real/wuchengen-residence-3.jpg", "/uploads/real/wuchengen-residence-4.jpg", "/uploads/real/wuchengen-residence-5.jpg", "/uploads/real/wuchengen-residence-6.jpg"], photoCredit: "360 Images",
+      name: { en: "Wu Cheng'en Former Residence", es: "Casa Natal de Wu Cheng'en", ja: "呉承恩故居", ko: "우청언 고거", fr: "Maison natale de Wu Cheng'en", de: "Wu-Cheng'en-Wohnhaus", ru: "Дом У Чэнъэня", ar: "منزل وو تشنغن" },
+      blurb: {
+        en: "The traditional courtyard home of Wu Cheng'en, author of Journey to the West, with exhibition rooms and a small garden.",
+        es: "La casa tradicional con patio de Wu Cheng'en, autor de Viaje al Oeste, con salas de exposición y un pequeño jardín.",
+        ja: "西遊記の作者・呉承恩の伝統的な四合院。展示室と小さな庭があります。",
+        ko: "서유기의 작가 오승은의 전통 안뜰 집. 전시실과 작은 정원이 있습니다.",
+        fr: "La maison traditionnelle à cour de Wu Cheng'en, auteur de La Pérégrination vers l'Ouest, avec salles d'exposition et petit jardin.",
+        de: "Das traditionelle Hofhaus von Wu Cheng'en, dem Autor der Reise nach Westen, mit Ausstellungsräumen und kleinem Garten.",
+        ru: "Традиционный дворовый дом У Чэнъэня, автора «Путешествия на Запад», с выставочными залами и небольшим садом.",
+        ar: "بيت فناء تقليدي لو وو تشنغن، مؤلف رحلة إلى الغرب، بغرف عرض وحديقة صغيرة."
+      }
+    },
+    {
+      id: "xiyou-park", zh: "淮安西游乐园", kind: "palace", palette: "dusk", hours: 5, ticket: "¥230",
+      photos: ["/uploads/real/xiyou-park-1.jpg", "/uploads/real/xiyou-park-2.jpg", "/uploads/real/xiyou-park-3.jpg", "/uploads/real/xiyou-park-4.jpg", "/uploads/real/xiyou-park-5.jpg", "/uploads/real/xiyou-park-6.jpg", "/uploads/real/xiyou-park-7.jpg", "/uploads/real/xiyou-park-8.jpg", "/uploads/real/xiyou-park-9.jpg", "/uploads/real/xiyou-park-10.jpg"], photoCredit: "360 Images",
+      name: { en: "Huai'an Journey to the West Park", es: "Parque Viaje al Oeste de Huai'an", ja: "淮安西遊記楽園", ko: "화이안 서유기 파크", fr: "Parc Journey to the West de Huai'an", de: "Huai'an-Reise-nach-Westen-Park", ru: "Парк «Путешествие на Запад» Хуайаня", ar: "حديقة رحلة إلى الغرب في هوايان" },
+      blurb: {
+        en: "A large Journey to the West theme park with Chinese mythological sets, rides, shows and evening lights.",
+        es: "Un gran parque temático de Viaje al Oeste con decorados mitológicos chinos, atracciones, espectáculos y luces nocturnas.",
+        ja: "西遊記をテーマにした大型テーマパーク。中国神話のセット、アトラクション、ショー、夜の灯りがあります。",
+        ko: "서유기를 주제로 한 대형 테마파크. 중국 신화 세트, 놀이기구, 공연, 야간 조명이 있습니다.",
+        fr: "Un grand parc à thème Journey to the West avec décors mythologiques chinois, attractions, spectacles et lumières du soir.",
+        de: "Ein großer Freizeitpark zum Thema Reise nach Westen mit chinesischen Mythenkulissen, Fahrgeschäften, Shows und Abendbeleuchtung.",
+        ru: "Большой тематический парк «Путешествие на Запад» с китайскими мифологическими декорациями, аттракционами, шоу и вечерней подсветкой.",
+        ar: "حديقة موضوعية كبيرة حول رحلة إلى الغرب بديكورات أسطورية صينية وألعاب وعروض وإضاءة مسائية."
+      }
+    },
+    {
+      id: "zhenhuai-tower", zh: "镇淮楼", kind: "palace", palette: "clay", hours: 1, ticket: "free", photosPending: true,
+      photos: ["/uploads/real/zhenhuai-tower-1.jpg", "/uploads/real/zhenhuai-tower-2.jpg", "/uploads/real/zhenhuai-tower-3.jpg", "/uploads/real/zhenhuai-tower-4.jpg", "/uploads/real/zhenhuai-tower-5.jpg"], photoCredit: "360 Images",
+      name: { en: "Zhenhuai Tower", es: "Torre Zhenhuai", ja: "鎮淮楼", ko: "전화이루", fr: "Tour Zhenhuai", de: "Zhenhuai-Turm", ru: "Башня Чжэньхуай", ar: "برج تشن هواي" },
+      blurb: {
+        en: "A historic city tower on Huai'an's old axis, with a stone base, wooden pavilion and views over the old streets.",
+        es: "Una torre histórica en el eje antiguo de Huai'an, con base de piedra, pabellón de madera y vistas a las calles antiguas.",
+        ja: "淮安の旧市街軸にある歴史的な楼閣。石の基壇、木造の東屋、旧市街の眺めがあります。",
+        ko: "화이안 옛 도시 축의 역사적 누각. 돌 기단, 목조 정자, 옛 거리 전망이 있습니다.",
+        fr: "Une tour historique sur l'axe ancien de Huai'an, avec base en pierre, pavillon en bois et vues sur les vieilles rues.",
+        de: "Ein historischer Stadtturm auf der alten Achse Huai'ans mit Steinsockel, Holzpavillon und Blick auf die Altstadtgassen.",
+        ru: "Историческая городская башня на старой оси Хуайаня с каменным основанием, деревянным павильоном и видом на старые улицы.",
+        ar: "برج مدينة تاريخي على محور هوايان القديم بقاعدة حجرية وجناح خشبي وإطلالات على الشوارع القديمة."
+      }
+    },
+    {
+      id: "qingyan-garden", zh: "清晏园", kind: "garden", palette: "jade", hours: 1, ticket: "free",
+      photos: ["/uploads/real/qingyan-garden-1.jpg", "/uploads/real/qingyan-garden-2.jpg", "/uploads/real/qingyan-garden-3.jpg", "/uploads/real/qingyan-garden-4.jpg", "/uploads/real/qingyan-garden-5.jpg", "/uploads/real/qingyan-garden-6.jpg", "/uploads/real/qingyan-garden-7.jpg", "/uploads/real/qingyan-garden-8.jpg", "/uploads/real/qingyan-garden-9.jpg", "/uploads/real/qingyan-garden-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Qingyan Garden", es: "Jardín Qingyan", ja: "清晏園", ko: "칭옌 정원", fr: "Jardin Qingyan", de: "Qingyan-Garten", ru: "Сад Цинъянь", ar: "حديقة تشينغيان" },
+      blurb: {
+        en: "A classical canal-side garden in the old city, with ponds, pavilions, rockeries and mature trees.",
+        es: "Un jardín clásico junto al canal en la ciudad vieja, con estanques, pabellones, rocallas y árboles maduros.",
+        ja: "旧市街の運河沿いの古典園林。池、東屋、築山、老木があります。",
+        ko: "옛 도시 운하변의 고전 정원. 연못, 정자, 기암, 오래된 나무가 있습니다.",
+        fr: "Un jardin classique au bord du canal dans la vieille ville, avec étangs, pavillons, rocailles et arbres anciens.",
+        de: "Ein klassischer Garten am Kanal in der Altstadt mit Teichen, Pavillons, Felsgrotten und alten Bäumen.",
+        ru: "Классический сад у канала в старом городе с прудами, павильонами, скалами и старыми деревьями.",
+        ar: "حديقة كلاسيكية على القناة في المدينة القديمة ببرك وأجنحة وصخور وأشجار قديمة."
+      }
+    },
+    {
+      id: "jinhu-forest", zh: "金湖水上森林", kind: "water", palette: "jade", hours: 2.5, ticket: "¥60", photosPending: true,
+      photos: ["/uploads/real/jinhu-forest-1.jpg", "/uploads/real/jinhu-forest-2.jpg"], photoCredit: "360 Images",
+      name: { en: "Jinhu Water Forest", es: "Bosque Acuático de Jinhu", ja: "金湖水上森林", ko: "진후 수상 숲", fr: "Forêt aquatique de Jinhu", de: "Jinhu-Wasserwald", ru: "Водный лес Цзиньху", ar: "غابة جينهو المائية" },
+      blurb: {
+        en: "A wetland forest of metasequoia and bamboo beside the lake, with boardwalks and boat rides.",
+        es: "Un bosque húmedo de metasecuoyas y bambú junto al lago, con pasarelas y paseos en barco.",
+        ja: "湖のほとりのメタセコイアと竹の湿地林。木道とボートがあります。",
+        ko: "호숫가 메타세쿼이아와 대나무 습지 숲. 나무 산책로와 보트가 있습니다.",
+        fr: "Une forêt humide de métaséquoias et de bambous au bord du lac, avec passerelles et promenades en bateau.",
+        de: "Ein Feucht Wald aus Urweltmammutbäumen und Bambus am See mit Stegen und Bootsfahrten.",
+        ru: "Заболоченный лес из метасеквой и бамбука у озера с настилами и прогулками на лодках.",
+        ar: "غابة رطبة من الميتاسكويا والخيزران بجانب البحيرة بممرات خشبية ورحلات قوارب."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "zhou-enlai-memorial", hours: 2, transport: "taxi" },
+      { id: "hexia-ancient-town", hours: 2, transport: "taxi" },
+      { id: "canal-museum", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "huaian-government-office", hours: 1.5, transport: "walk" },
+      { id: "zhenhuai-tower", hours: 1, transport: "walk" },
+      { id: "qingyan-garden", hours: 1, transport: "walk" },
+      { id: "qingjiangpu-canal", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [{ id: "hongze-lake", hours: 3, transport: "taxi" }] },
+    { stops: [
+      { id: "wuchengen-residence", hours: 1.5, transport: "taxi" },
+      { id: "xiyou-park", hours: 5, transport: "taxi" }
+    ] },
+    { stops: [{ id: "jinhu-forest", hours: 2.5, transport: "taxi" }] }
+  ];
+})();

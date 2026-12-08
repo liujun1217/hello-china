@@ -366,19 +366,36 @@
     "/uploads/real/dayi-mountain-1.jpg", "/uploads/real/dayi-mountain-2.jpg", "/uploads/real/dayi-mountain-3.jpg"
   ],
   "huaian:zhou-enlai-memorial": [
-    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
-    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
-    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+    "/uploads/real/zhou-enlai-memorial-1.jpg", "/uploads/real/zhou-enlai-memorial-2.jpg", "/uploads/real/zhou-enlai-memorial-3.jpg",
+    "/uploads/real/zhou-enlai-memorial-4.jpg", "/uploads/real/zhou-enlai-memorial-5.jpg", "/uploads/real/zhou-enlai-memorial-6.jpg",
+    "/uploads/real/zhou-enlai-memorial-7.jpg", "/uploads/real/zhou-enlai-memorial-8.jpg", "/uploads/real/zhou-enlai-memorial-9.jpg",
+    "/uploads/real/zhou-enlai-memorial-10.jpg"
   ],
   "huaian:hexia-ancient-town": [
-    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
-    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
-    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+    "/uploads/real/hexia-ancient-town-1.jpg", "/uploads/real/hexia-ancient-town-2.jpg", "/uploads/real/hexia-ancient-town-3.jpg",
+    "/uploads/real/hexia-ancient-town-4.jpg", "/uploads/real/hexia-ancient-town-5.jpg", "/uploads/real/hexia-ancient-town-6.jpg",
+    "/uploads/real/hexia-ancient-town-7.jpg", "/uploads/real/hexia-ancient-town-8.jpg", "/uploads/real/hexia-ancient-town-9.jpg",
+    "/uploads/real/hexia-ancient-town-10.jpg"
   ],
   "huaian:canal-museum": [
-    "/uploads/gallery/city-huaian-41059b6d520b.jpg",
-    "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
-    "/uploads/real/real-2c3fa189eecd0d52.jpg"
+    "/uploads/real/canal-museum-1.jpg", "/uploads/real/canal-museum-2.jpg", "/uploads/real/canal-museum-3.jpg",
+    "/uploads/real/canal-museum-4.jpg"
+  ],
+  "huaian:huaian-government-office": [
+    "/uploads/real/huaian-government-office-1.jpg", "/uploads/real/huaian-government-office-2.jpg", "/uploads/real/huaian-government-office-3.jpg",
+    "/uploads/real/huaian-government-office-4.jpg", "/uploads/real/huaian-government-office-5.jpg", "/uploads/real/huaian-government-office-6.jpg"
+  ],
+  "huaian:qingjiangpu-canal": [
+    "/uploads/real/qingjiangpu-canal-1.jpg", "/uploads/real/qingjiangpu-canal-2.jpg", "/uploads/real/qingjiangpu-canal-3.jpg",
+    "/uploads/real/qingjiangpu-canal-4.jpg", "/uploads/real/qingjiangpu-canal-5.jpg", "/uploads/real/qingjiangpu-canal-6.jpg",
+    "/uploads/real/qingjiangpu-canal-7.jpg", "/uploads/real/qingjiangpu-canal-8.jpg", "/uploads/real/qingjiangpu-canal-9.jpg",
+    "/uploads/real/qingjiangpu-canal-10.jpg"
+  ],
+  "huaian:hongze-lake": [
+    "/uploads/real/hongze-lake-1.jpg", "/uploads/real/hongze-lake-2.jpg", "/uploads/real/hongze-lake-3.jpg",
+    "/uploads/real/hongze-lake-4.jpg", "/uploads/real/hongze-lake-5.jpg", "/uploads/real/hongze-lake-6.jpg",
+    "/uploads/real/hongze-lake-7.jpg", "/uploads/real/hongze-lake-8.jpg", "/uploads/real/hongze-lake-9.jpg",
+    "/uploads/real/hongze-lake-10.jpg"
   ],
   "yancheng:yancheng-reserve": [
     "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
@@ -824,6 +841,7 @@
       if (city.id === "suzhou" && ["humble-administrators-garden", "tiger-hill", "pingjiang-road", "lingering-garden", "suzhou-museum", "shantang-street", "tongli-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "lianyungang" && ["huaguo-mountain", "liandao-beach", "yuntai-mountain", "kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "huaian" && ["zhou-enlai-memorial", "hexia-ancient-town", "canal-museum", "huaian-government-office", "qingjiangpu-canal", "hongze-lake"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
     });
   });
 })();
