@@ -7,7 +7,8 @@
   if (!city) return;
 
   city.attractions.push({
-    id: "wannian-temple", zh: "万年寺", kind: "temple", palette: "gold", hours: 2, ticket: "¥10", photosPending: true, photos: [],
+    id: "wannian-temple", zh: "万年寺", kind: "temple", palette: "gold", hours: 2, ticket: "¥10", photosPending: true,
+    photos: ["/uploads/real/wannian-temple-1.jpg", "/uploads/real/wannian-temple-2.jpg"], photoCredit: "User-provided",
     name: { en: "Wannian Temple", es: "Templo Wannian", ja: "万年寺", ko: "만년사", fr: "Temple Wannian", de: "Wannian-Tempel", ru: "Храм Ваньнянь", ar: "معبد واننيان" },
     blurb: {
       en: "One of Emei's oldest temples, famous for its brick hall and the bronze elephant statue of Samantabhadra.",
