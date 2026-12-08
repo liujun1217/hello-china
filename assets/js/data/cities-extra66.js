@@ -1652,3 +1652,104 @@
     ] }
   ];
 })();
+
+/* Wuhan expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "wuhan";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "wuhan-university", zh: "武汉大学", kind: "garden", palette: "jade", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Wuhan University", es: "Universidad de Wuhan", ja: "武漢大学", ko: "우한대학", fr: "Université de Wuhan", de: "Universität Wuhan", ru: "Уханьский университет", ar: "جامعة ووهان" },
+      blurb: {
+        en: "A hillside campus beside East Lake, famous for cherry blossom avenues and early 20th-century architecture.",
+        es: "Un campus en una colina junto al lago del Este, famoso por sus avenidas de cerezos y su arquitectura de principios del siglo XX.",
+        ja: "東湖のほとりの丘のキャンパス。桜並木と20世紀初頭の建築で知られます。",
+        ko: "둥후 옆 언덕 캠퍼스. 벚꽃길과 20세기 초 건축으로 유명합니다.",
+        fr: "Un campus sur une colline au bord du lac de l'Est, célèbre pour ses allées de cerisiers et son architecture du début du XXe siècle.",
+        de: "Ein Campus am Hang am Ostsee, berühmt für Kirschblütenalleen und Architektur des frühen 20. Jahrhunderts.",
+        ru: "Кампус на холме у Восточного озера, известный аллеями сакуры и архитектурой начала XX века.",
+        ar: "حرم جامعي على تل بجانب البحيرة الشرقية، يشتهر بممرات الكرز وعمارة أوائل القرن العشرين."
+      }
+    },
+    {
+      id: "hubu-alley", zh: "户部巷", kind: "lane", palette: "dusk", hours: 1, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Hubu Alley", es: "Callejón Hubu", ja: "戸部巷", ko: "후부항", fr: "Ruelle Hubu", de: "Hubu-Gasse", ru: "Переулок Хубу", ar: "زقاق هوبو" },
+      blurb: {
+        en: "A narrow breakfast street near the Yangtze Bridge, packed with hot dry noodles, doupi and local snacks.",
+        es: "Una estrecha calle de desayuno cerca del puente del Yangtsé, llena de fideos secos calientes, doupi y aperitivos locales.",
+        ja: "長江大橋近くの朝食の路地。熱乾麺、豆皮、地元の軽食が並びます。",
+        ko: "양쯔강 대교 근처 아침 식사 골목. 열건면, 더우피, 향토 간식이 가득합니다.",
+        fr: "Une ruelle de petit-déjeuner près du pont du Yangtsé, remplie de nouilles sèches chaudes, de doupi et de snacks locaux.",
+        de: "Eine schmale Frühstücksgasse nahe der Jangtse-Brücke mit heißen trockenen Nudeln, Doupi und lokalen Snacks.",
+        ru: "Узкая завтраковая улочка у моста через Янцзы с горячей лапшой, доупи и местными закусками.",
+        ar: "زقاق فطور ضيق قرب جسر اليانغتسي، يعج بالنودلز الجافة الساخنة والدوبي والوجبات المحلية."
+      }
+    },
+    {
+      id: "qingchuan-pavilion", zh: "晴川阁", kind: "palace", palette: "clay", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Qingchuan Pavilion", es: "Pabellón Qingchuan", ja: "晴川閣", ko: "칭촨각", fr: "Pavillon Qingchuan", de: "Qingchuan-Pavillon", ru: "Павильон Цинчуань", ar: "جناح تشينغتشوان" },
+      blurb: {
+        en: "A riverside pavilion on the Hanyang bank facing the Yellow Crane Tower, with views over the Yangtze and bridge.",
+        es: "Un pabellón junto al río en la orilla de Hanyang frente a la Torre de la Grulla Amarilla, con vistas al Yangtsé y al puente.",
+        ja: "黄鶴楼と向かい合う漢陽側の川辺の楼閣。長江と大橋の眺めがあります。",
+        ko: "황학루와 마주 보는 한양 강변 누각. 양쯔강과 대교 전망이 있습니다.",
+        fr: "Un pavillon au bord du fleuve sur la rive de Hanyang face à la Tour de la Grue Jaune, avec vues sur le Yangtsé et le pont.",
+        de: "Ein Uferpavillon am Hanyang-Ufer gegenüber dem Gelben-Kranich-Turm mit Blick auf Jangtse und Brücke.",
+        ru: "Прибрежный павильон на берегу Ханьяна напротив башни Жёлтого журавля с видом на Янцзы и мост.",
+        ar: "جناح على ضفة هانيانغ مقابل برج الكركي الأصفر، بإطلالات على اليانغتسي والجسر."
+      }
+    },
+    {
+      id: "guqin-terrace", zh: "古琴台", kind: "garden", palette: "jade", hours: 1, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Guqin Terrace", es: "Terraza Guqin", ja: "古琴台", ko: "구친대", fr: "Terrasse du guqin", de: "Guqin-Terrasse", ru: "Терраса Гуцинь", ar: "مصطبة القو تشين" },
+      blurb: {
+        en: "A small classical garden commemorating the legend of Yu Boya and the qin melody for his friend Zhong Ziqi.",
+        es: "Un pequeño jardín clásico que conmemora la leyenda de Yu Boya y la melodía de qin para su amigo Zhong Ziqi.",
+        ja: "伯牙と鐘子期の知音伝説を記念する小さな古典庭園。",
+        ko: "백아와 종자기의 지음 전설을 기리는 작은 고전 정원.",
+        fr: "Un petit jardin classique commémorant la légende de Yu Boya et la mélodie de qin pour son ami Zhong Ziqi.",
+        de: "Ein kleiner klassischer Garten zur Erinnerung an die Legende von Yu Boya und die Qin-Melodie für seinen Freund Zhong Ziqi.",
+        ru: "Небольшой классический сад в память о легенде Юй Боя и мелодии цинь для его друга Чжун Цзыци.",
+        ar: "حديقة كلاسيكية صغيرة تخليداً لأسطورة يو بويا ولحن القو تشين لصديقه تشونغ تسي تشي."
+      }
+    },
+    {
+      id: "hankou-riverside", zh: "汉口江滩", kind: "water", palette: "dusk", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Hankou Riverside Park", es: "Parque Fluvial de Hankou", ja: "漢口江灘", ko: "한커우 강변공원", fr: "Parc riverain de Hankou", de: "Hankou-Uferpark", ru: "Набережный парк Ханькоу", ar: "حديقة ضفاف هانكو" },
+      blurb: {
+        en: "A long Yangtze promenade with lawns, flood monuments, night views of the bridge and the old concession buildings.",
+        es: "Un largo paseo del Yangtsé con céspedes, monumentos de inundaciones, vistas nocturnas del puente y edificios de la antigua concesión.",
+        ja: "長江沿いの長い遊歩道。芝生、洪水記念碑、橋の夜景、旧租界の建物があります。",
+        ko: "양쯔강변의 긴 산책로. 잔디, 홍수 기념비, 대교 야경, 옛 조계 건물이 있습니다.",
+        fr: "Une longue promenade du Yangtsé avec pelouses, monuments des crues, vues nocturnes du pont et bâtiments des anciennes concessions.",
+        de: "Eine lange Yangtse-Promenade mit Rasen, Hochwassermonumenten, Brückenblick bei Nacht und Gebäuden der alten Konzessionen.",
+        ru: "Длинная набережная Янцзы с газонами, памятниками наводнениям, ночным видом на мост и зданиями бывших концессий.",
+        ar: "ممشى طويل على اليانغتسي بمسطحات خضراء ونصب للفيضانات وإطلالات ليلية على الجسر ومبانٍ امتيازية قديمة."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "yellow-crane-tower", hours: 2, transport: "walk" },
+      { id: "wuhan-yangtze-bridge", hours: 1.5, transport: "walk" },
+      { id: "hubu-alley", hours: 1, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "hubei-museum", hours: 2.5, transport: "taxi" },
+      { id: "wuhan-university", hours: 1.5, transport: "taxi" },
+      { id: "east-lake", hours: 2, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "qingchuan-pavilion", hours: 1.5, transport: "taxi" },
+      { id: "guqin-terrace", hours: 1, transport: "walk" },
+      { id: "tanhualin", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [{ id: "hankou-riverside", hours: 2, transport: "taxi" }] }
+  ];
+})();
