@@ -348,6 +348,20 @@
     "/uploads/gallery/city-lianyungang-1d95fa7fc2ff.jpg",
     "/uploads/real/real-bc7c7733fc50295d.jpg"
   ],
+  "lianyungang:kongwang-mountain": [
+    "/uploads/real/kongwang-mountain-1.jpg", "/uploads/real/kongwang-mountain-2.jpg", "/uploads/real/kongwang-mountain-3.jpg",
+    "/uploads/real/kongwang-mountain-4.jpg", "/uploads/real/kongwang-mountain-5.jpg", "/uploads/real/kongwang-mountain-6.jpg",
+    "/uploads/real/kongwang-mountain-7.jpg", "/uploads/real/kongwang-mountain-8.jpg"
+  ],
+  "lianyungang:haizhou-ancient-town": [
+    "/uploads/real/haizhou-ancient-town-1.jpg", "/uploads/real/haizhou-ancient-town-2.jpg", "/uploads/real/haizhou-ancient-town-3.jpg",
+    "/uploads/real/haizhou-ancient-town-4.jpg", "/uploads/real/haizhou-ancient-town-5.jpg", "/uploads/real/haizhou-ancient-town-6.jpg",
+    "/uploads/real/haizhou-ancient-town-7.jpg", "/uploads/real/haizhou-ancient-town-8.jpg", "/uploads/real/haizhou-ancient-town-9.jpg",
+    "/uploads/real/haizhou-ancient-town-10.jpg"
+  ],
+  "lianyungang:dayi-mountain": [
+    "/uploads/real/dayi-mountain-1.jpg", "/uploads/real/dayi-mountain-2.jpg", "/uploads/real/dayi-mountain-3.jpg"
+  ],
   "huaian:zhou-enlai-memorial": [
     "/uploads/gallery/city-huaian-41059b6d520b.jpg",
     "/uploads/gallery/city-huaian-00a24edbeb7b.jpg",
@@ -806,6 +820,7 @@
       if (city.id === "changzhou" && ["china-dinosaur-park", "tianning-temple", "qingguo-lane", "yancheng-spring-autumn", "fantawild-changzhou", "tianmu-lake", "changzhou-museum"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "suzhou" && ["humble-administrators-garden", "tiger-hill", "pingjiang-road", "lingering-garden", "suzhou-museum", "shantang-street", "tongli-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "lianyungang" && ["kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
     });
   });
 })();

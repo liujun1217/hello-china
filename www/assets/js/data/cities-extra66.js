@@ -378,3 +378,111 @@
     { stops: [{ id: "zilang-lake", hours: 1.5, transport: "taxi" }] }
   ];
 })();
+/* Lianyungang expansion: five more attractions and a six-day route. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "lianyungang";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "lianyungang-old-street", zh: "连云港老街", kind: "lane", palette: "dusk", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/lianyungang-old-street-1.jpg", "/uploads/real/lianyungang-old-street-2.jpg", "/uploads/real/lianyungang-old-street-3.jpg", "/uploads/real/lianyungang-old-street-4.jpg", "/uploads/real/lianyungang-old-street-5.jpg", "/uploads/real/lianyungang-old-street-6.jpg", "/uploads/real/lianyungang-old-street-7.jpg", "/uploads/real/lianyungang-old-street-8.jpg", "/uploads/real/lianyungang-old-street-9.jpg", "/uploads/real/lianyungang-old-street-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Lianyungang Old Street", es: "Calle Antigua de Lianyungang", ja: "連雲港老街", ko: "롄윈강 옛거리", fr: "Vieille rue de Lianyungang", de: "Altstraße Lianyungang", ru: "Старая улица Ляньюньгана", ar: "شارع ليانيونغانغ القديم" },
+      blurb: {
+        en: "A hillside historic street of Republican-era buildings, stone steps, cafés and harbour views.",
+        es: "Una calle histórica en una colina con edificios de la época republicana, escaleras de piedra, cafés y vistas al puerto.",
+        ja: "丘の上の歴史ある通り。民国期の建物、石段、カフェ、港の眺めがあります。",
+        ko: "언덕의 역사 거리. 중화민국 시기 건물, 돌계단, 카페, 항구 전망이 있습니다.",
+        fr: "Une rue historique sur une colline avec des bâtiments de l'époque républicaine, des escaliers de pierre, des cafés et des vues sur le port.",
+        de: "Eine historische Straße am Hang mit Gebäuden aus der Republikzeit, Steintreppen, Cafés und Hafenblick.",
+        ru: "Историческая улица на холме с домами республиканской эпохи, каменными лестницами, кафе и видом на порт.",
+        ar: "شارع تاريخي على تل بمبانٍ من العهد الجمهوري ودرجات حجرية ومقاهٍ وإطلالات على الميناء."
+      }
+    },
+    {
+      id: "yuwan-scenic-area", zh: "渔湾", kind: "canyon", palette: "jade", hours: 3, ticket: "¥40",
+      photos: ["/uploads/real/yuwan-scenic-area-1.jpg", "/uploads/real/yuwan-scenic-area-2.jpg", "/uploads/real/yuwan-scenic-area-3.jpg", "/uploads/real/yuwan-scenic-area-4.jpg", "/uploads/real/yuwan-scenic-area-5.jpg", "/uploads/real/yuwan-scenic-area-6.jpg", "/uploads/real/yuwan-scenic-area-7.jpg", "/uploads/real/yuwan-scenic-area-8.jpg", "/uploads/real/yuwan-scenic-area-9.jpg", "/uploads/real/yuwan-scenic-area-10.jpg"], photoCredit: "Bing Images",
+      name: { en: "Yuwan Scenic Area", es: "Área Escénica de Yuwan", ja: "漁湾風景区", ko: "위완 풍경구", fr: "Site panoramique de Yuwan", de: "Yuwan-Landschaftsgebiet", ru: "Живописный район Юйвань", ar: "منطقة يوان السياحية" },
+      blurb: {
+        en: "A mountain stream valley with waterfalls, pools and forest trails, popular for summer walks.",
+        es: "Un valle de montaña con cascadas, pozas y senderos forestales, popular para caminar en verano.",
+        ja: "滝、淵、森の道がある渓谷。夏の散策に人気です。",
+        ko: "폭포, 못, 숲길이 있는 계곡. 여름 산책으로 인기 있습니다.",
+        fr: "Une vallée de montagne avec cascades, bassins et sentiers forestiers, prisée en été.",
+        de: "Ein Bergtal mit Wasserfällen, Becken und Waldwegen, beliebt für Sommerspaziergänge.",
+        ru: "Горная долина с водопадами, водоёмами и лесными тропами, популярная летом.",
+        ar: "وادٍ جبلي بشلالات وبرك وممرات غابات، شهير للتنزه صيفاً."
+      }
+    },
+    {
+      id: "taohuajian", zh: "桃花涧", kind: "canyon", palette: "jade", hours: 2, ticket: "¥30", photosPending: true,
+      photos: ["/uploads/real/taohuajian-1.jpg", "/uploads/real/taohuajian-2.jpg"], photoCredit: "360 Images",
+      name: { en: "Taohuajian", es: "Taohuajian", ja: "桃花澗", ko: "타오화젠", fr: "Taohuajian", de: "Taohuajian", ru: "Таохуацзянь", ar: "تاوهواجيان" },
+      blurb: {
+        en: "A wooded valley known for spring peach blossom, clear streams and granite boulders.",
+        es: "Un valle boscoso conocido por sus melocotoneros en flor, arroyos claros y bloques de granito.",
+        ja: "春の桃の花、清流、花崗岩の岩で知られる森の谷。",
+        ko: "봄 복사꽃, 맑은 계곡, 화강암 바위로 유명한 숲 계곡.",
+        fr: "Une vallée boisée connue pour ses pêchers en fleurs, ses ruisseaux clairs et ses blocs de granit.",
+        de: "Ein bewaldetes Tal, bekannt für Frühlingspfirsichblüten, klare Bäche und Granitfelsen.",
+        ru: "Лесистая долина, известная весенним цветением персиков, чистыми ручьями и гранитными валунами.",
+        ar: "وادٍ حرجي يشتهر بزهور الخوخ الربيعية والجداول الصافية وصخور الغرانيت."
+      }
+    },
+    {
+      id: "minzhu-road", zh: "民主路老街", kind: "lane", palette: "clay", hours: 1.5, ticket: "free", photosPending: true,
+      photos: ["/uploads/real/minzhu-road-1.jpg", "/uploads/real/minzhu-road-2.jpg"], photoCredit: "360 Images",
+      name: { en: "Minzhu Road Old Street", es: "Calle Antigua Minzhu", ja: "民主路老街", ko: "민주루 옛거리", fr: "Vieille rue Minzhu", de: "Altstraße Minzhu", ru: "Старая улица Миньчжу", ar: "شارع مينجو القديم" },
+      blurb: {
+        en: "A restored old commercial street with shophouses, local snacks and evening lights.",
+        es: "Una antigua calle comercial restaurada con casas de tiendas, aperitivos locales y luces nocturnas.",
+        ja: "商店、地元の軽食、夜の灯りが並ぶ、再整備された古い商業通り。",
+        ko: "상점, 향토 간식, 야경이 있는 복원된 옛 상업 거리.",
+        fr: "Une ancienne rue commerçante restaurée avec boutiques, snacks locaux et lumières du soir.",
+        de: "Eine restaurierte alte Geschäftsstraße mit Ladenhäusern, lokalen Snacks und Abendbeleuchtung.",
+        ru: "Восстановленная старая торговая улица с лавками, местными закусками и вечерней подсветкой.",
+        ar: "شارع تجاري قديم مرمم بمتاجر ووجبات خفيفة محلية وإضاءة مسائية."
+      }
+    },
+    {
+      id: "donghai-crystal-city", zh: "东海水晶城", kind: "palace", palette: "mist", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/donghai-crystal-city-1.jpg", "/uploads/real/donghai-crystal-city-2.jpg", "/uploads/real/donghai-crystal-city-3.jpg", "/uploads/real/donghai-crystal-city-4.jpg", "/uploads/real/donghai-crystal-city-5.jpg", "/uploads/real/donghai-crystal-city-6.jpg"], photoCredit: "360 Images",
+      name: { en: "Donghai Crystal City", es: "Ciudad del Cristal de Donghai", ja: "東海水晶城", ko: "둥하이 수정성", fr: "Cité du cristal de Donghai", de: "Donghai-Kristallstadt", ru: "Город хрусталя Дунхай", ar: "مدينة الكريستال في دونغهاي" },
+      blurb: {
+        en: "A large crystal market and museum in Donghai, with exhibitions and shops selling local quartz.",
+        es: "Un gran mercado y museo del cristal en Donghai, con exposiciones y tiendas de cuarzo local.",
+        ja: "東海の大型水晶市場と博物館。展示と地元の石英販売店があります。",
+        ko: "둥하이의 대형 수정 시장과 박물관. 전시와 현지 석영 상점이 있습니다.",
+        fr: "Un grand marché et musée du cristal à Donghai, avec expositions et boutiques de quartz local.",
+        de: "Ein großer Kristallmarkt und Museum in Donghai mit Ausstellungen und Läden für lokalen Quarz.",
+        ru: "Большой хрустальный рынок и музей в Дунхае с выставками и магазинами местного кварца.",
+        ar: "سوق ومتحف كبير للكريستال في دونغهاي بمعارض ومتاجر للكوارتز المحلي."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "huaguo-mountain", hours: 3, transport: "taxi" },
+      { id: "kongwang-mountain", hours: 2, transport: "taxi" },
+      { id: "haizhou-ancient-town", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "liandao-beach", hours: 3, transport: "taxi" },
+      { id: "yuntai-mountain", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [{ id: "dayi-mountain", hours: 2.5, transport: "taxi" }] },
+    { stops: [
+      { id: "lianyungang-old-street", hours: 1.5, transport: "taxi" },
+      { id: "minzhu-road", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "yuwan-scenic-area", hours: 3, transport: "taxi" },
+      { id: "taohuajian", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [{ id: "donghai-crystal-city", hours: 1.5, transport: "taxi" }] }
+  ];
+})();
