@@ -1753,3 +1753,106 @@
     { stops: [{ id: "hankou-riverside", hours: 2, transport: "taxi" }] }
   ];
 })();
+
+/* Changsha expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "changsha";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "tianxin-pavilion", zh: "天心阁", kind: "palace", palette: "clay", hours: 1.5, ticket: "¥32", photos: [], photosPending: true,
+      name: { en: "Tianxin Pavilion", es: "Pabellón Tianxin", ja: "天心閣", ko: "톈신각", fr: "Pavillon Tianxin", de: "Tianxin-Pavillon", ru: "Павильон Тяньсинь", ar: "جناح تيانشين" },
+      blurb: {
+        en: "A Ming-style city-wall pavilion in central Changsha, with old bricks, a small museum and views over the city.",
+        es: "Un pabellón de muralla de estilo Ming en el centro de Changsha, con ladrillos antiguos, un pequeño museo y vistas de la ciudad.",
+        ja: "長沙中心部の明風城壁の楼閣。古いれんが、小さな博物館、街の眺めがあります。",
+        ko: "창사 중심의 명나라 양식 성벽 누각. 오래된 벽돌, 작은 박물관, 도시 전망이 있습니다.",
+        fr: "Un pavillon de rempart de style Ming au centre de Changsha, avec briques anciennes, petit musée et vues sur la ville.",
+        de: "Ein Stadtmauerpavillon im Ming-Stil im Zentrum von Changsha mit alten Ziegeln, kleinem Museum und Stadtblick.",
+        ru: "Павильон на городской стене в стиле Мин в центре Чанша со старым кирпичом, музеем и видом на город.",
+        ar: "جناح على سور المدينة على طراز مينغ وسط تشانغشا بطوب قديم ومتحف صغير وإطلالات على المدينة."
+      }
+    },
+    {
+      id: "tongguanyao", zh: "铜官窑古镇", kind: "water", palette: "clay", hours: 2.5, ticket: "¥80", photos: [], photosPending: true,
+      name: { en: "Tongguanyao Ancient Town", es: "Ciudad Antigua de Tongguanyao", ja: "銅官窯古鎮", ko: "퉁관야오 고진", fr: "Vieille ville de Tongguanyao", de: "Altstadt Tongguanyao", ru: "Древний город Тунгуаньяо", ar: "بلدة تونغغوانياو القديمة" },
+      blurb: {
+        en: "A riverside ceramics town with kiln sites, reconstructed streets, pottery workshops and evening shows.",
+        es: "Una villa cerámica junto al río con hornos, calles reconstruidas, talleres de alfarería y espectáculos nocturnos.",
+        ja: "川辺の陶磁器の町。窯跡、再建された通り、陶芸工房、夜のショーがあります。",
+        ko: "강변 도자기 마을. 가마터, 복원 거리, 도자기 공방, 야간 공연이 있습니다.",
+        fr: "Une ville céramique au bord de la rivière avec fours, rues reconstruites, ateliers de poterie et spectacles du soir.",
+        de: "Eine Keramikstadt am Fluss mit Brennöfen, rekonstruierten Straßen, Töpferwerkstätten und Abendshows.",
+        ru: "Прибрежный керамический городок с печами, восстановленными улицами, гончарными мастерскими и вечерними шоу.",
+        ar: "بلدة خزف على النهر بأفران ورشوارع معاد بناؤها وورش فخار وعروض مسائية."
+      }
+    },
+    {
+      id: "jinggang-ancient-town", zh: "靖港古镇", kind: "water", palette: "clay", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Jinggang Ancient Town", es: "Ciudad Antigua de Jinggang", ja: "靖港古鎮", ko: "징강 고진", fr: "Vieille ville de Jinggang", de: "Altstadt Jinggang", ru: "Древний город Цзинган", ar: "بلدة جينغغانغ القديمة" },
+      blurb: {
+        en: "An old canal port on the Wei River with stone streets, guild halls, temples and preserved waterfront houses.",
+        es: "Un antiguo puerto de canal en el río Wei con calles de piedra, salones gremiales, templos y casas junto al agua.",
+        ja: "潙水の古い運河港。石畳、会館、寺、水辺の古民家が残ります。",
+        ko: "웨이수이의 옛 운하 항구. 돌길, 회관, 사원, 물가 고택이 남아 있습니다.",
+        fr: "Un ancien port de canal sur la rivière Wei avec rues de pierre, halls de guildes, temples et maisons au bord de l'eau.",
+        de: "Ein alter Kanalhafen am Wei-Fluss mit Steinstraßen, Gildenhallen, Tempeln und erhaltenen Uferhäusern.",
+        ru: "Старый канальный порт на реке Вэй с каменными улицами, гильдейскими залами, храмами и домами у воды.",
+        ar: "ميناء قنوات قديم على نهر وي بشوارع حجرية وقاعات نقابات ومعابد ومنازل محفوظة على الماء."
+      }
+    },
+    {
+      id: "yanghu-wetland", zh: "洋湖湿地公园", kind: "water", palette: "jade", hours: 2.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Yanghu Wetland Park", es: "Parque de Humedales de Yanghu", ja: "洋湖湿地公園", ko: "양후 습지공원", fr: "Parc de zones humides de Yanghu", de: "Yanghu-Feuchtpark", ru: "Парк водно-болотных угодий Янху", ar: "حديقة مستنقعات يانغهو" },
+      blurb: {
+        en: "A large urban wetland south of the river with lakes, reed beds, cycling paths and a sculpture park.",
+        es: "Un gran humedal urbano al sur del río con lagos, cañaverales, carriles para bicicletas y un parque de esculturas.",
+        ja: "川の南にある大都市湿地。湖、葦原、サイクリングコース、彫刻公園があります。",
+        ko: "강 남쪽의 대형 도시 습지. 호수, 갈대밭, 자전거길, 조각공원이 있습니다.",
+        fr: "Une grande zone humide urbaine au sud du fleuve avec lacs, roseaux, pistes cyclables et parc de sculptures.",
+        de: "Ein großes städtisches Feuchtgebiet südlich des Flusses mit Seen, Schilf, Radwegen und Skulpturenpark.",
+        ru: "Большое городское водно-болотное угодье к югу от реки с озёрами, тростником, велодорожками и парком скульптур.",
+        ar: "أراضٍ رطبة حضرية كبيرة جنوب النهر ببحيرات وقصب ومسارات دراجات وحديقة منحوتات."
+      }
+    },
+    {
+      id: "changsha-window-world", zh: "长沙世界之窗", kind: "palace", palette: "dusk", hours: 4, ticket: "¥200", photos: [], photosPending: true,
+      name: { en: "Changsha Window of the World", es: "Window of the World de Changsha", ja: "長沙世界の窓", ko: "창사 세계의 창", fr: "Window of the World de Changsha", de: "Changsha Window of the World", ru: "Окно в мир Чанша", ar: "نافذة العالم تشانغشا" },
+      blurb: {
+        en: "A theme park with miniature world landmarks, thrill rides, water shows and family entertainment.",
+        es: "Un parque temático con monumentos mundiales en miniatura, atracciones fuertes, espectáculos acuáticos y ocio familiar.",
+        ja: "世界の名所のミニチュア、絶叫マシン、ウォーターショー、家族向け娯楽があるテーマパーク。",
+        ko: "세계 명소 미니어처, 놀이기구, 물 공연, 가족 오락이 있는 테마파크.",
+        fr: "Un parc à thème avec monuments du monde en miniature, attractions à sensations, spectacles aquatiques et divertissement familial.",
+        de: "Ein Freizeitpark mit Miniatur-Weltsehenswürdigkeiten, Thrill-Rides, Wassershows und Familienunterhaltung.",
+        ru: "Тематический парк с миниатюрами мировых достопримечательностей, экстремальными аттракционами, водными шоу и семейными развлечениями.",
+        ar: "حديقة موضوعية بمعالم عالمية مصغرة وألعاب مثيرة وعروض مائية وترفيه عائلي."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "yuelu-academy", hours: 2, transport: "taxi" },
+      { id: "yuelu-mountain", hours: 2.5, transport: "walk" },
+      { id: "orange-isle", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "hunan-museum", hours: 2.5, transport: "taxi" },
+      { id: "taiping-old-street", hours: 1.5, transport: "taxi" },
+      { id: "tianxin-pavilion", hours: 1.5, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "tongguanyao", hours: 2.5, transport: "taxi" },
+      { id: "jinggang-ancient-town", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "yanghu-wetland", hours: 2.5, transport: "taxi" },
+      { id: "changsha-window-world", hours: 4, transport: "taxi" }
+    ] }
+  ];
+})();
