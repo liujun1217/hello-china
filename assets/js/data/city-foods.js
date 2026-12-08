@@ -578,7 +578,8 @@
     emeishan: [
       F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
       F("叶儿粑", "Leaf-wrapped rice cakes", "Glutinous rice cakes wrapped in leaves, filled with pork or sweet bean."),
-      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce.")
+      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce."),
+      F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, liver and vegetables in a chilli-oil broth.", "/uploads/real/bing-ems-bobo-2.jpg", "Bing Images"),
     ],
     wudangshan: [
       F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic."),
