@@ -8,8 +8,8 @@
 
   city.attractions.push(
     {
-      id: "nianhua-bay", zh: "拈花湾", kind: "garden", palette: "dusk", hours: 3, ticket: "¥120", photosPending: true,
-      photos: ["/uploads/real/bing-wx-nianhua-1.jpg"], photoCredit: "Bing Images",
+      id: "nianhua-bay", zh: "拈花湾", kind: "garden", palette: "dusk", hours: 3, ticket: "¥120",
+      photos: ["/uploads/real/nianhua-bay-1.jpg", "/uploads/real/nianhua-bay-2.jpg", "/uploads/real/nianhua-bay-3.jpg", "/uploads/real/nianhua-bay-4.jpg", "/uploads/real/nianhua-bay-5.jpg", "/uploads/real/nianhua-bay-6.jpg", "/uploads/real/nianhua-bay-7.jpg", "/uploads/real/nianhua-bay-8.jpg", "/uploads/real/nianhua-bay-9.jpg", "/uploads/real/nianhua-bay-10.jpg"], photoCredit: "Bing Images",
       name: { en: "Nianhua Bay", es: "Bahía Nianhua", ja: "拈花湾", ko: "녠화만", fr: "Baie de Nianhua", de: "Nianhua-Bucht", ru: "Бухта Няньхуа", ar: "خليج نيان هوا" },
       blurb: {
         en: "A Zen-themed resort of wooden buildings, gardens, teahouses and evening light shows beside Taihu Lake.",
