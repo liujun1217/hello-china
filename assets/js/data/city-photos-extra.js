@@ -113,9 +113,14 @@
     "/uploads/real/ming-xiaoling-8.jpg"
   ],
   "nanjing:confucius-temple": [
-    "/uploads/gallery/city-nanjing-c240424f7dc8.jpg",
-    "/uploads/gallery/city-nanjing-91cf351e31d3.jpg",
-    "/uploads/gallery/city-nanjing-06f5866c0314.jpg"
+    "/uploads/real/confucius-temple-1.jpg",
+    "/uploads/real/confucius-temple-2.jpg",
+    "/uploads/real/confucius-temple-3.jpg",
+    "/uploads/real/confucius-temple-4.jpg",
+    "/uploads/real/confucius-temple-5.jpg",
+    "/uploads/real/confucius-temple-6.jpg",
+    "/uploads/real/confucius-temple-7.jpg",
+    "/uploads/real/confucius-temple-8.jpg"
   ],
   "wuxi:lingshan-buddha": [
     "/uploads/gallery/city-wuxi-847657bc258d.jpg",
@@ -657,6 +662,7 @@
       if (city.id === "taipei" && a.id === "taipei-101") a.photoCredit = "User-provided";
       if (city.id === "taipei" && a.id === "national-palace-museum") a.photoCredit = "User-provided";
       if (city.id === "nanjing" && a.id === "ming-xiaoling") a.photoCredit = "User-provided";
+      if (city.id === "nanjing" && a.id === "confucius-temple") a.photoCredit = "User-provided";
     });
   });
 })();
