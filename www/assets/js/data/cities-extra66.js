@@ -1240,3 +1240,106 @@
     { stops: [{ id: "yangliuqing", hours: 2, transport: "taxi" }] }
   ];
 })();
+
+/* Shijiazhuang expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "shijiazhuang";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "longxing-temple", zh: "隆兴寺", kind: "temple", palette: "clay", hours: 2, ticket: "¥50", photos: [], photosPending: true,
+      name: { en: "Longxing Temple", es: "Templo Longxing", ja: "隆興寺", ko: "룽싱사", fr: "Temple Longxing", de: "Longxing-Tempel", ru: "Храм Лунсин", ar: "معبد لونغشينغ" },
+      blurb: {
+        en: "A major Buddhist temple in Zhengding with a huge bronze Guanyin, Song halls and one of China's oldest rotating libraries.",
+        es: "Un importante templo budista en Zhengding con una enorme Guan Yin de bronce, salas Song y una de las bibliotecas giratorias más antiguas de China.",
+        ja: "正定の大寺院。巨大な銅の観音像、宋の堂宇、中国最古級の回転蔵があります。",
+        ko: "정딩의 큰 불교 사원. 거대한 청동 관음상, 송나라 전각, 중국에서 가장 오래된 회전 장경각이 있습니다.",
+        fr: "Un grand temple bouddhiste à Zhengding avec une immense Guanyin de bronze, des salles Song et l'une des plus anciennes bibliothèques rotatives de Chine.",
+        de: "Ein bedeutender buddhistischer Tempel in Zhengding mit riesiger bronze Guanyin, Song-Hallen und einer der ältesten drehbaren Bibliotheken Chinas.",
+        ru: "Крупный буддийский храм в Чжэндине с огромной бронзовой Гуаньинь, залами Сун и одной из старейших вращающихся библиотек Китая.",
+        ar: "معبد بوذي كبير في تشنغدينغ بتمثال غوانيين برونزي ضخم وقاعات سونغ ومن أقدم المكتبات الدوارة في الصين."
+      }
+    },
+    {
+      id: "rongguo-mansion", zh: "荣国府", kind: "palace", palette: "clay", hours: 2, ticket: "¥40", photos: [], photosPending: true,
+      name: { en: "Rongguo Mansion", es: "Mansión Rongguo", ja: "栄国府", ko: "룽궈푸", fr: "Manoir Rongguo", de: "Rongguo-Anwesen", ru: "Усадьба Жунго", ar: "قصر رونغقوه" },
+      blurb: {
+        en: "A Qing-style mansion built for the TV adaptation of Dream of the Red Chamber, with courtyards and period interiors.",
+        es: "Una mansión de estilo Qing construida para la adaptación televisiva de Sueño en el pabellón rojo, con patios e interiores de época.",
+        ja: "『紅楼夢』テレビドラマのために建てられた清風の邸宅。中庭と時代室内があります。",
+        ko: "텔레비전 드라마 홍루몽을 위해 지은 청나라 양식 저택. 안뜰과 시대 실내가 있습니다.",
+        fr: "Un manoir de style Qing construit pour l'adaptation télévisée du Rêve dans le pavillon rouge, avec cours et intérieurs d'époque.",
+        de: "Ein Herrenhaus im Qing-Stil, erbaut für die Fernsehadaption von Der Traum der roten Kammer, mit Höfen und historischen Interieurs.",
+        ru: "Усадьба в стиле Цин, построенная для телеадаптации «Сна в красном тереме», с дворами и историческими интерьерами.",
+        ar: "قصر على طراز تشينغ بُني لمسلسل حلم الغرفة الحمراء، بأفنية وديكورات داخلية تاريخية."
+      }
+    },
+    {
+      id: "baoduzhai", zh: "抱犊寨", kind: "mountain", palette: "jade", hours: 3, ticket: "¥65", photos: [], photosPending: true,
+      name: { en: "Baoduzhai", es: "Baoduzhai", ja: "抱犢寨", ko: "바오두자이", fr: "Baoduzhai", de: "Baoduzhai", ru: "Баодучжай", ar: "باودوتشاي" },
+      blurb: {
+        en: "A flat-topped mountain fortress west of the city with cliff walks, old walls and panoramic views over the plain.",
+        es: "Una fortaleza de montaña de cima plana al oeste de la ciudad con paseos por acantilados, murallas y vistas a la llanura.",
+        ja: "市西の平らな山頂の要塞。崖の遊歩道、古い城壁、平野の眺めがあります。",
+        ko: "도시 서쪽의 평평한 산성. 절벽 산책로, 옛 성벽, 평원 전망이 있습니다.",
+        fr: "Une forteresse de montagne à sommet plat à l'ouest de la ville, avec sentiers de falaise, remparts et vues sur la plaine.",
+        de: "Eine Bergfestung mit flachem Gipfel westlich der Stadt, mit Klippenwegen, alten Mauern und Blick über die Ebene.",
+        ru: "Горная крепость с плоской вершиной к западу от города: тропы по скалам, старые стены и вид на равнину.",
+        ar: "قلعة جبلية مسطحة القمة غرب المدينة بممرات جرفية وأسوار قديمة وإطلالات على السهل."
+      }
+    },
+    {
+      id: "zhangshiyan", zh: "嶂石岩", kind: "canyon", palette: "stone", hours: 4, ticket: "¥70", photos: [], photosPending: true,
+      name: { en: "Zhangshiyan", es: "Zhangshiyan", ja: "嶂石岩", ko: "장스옌", fr: "Zhangshiyan", de: "Zhangshiyan", ru: "Чжаншиянь", ar: "تشانغشييان" },
+      blurb: {
+        en: "A red sandstone canyon landscape with towering cliffs, slot gorges and forest trails in the Taihang Mountains.",
+        es: "Un paisaje de cañones de arenisca roja con acantilados, gargantas y senderos en las montañas Taihang.",
+        ja: "太行山脈の赤い砂岩の峡谷。切り立った崖、細い峡谷、森の道があります。",
+        ko: "타이항산맥의 붉은 사암 협곡. 우뚝 솟은 절벽, 좁은 협곡, 숲길이 있습니다.",
+        fr: "Un paysage de canyons de grès rouge avec falaises, gorges étroites et sentiers forestiers dans les monts Taihang.",
+        de: "Eine Rothsandstein-Schluchtlandschaft mit hohen Klippen, engen Schluchten und Waldwegen im Taihang-Gebirge.",
+        ru: "Ландшафт красных песчаниковых каньонов с отвесными скалами, ущельями и лесными тропами в горах Тайханшань.",
+        ar: "مشهد أخاديد من الحجر الرملي الأحمر بجروف شاهقة وممرات ضيقة وممرات غابات في جبال تايهانغ."
+      }
+    },
+    {
+      id: "tuoliang", zh: "驼梁", kind: "mountain", palette: "jade", hours: 4, ticket: "¥65", photos: [], photosPending: true,
+      name: { en: "Tuoliang", es: "Tuoliang", ja: "駝梁", ko: "투오량", fr: "Tuoliang", de: "Tuoliang", ru: "Толян", ar: "توليانتغ" },
+      blurb: {
+        en: "A high forested mountain on the Shanxi border with alpine meadows, waterfalls and cool summer trails.",
+        es: "Una alta montaña boscosa en la frontera con Shanxi con praderas alpinas, cascadas y senderos frescos de verano.",
+        ja: "山西省境の高い森林山。高山草原、滝、涼しい夏の道があります。",
+        ko: "산시성 경계의 높은 숲산. 고산 초원, 폭포, 시원한 여름 길이 있습니다.",
+        fr: "Une haute montagne boisée à la frontière du Shanxi avec prairies alpines, cascades et sentiers frais en été.",
+        de: "Ein hoher bewaldeter Berg an der Shanxi-Grenze mit Almen, Wasserfällen und kühlen Sommerwegen.",
+        ru: "Высокая лесистая гора на границе с Шаньси с альпийскими лугами, водопадами и прохладными летними тропами.",
+        ar: "جبل حرجي مرتفع على حدود شانشي بمراعٍ ألبية وشلالات وممرات صيفية باردة."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "zhaozhou-bridge", hours: 2, transport: "taxi" },
+      { id: "zhengding-ancient-city", hours: 2.5, transport: "taxi" },
+      { id: "longxing-temple", hours: 2, transport: "walk" }
+    ] },
+    { stops: [
+      { id: "hebei-museum", hours: 2, transport: "taxi" },
+      { id: "rongguo-mansion", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [{ id: "xibaipo", hours: 3, transport: "taxi" }] },
+    { stops: [
+      { id: "cangyan-mountain", hours: 3, transport: "taxi" },
+      { id: "baoduzhai", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "zhangshiyan", hours: 4, transport: "taxi" },
+      { id: "tuoliang", hours: 4, transport: "taxi" }
+    ] }
+  ];
+})();
