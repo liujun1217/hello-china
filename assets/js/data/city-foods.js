@@ -158,9 +158,9 @@
       F("八股油条", "Eight-strand youtiao", "A twisted fried dough stick, crisp outside and airy inside.", "/uploads/real/bing-xz-youtiao-3.jpg", "Bing Images"),
     ],
     changzhou: [
-      F("天目湖鱼头", "Tianmu Lake fish head", "A rich fish-head soup from Tianmu Lake, served with noodles."),
-      F("银丝面", "Silver-thread noodles", "Very fine noodles in a clear, savoury broth."),
-      F("常州大麻糕", "Changzhou sesame cake", "Flaky sweet or savoury pastry topped with sesame seeds."),
+      F("天目湖鱼头", "Tianmu Lake fish head", "A rich fish-head soup from Tianmu Lake, served with noodles.", "/uploads/real/bing-cz-fishhead-1.jpg", "360 Images"),
+      F("银丝面", "Silver-thread noodles", "Very fine noodles in a clear, savoury broth.", "/uploads/real/bing-cz-noodle-1.jpg", "360 Images"),
+      F("常州大麻糕", "Changzhou sesame cake", "Flaky sweet or savoury pastry topped with sesame seeds.", "/uploads/real/bing-cz-cake-1.jpg", "360 Images"),
       F("常州萝卜干", "Changzhou pickled radish", "Crisp, savoury pickled radish strips, a local breakfast side.", "/uploads/real/bing-cz-radish-2.jpg", "Bing Images"),
       F("溧阳扎肝", "Liyang zhagan", "Pork, liver and tofu skin tied together and braised in soy sauce.", "/uploads/real/bing-cz-zhagan-1.jpg", "Bing Images"),
       F("常州糟扣肉", "Changzhou fermented pork", "Pork belly steamed with fermented rice wine lees until tender.", "/uploads/real/bing-cz-zaokou-3.jpg", "Bing Images"),
