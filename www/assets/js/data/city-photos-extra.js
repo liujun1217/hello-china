@@ -72,9 +72,9 @@
     "/uploads/real/ruins-st-pauls-2.jpg"
   ],
   "macau:senado-square": [
-    "/uploads/gallery/spot-f7eff0e747a8858d.jpg",
-    "/uploads/gallery/spot-953f16682e34d9fa.jpg",
-    "/uploads/gallery/city-macau-a91ebb92c18c.jpg"
+    "/uploads/real/senado-square-1.jpg",
+    "/uploads/real/senado-square-2.jpg",
+    "/uploads/real/senado-square-3.jpg"
   ],
   "macau:macau-tower": [
     "/uploads/gallery/spot-9edea69d53d13c88.jpg",
@@ -647,6 +647,7 @@
       if (city.id === "hangzhou" && a.id === "longjing-tea") a.photoCredit = "User-provided";
       if (city.id === "hong-kong" && a.id === "tian-tan-buddha") a.photoCredit = "User-provided";
       if (city.id === "macau" && a.id === "ruins-st-pauls") a.photoCredit = "User-provided";
+      if (city.id === "macau" && a.id === "senado-square") a.photoCredit = "User-provided";
     });
   });
 })();
