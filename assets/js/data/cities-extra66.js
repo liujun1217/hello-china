@@ -267,3 +267,114 @@
     ] }
   ];
 })();
+/* Nantong expansion: five more attractions and a six-day route. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "nantong";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "seyuan", zh: "啬园", kind: "garden", palette: "jade", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/seyuan-1.jpg", "/uploads/real/seyuan-2.jpg", "/uploads/real/seyuan-3.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Seyuan Garden", es: "Jardín Seyuan", ja: "嗇園", ko: "서위안", fr: "Jardin Seyuan", de: "Seyuan-Garten", ru: "Сад Сэюань", ar: "حديقة سيه يوان" },
+      blurb: {
+        en: "The tomb garden of industrialist Zhang Jian, with tall trees, lakes, memorial halls and seasonal flowers.",
+        es: "El jardín-tumba del industrial Zhang Jian, con árboles altos, lagos, salas conmemorativas y flores de temporada.",
+        ja: "実業家・張謇の墓園。高木、湖、記念館、季節の花があります。",
+        ko: "실업가 장젠의 묘원. 큰 나무, 호수, 기념관, 계절꽃이 있습니다.",
+        fr: "Le jardin-tombeau de l'industriel Zhang Jian, avec de grands arbres, des lacs, des salles commémoratives et des fleurs saisonnières.",
+        de: "Der Grabggarten des Industriellen Zhang Jian mit hohen Bäumen, Seen, Gedenkhallen und saisonalen Blumen.",
+        ru: "Мемориальный сад промышленника Чжан Цзяня с высокими деревьями, озёрами, залами памяти и сезонными цветами.",
+        ar: "حديقة ضريح الصناعي تشانغ جيان بأشجار عالية وبحيرات وقاعات تذكارية وزهور موسمية."
+      }
+    },
+    {
+      id: "nantong-textile-museum", zh: "南通纺织博物馆", kind: "palace", palette: "mist", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/nantong-textile-museum-1.jpg", "/uploads/real/nantong-textile-museum-2.jpg", "/uploads/real/nantong-textile-museum-3.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Nantong Textile Museum", es: "Museo Textil de Nantong", ja: "南通紡織博物館", ko: "난퉁 방직 박물관", fr: "Musée du textile de Nantong", de: "Nantong-Textilmuseum", ru: "Музей текстиля Наньтуна", ar: "متحف النسيج في نانتونغ" },
+      blurb: {
+        en: "A museum in the former Dasheng cotton mill complex, tracing Nantong's textile industry and Zhang Jian's reforms.",
+        es: "Un museo en el antiguo complejo textil Dasheng, que recorre la industria textil de Nantong y las reformas de Zhang Jian.",
+        ja: "大生紗廠の旧施設にある博物館。南通の紡織業と張謇の改革をたどります。",
+        ko: "다성 방직 공장 옛 부지의 박물관. 난퉁 방직 산업과 장젠의 개혁을 보여줍니다.",
+        fr: "Un musée dans l'ancien complexe textile Dasheng, retraçant l'industrie textile de Nantong et les réformes de Zhang Jian.",
+        de: "Ein Museum im ehemaligen Dasheng-Baumwollwerk, das Nantongs Textilindustrie und Zhang Jians Reformen zeigt.",
+        ru: "Музей в бывшем хлопчатобумажном комплексе «Дашэн», посвящённый текстильной промышленности Наньтуна и реформам Чжан Цзяня.",
+        ar: "متحف في مجمع مصنع داشنغ القديم، يوثق صناعة النسيج في نانتونغ وإصلاحات تشانغ جيان."
+      }
+    },
+    {
+      id: "green-expo-garden", zh: "南通洲际绿博园", kind: "garden", palette: "jade", hours: 3, ticket: "¥60",
+      photos: ["/uploads/real/green-expo-garden-1.jpg", "/uploads/real/green-expo-garden-2.jpg", "/uploads/real/green-expo-garden-3.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Nantong International Green Expo Garden", es: "Jardín Internacional Verde de Nantong", ja: "南通国際緑博園", ko: "난퉁 국제 그린 엑스포 가든", fr: "Jardin international vert de Nantong", de: "Internationaler Grüner Expo-Garten Nantong", ru: "Международный зелёный парк Наньтуна", ar: "حديقة نانتونغ الدولية الخضراء" },
+      blurb: {
+        en: "A large botanical garden with themed pavilions, flower fields, lakes and family attractions.",
+        es: "Un gran jardín botánico con pabellones temáticos, campos de flores, lagos y atracciones familiares.",
+        ja: "テーマ館、花畑、湖、家族向け施設がある大型植物園。",
+        ko: "테마관, 꽃밭, 호수, 가족 시설이 있는 대형 식물원.",
+        fr: "Un grand jardin botanique avec pavillons thématiques, champs de fleurs, lacs et attractions familiales.",
+        de: "Ein großer botanischer Garten mit Themenpavillons, Blumenfeldern, Seen und Familienattraktionen.",
+        ru: "Большой ботанический сад с тематическими павильонами, цветочными полями, озёрами и семейными аттракционами.",
+        ar: "حديقة نباتية كبيرة بأجنحة موضوعية وحقول زهور وبحيرات وألعاب عائلية."
+      }
+    },
+    {
+      id: "zilang-lake", zh: "紫琅湖", kind: "water", palette: "dusk", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/zilang-lake-1.jpg", "/uploads/real/zilang-lake-2.jpg", "/uploads/real/zilang-lake-3.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Zilang Lake", es: "Lago Zilang", ja: "紫琅湖", ko: "쯔랑호", fr: "Lac Zilang", de: "Zilang-See", ru: "Озеро Цзылан", ar: "بحيرة تسيلانغ" },
+      blurb: {
+        en: "A new city lake with a circular greenway, beaches, fountains and skyline views.",
+        es: "Un nuevo lago urbano con un sendero circular, playas, fuentes y vistas al horizonte.",
+        ja: "新しい都市の湖。環状の遊歩道、ビーチ、噴水、高層ビルの眺めがあります。",
+        ko: "새로운 도시 호수. 순환 산책로, 해변, 분수, 스카이라인 전망이 있습니다.",
+        fr: "Un nouveau lac urbain avec une promenade circulaire, des plages, des fontaines et des vues sur la skyline.",
+        de: "Ein neuer Stadtsee mit Rundweg, Stränden, Springbrunnen und Skyline-Blick.",
+        ru: "Новое городское озеро с кольцевой набережной, пляжами, фонтанами и видом на небоскрёбы.",
+        ar: "بحيرة مدينة حديثة بممر دائري وشواطئ ونوافير وإطلالات على الأفق."
+      }
+    },
+    {
+      id: "qidong-golden-beach", zh: "启东黄金海滩", kind: "water", palette: "dusk", hours: 2, ticket: "¥30",
+      photos: ["/uploads/real/qidong-golden-beach-1.jpg", "/uploads/real/qidong-golden-beach-2.jpg", "/uploads/real/qidong-golden-beach-3.jpg"], photoCredit: "Bing Images / 360 Images",
+      name: { en: "Qidong Golden Beach", es: "Playa Dorada de Qidong", ja: "啓東黄金海浜", ko: "치둥 골든 비치", fr: "Plage dorée de Qidong", de: "Qidong-Goldstrand", ru: "Золотой пляж Цидуна", ar: "شاطئ تشيدونغ الذهبي" },
+      blurb: {
+        en: "A Yellow Sea beach in Qidong with tidal flats, wind turbines and sunrise views.",
+        es: "Una playa del mar Amarillo en Qidong con marismas, aerogeneradores y vistas al amanecer.",
+        ja: "啓東の黄海のビーチ。干潟、風車、日の出の眺めがあります。",
+        ko: "치둥의 황해 해변. 갯벌, 풍력 발전기, 일출 전망이 있습니다.",
+        fr: "Une plage de la mer Jaune à Qidong avec vasières, éoliennes et vues au lever du soleil.",
+        de: "Ein Strand am Gelben Meer in Qidong mit Wattflächen, Windrädern und Sonnenaufgangsblick.",
+        ru: "Пляж Жёлтого моря в Цидуне с отмелями, ветряками и видом на рассвет.",
+        ar: "شاطئ على البحر الأصفر في تشيدونغ بمسطحات مدية وتوربينات هوائية وإطلالات الشروق."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "langshan", hours: 2.5, transport: "taxi" },
+      { id: "haohe-river", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "nantong-museum", hours: 2, transport: "taxi" },
+      { id: "seyuan", hours: 1.5, transport: "taxi" },
+      { id: "nantong-textile-museum", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "tangzha-ancient-town", hours: 1.5, transport: "taxi" },
+      { id: "nantong-wildlife-park", hours: 4, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "shuihui-garden", hours: 2, transport: "taxi" },
+      { id: "green-expo-garden", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "qidong-yuantuojiao", hours: 2, transport: "taxi" },
+      { id: "qidong-golden-beach", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [{ id: "zilang-lake", hours: 1.5, transport: "taxi" }] }
+  ];
+})();
