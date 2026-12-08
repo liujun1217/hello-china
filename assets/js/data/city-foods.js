@@ -570,7 +570,10 @@
     jiuzhaigou: [
       F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli."),
       F("青稞饼", "Highland barley cake", "A dense, nutty flatbread made from roasted barley flour."),
-      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple.")
+      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple."),
+      F("洋芋糍粑", "Potato ciba", "Pounded potato cakes pan-fried until crisp outside and soft within.", "/uploads/real/bing-jzg-potato-1.jpg", "Bing Images"),
+      F("羌族搅团", "Qiang stir", "A thick corn or buckwheat porridge served with chilli and pickles.", "/uploads/real/bing-jzg-qiang-2.jpg", "Bing Images"),
+      F("荞麦面", "Buckwheat noodles", "Earthy buckwheat noodles served cold or in a hot broth.", "/uploads/real/bing-jzg-buckwheat-3.jpg", "Bing Images"),
     ],
     emeishan: [
       F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
