@@ -177,19 +177,52 @@
     "/uploads/real/xihui-park-10.jpg"
   ],
   "xuzhou:guishan-han-tomb": [
-    "/uploads/gallery/city-xuzhou-36907833fde8.jpg",
-    "/uploads/gallery/city-xuzhou-ff9a73111014.jpg",
-    "/uploads/real/real-7422e7c02a2bcc19.jpg"
+    "/uploads/real/guishan-han-tomb-1.jpg", "/uploads/real/guishan-han-tomb-2.jpg", "/uploads/real/guishan-han-tomb-3.jpg",
+    "/uploads/real/guishan-han-tomb-4.jpg", "/uploads/real/guishan-han-tomb-5.jpg", "/uploads/real/guishan-han-tomb-6.jpg",
+    "/uploads/real/guishan-han-tomb-7.jpg", "/uploads/real/guishan-han-tomb-8.jpg", "/uploads/real/guishan-han-tomb-9.jpg",
+    "/uploads/real/guishan-han-tomb-10.jpg"
   ],
   "xuzhou:yunlong-lake": [
-    "/uploads/gallery/spot-6ba6cad29d51b1a1.jpg",
-    "/uploads/gallery/city-xuzhou-ff9a73111014.jpg",
-    "/uploads/gallery/city-xuzhou-36907833fde8.jpg"
+    "/uploads/real/yunlong-lake-1.jpg", "/uploads/real/yunlong-lake-2.jpg", "/uploads/real/yunlong-lake-3.jpg",
+    "/uploads/real/yunlong-lake-4.jpg", "/uploads/real/yunlong-lake-5.jpg", "/uploads/real/yunlong-lake-6.jpg",
+    "/uploads/real/yunlong-lake-7.jpg", "/uploads/real/yunlong-lake-8.jpg", "/uploads/real/yunlong-lake-9.jpg",
+    "/uploads/real/yunlong-lake-10.jpg"
   ],
   "xuzhou:xuzhou-museum": [
-    "/uploads/gallery/spot-8435ceafc08b746e.jpg",
-    "/uploads/gallery/spot-659303576acf0e48.jpg",
-    "/uploads/gallery/spot-7ccb84e6084a4c66.jpg"
+    "/uploads/real/xuzhou-museum-1.jpg", "/uploads/real/xuzhou-museum-2.jpg", "/uploads/real/xuzhou-museum-3.jpg",
+    "/uploads/real/xuzhou-museum-4.jpg", "/uploads/real/xuzhou-museum-5.jpg", "/uploads/real/xuzhou-museum-6.jpg",
+    "/uploads/real/xuzhou-museum-7.jpg", "/uploads/real/xuzhou-museum-8.jpg", "/uploads/real/xuzhou-museum-9.jpg",
+    "/uploads/real/xuzhou-museum-10.jpg"
+  ],
+  "xuzhou:hubushan": [
+    "/uploads/real/hubushan-1.jpg", "/uploads/real/hubushan-2.jpg", "/uploads/real/hubushan-3.jpg",
+    "/uploads/real/hubushan-4.jpg", "/uploads/real/hubushan-5.jpg", "/uploads/real/hubushan-6.jpg",
+    "/uploads/real/hubushan-7.jpg", "/uploads/real/hubushan-8.jpg", "/uploads/real/hubushan-9.jpg",
+    "/uploads/real/hubushan-10.jpg"
+  ],
+  "xuzhou:pengzu-garden": [
+    "/uploads/real/pengzu-garden-1.jpg", "/uploads/real/pengzu-garden-2.jpg", "/uploads/real/pengzu-garden-3.jpg",
+    "/uploads/real/pengzu-garden-4.jpg", "/uploads/real/pengzu-garden-5.jpg", "/uploads/real/pengzu-garden-6.jpg",
+    "/uploads/real/pengzu-garden-7.jpg", "/uploads/real/pengzu-garden-8.jpg", "/uploads/real/pengzu-garden-9.jpg",
+    "/uploads/real/pengzu-garden-10.jpg"
+  ],
+  "xuzhou:shizishan-chu-tomb": [
+    "/uploads/real/shizishan-chu-tomb-1.jpg", "/uploads/real/shizishan-chu-tomb-2.jpg", "/uploads/real/shizishan-chu-tomb-3.jpg",
+    "/uploads/real/shizishan-chu-tomb-4.jpg", "/uploads/real/shizishan-chu-tomb-5.jpg", "/uploads/real/shizishan-chu-tomb-6.jpg",
+    "/uploads/real/shizishan-chu-tomb-7.jpg", "/uploads/real/shizishan-chu-tomb-8.jpg", "/uploads/real/shizishan-chu-tomb-9.jpg",
+    "/uploads/real/shizishan-chu-tomb-10.jpg"
+  ],
+  "xuzhou:panan-lake-wetland": [
+    "/uploads/real/panan-lake-wetland-1.jpg", "/uploads/real/panan-lake-wetland-2.jpg", "/uploads/real/panan-lake-wetland-3.jpg",
+    "/uploads/real/panan-lake-wetland-4.jpg", "/uploads/real/panan-lake-wetland-5.jpg", "/uploads/real/panan-lake-wetland-6.jpg",
+    "/uploads/real/panan-lake-wetland-7.jpg", "/uploads/real/panan-lake-wetland-8.jpg", "/uploads/real/panan-lake-wetland-9.jpg",
+    "/uploads/real/panan-lake-wetland-10.jpg"
+  ],
+  "xuzhou:yunlong-mountain": [
+    "/uploads/real/yunlong-mountain-1.jpg", "/uploads/real/yunlong-mountain-2.jpg", "/uploads/real/yunlong-mountain-3.jpg",
+    "/uploads/real/yunlong-mountain-4.jpg", "/uploads/real/yunlong-mountain-5.jpg", "/uploads/real/yunlong-mountain-6.jpg",
+    "/uploads/real/yunlong-mountain-7.jpg", "/uploads/real/yunlong-mountain-8.jpg", "/uploads/real/yunlong-mountain-9.jpg",
+    "/uploads/real/yunlong-mountain-10.jpg"
   ],
   "changzhou:china-dinosaur-park": [
     "/uploads/gallery/city-changzhou-7ad0b913a48d.jpg",
@@ -705,6 +738,7 @@
       if (city.id === "wuxi" && a.id === "lingshan-buddha") a.photoCredit = "User-provided";
       if (city.id === "wuxi" && a.id === "yuantouzhu") a.photoCredit = "Bing Images";
       if (city.id === "wuxi" && a.id === "xihui-park") a.photoCredit = "Bing Images";
+      if (city.id === "xuzhou" && ["guishan-han-tomb", "yunlong-lake", "xuzhou-museum", "hubushan", "pengzu-garden", "shizishan-chu-tomb", "panan-lake-wetland", "yunlong-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();
