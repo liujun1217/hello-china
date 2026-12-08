@@ -757,3 +757,105 @@
     ] }
   ];
 })();
+
+/* Suqian expansion: five text-first attractions with pending photos. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "suqian";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "yanghe-distillery", zh: "洋河酒厂文化旅游区", kind: "palace", palette: "clay", hours: 2, ticket: "¥60", photos: [], photosPending: true,
+      name: { en: "Yanghe Distillery Cultural Tourism Area", es: "Área Turística de la Destilería Yanghe", ja: "洋河酒廠文化観光区", ko: "양허 주공장 문화관광구", fr: "Zone touristique de la distillerie Yanghe", de: "Yanghe-Brennerei-Kulturtourismusgebiet", ru: "Культурно-туристическая зона винокурни Янхэ", ar: "منطقة يانغه الثقافية للسياحة" },
+      blurb: {
+        en: "A working baijiu distillery and museum in Yanghe New Area, with old cellars, workshops and tasting rooms.",
+        es: "Una destilería de baijiu en funcionamiento y museo en Yanghe, con bodegas antiguas, talleres y salas de degustación.",
+        ja: "洋河新区の稼働する白酒醸造所と博物館。古い貯蔵庫、工房、試飲室があります。",
+        ko: "양허신구의 운영 중인 백주 양조장과 박물관. 오래된 저장고, 작업장, 시음실이 있습니다.",
+        fr: "Une distillerie de baijiu en activité et un musée à Yanghe, avec caves anciennes, ateliers et salles de dégustation.",
+        de: "Eine aktive Baijiu-Brennerei und ein Museum in Yanghe mit alten Kellern, Werkstätten und Verkostungsräumen.",
+        ru: "Действующая винокурня байцзю и музей в Янхэ со старыми погребами, цехами и дегустационными залами.",
+        ar: "مصنع بايجيو عامل ومتحف في منطقة يانغه الجديدة بأقبية قديمة وورش وغرف تذوق."
+      }
+    },
+    {
+      id: "shuanggou-distillery", zh: "双沟酒文化旅游区", kind: "palace", palette: "earth", hours: 2, ticket: "¥50", photos: [], photosPending: true,
+      name: { en: "Shuanggou Liquor Culture Tourism Area", es: "Área Turística de la Cultura del Licor de Shuanggou", ja: "双溝酒文化観光区", ko: "솽거우 주류문화 관광구", fr: "Zone touristique de la culture du spiritueux de Shuanggou", de: "Shuanggou-Schnapskultur-Tourismusgebiet", ru: "Туристическая зона культуры Шуангоу", ar: "منطقة شوانغقو الثقافية للسياحة" },
+      blurb: {
+        en: "A historic distillery site in Sihong with old fermentation pits, a liquor museum and the Huai River floodplain setting.",
+        es: "Un histórico sitio de destilería en Sihong con antiguos pozos de fermentación, un museo del licor y el paisaje del río Huai.",
+        ja: "泗洪の歴史ある醸造所跡。古い発酵槽、酒博物館、淮河の氾濫原の風景があります。",
+        ko: "쓰훙의 역사적인 양조장 부지. 오래된 발효조, 주류 박물관, 화이허 범람원 풍경이 있습니다.",
+        fr: "Un site historique de distillerie à Sihong avec d'anciennes fosses de fermentation, un musée du spiritueux et la plaine du Huai.",
+        de: "Eine historische Brennereistätte in Sihong mit alten Gärgruben, einem Schnapsmuseum und der Huai-Flussebene.",
+        ru: "Историческая винокурня в Сыхуне со старыми бродильными ямами, музеем алкоголя и пейзажем поймы Хуайхэ.",
+        ar: "موقع تقطير تاريخي في سيهونغ بحفر تخمير قديمة ومتحف للخمور ومشهد سهل نهر هواي."
+      }
+    },
+    {
+      id: "suqian-museum", zh: "宿迁博物馆", kind: "palace", palette: "mist", hours: 1.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Suqian Museum", es: "Museo de Suqian", ja: "宿遷博物館", ko: "쑤첸 박물관", fr: "Musée de Suqian", de: "Suqian-Museum", ru: "Музей Суцяня", ar: "متحف سوتشيان" },
+      blurb: {
+        en: "A city museum covering Suqian's archaeology, canal history and local culture, with a strong Han and Ming collection.",
+        es: "Un museo municipal sobre la arqueología, la historia del canal y la cultura local de Suqian, con una destacada colección Han y Ming.",
+        ja: "宿遷の考古学、運河史、地域文化を扱う市立博物館。漢・明のコレクションが充実しています。",
+        ko: "쑤첸의 고고학, 운하 역사, 지역 문화를 다루는 시립 박물관. 한·명 컬렉션이 풍부합니다.",
+        fr: "Un musée municipal consacré à l'archéologie, à l'histoire du canal et à la culture locale de Suqian, avec une riche collection Han et Ming.",
+        de: "Ein Stadtmuseum zu Archäologie, Kanalgeschichte und lokaler Kultur von Suqian mit bedeutender Han- und Ming-Sammlung.",
+        ru: "Городской музей археологии, истории канала и местной культуры Суцяня с богатой коллекцией Хань и Мин.",
+        ar: "متحف مدينة يغطي آثار سوتشيان وتاريخ القناة والثقافة المحلية، بمجموعة قوية من هان ومينغ."
+      }
+    },
+    {
+      id: "zaohe-ancient-town", zh: "皂河古镇", kind: "water", palette: "dusk", hours: 2, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Zaohe Ancient Town", es: "Ciudad Antigua de Zaohe", ja: "皂河古鎮", ko: "짜오허 고진", fr: "Vieille ville de Zaohe", de: "Altstadt Zaohe", ru: "Древний город Цзаохэ", ar: "بلدة تساوهي القديمة" },
+      blurb: {
+        en: "A Grand Canal market town with the Qing-era Longwangmiao Palace, old streets, temples and riverside lanes.",
+        es: "Una villa comercial del Gran Canal con el Palacio Longwangmiao de la era Qing, calles antiguas, templos y callejones junto al río.",
+        ja: "大運河の商業町。清時代の龍王廟行宮、古い通り、寺、川沿いの路地があります。",
+        ko: "대운하 상업 마을. 청나라 용왕묘 행궁, 옛 거리, 사원, 강변 골목이 있습니다.",
+        fr: "Une ville marchande du Grand Canal avec le palais Longwangmiao de l'époque Qing, de vieilles rues, des temples et des ruelles au bord de l'eau.",
+        de: "Eine Handelsstadt am Großen Kanal mit dem Longwangmiao-Palast aus der Qing-Zeit, alten Straßen, Tempeln und Ufergassen.",
+        ru: "Торговый городок Великого канала с дворцом Лунванмяо эпохи Цин, старыми улицами, храмами и прибрежными переулками.",
+        ar: "بلدة تجارية على القناة الكبرى بقصر لونغوانغمياو من عهد تشينغ وشوارع قديمة ومعابد وأزقة على النهر."
+      }
+    },
+    {
+      id: "chengzi-lake", zh: "成子湖旅游度假区", kind: "water", palette: "jade", hours: 2.5, ticket: "free", photos: [], photosPending: true,
+      name: { en: "Chengzi Lake Resort", es: "Complejo del Lago Chengzi", ja: "成子湖リゾート", ko: "청쯔호 리조트", fr: "Complexe du lac Chengzi", de: "Chengzi-See-Resort", ru: "Курорт озера Чэнцзы", ar: "منتجع بحيرة تشنغتسي" },
+      blurb: {
+        en: "A lake resort on the Hongze Lake rim with wetlands, fishing villages, boat trips and sunset views.",
+        es: "Un complejo lacustre en el borde del lago Hongze con humedales, pueblos de pescadores, paseos en barco y atardeceres.",
+        ja: "洪沢湖のほとりのリゾート。湿地、漁村、ボート、夕日の眺めがあります。",
+        ko: "훙쩌호 주변의 호수 리조트. 습지, 어촌, 보트, 일몰 전망이 있습니다.",
+        fr: "Un complexe lacustre au bord du lac Hongze avec zones humides, villages de pêcheurs, bateaux et couchers de soleil.",
+        de: "Ein Seeressort am Hongze-See mit Feuchtgebieten, Fischerdörfern, Bootstouren und Sonnenuntergängen.",
+        ru: "Озёрный курорт на берегу Хунцзэху с водно-болотными угодьями, рыбацкими деревнями, лодками и закатами.",
+        ar: "منتجع بحري على حافة بحيرة هونغزه بأراضٍ رطبة وقرى صيادين ورحلات قوارب وإطلالات غروب."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "xiangwang-hometown", hours: 2, transport: "taxi" },
+      { id: "suqian-museum", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "santai-mountain", hours: 3, transport: "taxi" },
+      { id: "luoma-lake", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "hongze-lake-wetland", hours: 3, transport: "taxi" },
+      { id: "chengzi-lake", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "yanghe-distillery", hours: 2, transport: "taxi" },
+      { id: "shuanggou-distillery", hours: 2, transport: "taxi" }
+    ] },
+    { stops: [{ id: "zaohe-ancient-town", hours: 2, transport: "taxi" }] }
+  ];
+})();

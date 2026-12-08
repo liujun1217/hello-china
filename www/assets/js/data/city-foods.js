@@ -269,6 +269,8 @@
       F("宿迁擀面皮", "Suqian cold noodles", "Chewy cold noodles with chilli oil, vinegar, cucumber and gluten.", "/uploads/real/bing-sq-noodle-1.jpg", "Bing Images"),
       F("新袁羊肉", "Xinyuan lamb", "Tender lamb simmered in a milky, peppery broth.", "/uploads/real/bing-sq-lamb-2.jpg", "Bing Images"),
       F("乾隆贡酥", "Qianlong tribute pastry", "A flaky sweet pastry with sesame and nut filling, a local gift snack.", "/uploads/real/bing-sq-pastry-2.jpg", "Bing Images"),
+      F("宿迁糁汤", "Suqian saan soup", "A thick breakfast soup of grain, egg and shredded meat, served hot with pepper."),
+      F("沭阳朝牌", "Shuyang chaopai flatbread", "A long, crisp sesame flatbread from Shuyang, eaten with soup or lamb."),
     ],
     tianjin: [
       F("狗不理包子", "Goubuli baozi", "Famous Tianjin pork buns with a juicy filling and pleated top."),
