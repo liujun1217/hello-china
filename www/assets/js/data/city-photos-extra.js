@@ -165,9 +165,16 @@
     "/uploads/real/yuantouzhu-photo-20.jpg"
   ],
   "wuxi:xihui-park": [
-    "/uploads/gallery/spot-3ba95964c31dc730.jpg",
-    "/uploads/gallery/city-wuxi-e0fe5c70c0c2.jpg",
-    "/uploads/gallery/city-wuxi-847657bc258d.jpg"
+    "/uploads/real/xihui-park-1.jpg",
+    "/uploads/real/xihui-park-2.jpg",
+    "/uploads/real/xihui-park-3.jpg",
+    "/uploads/real/xihui-park-4.jpg",
+    "/uploads/real/xihui-park-5.jpg",
+    "/uploads/real/xihui-park-6.jpg",
+    "/uploads/real/xihui-park-7.jpg",
+    "/uploads/real/xihui-park-8.jpg",
+    "/uploads/real/xihui-park-9.jpg",
+    "/uploads/real/xihui-park-10.jpg"
   ],
   "xuzhou:guishan-han-tomb": [
     "/uploads/gallery/city-xuzhou-36907833fde8.jpg",
@@ -697,6 +704,7 @@
       if (city.id === "nanjing" && a.id === "confucius-temple") a.photoCredit = "User-provided";
       if (city.id === "wuxi" && a.id === "lingshan-buddha") a.photoCredit = "User-provided";
       if (city.id === "wuxi" && a.id === "yuantouzhu") a.photoCredit = "Bing Images";
+      if (city.id === "wuxi" && a.id === "xihui-park") a.photoCredit = "Bing Images";
     });
   });
 })();
