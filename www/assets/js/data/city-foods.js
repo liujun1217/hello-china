@@ -185,7 +185,7 @@
       F("梅花糕 / 海棠糕", "Plum blossom & begonia cakes", "Griddle cakes with sweet bean paste, red dates and colourful sugar toppings.", "/uploads/real/bing-sz-plumcake-1.jpg", "360 Images"),
     ],
     nantong: [
-      F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached.", "/uploads/real/bing-nt-chicken-1.jpg", "360 Images"),
+      F("狼山鸡", "Langshan chicken", "Tender free-range chicken from Langshan, often simply poached.", "/uploads/real/langshan-chicken-dish.jpg", "User-provided"),
       F("文蛤", "Nantong clams", "Sweet local clams, usually steamed or added to soup.", "/uploads/real/bing-nt-clam-1.jpg", "360 Images"),
       F("南通脆饼", "Nantong crisp cake", "Thin, crisp sesame biscuits with a light sweet finish.", "/uploads/real/bing-nt-cake-1.jpg", "360 Images"),
       F("南通跳面", "Nantong jumping noodles", "Springy noodles made by bouncing the dough, served in a savoury broth.", "/uploads/real/bing-nt-noodles-1.jpg", "Bing Images"),
