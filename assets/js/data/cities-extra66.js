@@ -592,3 +592,113 @@
     { stops: [{ id: "jinhu-forest", hours: 2.5, transport: "taxi" }] }
   ];
 })();
+/* Yancheng expansion: five more attractions and a five-day route. */
+(function () {
+  "use strict";
+  var city = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities || []).filter(function (c) {
+    return c.id === "yancheng";
+  })[0];
+  if (!city) return;
+
+  city.attractions.push(
+    {
+      id: "milu-park", zh: "中华麋鹿园", kind: "park", palette: "jade", hours: 3, ticket: "¥55",
+      photos: ["/uploads/real/milu-park-1.jpg", "/uploads/real/milu-park-2.jpg", "/uploads/real/milu-park-3.jpg", "/uploads/real/milu-park-4.jpg", "/uploads/real/milu-park-5.jpg", "/uploads/real/milu-park-6.jpg", "/uploads/real/milu-park-7.jpg", "/uploads/real/milu-park-8.jpg", "/uploads/real/milu-park-9.jpg"], photoCredit: "360 Images",
+      name: { en: "Dafeng Milu National Nature Reserve", es: "Reserva Nacional de Mi Lu de Dafeng", ja: "大豊麋鹿国家自然保護区", ko: "다펑 미루 국가자연보호구", fr: "Réserve nationale des milu de Dafeng", de: "Dafeng-Milu-Nationalnaturreservat", ru: "Национальный заповедник милу Дафэн", ar: "محمية دافنغ الوطنية لملو" },
+      blurb: {
+        en: "A coastal wetland reserve where Père David's deer roam freely, with viewing platforms and a small museum.",
+        es: "Una reserva de humedales costeros donde los ciervos del padre David viven en libertad, con miradores y un pequeño museo.",
+        ja: "ダビッドシカが自由に暮らす海岸湿地の保護区。展望台と小さな博物館があります。",
+        ko: "다비드사슴이 자유롭게 사는 해안 습지 보호구. 전망대와 작은 박물관이 있습니다.",
+        fr: "Une réserve de zones humides côtières où vivent librement des cerfs du père David, avec observatoires et petit musée.",
+        de: "Ein Küstenfeuchtgebietsreservat, in dem Davidhirsche frei leben, mit Aussichtsplattformen und kleinem Museum.",
+        ru: "Прибрежный заболоченный заповедник, где свободно живут олени Давида, со смотровыми площадками и музеем.",
+        ar: "محمية أراضٍ رطبة ساحلية يعيش فيها غزال الأب ديفيد بحرية، بمنصات مشاهدة ومتحف صغير."
+      }
+    },
+    {
+      id: "salt-museum", zh: "中国海盐博物馆", kind: "palace", palette: "mist", hours: 1.5, ticket: "free",
+      photos: ["/uploads/real/salt-museum-1.jpg", "/uploads/real/salt-museum-2.jpg", "/uploads/real/salt-museum-3.jpg", "/uploads/real/salt-museum-4.jpg", "/uploads/real/salt-museum-5.jpg", "/uploads/real/salt-museum-6.jpg", "/uploads/real/salt-museum-7.jpg", "/uploads/real/salt-museum-8.jpg", "/uploads/real/salt-museum-9.jpg", "/uploads/real/salt-museum-10.jpg"], photoCredit: "360 Images",
+      name: { en: "China Sea Salt Museum", es: "Museo de la Sal Marina de China", ja: "中国海塩博物館", ko: "중국 해염 박물관", fr: "Musée du sel marin de Chine", de: "China-Meersalz-Museum", ru: "Музей морской соли Китая", ar: "متحف ملح البحر الصيني" },
+      blurb: {
+        en: "A museum of China's sea-salt industry, with salt-making tools, models, historic documents and a distinctive crystalline building.",
+        es: "Un museo de la industria de la sal marina china, con herramientas, maquetas, documentos históricos y un edificio cristalino.",
+        ja: "中国の海塩産業の博物館。製塩道具、模型、歴史資料、特徴的な結晶のような建物があります。",
+        ko: "중국 해염 산업 박물관. 제염 도구, 모형, 역사 자료, 독특한 결정형 건물이 있습니다.",
+        fr: "Un musée de l'industrie du sel marin chinois, avec outils, maquettes, documents historiques et un bâtiment cristallin.",
+        de: "Ein Museum der chinesischen Meersalzindustrie mit Werkzeugen, Modellen, historischen Dokumenten und einem kristallinen Gebäude.",
+        ru: "Музей китайской морской соли с инструментами, макетами, историческими документами и необычным кристаллическим зданием.",
+        ar: "متحف صناعة ملح البحر الصينية بأدوات ونماذج ووثائق تاريخية ومبنى بلوري مميز."
+      }
+    },
+    {
+      id: "dayangwan", zh: "大洋湾", kind: "garden", palette: "jade", hours: 2.5, ticket: "¥60",
+      photos: ["/uploads/real/dayangwan-1.jpg", "/uploads/real/dayangwan-2.jpg", "/uploads/real/dayangwan-3.jpg"], photoCredit: "360 Images",
+      name: { en: "Dayang Bay", es: "Bahía Dayang", ja: "大洋湾", ko: "다양완", fr: "Baie de Dayang", de: "Dayang-Bucht", ru: "Залив Даян", ar: "خليج دايانغ" },
+      blurb: {
+        en: "A landscaped wetland park with cherry trees, canals, gardens and boat rides on the edge of the city.",
+        es: "Un parque de humedales ajardinado con cerezos, canales, jardines y paseos en barco en el borde de la ciudad.",
+        ja: "市街の外れにある、桜、運河、庭園、ボートがある湿地公園。",
+        ko: "도시 외곽의 벚나무, 운하, 정원, 보트가 있는 습지 공원.",
+        fr: "Un parc de zones humides paysager avec cerisiers, canaux, jardins et promenades en bateau en bord de ville.",
+        de: "Ein landschaftlich gestalteter Feuchtpark mit Kirschbäumen, Kanälen, Gärten und Bootsfahrten am Stadtrand.",
+        ru: "Ландшафтный парк водно-болотных угодий с сакурами, каналами, садами и лодками на окраине города.",
+        ar: "حديقة أراضٍ رطبة منسقة بأشجار كرز وقنوات وحدائق ورحلات قوارب على أطراف المدينة."
+      }
+    },
+    {
+      id: "jiulongkou", zh: "九龙口", kind: "water", palette: "jade", hours: 2.5, ticket: "¥50",
+      photos: ["/uploads/real/jiulongkou-1.jpg", "/uploads/real/jiulongkou-2.jpg", "/uploads/real/jiulongkou-3.jpg"], photoCredit: "360 Images",
+      name: { en: "Jiulongkou Scenic Area", es: "Área Escénica de Jiulongkou", ja: "九竜口風景区", ko: "주룽커우 풍경구", fr: "Site de Jiulongkou", de: "Jiulongkou-Landschaftsgebiet", ru: "Живописный район Цзюлункоу", ar: "منطقة جيولونغكو السياحية" },
+      blurb: {
+        en: "A lake-and-reed wetland where nine rivers meet, with boat trips, birdlife and sunset views.",
+        es: "Un humedal de lagos y juncos donde se unen nueve ríos, con paseos en barco, aves y vistas al atardecer.",
+        ja: "九つの川が集まる湖と葦の湿地。ボート、野鳥、夕日の眺めがあります。",
+        ko: "아홉 강이 만나는 호수와 갈대 습지. 보트, 물새, 일몰 전망이 있습니다.",
+        fr: "Une zone humide de lacs et de roseaux où neuf rivières se rejoignent, avec bateaux, oiseaux et couchers de soleil.",
+        de: "Ein See- und Schilf-Feuchtgebiet, wo neun Flüsse zusammentreffen, mit Bootstouren, Vögeln und Sonnenuntergängen.",
+        ru: "Озёрно-тростниковые водно-болотные угодья, где сходятся девять рек, с лодками, птицами и закатами.",
+        ar: "أراضٍ رطبة من بحيرات وقصب تلتقي فيها تسعة أنهار، برحلات قوارب وطيور وإطلالات غروب."
+      }
+    },
+    {
+      id: "tiaozi-wetland", zh: "条子泥湿地", kind: "water", palette: "dusk", hours: 2, ticket: "free",
+      photos: ["/uploads/real/tiaozi-wetland-1.jpg", "/uploads/real/tiaozi-wetland-2.jpg", "/uploads/real/tiaozi-wetland-3.jpg"], photoCredit: "360 Images",
+      name: { en: "Tiaozi Ni Wetland", es: "Humedal de Tiaozi Ni", ja: "条子泥湿地", ko: "티아오쯔니 습지", fr: "Zone humide de Tiaozi Ni", de: "Tiaozi-Ni-Feuchtgebiet", ru: "Водно-болотные угодья Тяоцзыни", ar: "مستنقعات تياوزي ني" },
+      blurb: {
+        en: "A vast intertidal mudflat on the Yellow Sea, a UNESCO-listed stopover for migratory birds and a sunrise destination.",
+        es: "Una enorme marisma intermareal en el mar Amarillo, escala de aves migratorias declarada por la UNESCO y destino para ver el amanecer.",
+        ja: "黄海の広大な干潟。渡り鳥の中継地としてユネスコに登録され、日の出の名所でもあります。",
+        ko: "황해의 광대한 갯벌. 철새 중간 기착지로 유네스코에 등재되었고 일출 명소입니다.",
+        fr: "Une vaste vasière intertidale de la mer Jaune, escale migratoire classée à l'UNESCO et destination pour le lever du soleil.",
+        de: "Ein riesiges Watt am Gelben Meer, UNESCO-Rastplatz für Zugvögel und Ziel für Sonnenaufgänge.",
+        ru: "Огромная приливная отмель Жёлтого моря, внесённая в список ЮНЕСКО стоянка перелётных птиц и место встречи рассвета.",
+        ar: "مسطح مدّي شاسع على البحر الأصفر، محطة طيور مهاجرة مسجلة لدى اليونسكو ومقصد للشروق."
+      }
+    }
+  );
+
+  city.route = [
+    { stops: [
+      { id: "yancheng-reserve", hours: 3, transport: "taxi" },
+      { id: "milu-park", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "holland-flower-sea", hours: 2.5, transport: "taxi" },
+      { id: "huanghai-forest-park", hours: 3, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "xixi-ancient-town", hours: 2, transport: "taxi" },
+      { id: "jiulongkou", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "dazong-lake", hours: 2.5, transport: "taxi" },
+      { id: "dayangwan", hours: 2.5, transport: "taxi" }
+    ] },
+    { stops: [
+      { id: "salt-museum", hours: 1.5, transport: "taxi" },
+      { id: "new-fourth-army-memorial", hours: 1.5, transport: "taxi" }
+    ] },
+    { stops: [{ id: "tiaozi-wetland", hours: 2, transport: "taxi" }] }
+  ];
+})();

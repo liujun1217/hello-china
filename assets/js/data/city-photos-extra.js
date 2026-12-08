@@ -400,17 +400,37 @@
   "yancheng:yancheng-reserve": [
     "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
     "/uploads/real/real-c02195b7a75ed0c2.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/city-beijing-cover.jpg",
+    "/uploads/real/yancheng-reserve-1.jpg", "/uploads/real/yancheng-reserve-2.jpg"
   ],
   "yancheng:dazong-lake": [
     "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
     "/uploads/real/real-c02195b7a75ed0c2.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/city-shanghai-cover.jpg",
+    "/uploads/real/dazong-lake-1.jpg", "/uploads/real/dazong-lake-2.jpg", "/uploads/real/dazong-lake-3.jpg",
+    "/uploads/real/dazong-lake-4.jpg", "/uploads/real/dazong-lake-5.jpg", "/uploads/real/dazong-lake-6.jpg"
   ],
   "yancheng:xixi-ancient-town": [
     "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
     "/uploads/real/real-c02195b7a75ed0c2.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/city-xian-cover.jpg",
+    "/uploads/real/xixi-ancient-town-1.jpg"
+  ],
+  "yancheng:holland-flower-sea": [
+    "/uploads/real/holland-flower-sea-1.jpg", "/uploads/real/holland-flower-sea-2.jpg", "/uploads/real/holland-flower-sea-3.jpg",
+    "/uploads/real/holland-flower-sea-4.jpg", "/uploads/real/holland-flower-sea-5.jpg", "/uploads/real/holland-flower-sea-6.jpg",
+    "/uploads/real/holland-flower-sea-7.jpg", "/uploads/real/holland-flower-sea-8.jpg", "/uploads/real/holland-flower-sea-9.jpg",
+    "/uploads/real/holland-flower-sea-10.jpg"
+  ],
+  "yancheng:huanghai-forest-park": [
+    "/uploads/real/huanghai-forest-park-1.jpg", "/uploads/real/huanghai-forest-park-2.jpg", "/uploads/real/huanghai-forest-park-3.jpg",
+    "/uploads/real/huanghai-forest-park-4.jpg", "/uploads/real/huanghai-forest-park-5.jpg", "/uploads/real/huanghai-forest-park-6.jpg",
+    "/uploads/real/huanghai-forest-park-7.jpg", "/uploads/real/huanghai-forest-park-8.jpg", "/uploads/real/huanghai-forest-park-9.jpg",
+    "/uploads/real/huanghai-forest-park-10.jpg"
+  ],
+  "yancheng:new-fourth-army-memorial": [
+    "/uploads/real/bing-yc-army-3.jpg",
+    "/uploads/real/new-fourth-army-memorial-1.jpg", "/uploads/real/new-fourth-army-memorial-2.jpg"
   ],
   "yangzhou:slender-west-lake": [
     "/uploads/gallery/spot-2c3fa189eecd0d52.jpg",
@@ -842,6 +862,7 @@
       if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "lianyungang" && ["huaguo-mountain", "liandao-beach", "yuntai-mountain", "kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "huaian" && ["zhou-enlai-memorial", "hexia-ancient-town", "canal-museum", "huaian-government-office", "qingjiangpu-canal", "hongze-lake"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "yancheng" && ["yancheng-reserve", "dazong-lake", "xixi-ancient-town", "holland-flower-sea", "huanghai-forest-park", "new-fourth-army-memorial"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
     });
   });
 })();
