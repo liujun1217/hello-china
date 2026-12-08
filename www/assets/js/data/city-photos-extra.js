@@ -45,9 +45,11 @@
     "/uploads/gallery/spot-36d6bf602816f0c3.jpg"
   ],
   "hangzhou:longjing-tea": [
-    "/uploads/gallery/city-hangzhou-236e0e6ed5f2.jpg",
-    "/uploads/gallery/city-hangzhou-c27083aceb18.jpg",
-    "/uploads/gallery/city-hangzhou-fc96a0bfd74d.jpg"
+    "/uploads/real/longjing-tea-1.jpg",
+    "/uploads/real/longjing-tea-2.jpg",
+    "/uploads/real/longjing-tea-3.jpg",
+    "/uploads/real/longjing-tea-4.jpg",
+    "/uploads/real/longjing-tea-5.jpg"
   ],
   "hong-kong:victoria-peak": [
     "/uploads/gallery/spot-7d149dd2a2fdce68.jpg",
@@ -642,6 +644,7 @@
       var photos = MAP[city.id + ":" + a.id];
       if (photos) { a.photos = photos.slice(); a.photoCredit = "Wikimedia Commons"; }
       if (city.id === "guilin" && (a.id === "longji-terraces" || a.id === "west-street")) a.photoCredit = "User-provided";
+      if (city.id === "hangzhou" && a.id === "longjing-tea") a.photoCredit = "User-provided";
     });
   });
 })();
