@@ -127,21 +127,51 @@
     "/uploads/real/wx-lingshan-3.jpg", "/uploads/real/wx-lingshan-4.jpg",
     "/uploads/real/wx-lingshan-5.jpg", "/uploads/real/wx-lingshan-6.jpg",
     "/uploads/real/wx-lingshan-7.jpg", "/uploads/real/wx-lingshan-8.jpg",
-    "/uploads/real/wx-lingshan-9.jpg", "/uploads/real/wx-lingshan-10.jpg"
+    "/uploads/real/wx-lingshan-9.jpg", "/uploads/real/wx-lingshan-10.jpg",
+    "/uploads/real/wx2-lingshan-1.jpg",
+    "/uploads/real/wx2-lingshan-2.jpg",
+    "/uploads/real/wx2-lingshan-3.jpg",
+    "/uploads/real/wx2-lingshan-4.jpg",
+    "/uploads/real/wx2-lingshan-5.jpg",
+    "/uploads/real/wx2-lingshan-6.jpg",
+    "/uploads/real/wx2-lingshan-7.jpg",
+    "/uploads/real/wx2-lingshan-8.jpg",
+    "/uploads/real/wx2-lingshan-9.jpg",
+    "/uploads/real/wx2-lingshan-10.jpg"
   ],
   "wuxi:yuantouzhu": [
     "/uploads/real/wx-yuantou-1.jpg", "/uploads/real/wx-yuantou-2.jpg",
     "/uploads/real/wx-yuantou-3.jpg", "/uploads/real/wx-yuantou-4.jpg",
     "/uploads/real/wx-yuantou-5.jpg", "/uploads/real/wx-yuantou-6.jpg",
     "/uploads/real/wx-yuantou-7.jpg", "/uploads/real/wx-yuantou-8.jpg",
-    "/uploads/real/wx-yuantou-9.jpg", "/uploads/real/wx-yuantou-10.jpg"
+    "/uploads/real/wx-yuantou-9.jpg", "/uploads/real/wx-yuantou-10.jpg",
+    "/uploads/real/wx2-yuantou-1.jpg",
+    "/uploads/real/wx2-yuantou-2.jpg",
+    "/uploads/real/wx2-yuantou-3.jpg",
+    "/uploads/real/wx2-yuantou-4.jpg",
+    "/uploads/real/wx2-yuantou-5.jpg",
+    "/uploads/real/wx2-yuantou-6.jpg",
+    "/uploads/real/wx2-yuantou-7.jpg",
+    "/uploads/real/wx2-yuantou-8.jpg",
+    "/uploads/real/wx2-yuantou-9.jpg",
+    "/uploads/real/wx2-yuantou-10.jpg"
   ],
   "wuxi:xihui-park": [
     "/uploads/real/wx-xihui-1.jpg", "/uploads/real/wx-xihui-2.jpg",
     "/uploads/real/wx-xihui-3.jpg", "/uploads/real/wx-xihui-4.jpg",
     "/uploads/real/wx-xihui-5.jpg", "/uploads/real/wx-xihui-6.jpg",
     "/uploads/real/wx-xihui-7.jpg", "/uploads/real/wx-xihui-8.jpg",
-    "/uploads/real/wx-xihui-9.jpg", "/uploads/real/wx-xihui-10.jpg"
+    "/uploads/real/wx-xihui-9.jpg", "/uploads/real/wx-xihui-10.jpg",
+    "/uploads/real/wx2-xihui-1.jpg",
+    "/uploads/real/wx2-xihui-2.jpg",
+    "/uploads/real/wx2-xihui-3.jpg",
+    "/uploads/real/wx2-xihui-4.jpg",
+    "/uploads/real/wx2-xihui-5.jpg",
+    "/uploads/real/wx2-xihui-6.jpg",
+    "/uploads/real/wx2-xihui-7.jpg",
+    "/uploads/real/wx2-xihui-8.jpg",
+    "/uploads/real/wx2-xihui-9.jpg",
+    "/uploads/real/wx2-xihui-10.jpg"
   ],
   "xuzhou:guishan-han-tomb": [
     "/uploads/real/guishan-han-tomb-1.jpg", "/uploads/real/guishan-han-tomb-2.jpg", "/uploads/real/guishan-han-tomb-3.jpg",
@@ -192,32 +222,88 @@
     "/uploads/real/yunlong-mountain-10.jpg"
   ],
   "changzhou:china-dinosaur-park": [
-    "/uploads/real/china-dinosaur-park-1.jpg", "/uploads/real/china-dinosaur-park-2.jpg", "/uploads/real/china-dinosaur-park-3.jpg",
-    "/uploads/real/china-dinosaur-park-4.jpg", "/uploads/real/china-dinosaur-park-5.jpg"
+    "/uploads/real/cz-dinosaur-1.jpg",
+    "/uploads/real/cz-dinosaur-2.jpg",
+    "/uploads/real/cz-dinosaur-3.jpg",
+    "/uploads/real/cz-dinosaur-4.jpg",
+    "/uploads/real/cz-dinosaur-5.jpg",
+    "/uploads/real/cz-dinosaur-6.jpg",
+    "/uploads/real/cz-dinosaur-7.jpg",
+    "/uploads/real/cz-dinosaur-8.jpg",
+    "/uploads/real/cz-dinosaur-9.jpg",
+    "/uploads/real/cz-dinosaur-10.jpg"
   ],
   "changzhou:tianning-temple": [
-    "/uploads/real/tianning-temple-1.jpg", "/uploads/real/tianning-temple-2.jpg", "/uploads/real/tianning-temple-3.jpg",
-    "/uploads/real/tianning-temple-4.jpg", "/uploads/real/tianning-temple-5.jpg", "/uploads/real/tianning-temple-6.jpg"
+    "/uploads/real/cz-tianning-1.jpg",
+    "/uploads/real/cz-tianning-2.jpg",
+    "/uploads/real/cz-tianning-3.jpg",
+    "/uploads/real/cz-tianning-4.jpg",
+    "/uploads/real/cz-tianning-5.jpg",
+    "/uploads/real/cz-tianning-6.jpg",
+    "/uploads/real/cz-tianning-7.jpg",
+    "/uploads/real/cz-tianning-8.jpg",
+    "/uploads/real/cz-tianning-9.jpg",
+    "/uploads/real/cz-tianning-10.jpg"
   ],
   "changzhou:qingguo-lane": [
-    "/uploads/real/qingguo-lane-1.jpg", "/uploads/real/qingguo-lane-2.jpg", "/uploads/real/qingguo-lane-3.jpg",
-    "/uploads/real/qingguo-lane-4.jpg", "/uploads/real/qingguo-lane-5.jpg", "/uploads/real/qingguo-lane-6.jpg"
+    "/uploads/real/cz-qingguo-1.jpg",
+    "/uploads/real/cz-qingguo-2.jpg",
+    "/uploads/real/cz-qingguo-3.jpg",
+    "/uploads/real/cz-qingguo-4.jpg",
+    "/uploads/real/cz-qingguo-5.jpg",
+    "/uploads/real/cz-qingguo-6.jpg",
+    "/uploads/real/cz-qingguo-7.jpg",
+    "/uploads/real/cz-qingguo-8.jpg",
+    "/uploads/real/cz-qingguo-9.jpg",
+    "/uploads/real/cz-qingguo-10.jpg"
   ],
   "changzhou:yancheng-spring-autumn": [
-    "/uploads/real/yancheng-spring-autumn-1.jpg", "/uploads/real/yancheng-spring-autumn-2.jpg", "/uploads/real/yancheng-spring-autumn-3.jpg",
-    "/uploads/real/yancheng-spring-autumn-4.jpg", "/uploads/real/yancheng-spring-autumn-5.jpg", "/uploads/real/yancheng-spring-autumn-6.jpg"
+    "/uploads/real/cz-yancheng-1.jpg",
+    "/uploads/real/cz-yancheng-2.jpg",
+    "/uploads/real/cz-yancheng-3.jpg",
+    "/uploads/real/cz-yancheng-4.jpg",
+    "/uploads/real/cz-yancheng-5.jpg",
+    "/uploads/real/cz-yancheng-6.jpg",
+    "/uploads/real/cz-yancheng-7.jpg",
+    "/uploads/real/cz-yancheng-8.jpg",
+    "/uploads/real/cz-yancheng-9.jpg",
+    "/uploads/real/cz-yancheng-10.jpg"
   ],
   "changzhou:fantawild-changzhou": [
-    "/uploads/real/fantawild-changzhou-1.jpg", "/uploads/real/fantawild-changzhou-2.jpg", "/uploads/real/fantawild-changzhou-3.jpg",
-    "/uploads/real/fantawild-changzhou-4.jpg", "/uploads/real/fantawild-changzhou-5.jpg", "/uploads/real/fantawild-changzhou-6.jpg"
+    "/uploads/real/cz-fantawild-1.jpg",
+    "/uploads/real/cz-fantawild-2.jpg",
+    "/uploads/real/cz-fantawild-3.jpg",
+    "/uploads/real/cz-fantawild-4.jpg",
+    "/uploads/real/cz-fantawild-5.jpg",
+    "/uploads/real/cz-fantawild-6.jpg",
+    "/uploads/real/cz-fantawild-7.jpg",
+    "/uploads/real/cz-fantawild-8.jpg",
+    "/uploads/real/cz-fantawild-9.jpg",
+    "/uploads/real/cz-fantawild-10.jpg"
   ],
   "changzhou:tianmu-lake": [
-    "/uploads/real/tianmu-lake-1.jpg", "/uploads/real/tianmu-lake-2.jpg", "/uploads/real/tianmu-lake-3.jpg",
-    "/uploads/real/tianmu-lake-4.jpg", "/uploads/real/tianmu-lake-5.jpg", "/uploads/real/tianmu-lake-6.jpg"
+    "/uploads/real/cz-tianmu-1.jpg",
+    "/uploads/real/cz-tianmu-2.jpg",
+    "/uploads/real/cz-tianmu-3.jpg",
+    "/uploads/real/cz-tianmu-4.jpg",
+    "/uploads/real/cz-tianmu-5.jpg",
+    "/uploads/real/cz-tianmu-6.jpg",
+    "/uploads/real/cz-tianmu-7.jpg",
+    "/uploads/real/cz-tianmu-8.jpg",
+    "/uploads/real/cz-tianmu-9.jpg",
+    "/uploads/real/cz-tianmu-10.jpg"
   ],
   "changzhou:changzhou-museum": [
-    "/uploads/real/changzhou-museum-1.jpg", "/uploads/real/changzhou-museum-2.jpg", "/uploads/real/changzhou-museum-3.jpg",
-    "/uploads/real/changzhou-museum-4.jpg", "/uploads/real/changzhou-museum-5.jpg", "/uploads/real/changzhou-museum-6.jpg"
+    "/uploads/real/cz-museum-1.jpg",
+    "/uploads/real/cz-museum-2.jpg",
+    "/uploads/real/cz-museum-3.jpg",
+    "/uploads/real/cz-museum-4.jpg",
+    "/uploads/real/cz-museum-5.jpg",
+    "/uploads/real/cz-museum-6.jpg",
+    "/uploads/real/cz-museum-7.jpg",
+    "/uploads/real/cz-museum-8.jpg",
+    "/uploads/real/cz-museum-9.jpg",
+    "/uploads/real/cz-museum-10.jpg"
   ],
   "suzhou:humble-administrators-garden": [
     "/uploads/real/humble-administrators-garden-1.jpg", "/uploads/real/humble-administrators-garden-2.jpg", "/uploads/real/humble-administrators-garden-3.jpg",
@@ -3388,70 +3474,230 @@
     "/uploads/real/wx-nianhua-3.jpg", "/uploads/real/wx-nianhua-4.jpg",
     "/uploads/real/wx-nianhua-5.jpg", "/uploads/real/wx-nianhua-6.jpg",
     "/uploads/real/wx-nianhua-7.jpg", "/uploads/real/wx-nianhua-8.jpg",
-    "/uploads/real/wx-nianhua-9.jpg", "/uploads/real/wx-nianhua-10.jpg"
+    "/uploads/real/wx-nianhua-9.jpg", "/uploads/real/wx-nianhua-10.jpg",
+    "/uploads/real/wx2-nianhua-1.jpg",
+    "/uploads/real/wx2-nianhua-2.jpg",
+    "/uploads/real/wx2-nianhua-3.jpg",
+    "/uploads/real/wx2-nianhua-4.jpg",
+    "/uploads/real/wx2-nianhua-5.jpg",
+    "/uploads/real/wx2-nianhua-6.jpg",
+    "/uploads/real/wx2-nianhua-7.jpg",
+    "/uploads/real/wx2-nianhua-8.jpg",
+    "/uploads/real/wx2-nianhua-9.jpg",
+    "/uploads/real/wx2-nianhua-10.jpg"
   ],
   "wuxi:nanchang-street": [
     "/uploads/real/wx-nanchang-1.jpg", "/uploads/real/wx-nanchang-2.jpg",
     "/uploads/real/wx-nanchang-3.jpg", "/uploads/real/wx-nanchang-4.jpg",
     "/uploads/real/wx-nanchang-5.jpg", "/uploads/real/wx-nanchang-6.jpg",
     "/uploads/real/wx-nanchang-7.jpg", "/uploads/real/wx-nanchang-8.jpg",
-    "/uploads/real/wx-nanchang-9.jpg", "/uploads/real/wx-nanchang-10.jpg"
+    "/uploads/real/wx-nanchang-9.jpg", "/uploads/real/wx-nanchang-10.jpg",
+    "/uploads/real/wx2-nanchang-1.jpg",
+    "/uploads/real/wx2-nanchang-2.jpg",
+    "/uploads/real/wx2-nanchang-3.jpg",
+    "/uploads/real/wx2-nanchang-4.jpg",
+    "/uploads/real/wx2-nanchang-5.jpg",
+    "/uploads/real/wx2-nanchang-6.jpg",
+    "/uploads/real/wx2-nanchang-7.jpg",
+    "/uploads/real/wx2-nanchang-8.jpg",
+    "/uploads/real/wx2-nanchang-9.jpg",
+    "/uploads/real/wx2-nanchang-10.jpg"
   ],
   "wuxi:huishan-ancient-town": [
     "/uploads/real/wx-huishan-1.jpg", "/uploads/real/wx-huishan-2.jpg",
     "/uploads/real/wx-huishan-3.jpg", "/uploads/real/wx-huishan-4.jpg",
     "/uploads/real/wx-huishan-5.jpg", "/uploads/real/wx-huishan-6.jpg",
     "/uploads/real/wx-huishan-7.jpg", "/uploads/real/wx-huishan-8.jpg",
-    "/uploads/real/wx-huishan-9.jpg", "/uploads/real/wx-huishan-10.jpg"
+    "/uploads/real/wx-huishan-9.jpg", "/uploads/real/wx-huishan-10.jpg",
+    "/uploads/real/wx2-huishan-1.jpg",
+    "/uploads/real/wx2-huishan-2.jpg",
+    "/uploads/real/wx2-huishan-3.jpg",
+    "/uploads/real/wx2-huishan-4.jpg",
+    "/uploads/real/wx2-huishan-5.jpg",
+    "/uploads/real/wx2-huishan-6.jpg",
+    "/uploads/real/wx2-huishan-7.jpg",
+    "/uploads/real/wx2-huishan-8.jpg",
+    "/uploads/real/wx2-huishan-9.jpg",
+    "/uploads/real/wx2-huishan-10.jpg"
   ],
   "wuxi:dangkou-ancient-town": [
     "/uploads/real/wx-dangkou-1.jpg", "/uploads/real/wx-dangkou-2.jpg",
     "/uploads/real/wx-dangkou-3.jpg", "/uploads/real/wx-dangkou-4.jpg",
     "/uploads/real/wx-dangkou-5.jpg", "/uploads/real/wx-dangkou-6.jpg",
     "/uploads/real/wx-dangkou-7.jpg", "/uploads/real/wx-dangkou-8.jpg",
-    "/uploads/real/wx-dangkou-9.jpg", "/uploads/real/wx-dangkou-10.jpg"
+    "/uploads/real/wx-dangkou-9.jpg", "/uploads/real/wx-dangkou-10.jpg",
+    "/uploads/real/wx2-dangkou-1.jpg",
+    "/uploads/real/wx2-dangkou-2.jpg",
+    "/uploads/real/wx2-dangkou-3.jpg",
+    "/uploads/real/wx2-dangkou-4.jpg",
+    "/uploads/real/wx2-dangkou-5.jpg",
+    "/uploads/real/wx2-dangkou-6.jpg",
+    "/uploads/real/wx2-dangkou-7.jpg",
+    "/uploads/real/wx2-dangkou-8.jpg",
+    "/uploads/real/wx2-dangkou-9.jpg",
+    "/uploads/real/wx2-dangkou-10.jpg"
   ],
   "wuxi:yixing-bamboo-sea": [
     "/uploads/real/wx-bamboo-1.jpg", "/uploads/real/wx-bamboo-2.jpg",
     "/uploads/real/wx-bamboo-3.jpg", "/uploads/real/wx-bamboo-4.jpg",
     "/uploads/real/wx-bamboo-5.jpg", "/uploads/real/wx-bamboo-6.jpg",
     "/uploads/real/wx-bamboo-7.jpg", "/uploads/real/wx-bamboo-8.jpg",
-    "/uploads/real/wx-bamboo-9.jpg", "/uploads/real/wx-bamboo-10.jpg"
+    "/uploads/real/wx-bamboo-9.jpg", "/uploads/real/wx-bamboo-10.jpg",
+    "/uploads/real/wx2-bamboo-1.jpg",
+    "/uploads/real/wx2-bamboo-2.jpg",
+    "/uploads/real/wx2-bamboo-3.jpg",
+    "/uploads/real/wx2-bamboo-4.jpg",
+    "/uploads/real/wx2-bamboo-5.jpg",
+    "/uploads/real/wx2-bamboo-6.jpg",
+    "/uploads/real/wx2-bamboo-7.jpg",
+    "/uploads/real/wx2-bamboo-8.jpg",
+    "/uploads/real/wx2-bamboo-9.jpg",
+    "/uploads/real/wx2-bamboo-10.jpg"
   ],
   "wuxi:three-kingdoms-city": [
     "/uploads/real/wx-sanguo-1.jpg", "/uploads/real/wx-sanguo-2.jpg",
     "/uploads/real/wx-sanguo-3.jpg", "/uploads/real/wx-sanguo-4.jpg",
     "/uploads/real/wx-sanguo-5.jpg", "/uploads/real/wx-sanguo-6.jpg",
     "/uploads/real/wx-sanguo-7.jpg", "/uploads/real/wx-sanguo-8.jpg",
-    "/uploads/real/wx-sanguo-9.jpg", "/uploads/real/wx-sanguo-10.jpg"
+    "/uploads/real/wx-sanguo-9.jpg", "/uploads/real/wx-sanguo-10.jpg",
+    "/uploads/real/wx2-sanguo-1.jpg",
+    "/uploads/real/wx2-sanguo-2.jpg",
+    "/uploads/real/wx2-sanguo-3.jpg",
+    "/uploads/real/wx2-sanguo-4.jpg",
+    "/uploads/real/wx2-sanguo-5.jpg",
+    "/uploads/real/wx2-sanguo-6.jpg",
+    "/uploads/real/wx2-sanguo-7.jpg",
+    "/uploads/real/wx2-sanguo-8.jpg",
+    "/uploads/real/wx2-sanguo-9.jpg",
+    "/uploads/real/wx2-sanguo-10.jpg"
   ],
   "wuxi:li-garden": [
     "/uploads/real/wx-liyuan-1.jpg", "/uploads/real/wx-liyuan-2.jpg",
     "/uploads/real/wx-liyuan-3.jpg", "/uploads/real/wx-liyuan-4.jpg",
     "/uploads/real/wx-liyuan-5.jpg", "/uploads/real/wx-liyuan-6.jpg",
     "/uploads/real/wx-liyuan-7.jpg", "/uploads/real/wx-liyuan-8.jpg",
-    "/uploads/real/wx-liyuan-9.jpg", "/uploads/real/wx-liyuan-10.jpg"
+    "/uploads/real/wx-liyuan-9.jpg", "/uploads/real/wx-liyuan-10.jpg",
+    "/uploads/real/wx2-liyuan-1.jpg",
+    "/uploads/real/wx2-liyuan-2.jpg",
+    "/uploads/real/wx2-liyuan-3.jpg",
+    "/uploads/real/wx2-liyuan-4.jpg",
+    "/uploads/real/wx2-liyuan-5.jpg",
+    "/uploads/real/wx2-liyuan-6.jpg",
+    "/uploads/real/wx2-liyuan-7.jpg",
+    "/uploads/real/wx2-liyuan-8.jpg",
+    "/uploads/real/wx2-liyuan-9.jpg",
+    "/uploads/real/wx2-liyuan-10.jpg"
   ],
   "wuxi:shanjuan-cave": [
     "/uploads/real/wx-shanjuan-1.jpg", "/uploads/real/wx-shanjuan-2.jpg",
     "/uploads/real/wx-shanjuan-3.jpg", "/uploads/real/wx-shanjuan-4.jpg",
     "/uploads/real/wx-shanjuan-5.jpg", "/uploads/real/wx-shanjuan-6.jpg",
     "/uploads/real/wx-shanjuan-7.jpg", "/uploads/real/wx-shanjuan-8.jpg",
-    "/uploads/real/wx-shanjuan-9.jpg", "/uploads/real/wx-shanjuan-10.jpg"
+    "/uploads/real/wx-shanjuan-9.jpg", "/uploads/real/wx-shanjuan-10.jpg",
+    "/uploads/real/wx2-shanjuan-1.jpg",
+    "/uploads/real/wx2-shanjuan-2.jpg",
+    "/uploads/real/wx2-shanjuan-3.jpg",
+    "/uploads/real/wx2-shanjuan-4.jpg",
+    "/uploads/real/wx2-shanjuan-5.jpg",
+    "/uploads/real/wx2-shanjuan-6.jpg",
+    "/uploads/real/wx2-shanjuan-7.jpg",
+    "/uploads/real/wx2-shanjuan-8.jpg",
+    "/uploads/real/wx2-shanjuan-9.jpg",
+    "/uploads/real/wx2-shanjuan-10.jpg"
   ],
   "wuxi:wuxi-museum": [
     "/uploads/real/wx-museum-1.jpg", "/uploads/real/wx-museum-2.jpg",
     "/uploads/real/wx-museum-3.jpg", "/uploads/real/wx-museum-4.jpg",
     "/uploads/real/wx-museum-5.jpg", "/uploads/real/wx-museum-6.jpg",
     "/uploads/real/wx-museum-7.jpg", "/uploads/real/wx-museum-8.jpg",
-    "/uploads/real/wx-museum-9.jpg", "/uploads/real/wx-museum-10.jpg"
+    "/uploads/real/wx-museum-9.jpg", "/uploads/real/wx-museum-10.jpg",
+    "/uploads/real/wx2-museum-1.jpg",
+    "/uploads/real/wx2-museum-2.jpg",
+    "/uploads/real/wx2-museum-3.jpg",
+    "/uploads/real/wx2-museum-4.jpg",
+    "/uploads/real/wx2-museum-5.jpg",
+    "/uploads/real/wx2-museum-6.jpg",
+    "/uploads/real/wx2-museum-7.jpg",
+    "/uploads/real/wx2-museum-8.jpg",
+    "/uploads/real/wx2-museum-9.jpg",
+    "/uploads/real/wx2-museum-10.jpg"
   ],
   "wuxi:meili-town": [
     "/uploads/real/wx-meili-1.jpg", "/uploads/real/wx-meili-2.jpg",
     "/uploads/real/wx-meili-3.jpg", "/uploads/real/wx-meili-4.jpg",
     "/uploads/real/wx-meili-5.jpg", "/uploads/real/wx-meili-6.jpg",
     "/uploads/real/wx-meili-7.jpg", "/uploads/real/wx-meili-8.jpg",
-    "/uploads/real/wx-meili-9.jpg", "/uploads/real/wx-meili-10.jpg"
+    "/uploads/real/wx-meili-9.jpg", "/uploads/real/wx-meili-10.jpg",
+    "/uploads/real/wx2-meili-1.jpg",
+    "/uploads/real/wx2-meili-2.jpg",
+    "/uploads/real/wx2-meili-3.jpg",
+    "/uploads/real/wx2-meili-4.jpg",
+    "/uploads/real/wx2-meili-5.jpg",
+    "/uploads/real/wx2-meili-6.jpg",
+    "/uploads/real/wx2-meili-7.jpg",
+    "/uploads/real/wx2-meili-8.jpg",
+    "/uploads/real/wx2-meili-9.jpg",
+    "/uploads/real/wx2-meili-10.jpg"
+  ],
+  "changzhou:nanshan-bamboo-sea": [
+    "/uploads/real/cz-nanshan-1.jpg",
+    "/uploads/real/cz-nanshan-2.jpg",
+    "/uploads/real/cz-nanshan-3.jpg",
+    "/uploads/real/cz-nanshan-4.jpg",
+    "/uploads/real/cz-nanshan-5.jpg",
+    "/uploads/real/cz-nanshan-6.jpg",
+    "/uploads/real/cz-nanshan-7.jpg",
+    "/uploads/real/cz-nanshan-8.jpg",
+    "/uploads/real/cz-nanshan-9.jpg",
+    "/uploads/real/cz-nanshan-10.jpg"
+  ],
+  "changzhou:oriental-salt-lake": [
+    "/uploads/real/cz-saltlake-1.jpg",
+    "/uploads/real/cz-saltlake-2.jpg",
+    "/uploads/real/cz-saltlake-3.jpg",
+    "/uploads/real/cz-saltlake-4.jpg",
+    "/uploads/real/cz-saltlake-5.jpg",
+    "/uploads/real/cz-saltlake-6.jpg",
+    "/uploads/real/cz-saltlake-7.jpg",
+    "/uploads/real/cz-saltlake-8.jpg",
+    "/uploads/real/cz-saltlake-9.jpg",
+    "/uploads/real/cz-saltlake-10.jpg"
+  ],
+  "changzhou:yushui-hotspring": [
+    "/uploads/real/cz-yushui-1.jpg",
+    "/uploads/real/cz-yushui-2.jpg",
+    "/uploads/real/cz-yushui-3.jpg",
+    "/uploads/real/cz-yushui-4.jpg",
+    "/uploads/real/cz-yushui-5.jpg",
+    "/uploads/real/cz-yushui-6.jpg",
+    "/uploads/real/cz-yushui-7.jpg",
+    "/uploads/real/cz-yushui-8.jpg",
+    "/uploads/real/cz-yushui-9.jpg",
+    "/uploads/real/cz-yushui-10.jpg"
+  ],
+  "changzhou:maoshan": [
+    "/uploads/real/cz-maoshan-1.jpg",
+    "/uploads/real/cz-maoshan-2.jpg",
+    "/uploads/real/cz-maoshan-3.jpg",
+    "/uploads/real/cz-maoshan-4.jpg",
+    "/uploads/real/cz-maoshan-5.jpg",
+    "/uploads/real/cz-maoshan-6.jpg",
+    "/uploads/real/cz-maoshan-7.jpg",
+    "/uploads/real/cz-maoshan-8.jpg",
+    "/uploads/real/cz-maoshan-9.jpg",
+    "/uploads/real/cz-maoshan-10.jpg"
+  ],
+  "changzhou:hongmei-park": [
+    "/uploads/real/cz-hongmei-1.jpg",
+    "/uploads/real/cz-hongmei-2.jpg",
+    "/uploads/real/cz-hongmei-3.jpg",
+    "/uploads/real/cz-hongmei-4.jpg",
+    "/uploads/real/cz-hongmei-5.jpg",
+    "/uploads/real/cz-hongmei-6.jpg",
+    "/uploads/real/cz-hongmei-7.jpg",
+    "/uploads/real/cz-hongmei-8.jpg",
+    "/uploads/real/cz-hongmei-9.jpg",
+    "/uploads/real/cz-hongmei-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3566,8 +3812,10 @@
       if (city.id === "emeishan" && ["emei-lake", "wannian-temple", "qingyin-pavilion", "tiger-cave-temple", "dafo-chanlin"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "wudangshan" && ["wudang-golden-summit", "purple-cloud-palace"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "wudangshan" && ["nanyan-palace", "taizipo", "xiaoyaogu", "yuzhen-palace", "yuxu-palace", "xuanyue-gate"].includes(a.id)) a.photoCredit = "360 Images";
-      if (city.id === "wuxi" && ["lingshan-buddha", "yuantouzhu", "nianhua-bay", "nanchang-street", "huishan-ancient-town", "dangkou-ancient-town", "three-kingdoms-city", "shanjuan-cave"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "wuxi" && ["lingshan-buddha", "yuantouzhu", "nianhua-bay", "nanchang-street", "huishan-ancient-town", "dangkou-ancient-town", "three-kingdoms-city", "shanjuan-cave"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "wuxi" && ["xihui-park", "yixing-bamboo-sea", "li-garden", "wuxi-museum", "meili-town"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "changzhou" && ["china-dinosaur-park", "yancheng-spring-autumn", "tianmu-lake", "nanshan-bamboo-sea", "yushui-hotspring"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "changzhou" && ["tianning-temple", "qingguo-lane", "fantawild-changzhou", "changzhou-museum", "oriental-salt-lake", "maoshan", "hongmei-park"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
