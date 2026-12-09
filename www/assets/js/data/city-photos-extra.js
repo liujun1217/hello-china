@@ -398,10 +398,10 @@
     "/uploads/real/hongze-lake-10.jpg"
   ],
   "yancheng:yancheng-reserve": [
-    "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
-    "/uploads/real/real-c02195b7a75ed0c2.jpg",
-    "/uploads/city-beijing-cover.jpg",
-    "/uploads/real/yancheng-reserve-1.jpg", "/uploads/real/yancheng-reserve-2.jpg"
+    "/uploads/real/yancheng-reserve-1.jpg", "/uploads/real/yancheng-reserve-2.jpg",
+    "/uploads/real/yancheng-reserve-3.jpg", "/uploads/real/yancheng-reserve-4.jpg",
+    "/uploads/real/yancheng-reserve-5.jpg", "/uploads/real/yancheng-reserve-6.jpg",
+    "/uploads/real/yancheng-reserve-7.jpg"
   ],
   "yancheng:dazong-lake": [
     "/uploads/gallery/city-yancheng-c02195b7a75e.jpg",
@@ -881,7 +881,8 @@
       if (city.id === "nantong" && ["langshan", "nantong-museum", "haohe-river", "nantong-wildlife-park", "tangzha-ancient-town", "shuihui-garden", "qidong-yuantuojiao"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "lianyungang" && ["huaguo-mountain", "liandao-beach", "yuntai-mountain", "kongwang-mountain", "haizhou-ancient-town", "dayi-mountain"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "huaian" && ["zhou-enlai-memorial", "hexia-ancient-town", "canal-museum", "huaian-government-office", "qingjiangpu-canal", "hongze-lake"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
-      if (city.id === "yancheng" && ["yancheng-reserve", "dazong-lake", "xixi-ancient-town", "holland-flower-sea", "huanghai-forest-park", "new-fourth-army-memorial"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "yancheng" && ["dazong-lake", "xixi-ancient-town", "holland-flower-sea", "huanghai-forest-park", "new-fourth-army-memorial"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
+      if (city.id === "yancheng" && a.id === "yancheng-reserve") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && ["slender-west-lake", "geyuan-garden", "dongguan-street", "he-garden", "daming-temple", "grand-canal-museum-yangzhou"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
