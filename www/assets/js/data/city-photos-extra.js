@@ -3254,6 +3254,62 @@
     "/uploads/real/gy2-jieshou-5.jpg", "/uploads/real/gy2-jieshou-6.jpg",
     "/uploads/real/gy2-jieshou-7.jpg", "/uploads/real/gy2-jieshou-8.jpg",
     "/uploads/real/gy2-jieshou-9.jpg", "/uploads/real/gy2-jieshou-10.jpg"
+  ],
+  "jiuzhaigou:jiuzhaigou-valley": [
+    "/uploads/real/jzg-jiuzhaigou-1.jpg", "/uploads/real/jzg-jiuzhaigou-2.jpg",
+    "/uploads/real/jzg-jiuzhaigou-3.jpg", "/uploads/real/jzg-jiuzhaigou-4.jpg",
+    "/uploads/real/jzg-jiuzhaigou-5.jpg", "/uploads/real/jzg-jiuzhaigou-6.jpg",
+    "/uploads/real/jzg-jiuzhaigou-7.jpg", "/uploads/real/jzg-jiuzhaigou-8.jpg",
+    "/uploads/real/jzg-jiuzhaigou-9.jpg", "/uploads/real/jzg-jiuzhaigou-10.jpg"
+  ],
+  "jiuzhaigou:huanglong": [
+    "/uploads/real/jzg-huanglong-1.jpg", "/uploads/real/jzg-huanglong-2.jpg",
+    "/uploads/real/jzg-huanglong-3.jpg", "/uploads/real/jzg-huanglong-4.jpg",
+    "/uploads/real/jzg-huanglong-5.jpg", "/uploads/real/jzg-huanglong-6.jpg",
+    "/uploads/real/jzg-huanglong-7.jpg", "/uploads/real/jzg-huanglong-8.jpg",
+    "/uploads/real/jzg-huanglong-9.jpg", "/uploads/real/jzg-huanglong-10.jpg"
+  ],
+  "jiuzhaigou:zharu-valley": [
+    "/uploads/real/jzg-zharu-1.jpg", "/uploads/real/jzg-zharu-2.jpg",
+    "/uploads/real/jzg-zharu-3.jpg", "/uploads/real/jzg-zharu-4.jpg",
+    "/uploads/real/jzg-zharu-5.jpg", "/uploads/real/jzg-zharu-6.jpg",
+    "/uploads/real/jzg-zharu-7.jpg", "/uploads/real/jzg-zharu-8.jpg",
+    "/uploads/real/jzg-zharu-9.jpg", "/uploads/real/jzg-zharu-10.jpg"
+  ],
+  "jiuzhaigou:shenxianchi": [
+    "/uploads/real/jzg-shenxian-1.jpg", "/uploads/real/jzg-shenxian-2.jpg",
+    "/uploads/real/jzg-shenxian-3.jpg", "/uploads/real/jzg-shenxian-4.jpg",
+    "/uploads/real/jzg-shenxian-5.jpg", "/uploads/real/jzg-shenxian-6.jpg",
+    "/uploads/real/jzg-shenxian-7.jpg", "/uploads/real/jzg-shenxian-8.jpg",
+    "/uploads/real/jzg-shenxian-9.jpg", "/uploads/real/jzg-shenxian-10.jpg"
+  ],
+  "jiuzhaigou:jiuzhaigou-tibetan-village": [
+    "/uploads/real/jzg-village-1.jpg", "/uploads/real/jzg-village-2.jpg",
+    "/uploads/real/jzg-village-3.jpg", "/uploads/real/jzg-village-4.jpg",
+    "/uploads/real/jzg-village-5.jpg", "/uploads/real/jzg-village-6.jpg",
+    "/uploads/real/jzg-village-7.jpg", "/uploads/real/jzg-village-8.jpg",
+    "/uploads/real/jzg-village-9.jpg", "/uploads/real/jzg-village-10.jpg"
+  ],
+  "jiuzhaigou:nuorilang-waterfall": [
+    "/uploads/real/jzg-nuorilang-1.jpg", "/uploads/real/jzg-nuorilang-2.jpg",
+    "/uploads/real/jzg-nuorilang-3.jpg", "/uploads/real/jzg-nuorilang-4.jpg",
+    "/uploads/real/jzg-nuorilang-5.jpg", "/uploads/real/jzg-nuorilang-6.jpg",
+    "/uploads/real/jzg-nuorilang-7.jpg", "/uploads/real/jzg-nuorilang-8.jpg",
+    "/uploads/real/jzg-nuorilang-9.jpg", "/uploads/real/jzg-nuorilang-10.jpg"
+  ],
+  "jiuzhaigou:five-flower-lake": [
+    "/uploads/real/jzg-fiveflower-1.jpg", "/uploads/real/jzg-fiveflower-2.jpg",
+    "/uploads/real/jzg-fiveflower-3.jpg", "/uploads/real/jzg-fiveflower-4.jpg",
+    "/uploads/real/jzg-fiveflower-5.jpg", "/uploads/real/jzg-fiveflower-6.jpg",
+    "/uploads/real/jzg-fiveflower-7.jpg", "/uploads/real/jzg-fiveflower-8.jpg",
+    "/uploads/real/jzg-fiveflower-9.jpg", "/uploads/real/jzg-fiveflower-10.jpg"
+  ],
+  "jiuzhaigou:long-lake": [
+    "/uploads/real/jzg-longlake-1.jpg", "/uploads/real/jzg-longlake-2.jpg",
+    "/uploads/real/jzg-longlake-3.jpg", "/uploads/real/jzg-longlake-4.jpg",
+    "/uploads/real/jzg-longlake-5.jpg", "/uploads/real/jzg-longlake-6.jpg",
+    "/uploads/real/jzg-longlake-7.jpg", "/uploads/real/jzg-longlake-8.jpg",
+    "/uploads/real/jzg-longlake-9.jpg", "/uploads/real/jzg-longlake-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3362,6 +3418,8 @@
       if (city.id === "nanchang" && ["tengwang-pavilion", "bayi-square", "jiangxi-museum", "nanchang-star-wheel", "shengjin-tower", "wanshou-palace", "meiling", "poyang-lake-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nanchang" && ["haihunhou-museum", "badashanren"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "gaoyou") a.photoCredit = "360 Images";
+      if (city.id === "jiuzhaigou" && ["jiuzhaigou-valley", "huanglong", "jiuzhaigou-tibetan-village"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "jiuzhaigou" && ["zharu-valley", "shenxianchi", "nuorilang-waterfall", "five-flower-lake", "long-lake"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

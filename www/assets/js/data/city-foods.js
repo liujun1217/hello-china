@@ -584,12 +584,12 @@
       F("高邮阳春面", "Gaoyou plain noodles", "Thin noodles in a clear spring-onion and lard broth.", "/uploads/real/gy2-food-noodle-1.jpg", "360 Images"),
     ],
     jiuzhaigou: [
-      F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli."),
-      F("青稞饼", "Highland barley cake", "A dense, nutty flatbread made from roasted barley flour."),
-      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple."),
-      F("洋芋糍粑", "Potato ciba", "Pounded potato cakes pan-fried until crisp outside and soft within.", "/uploads/real/bing-jzg-potato-1.jpg", "Bing Images"),
-      F("羌族搅团", "Qiang stir", "A thick corn or buckwheat porridge served with chilli and pickles.", "/uploads/real/bing-jzg-qiang-2.jpg", "Bing Images"),
-      F("荞麦面", "Buckwheat noodles", "Earthy buckwheat noodles served cold or in a hot broth.", "/uploads/real/bing-jzg-buckwheat-3.jpg", "Bing Images"),
+      F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli.", "/uploads/real/jzg-food-yak-1.jpg", "360 Images"),
+      F("青稞饼", "Highland barley cake", "A dense, nutty flatbread made from roasted barley flour.", "/uploads/real/jzg-food-barley-1.jpg", "360 Images"),
+      F("酥油茶", "Butter tea", "Salty tea churned with yak butter, a Tibetan highland staple.", "/uploads/real/jzg-food-buttertea-1.jpg", "360 Images"),
+      F("洋芋糍粑", "Potato ciba", "Pounded potato cakes pan-fried until crisp outside and soft within.", "/uploads/real/jzg-food-potato-1.jpg", "360 Images"),
+      F("羌族搅团", "Qiang stir", "A thick corn or buckwheat porridge served with chilli and pickles.", "/uploads/real/jzg-food-qiang-1.jpg", "360 Images"),
+      F("荞麦面", "Buckwheat noodles", "Earthy buckwheat noodles served cold or in a hot broth.", "/uploads/real/jzg-food-buckwheat-1.jpg", "360 Images"),
     ],
     emeishan: [
       F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
