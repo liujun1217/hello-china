@@ -470,11 +470,11 @@
       F("八宝茶", "Eight-treasure tea", "Sweet tea with goji, dates, longan and rock sugar, refilled endlessly.", "/uploads/real/yc-food-tea-1.jpg", "360 Images"),
     ],
     urumqi: [
-      F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles."),
-      F("烤羊肉串", "Lamb skewers", "Cumin-and-chilli lamb skewers grilled over charcoal."),
-      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic."),
-      F("拉条子", "Laghman", "Hand-pulled noodles topped with a rich lamb and vegetable sauce.", "/uploads/real/bing-wlmq-laghman-2.jpg", "Bing Images"),
-      F("酸奶疙瘩", "Dried yoghurt curds", "Hard, tangy dried yoghurt, a traditional nomadic snack.", "/uploads/real/bing-wlmq-yogurt-3.jpg", "Bing Images"),
+      F("大盘鸡", "Big-plate chicken", "Chicken, potato and peppers in a spicy sauce, served with wide noodles.", "/uploads/real/wlmq-food-dapanji-1.jpg", "360 Images"),
+      F("烤羊肉串", "Lamb skewers", "Cumin-and-chilli lamb skewers grilled over charcoal.", "/uploads/real/wlmq-food-skewer-1.jpg", "360 Images"),
+      F("手抓饭", "Polo rice", "Rice cooked with lamb, carrots and raisins, a Xinjiang classic.", "/uploads/real/wlmq-food-pilaf-1.jpg", "360 Images"),
+      F("拉条子", "Laghman", "Hand-pulled noodles topped with a rich lamb and vegetable sauce.", "/uploads/real/wlmq-food-laghman-1.jpg", "360 Images"),
+      F("酸奶疙瘩", "Dried yoghurt curds", "Hard, tangy dried yoghurt, a traditional nomadic snack.", "/uploads/real/wlmq-food-yogurt-1.jpg", "360 Images"),
     ],
     shenzhen: [
       F("沙井蚝", "Shajing oysters", "Plump local oysters, grilled or steamed with garlic.", "/uploads/real/bing-sz-oyster-1.jpg", "Bing Images"),

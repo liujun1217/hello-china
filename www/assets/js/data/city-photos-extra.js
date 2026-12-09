@@ -1869,6 +1869,76 @@
     "/uploads/real/yc-shapotou-5.jpg", "/uploads/real/yc-shapotou-6.jpg",
     "/uploads/real/yc-shapotou-7.jpg", "/uploads/real/yc-shapotou-8.jpg",
     "/uploads/real/yc-shapotou-9.jpg", "/uploads/real/yc-shapotou-10.jpg"
+  ],
+  "urumqi:tianchi-lake": [
+    "/uploads/real/wlmq-tianchi-1.jpg", "/uploads/real/wlmq-tianchi-2.jpg",
+    "/uploads/real/wlmq-tianchi-3.jpg", "/uploads/real/wlmq-tianchi-4.jpg",
+    "/uploads/real/wlmq-tianchi-5.jpg", "/uploads/real/wlmq-tianchi-6.jpg",
+    "/uploads/real/wlmq-tianchi-7.jpg", "/uploads/real/wlmq-tianchi-8.jpg",
+    "/uploads/real/wlmq-tianchi-9.jpg", "/uploads/real/wlmq-tianchi-10.jpg"
+  ],
+  "urumqi:xinjiang-museum": [
+    "/uploads/real/wlmq-museum-1.jpg", "/uploads/real/wlmq-museum-2.jpg",
+    "/uploads/real/wlmq-museum-3.jpg", "/uploads/real/wlmq-museum-4.jpg",
+    "/uploads/real/wlmq-museum-5.jpg", "/uploads/real/wlmq-museum-6.jpg",
+    "/uploads/real/wlmq-museum-7.jpg", "/uploads/real/wlmq-museum-8.jpg",
+    "/uploads/real/wlmq-museum-9.jpg", "/uploads/real/wlmq-museum-10.jpg"
+  ],
+  "urumqi:grand-bazaar": [
+    "/uploads/real/wlmq-bazaar-1.jpg", "/uploads/real/wlmq-bazaar-2.jpg",
+    "/uploads/real/wlmq-bazaar-3.jpg", "/uploads/real/wlmq-bazaar-4.jpg",
+    "/uploads/real/wlmq-bazaar-5.jpg", "/uploads/real/wlmq-bazaar-6.jpg",
+    "/uploads/real/wlmq-bazaar-7.jpg", "/uploads/real/wlmq-bazaar-8.jpg",
+    "/uploads/real/wlmq-bazaar-9.jpg", "/uploads/real/wlmq-bazaar-10.jpg"
+  ],
+  "urumqi:hongshan-park": [
+    "/uploads/real/wlmq-hongshan-1.jpg", "/uploads/real/wlmq-hongshan-2.jpg",
+    "/uploads/real/wlmq-hongshan-3.jpg", "/uploads/real/wlmq-hongshan-4.jpg",
+    "/uploads/real/wlmq-hongshan-5.jpg", "/uploads/real/wlmq-hongshan-6.jpg",
+    "/uploads/real/wlmq-hongshan-7.jpg", "/uploads/real/wlmq-hongshan-8.jpg",
+    "/uploads/real/wlmq-hongshan-9.jpg", "/uploads/real/wlmq-hongshan-10.jpg"
+  ],
+  "urumqi:nanshan-pasture": [
+    "/uploads/real/wlmq-nanshan-1.jpg", "/uploads/real/wlmq-nanshan-2.jpg",
+    "/uploads/real/wlmq-nanshan-3.jpg", "/uploads/real/wlmq-nanshan-4.jpg",
+    "/uploads/real/wlmq-nanshan-5.jpg", "/uploads/real/wlmq-nanshan-6.jpg",
+    "/uploads/real/wlmq-nanshan-7.jpg", "/uploads/real/wlmq-nanshan-8.jpg",
+    "/uploads/real/wlmq-nanshan-9.jpg", "/uploads/real/wlmq-nanshan-10.jpg"
+  ],
+  "urumqi:tianshan-grand-canyon": [
+    "/uploads/real/wlmq-canyon-1.jpg", "/uploads/real/wlmq-canyon-2.jpg",
+    "/uploads/real/wlmq-canyon-3.jpg", "/uploads/real/wlmq-canyon-4.jpg",
+    "/uploads/real/wlmq-canyon-5.jpg", "/uploads/real/wlmq-canyon-6.jpg",
+    "/uploads/real/wlmq-canyon-7.jpg", "/uploads/real/wlmq-canyon-8.jpg",
+    "/uploads/real/wlmq-canyon-9.jpg", "/uploads/real/wlmq-canyon-10.jpg"
+  ],
+  "urumqi:jiaohe-ruins": [
+    "/uploads/real/wlmq-jiaohe-1.jpg", "/uploads/real/wlmq-jiaohe-2.jpg",
+    "/uploads/real/wlmq-jiaohe-3.jpg", "/uploads/real/wlmq-jiaohe-4.jpg",
+    "/uploads/real/wlmq-jiaohe-5.jpg", "/uploads/real/wlmq-jiaohe-6.jpg",
+    "/uploads/real/wlmq-jiaohe-7.jpg", "/uploads/real/wlmq-jiaohe-8.jpg",
+    "/uploads/real/wlmq-jiaohe-9.jpg", "/uploads/real/wlmq-jiaohe-10.jpg"
+  ],
+  "urumqi:grape-valley": [
+    "/uploads/real/wlmq-grape-1.jpg", "/uploads/real/wlmq-grape-2.jpg",
+    "/uploads/real/wlmq-grape-3.jpg", "/uploads/real/wlmq-grape-4.jpg",
+    "/uploads/real/wlmq-grape-5.jpg", "/uploads/real/wlmq-grape-6.jpg",
+    "/uploads/real/wlmq-grape-7.jpg", "/uploads/real/wlmq-grape-8.jpg",
+    "/uploads/real/wlmq-grape-9.jpg", "/uploads/real/wlmq-grape-10.jpg"
+  ],
+  "urumqi:karez-wells": [
+    "/uploads/real/wlmq-karez-1.jpg", "/uploads/real/wlmq-karez-2.jpg",
+    "/uploads/real/wlmq-karez-3.jpg", "/uploads/real/wlmq-karez-4.jpg",
+    "/uploads/real/wlmq-karez-5.jpg", "/uploads/real/wlmq-karez-6.jpg",
+    "/uploads/real/wlmq-karez-7.jpg", "/uploads/real/wlmq-karez-8.jpg",
+    "/uploads/real/wlmq-karez-9.jpg", "/uploads/real/wlmq-karez-10.jpg"
+  ],
+  "urumqi:flaming-mountains": [
+    "/uploads/real/wlmq-flame-1.jpg", "/uploads/real/wlmq-flame-2.jpg",
+    "/uploads/real/wlmq-flame-3.jpg", "/uploads/real/wlmq-flame-4.jpg",
+    "/uploads/real/wlmq-flame-5.jpg", "/uploads/real/wlmq-flame-6.jpg",
+    "/uploads/real/wlmq-flame-7.jpg", "/uploads/real/wlmq-flame-8.jpg",
+    "/uploads/real/wlmq-flame-9.jpg", "/uploads/real/wlmq-flame-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -1937,6 +2007,8 @@
       if (city.id === "xining" && ["mengda-pool", "laoye-mountain", "plateau-wildlife-park"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "yinchuan" && ["western-xia-tombs", "zhenbeibao", "helan-rock-art", "sand-lake", "shuidonggou", "yinchuan-drum-tower", "lanshan-park"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "yinchuan" && ["ningxia-museum", "huanghe-hengcheng", "shapotou"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "urumqi" && ["tianchi-lake", "xinjiang-museum", "grand-bazaar", "nanshan-pasture", "grape-valley", "karez-wells", "flaming-mountains"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "urumqi" && ["hongshan-park", "tianshan-grand-canyon", "jiaohe-ruins"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
