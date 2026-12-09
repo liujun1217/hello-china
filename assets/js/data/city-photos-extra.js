@@ -1801,19 +1801,74 @@
     "/uploads/real/xn-zoo-9.jpg", "/uploads/real/xn-zoo-10.jpg"
   ],
   "yinchuan:western-xia-tombs": [
-    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
-    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
-    "/uploads/real/real-2b36a634b488b4d2.jpg"
+    "/uploads/real/yc-xixia-1.jpg", "/uploads/real/yc-xixia-2.jpg",
+    "/uploads/real/yc-xixia-3.jpg", "/uploads/real/yc-xixia-4.jpg",
+    "/uploads/real/yc-xixia-5.jpg", "/uploads/real/yc-xixia-6.jpg",
+    "/uploads/real/yc-xixia-7.jpg", "/uploads/real/yc-xixia-8.jpg",
+    "/uploads/real/yc-xixia-9.jpg", "/uploads/real/yc-xixia-10.jpg"
   ],
   "yinchuan:zhenbeibao": [
-    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
-    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
-    "/uploads/real/real-2b36a634b488b4d2.jpg"
+    "/uploads/real/yc-zhenbeibao-1.jpg", "/uploads/real/yc-zhenbeibao-2.jpg",
+    "/uploads/real/yc-zhenbeibao-3.jpg", "/uploads/real/yc-zhenbeibao-4.jpg",
+    "/uploads/real/yc-zhenbeibao-5.jpg", "/uploads/real/yc-zhenbeibao-6.jpg",
+    "/uploads/real/yc-zhenbeibao-7.jpg", "/uploads/real/yc-zhenbeibao-8.jpg",
+    "/uploads/real/yc-zhenbeibao-9.jpg", "/uploads/real/yc-zhenbeibao-10.jpg"
   ],
   "yinchuan:helan-rock-art": [
-    "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
-    "/uploads/gallery/city-yinchuan-2b36a634b488.jpg",
-    "/uploads/real/real-2b36a634b488b4d2.jpg"
+    "/uploads/real/yc-helan-1.jpg", "/uploads/real/yc-helan-2.jpg",
+    "/uploads/real/yc-helan-3.jpg", "/uploads/real/yc-helan-4.jpg",
+    "/uploads/real/yc-helan-5.jpg", "/uploads/real/yc-helan-6.jpg",
+    "/uploads/real/yc-helan-7.jpg", "/uploads/real/yc-helan-8.jpg",
+    "/uploads/real/yc-helan-9.jpg", "/uploads/real/yc-helan-10.jpg"
+  ],
+  "yinchuan:sand-lake": [
+    "/uploads/real/yc-sandlake-1.jpg", "/uploads/real/yc-sandlake-2.jpg",
+    "/uploads/real/yc-sandlake-3.jpg", "/uploads/real/yc-sandlake-4.jpg",
+    "/uploads/real/yc-sandlake-5.jpg", "/uploads/real/yc-sandlake-6.jpg",
+    "/uploads/real/yc-sandlake-7.jpg", "/uploads/real/yc-sandlake-8.jpg",
+    "/uploads/real/yc-sandlake-9.jpg", "/uploads/real/yc-sandlake-10.jpg"
+  ],
+  "yinchuan:shuidonggou": [
+    "/uploads/real/yc-shuidong-1.jpg", "/uploads/real/yc-shuidong-2.jpg",
+    "/uploads/real/yc-shuidong-3.jpg", "/uploads/real/yc-shuidong-4.jpg",
+    "/uploads/real/yc-shuidong-5.jpg", "/uploads/real/yc-shuidong-6.jpg",
+    "/uploads/real/yc-shuidong-7.jpg", "/uploads/real/yc-shuidong-8.jpg",
+    "/uploads/real/yc-shuidong-9.jpg", "/uploads/real/yc-shuidong-10.jpg"
+  ],
+  "yinchuan:ningxia-museum": [
+    "/uploads/real/yc-museum-1.jpg", "/uploads/real/yc-museum-2.jpg",
+    "/uploads/real/yc-museum-3.jpg", "/uploads/real/yc-museum-4.jpg",
+    "/uploads/real/yc-museum-5.jpg", "/uploads/real/yc-museum-6.jpg",
+    "/uploads/real/yc-museum-7.jpg", "/uploads/real/yc-museum-8.jpg",
+    "/uploads/real/yc-museum-9.jpg", "/uploads/real/yc-museum-10.jpg"
+  ],
+  "yinchuan:yinchuan-drum-tower": [
+    "/uploads/real/yc-drum-1.jpg", "/uploads/real/yc-drum-2.jpg",
+    "/uploads/real/yc-drum-3.jpg", "/uploads/real/yc-drum-4.jpg",
+    "/uploads/real/yc-drum-5.jpg", "/uploads/real/yc-drum-6.jpg",
+    "/uploads/real/yc-drum-7.jpg", "/uploads/real/yc-drum-8.jpg",
+    "/uploads/real/yc-drum-9.jpg", "/uploads/real/yc-drum-10.jpg"
+  ],
+  "yinchuan:lanshan-park": [
+    "/uploads/real/yc-lanshan-1.jpg", "/uploads/real/yc-lanshan-2.jpg",
+    "/uploads/real/yc-lanshan-3.jpg", "/uploads/real/yc-lanshan-4.jpg",
+    "/uploads/real/yc-lanshan-5.jpg", "/uploads/real/yc-lanshan-6.jpg",
+    "/uploads/real/yc-lanshan-7.jpg", "/uploads/real/yc-lanshan-8.jpg",
+    "/uploads/real/yc-lanshan-9.jpg", "/uploads/real/yc-lanshan-10.jpg"
+  ],
+  "yinchuan:huanghe-hengcheng": [
+    "/uploads/real/yc-hengcheng-1.jpg", "/uploads/real/yc-hengcheng-2.jpg",
+    "/uploads/real/yc-hengcheng-3.jpg", "/uploads/real/yc-hengcheng-4.jpg",
+    "/uploads/real/yc-hengcheng-5.jpg", "/uploads/real/yc-hengcheng-6.jpg",
+    "/uploads/real/yc-hengcheng-7.jpg", "/uploads/real/yc-hengcheng-8.jpg",
+    "/uploads/real/yc-hengcheng-9.jpg", "/uploads/real/yc-hengcheng-10.jpg"
+  ],
+  "yinchuan:shapotou": [
+    "/uploads/real/yc-shapotou-1.jpg", "/uploads/real/yc-shapotou-2.jpg",
+    "/uploads/real/yc-shapotou-3.jpg", "/uploads/real/yc-shapotou-4.jpg",
+    "/uploads/real/yc-shapotou-5.jpg", "/uploads/real/yc-shapotou-6.jpg",
+    "/uploads/real/yc-shapotou-7.jpg", "/uploads/real/yc-shapotou-8.jpg",
+    "/uploads/real/yc-shapotou-9.jpg", "/uploads/real/yc-shapotou-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -1880,6 +1935,8 @@
       if (city.id === "dunhuang" && ["mingsha-crescent", "shazhou-night-market", "yumen-pass", "west-thousand-buddha-caves", "dunhuang-museum"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "xining" && ["kumbum-monastery", "qinghai-lake", "dongguan-mosque", "chaka-salt-lake", "qinghai-museum", "riyue-mountain", "kanbula"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "xining" && ["mengda-pool", "laoye-mountain", "plateau-wildlife-park"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "yinchuan" && ["western-xia-tombs", "zhenbeibao", "helan-rock-art", "sand-lake", "shuidonggou", "yinchuan-drum-tower", "lanshan-park"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "yinchuan" && ["ningxia-museum", "huanghe-hengcheng", "shapotou"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
