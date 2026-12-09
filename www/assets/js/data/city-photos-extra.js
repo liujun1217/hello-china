@@ -2,55 +2,6 @@
 (function () {
   "use strict";
   var MAP = {
-  "chengdu:panda-base": [
-    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
-    "/uploads/city-chengdu-cover.jpg",
-    "/uploads/city-beijing-cover.jpg"
-  ],
-  "chengdu:kuanzhai-alley": [
-    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
-    "/uploads/city-chengdu-cover.jpg",
-    "/uploads/city-shanghai-cover.jpg"
-  ],
-  "chengdu:wuhou-shrine": [
-    "/uploads/gallery/city-chengdu-742629c1d281.jpg",
-    "/uploads/city-chengdu-cover.jpg",
-    "/uploads/city-xian-cover.jpg"
-  ],
-  "guilin:li-river": [
-    "/uploads/gallery/spot-e907ef58ee32f535.jpg",
-    "/uploads/gallery/spot-0cb137da67e15d3b.jpg",
-    "/uploads/gallery/spot-c33c405c09ab7ff5.jpg"
-  ],
-  "guilin:longji-terraces": [
-    "/uploads/real/longji-terraces-1.jpg",
-    "/uploads/real/longji-terraces-2.jpg",
-    "/uploads/real/longji-terraces-3.jpg",
-    "/uploads/real/longji-terraces-4.jpg"
-  ],
-  "guilin:west-street": [
-    "/uploads/real/west-street-1.jpg",
-    "/uploads/real/west-street-2.jpg",
-    "/uploads/real/west-street-3.jpg",
-    "/uploads/real/west-street-4.jpg"
-  ],
-  "hangzhou:west-lake": [
-    "/uploads/gallery/spot-f8b6499928844508.jpg",
-    "/uploads/gallery/spot-f827444d7e78da96.jpg",
-    "/uploads/gallery/spot-65482b59ad9c3176.jpg"
-  ],
-  "hangzhou:lingyin-temple": [
-    "/uploads/gallery/spot-3a53473e7d8467db.jpg",
-    "/uploads/gallery/spot-2f306d022ede456a.jpg",
-    "/uploads/gallery/spot-36d6bf602816f0c3.jpg"
-  ],
-  "hangzhou:longjing-tea": [
-    "/uploads/real/longjing-tea-1.jpg",
-    "/uploads/real/longjing-tea-2.jpg",
-    "/uploads/real/longjing-tea-3.jpg",
-    "/uploads/real/longjing-tea-4.jpg",
-    "/uploads/real/longjing-tea-5.jpg"
-  ],
   "hong-kong:victoria-peak": [
     "/uploads/gallery/spot-7d149dd2a2fdce68.jpg",
     "/uploads/gallery/spot-dc26bbc8fb59862f.jpg",
@@ -3914,6 +3865,450 @@
     "/uploads/real/sh-disney-8.jpg",
     "/uploads/real/sh-disney-9.jpg",
     "/uploads/real/sh-disney-10.jpg"
+  ],
+  "hangzhou:liuhe-pagoda": [
+    "/uploads/real/hz-liuhe-1.jpg",
+    "/uploads/real/hz-liuhe-2.jpg",
+    "/uploads/real/hz-liuhe-3.jpg",
+    "/uploads/real/hz-liuhe-4.jpg",
+    "/uploads/real/hz-liuhe-5.jpg",
+    "/uploads/real/hz-liuhe-6.jpg",
+    "/uploads/real/hz-liuhe-7.jpg",
+    "/uploads/real/hz-liuhe-8.jpg",
+    "/uploads/real/hz-liuhe-9.jpg",
+    "/uploads/real/hz-liuhe-10.jpg"
+  ],
+  "xian:terracotta-army": [
+    "/uploads/real/xa-terracotta-1.jpg",
+    "/uploads/real/xa-terracotta-2.jpg",
+    "/uploads/real/xa-terracotta-3.jpg",
+    "/uploads/real/xa-terracotta-4.jpg",
+    "/uploads/real/xa-terracotta-5.jpg",
+    "/uploads/real/xa-terracotta-6.jpg",
+    "/uploads/real/xa-terracotta-7.jpg",
+    "/uploads/real/xa-terracotta-8.jpg",
+    "/uploads/real/xa-terracotta-9.jpg",
+    "/uploads/real/xa-terracotta-10.jpg"
+  ],
+  "xian:xian-city-wall": [
+    "/uploads/real/xa-wall-1.jpg",
+    "/uploads/real/xa-wall-2.jpg",
+    "/uploads/real/xa-wall-3.jpg",
+    "/uploads/real/xa-wall-4.jpg",
+    "/uploads/real/xa-wall-5.jpg",
+    "/uploads/real/xa-wall-6.jpg",
+    "/uploads/real/xa-wall-7.jpg",
+    "/uploads/real/xa-wall-8.jpg",
+    "/uploads/real/xa-wall-9.jpg",
+    "/uploads/real/xa-wall-10.jpg"
+  ],
+  "xian:giant-wild-goose-pagoda": [
+    "/uploads/real/xa-pagoda-1.jpg",
+    "/uploads/real/xa-pagoda-2.jpg",
+    "/uploads/real/xa-pagoda-3.jpg",
+    "/uploads/real/xa-pagoda-4.jpg",
+    "/uploads/real/xa-pagoda-5.jpg",
+    "/uploads/real/xa-pagoda-6.jpg",
+    "/uploads/real/xa-pagoda-7.jpg",
+    "/uploads/real/xa-pagoda-8.jpg",
+    "/uploads/real/xa-pagoda-9.jpg",
+    "/uploads/real/xa-pagoda-10.jpg"
+  ],
+  "xian:shaanxi-history-museum": [
+    "/uploads/real/xa-museum-1.jpg",
+    "/uploads/real/xa-museum-2.jpg",
+    "/uploads/real/xa-museum-3.jpg",
+    "/uploads/real/xa-museum-4.jpg",
+    "/uploads/real/xa-museum-5.jpg",
+    "/uploads/real/xa-museum-6.jpg",
+    "/uploads/real/xa-museum-7.jpg",
+    "/uploads/real/xa-museum-8.jpg",
+    "/uploads/real/xa-museum-9.jpg",
+    "/uploads/real/xa-museum-10.jpg"
+  ],
+  "xian:bell-drum-towers": [
+    "/uploads/real/xa-bell-1.jpg",
+    "/uploads/real/xa-bell-2.jpg",
+    "/uploads/real/xa-bell-3.jpg",
+    "/uploads/real/xa-bell-4.jpg",
+    "/uploads/real/xa-bell-5.jpg",
+    "/uploads/real/xa-bell-6.jpg",
+    "/uploads/real/xa-bell-7.jpg",
+    "/uploads/real/xa-bell-8.jpg",
+    "/uploads/real/xa-bell-9.jpg",
+    "/uploads/real/xa-bell-10.jpg"
+  ],
+  "xian:muslim-quarter": [
+    "/uploads/real/xa-muslim-1.jpg",
+    "/uploads/real/xa-muslim-2.jpg",
+    "/uploads/real/xa-muslim-3.jpg",
+    "/uploads/real/xa-muslim-4.jpg",
+    "/uploads/real/xa-muslim-5.jpg",
+    "/uploads/real/xa-muslim-6.jpg",
+    "/uploads/real/xa-muslim-7.jpg",
+    "/uploads/real/xa-muslim-8.jpg",
+    "/uploads/real/xa-muslim-9.jpg",
+    "/uploads/real/xa-muslim-10.jpg"
+  ],
+  "xian:grand-tang-mall": [
+    "/uploads/real/xa-tang-1.jpg",
+    "/uploads/real/xa-tang-2.jpg",
+    "/uploads/real/xa-tang-3.jpg",
+    "/uploads/real/xa-tang-4.jpg",
+    "/uploads/real/xa-tang-5.jpg",
+    "/uploads/real/xa-tang-6.jpg",
+    "/uploads/real/xa-tang-7.jpg",
+    "/uploads/real/xa-tang-8.jpg",
+    "/uploads/real/xa-tang-9.jpg",
+    "/uploads/real/xa-tang-10.jpg"
+  ],
+  "xian:huaqing-palace": [
+    "/uploads/real/xa-huaqing-1.jpg",
+    "/uploads/real/xa-huaqing-2.jpg",
+    "/uploads/real/xa-huaqing-3.jpg",
+    "/uploads/real/xa-huaqing-4.jpg",
+    "/uploads/real/xa-huaqing-5.jpg",
+    "/uploads/real/xa-huaqing-6.jpg",
+    "/uploads/real/xa-huaqing-7.jpg",
+    "/uploads/real/xa-huaqing-8.jpg",
+    "/uploads/real/xa-huaqing-9.jpg",
+    "/uploads/real/xa-huaqing-10.jpg"
+  ],
+  "xian:mount-hua": [
+    "/uploads/real/xa-huashan-1.jpg",
+    "/uploads/real/xa-huashan-2.jpg",
+    "/uploads/real/xa-huashan-3.jpg",
+    "/uploads/real/xa-huashan-4.jpg",
+    "/uploads/real/xa-huashan-5.jpg",
+    "/uploads/real/xa-huashan-6.jpg",
+    "/uploads/real/xa-huashan-7.jpg",
+    "/uploads/real/xa-huashan-8.jpg",
+    "/uploads/real/xa-huashan-9.jpg",
+    "/uploads/real/xa-huashan-10.jpg"
+  ],
+  "chengdu:panda-base": [
+    "/uploads/real/cd-panda-1.jpg",
+    "/uploads/real/cd-panda-2.jpg",
+    "/uploads/real/cd-panda-3.jpg",
+    "/uploads/real/cd-panda-4.jpg",
+    "/uploads/real/cd-panda-5.jpg",
+    "/uploads/real/cd-panda-6.jpg",
+    "/uploads/real/cd-panda-7.jpg",
+    "/uploads/real/cd-panda-8.jpg",
+    "/uploads/real/cd-panda-9.jpg",
+    "/uploads/real/cd-panda-10.jpg"
+  ],
+  "chengdu:kuanzhai-alley": [
+    "/uploads/real/cd-kuanzhai-1.jpg",
+    "/uploads/real/cd-kuanzhai-2.jpg",
+    "/uploads/real/cd-kuanzhai-3.jpg",
+    "/uploads/real/cd-kuanzhai-4.jpg",
+    "/uploads/real/cd-kuanzhai-5.jpg",
+    "/uploads/real/cd-kuanzhai-6.jpg",
+    "/uploads/real/cd-kuanzhai-7.jpg",
+    "/uploads/real/cd-kuanzhai-8.jpg",
+    "/uploads/real/cd-kuanzhai-9.jpg",
+    "/uploads/real/cd-kuanzhai-10.jpg"
+  ],
+  "chengdu:wuhou-shrine": [
+    "/uploads/real/cd-wuhou-1.jpg",
+    "/uploads/real/cd-wuhou-2.jpg",
+    "/uploads/real/cd-wuhou-3.jpg",
+    "/uploads/real/cd-wuhou-4.jpg",
+    "/uploads/real/cd-wuhou-5.jpg",
+    "/uploads/real/cd-wuhou-6.jpg",
+    "/uploads/real/cd-wuhou-7.jpg",
+    "/uploads/real/cd-wuhou-8.jpg",
+    "/uploads/real/cd-wuhou-9.jpg",
+    "/uploads/real/cd-wuhou-10.jpg"
+  ],
+  "chengdu:jinli": [
+    "/uploads/real/cd-jinli-1.jpg",
+    "/uploads/real/cd-jinli-2.jpg",
+    "/uploads/real/cd-jinli-3.jpg",
+    "/uploads/real/cd-jinli-4.jpg",
+    "/uploads/real/cd-jinli-5.jpg",
+    "/uploads/real/cd-jinli-6.jpg",
+    "/uploads/real/cd-jinli-7.jpg",
+    "/uploads/real/cd-jinli-8.jpg",
+    "/uploads/real/cd-jinli-9.jpg",
+    "/uploads/real/cd-jinli-10.jpg"
+  ],
+  "chengdu:dufu-cottage": [
+    "/uploads/real/cd-dufu-1.jpg",
+    "/uploads/real/cd-dufu-2.jpg",
+    "/uploads/real/cd-dufu-3.jpg",
+    "/uploads/real/cd-dufu-4.jpg",
+    "/uploads/real/cd-dufu-5.jpg",
+    "/uploads/real/cd-dufu-6.jpg",
+    "/uploads/real/cd-dufu-7.jpg",
+    "/uploads/real/cd-dufu-8.jpg",
+    "/uploads/real/cd-dufu-9.jpg",
+    "/uploads/real/cd-dufu-10.jpg"
+  ],
+  "chengdu:dujiangyan": [
+    "/uploads/real/cd-dujiangyan-1.jpg",
+    "/uploads/real/cd-dujiangyan-2.jpg",
+    "/uploads/real/cd-dujiangyan-3.jpg",
+    "/uploads/real/cd-dujiangyan-4.jpg",
+    "/uploads/real/cd-dujiangyan-5.jpg",
+    "/uploads/real/cd-dujiangyan-6.jpg",
+    "/uploads/real/cd-dujiangyan-7.jpg",
+    "/uploads/real/cd-dujiangyan-8.jpg",
+    "/uploads/real/cd-dujiangyan-9.jpg",
+    "/uploads/real/cd-dujiangyan-10.jpg"
+  ],
+  "chengdu:qingcheng-mountain": [
+    "/uploads/real/cd-qingcheng-1.jpg",
+    "/uploads/real/cd-qingcheng-2.jpg",
+    "/uploads/real/cd-qingcheng-3.jpg",
+    "/uploads/real/cd-qingcheng-4.jpg",
+    "/uploads/real/cd-qingcheng-5.jpg",
+    "/uploads/real/cd-qingcheng-6.jpg",
+    "/uploads/real/cd-qingcheng-7.jpg",
+    "/uploads/real/cd-qingcheng-8.jpg",
+    "/uploads/real/cd-qingcheng-9.jpg",
+    "/uploads/real/cd-qingcheng-10.jpg"
+  ],
+  "chengdu:chunxi-taikoo-li": [
+    "/uploads/real/cd-taikoo-1.jpg",
+    "/uploads/real/cd-taikoo-2.jpg",
+    "/uploads/real/cd-taikoo-3.jpg",
+    "/uploads/real/cd-taikoo-4.jpg",
+    "/uploads/real/cd-taikoo-5.jpg",
+    "/uploads/real/cd-taikoo-6.jpg",
+    "/uploads/real/cd-taikoo-7.jpg",
+    "/uploads/real/cd-taikoo-8.jpg",
+    "/uploads/real/cd-taikoo-9.jpg",
+    "/uploads/real/cd-taikoo-10.jpg"
+  ],
+  "chengdu:jinsha-site-museum": [
+    "/uploads/real/cd-jinsha-1.jpg",
+    "/uploads/real/cd-jinsha-2.jpg",
+    "/uploads/real/cd-jinsha-3.jpg",
+    "/uploads/real/cd-jinsha-4.jpg",
+    "/uploads/real/cd-jinsha-5.jpg",
+    "/uploads/real/cd-jinsha-6.jpg",
+    "/uploads/real/cd-jinsha-7.jpg",
+    "/uploads/real/cd-jinsha-8.jpg",
+    "/uploads/real/cd-jinsha-9.jpg",
+    "/uploads/real/cd-jinsha-10.jpg"
+  ],
+  "guilin:li-river": [
+    "/uploads/real/gl-lijiang-1.jpg",
+    "/uploads/real/gl-lijiang-2.jpg",
+    "/uploads/real/gl-lijiang-3.jpg",
+    "/uploads/real/gl-lijiang-4.jpg",
+    "/uploads/real/gl-lijiang-5.jpg",
+    "/uploads/real/gl-lijiang-6.jpg",
+    "/uploads/real/gl-lijiang-7.jpg",
+    "/uploads/real/gl-lijiang-8.jpg",
+    "/uploads/real/gl-lijiang-9.jpg",
+    "/uploads/real/gl-lijiang-10.jpg"
+  ],
+  "guilin:longji-terraces": [
+    "/uploads/real/gl-longji-1.jpg",
+    "/uploads/real/gl-longji-2.jpg",
+    "/uploads/real/gl-longji-3.jpg",
+    "/uploads/real/gl-longji-4.jpg",
+    "/uploads/real/gl-longji-5.jpg",
+    "/uploads/real/gl-longji-6.jpg",
+    "/uploads/real/gl-longji-7.jpg",
+    "/uploads/real/gl-longji-8.jpg",
+    "/uploads/real/gl-longji-9.jpg",
+    "/uploads/real/gl-longji-10.jpg"
+  ],
+  "guilin:west-street": [
+    "/uploads/real/gl-west-1.jpg",
+    "/uploads/real/gl-west-2.jpg",
+    "/uploads/real/gl-west-3.jpg",
+    "/uploads/real/gl-west-4.jpg",
+    "/uploads/real/gl-west-5.jpg",
+    "/uploads/real/gl-west-6.jpg",
+    "/uploads/real/gl-west-7.jpg",
+    "/uploads/real/gl-west-8.jpg",
+    "/uploads/real/gl-west-9.jpg",
+    "/uploads/real/gl-west-10.jpg"
+  ],
+  "guilin:elephant-trunk-hill": [
+    "/uploads/real/gl-elephant-1.jpg",
+    "/uploads/real/gl-elephant-2.jpg",
+    "/uploads/real/gl-elephant-3.jpg",
+    "/uploads/real/gl-elephant-4.jpg",
+    "/uploads/real/gl-elephant-5.jpg",
+    "/uploads/real/gl-elephant-6.jpg",
+    "/uploads/real/gl-elephant-7.jpg",
+    "/uploads/real/gl-elephant-8.jpg",
+    "/uploads/real/gl-elephant-9.jpg",
+    "/uploads/real/gl-elephant-10.jpg"
+  ],
+  "guilin:two-rivers-four-lakes": [
+    "/uploads/real/gl-tworivers-1.jpg",
+    "/uploads/real/gl-tworivers-2.jpg",
+    "/uploads/real/gl-tworivers-3.jpg",
+    "/uploads/real/gl-tworivers-4.jpg",
+    "/uploads/real/gl-tworivers-5.jpg",
+    "/uploads/real/gl-tworivers-6.jpg",
+    "/uploads/real/gl-tworivers-7.jpg",
+    "/uploads/real/gl-tworivers-8.jpg",
+    "/uploads/real/gl-tworivers-9.jpg",
+    "/uploads/real/gl-tworivers-10.jpg"
+  ],
+  "guilin:jingjiang-prince-city": [
+    "/uploads/real/gl-prince-1.jpg",
+    "/uploads/real/gl-prince-2.jpg",
+    "/uploads/real/gl-prince-3.jpg",
+    "/uploads/real/gl-prince-4.jpg",
+    "/uploads/real/gl-prince-5.jpg",
+    "/uploads/real/gl-prince-6.jpg",
+    "/uploads/real/gl-prince-7.jpg",
+    "/uploads/real/gl-prince-8.jpg",
+    "/uploads/real/gl-prince-9.jpg",
+    "/uploads/real/gl-prince-10.jpg"
+  ],
+  "guilin:reed-flute-cave": [
+    "/uploads/real/gl-reed-1.jpg",
+    "/uploads/real/gl-reed-2.jpg",
+    "/uploads/real/gl-reed-3.jpg",
+    "/uploads/real/gl-reed-4.jpg",
+    "/uploads/real/gl-reed-5.jpg",
+    "/uploads/real/gl-reed-6.jpg",
+    "/uploads/real/gl-reed-7.jpg",
+    "/uploads/real/gl-reed-8.jpg",
+    "/uploads/real/gl-reed-9.jpg",
+    "/uploads/real/gl-reed-10.jpg"
+  ],
+  "guilin:xingping-ancient-town": [
+    "/uploads/real/gl-xingping-1.jpg",
+    "/uploads/real/gl-xingping-2.jpg",
+    "/uploads/real/gl-xingping-3.jpg",
+    "/uploads/real/gl-xingping-4.jpg",
+    "/uploads/real/gl-xingping-5.jpg",
+    "/uploads/real/gl-xingping-6.jpg",
+    "/uploads/real/gl-xingping-7.jpg",
+    "/uploads/real/gl-xingping-8.jpg",
+    "/uploads/real/gl-xingping-9.jpg",
+    "/uploads/real/gl-xingping-10.jpg"
+  ],
+  "guilin:yulong-river": [
+    "/uploads/real/gl-yulong-1.jpg",
+    "/uploads/real/gl-yulong-2.jpg",
+    "/uploads/real/gl-yulong-3.jpg",
+    "/uploads/real/gl-yulong-4.jpg",
+    "/uploads/real/gl-yulong-5.jpg",
+    "/uploads/real/gl-yulong-6.jpg",
+    "/uploads/real/gl-yulong-7.jpg",
+    "/uploads/real/gl-yulong-8.jpg",
+    "/uploads/real/gl-yulong-9.jpg",
+    "/uploads/real/gl-yulong-10.jpg"
+  ],
+  "hangzhou:west-lake": [
+    "/uploads/real/hz-westlake-1.jpg",
+    "/uploads/real/hz-westlake-2.jpg",
+    "/uploads/real/hz-westlake-3.jpg",
+    "/uploads/real/hz-westlake-4.jpg",
+    "/uploads/real/hz-westlake-5.jpg",
+    "/uploads/real/hz-westlake-6.jpg",
+    "/uploads/real/hz-westlake-7.jpg",
+    "/uploads/real/hz-westlake-8.jpg",
+    "/uploads/real/hz-westlake-9.jpg",
+    "/uploads/real/hz-westlake-10.jpg"
+  ],
+  "hangzhou:lingyin-temple": [
+    "/uploads/real/hz-lingyin-1.jpg",
+    "/uploads/real/hz-lingyin-2.jpg",
+    "/uploads/real/hz-lingyin-3.jpg",
+    "/uploads/real/hz-lingyin-4.jpg",
+    "/uploads/real/hz-lingyin-5.jpg",
+    "/uploads/real/hz-lingyin-6.jpg",
+    "/uploads/real/hz-lingyin-7.jpg",
+    "/uploads/real/hz-lingyin-8.jpg",
+    "/uploads/real/hz-lingyin-9.jpg",
+    "/uploads/real/hz-lingyin-10.jpg"
+  ],
+  "hangzhou:longjing-tea": [
+    "/uploads/real/hz-longjing-1.jpg",
+    "/uploads/real/hz-longjing-2.jpg",
+    "/uploads/real/hz-longjing-3.jpg",
+    "/uploads/real/hz-longjing-4.jpg",
+    "/uploads/real/hz-longjing-5.jpg",
+    "/uploads/real/hz-longjing-6.jpg",
+    "/uploads/real/hz-longjing-7.jpg",
+    "/uploads/real/hz-longjing-8.jpg",
+    "/uploads/real/hz-longjing-9.jpg",
+    "/uploads/real/hz-longjing-10.jpg"
+  ],
+  "hangzhou:leifeng-pagoda": [
+    "/uploads/real/hz-leifeng-1.jpg",
+    "/uploads/real/hz-leifeng-2.jpg",
+    "/uploads/real/hz-leifeng-3.jpg",
+    "/uploads/real/hz-leifeng-4.jpg",
+    "/uploads/real/hz-leifeng-5.jpg",
+    "/uploads/real/hz-leifeng-6.jpg",
+    "/uploads/real/hz-leifeng-7.jpg",
+    "/uploads/real/hz-leifeng-8.jpg",
+    "/uploads/real/hz-leifeng-9.jpg",
+    "/uploads/real/hz-leifeng-10.jpg"
+  ],
+  "hangzhou:hefang-street": [
+    "/uploads/real/hz-hefang-1.jpg",
+    "/uploads/real/hz-hefang-2.jpg",
+    "/uploads/real/hz-hefang-3.jpg",
+    "/uploads/real/hz-hefang-4.jpg",
+    "/uploads/real/hz-hefang-5.jpg",
+    "/uploads/real/hz-hefang-6.jpg",
+    "/uploads/real/hz-hefang-7.jpg",
+    "/uploads/real/hz-hefang-8.jpg",
+    "/uploads/real/hz-hefang-9.jpg",
+    "/uploads/real/hz-hefang-10.jpg"
+  ],
+  "hangzhou:xixi-wetland": [
+    "/uploads/real/hz-xixi-1.jpg",
+    "/uploads/real/hz-xixi-2.jpg",
+    "/uploads/real/hz-xixi-3.jpg",
+    "/uploads/real/hz-xixi-4.jpg",
+    "/uploads/real/hz-xixi-5.jpg",
+    "/uploads/real/hz-xixi-6.jpg",
+    "/uploads/real/hz-xixi-7.jpg",
+    "/uploads/real/hz-xixi-8.jpg",
+    "/uploads/real/hz-xixi-9.jpg",
+    "/uploads/real/hz-xixi-10.jpg"
+  ],
+  "hangzhou:songcheng": [
+    "/uploads/real/hz-songcheng-1.jpg",
+    "/uploads/real/hz-songcheng-2.jpg",
+    "/uploads/real/hz-songcheng-3.jpg",
+    "/uploads/real/hz-songcheng-4.jpg",
+    "/uploads/real/hz-songcheng-5.jpg",
+    "/uploads/real/hz-songcheng-6.jpg",
+    "/uploads/real/hz-songcheng-7.jpg",
+    "/uploads/real/hz-songcheng-8.jpg",
+    "/uploads/real/hz-songcheng-9.jpg",
+    "/uploads/real/hz-songcheng-10.jpg"
+  ],
+  "hangzhou:grand-canal-gongchen": [
+    "/uploads/real/hz-canal-1.jpg",
+    "/uploads/real/hz-canal-2.jpg",
+    "/uploads/real/hz-canal-3.jpg",
+    "/uploads/real/hz-canal-4.jpg",
+    "/uploads/real/hz-canal-5.jpg",
+    "/uploads/real/hz-canal-6.jpg",
+    "/uploads/real/hz-canal-7.jpg",
+    "/uploads/real/hz-canal-8.jpg",
+    "/uploads/real/hz-canal-9.jpg",
+    "/uploads/real/hz-canal-10.jpg"
+  ],
+  "hangzhou:liuhe-pagoda": [
+    "/uploads/real/hz-liuhe-1.jpg",
+    "/uploads/real/hz-liuhe-2.jpg",
+    "/uploads/real/hz-liuhe-3.jpg",
+    "/uploads/real/hz-liuhe-4.jpg",
+    "/uploads/real/hz-liuhe-5.jpg",
+    "/uploads/real/hz-liuhe-6.jpg",
+    "/uploads/real/hz-liuhe-7.jpg",
+    "/uploads/real/hz-liuhe-8.jpg",
+    "/uploads/real/hz-liuhe-9.jpg",
+    "/uploads/real/hz-liuhe-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -4036,6 +4431,13 @@
       if (city.id === "beijing" && ["mutianyu", "temple-of-heaven", "beihai-park", "yuanmingyuan", "yonghe-temple", "798-art-zone"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "shanghai" && ["the-bund", "yu-garden", "shanghai-museum", "wukang-road", "shanghai-tower", "shanghai-disneyland"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "shanghai" && ["tianzifang", "zhujiajiao"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "xian") a.photoCredit = "Bing Images";
+      if (city.id === "chengdu" && a.id === "chunxi-taikoo-li") a.photoCredit = "360 Images";
+      if (city.id === "chengdu" && a.id !== "chunxi-taikoo-li") a.photoCredit = "Bing Images";
+      if (city.id === "guilin" && ["west-street", "elephant-trunk-hill", "two-rivers-four-lakes", "reed-flute-cave"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "guilin" && ["li-river", "longji-terraces", "jingjiang-prince-city", "xingping-ancient-town", "yulong-river"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "hangzhou" && ["leifeng-pagoda", "hefang-street", "grand-canal-gongchen"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "hangzhou" && ["west-lake", "lingyin-temple", "longjing-tea", "xixi-wetland", "songcheng", "liuhe-pagoda"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();

@@ -18,9 +18,10 @@
       credit: "Wikimedia Commons (CC BY-SA)"
     }
   };
+  var spotMap = window.HELLO_CHINA_SPOT_GALLERIES || {};
   (city.attractions || []).forEach(function (a) {
     var set = sets[a.id];
-    if (!set) return;
+    if (!set || spotMap["chengdu:" + a.id]) return;
     a.photos = set.photos.slice();
     a.photoCredit = set.credit;
   });
