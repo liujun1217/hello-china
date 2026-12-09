@@ -785,19 +785,74 @@
     "/uploads/real/tj-binhai-9.jpg", "/uploads/real/tj-binhai-10.jpg"
   ],
   "shijiazhuang:zhaozhou-bridge": [
-    "/uploads/gallery/city-shijiazhuang-62786e6f04ac.jpg",
-    "/uploads/gallery/city-shijiazhuang-1439b326803e.jpg",
-    "/uploads/gallery/city-shijiazhuang-5062ecbd5006.jpg"
+    "/uploads/real/sjz-zhaozhou-1.jpg", "/uploads/real/sjz-zhaozhou-2.jpg",
+    "/uploads/real/sjz-zhaozhou-3.jpg", "/uploads/real/sjz-zhaozhou-4.jpg",
+    "/uploads/real/sjz-zhaozhou-5.jpg", "/uploads/real/sjz-zhaozhou-6.jpg",
+    "/uploads/real/sjz-zhaozhou-7.jpg", "/uploads/real/sjz-zhaozhou-8.jpg",
+    "/uploads/real/sjz-zhaozhou-9.jpg", "/uploads/real/sjz-zhaozhou-10.jpg"
   ],
   "shijiazhuang:zhengding-ancient-city": [
-    "/uploads/gallery/city-shijiazhuang-1439b326803e.jpg",
-    "/uploads/gallery/city-shijiazhuang-5062ecbd5006.jpg",
-    "/uploads/gallery/city-shijiazhuang-62786e6f04ac.jpg"
+    "/uploads/real/sjz-zhengding-1.jpg", "/uploads/real/sjz-zhengding-2.jpg",
+    "/uploads/real/sjz-zhengding-3.jpg", "/uploads/real/sjz-zhengding-4.jpg",
+    "/uploads/real/sjz-zhengding-5.jpg", "/uploads/real/sjz-zhengding-6.jpg",
+    "/uploads/real/sjz-zhengding-7.jpg", "/uploads/real/sjz-zhengding-8.jpg",
+    "/uploads/real/sjz-zhengding-9.jpg", "/uploads/real/sjz-zhengding-10.jpg"
   ],
   "shijiazhuang:hebei-museum": [
-    "/uploads/gallery/spot-604fb9595d99136f.jpg",
-    "/uploads/gallery/spot-d6aacba1801f4dc8.jpg",
-    "/uploads/gallery/spot-ad1f642cb8adf8c4.jpg"
+    "/uploads/real/sjz-hebei-1.jpg", "/uploads/real/sjz-hebei-2.jpg",
+    "/uploads/real/sjz-hebei-3.jpg", "/uploads/real/sjz-hebei-4.jpg",
+    "/uploads/real/sjz-hebei-5.jpg", "/uploads/real/sjz-hebei-6.jpg",
+    "/uploads/real/sjz-hebei-7.jpg", "/uploads/real/sjz-hebei-8.jpg",
+    "/uploads/real/sjz-hebei-9.jpg", "/uploads/real/sjz-hebei-10.jpg"
+  ],
+  "shijiazhuang:xibaipo": [
+    "/uploads/real/sjz-xibaipo-1.jpg", "/uploads/real/sjz-xibaipo-2.jpg",
+    "/uploads/real/sjz-xibaipo-3.jpg", "/uploads/real/sjz-xibaipo-4.jpg",
+    "/uploads/real/sjz-xibaipo-5.jpg", "/uploads/real/sjz-xibaipo-6.jpg",
+    "/uploads/real/sjz-xibaipo-7.jpg", "/uploads/real/sjz-xibaipo-8.jpg",
+    "/uploads/real/sjz-xibaipo-9.jpg", "/uploads/real/sjz-xibaipo-10.jpg"
+  ],
+  "shijiazhuang:cangyan-mountain": [
+    "/uploads/real/sjz-cangyan-1.jpg", "/uploads/real/sjz-cangyan-2.jpg",
+    "/uploads/real/sjz-cangyan-3.jpg", "/uploads/real/sjz-cangyan-4.jpg",
+    "/uploads/real/sjz-cangyan-5.jpg", "/uploads/real/sjz-cangyan-6.jpg",
+    "/uploads/real/sjz-cangyan-7.jpg", "/uploads/real/sjz-cangyan-8.jpg",
+    "/uploads/real/sjz-cangyan-9.jpg", "/uploads/real/sjz-cangyan-10.jpg"
+  ],
+  "shijiazhuang:longxing-temple": [
+    "/uploads/real/sjz-longxing-1.jpg", "/uploads/real/sjz-longxing-2.jpg",
+    "/uploads/real/sjz-longxing-3.jpg", "/uploads/real/sjz-longxing-4.jpg",
+    "/uploads/real/sjz-longxing-5.jpg", "/uploads/real/sjz-longxing-6.jpg",
+    "/uploads/real/sjz-longxing-7.jpg", "/uploads/real/sjz-longxing-8.jpg",
+    "/uploads/real/sjz-longxing-9.jpg", "/uploads/real/sjz-longxing-10.jpg"
+  ],
+  "shijiazhuang:rongguo-mansion": [
+    "/uploads/real/sjz-rongguo-1.jpg", "/uploads/real/sjz-rongguo-2.jpg",
+    "/uploads/real/sjz-rongguo-3.jpg", "/uploads/real/sjz-rongguo-4.jpg",
+    "/uploads/real/sjz-rongguo-5.jpg", "/uploads/real/sjz-rongguo-6.jpg",
+    "/uploads/real/sjz-rongguo-7.jpg", "/uploads/real/sjz-rongguo-8.jpg",
+    "/uploads/real/sjz-rongguo-9.jpg", "/uploads/real/sjz-rongguo-10.jpg"
+  ],
+  "shijiazhuang:baoduzhai": [
+    "/uploads/real/sjz-baoduzhai-1.jpg", "/uploads/real/sjz-baoduzhai-2.jpg",
+    "/uploads/real/sjz-baoduzhai-3.jpg", "/uploads/real/sjz-baoduzhai-4.jpg",
+    "/uploads/real/sjz-baoduzhai-5.jpg", "/uploads/real/sjz-baoduzhai-6.jpg",
+    "/uploads/real/sjz-baoduzhai-7.jpg", "/uploads/real/sjz-baoduzhai-8.jpg",
+    "/uploads/real/sjz-baoduzhai-9.jpg", "/uploads/real/sjz-baoduzhai-10.jpg"
+  ],
+  "shijiazhuang:zhangshiyan": [
+    "/uploads/real/sjz-zhangshiyan-1.jpg", "/uploads/real/sjz-zhangshiyan-2.jpg",
+    "/uploads/real/sjz-zhangshiyan-3.jpg", "/uploads/real/sjz-zhangshiyan-4.jpg",
+    "/uploads/real/sjz-zhangshiyan-5.jpg", "/uploads/real/sjz-zhangshiyan-6.jpg",
+    "/uploads/real/sjz-zhangshiyan-7.jpg", "/uploads/real/sjz-zhangshiyan-8.jpg",
+    "/uploads/real/sjz-zhangshiyan-9.jpg", "/uploads/real/sjz-zhangshiyan-10.jpg"
+  ],
+  "shijiazhuang:tuoliang": [
+    "/uploads/real/sjz-tuoliang-1.jpg", "/uploads/real/sjz-tuoliang-2.jpg",
+    "/uploads/real/sjz-tuoliang-3.jpg", "/uploads/real/sjz-tuoliang-4.jpg",
+    "/uploads/real/sjz-tuoliang-5.jpg", "/uploads/real/sjz-tuoliang-6.jpg",
+    "/uploads/real/sjz-tuoliang-7.jpg", "/uploads/real/sjz-tuoliang-8.jpg",
+    "/uploads/real/sjz-tuoliang-9.jpg", "/uploads/real/sjz-tuoliang-10.jpg"
   ],
   "datong:yungang-grottoes": [
     "/uploads/gallery/spot-90d02d10b2d84438.jpg",
@@ -1153,6 +1208,8 @@
       if (city.id === "suqian") a.photoCredit = "360 Images";
       if (city.id === "tianjin" && ["tianjin-eye", "five-great-avenues", "ancient-culture-street", "tianjin-museum"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "tianjin" && ["italian-style-town", "porcelain-house", "panshan", "huangyaguan", "national-maritime-museum", "yangliuqing", "binhai-library"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "shijiazhuang" && ["zhengding-ancient-city", "hebei-museum", "cangyan-mountain", "longxing-temple", "rongguo-mansion"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "shijiazhuang" && ["zhaozhou-bridge", "xibaipo", "baoduzhai", "zhangshiyan", "tuoliang"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
