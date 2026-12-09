@@ -1415,19 +1415,74 @@
     "/uploads/real/jdz-gaoling-9.jpg", "/uploads/real/jdz-gaoling-10.jpg"
   ],
   "qingdao:zhanqiao-pier": [
-    "/uploads/gallery/spot-3deca73c29b8a536.jpg",
-    "/uploads/gallery/spot-b7844e3ce3ae86fc.jpg",
-    "/uploads/gallery/city-qingdao-aff20591428d.jpg"
+    "/uploads/real/qd-zhanqiao-1.jpg", "/uploads/real/qd-zhanqiao-2.jpg",
+    "/uploads/real/qd-zhanqiao-3.jpg", "/uploads/real/qd-zhanqiao-4.jpg",
+    "/uploads/real/qd-zhanqiao-5.jpg", "/uploads/real/qd-zhanqiao-6.jpg",
+    "/uploads/real/qd-zhanqiao-7.jpg", "/uploads/real/qd-zhanqiao-8.jpg",
+    "/uploads/real/qd-zhanqiao-9.jpg", "/uploads/real/qd-zhanqiao-10.jpg"
   ],
   "qingdao:badaguan": [
-    "/uploads/gallery/spot-45e551626c1420b9.jpg",
-    "/uploads/gallery/spot-0d18d2fdfaee4004.jpg",
-    "/uploads/gallery/city-qingdao-aff20591428d.jpg"
+    "/uploads/real/qd-badaguan-1.jpg", "/uploads/real/qd-badaguan-2.jpg",
+    "/uploads/real/qd-badaguan-3.jpg", "/uploads/real/qd-badaguan-4.jpg",
+    "/uploads/real/qd-badaguan-5.jpg", "/uploads/real/qd-badaguan-6.jpg",
+    "/uploads/real/qd-badaguan-7.jpg", "/uploads/real/qd-badaguan-8.jpg",
+    "/uploads/real/qd-badaguan-9.jpg", "/uploads/real/qd-badaguan-10.jpg"
   ],
   "qingdao:tsingtao-brewery": [
-    "/uploads/gallery/city-qingdao-aff20591428d.jpg",
-    "/uploads/real/real-ac334312ee59b1eb.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/qd-brewery-1.jpg", "/uploads/real/qd-brewery-2.jpg",
+    "/uploads/real/qd-brewery-3.jpg", "/uploads/real/qd-brewery-4.jpg",
+    "/uploads/real/qd-brewery-5.jpg", "/uploads/real/qd-brewery-6.jpg",
+    "/uploads/real/qd-brewery-7.jpg", "/uploads/real/qd-brewery-8.jpg",
+    "/uploads/real/qd-brewery-9.jpg", "/uploads/real/qd-brewery-10.jpg"
+  ],
+  "qingdao:laoshan": [
+    "/uploads/real/qd-laoshan-1.jpg", "/uploads/real/qd-laoshan-2.jpg",
+    "/uploads/real/qd-laoshan-3.jpg", "/uploads/real/qd-laoshan-4.jpg",
+    "/uploads/real/qd-laoshan-5.jpg", "/uploads/real/qd-laoshan-6.jpg",
+    "/uploads/real/qd-laoshan-7.jpg", "/uploads/real/qd-laoshan-8.jpg",
+    "/uploads/real/qd-laoshan-9.jpg", "/uploads/real/qd-laoshan-10.jpg"
+  ],
+  "qingdao:st-michaels-cathedral": [
+    "/uploads/real/qd-cathedral-1.jpg", "/uploads/real/qd-cathedral-2.jpg",
+    "/uploads/real/qd-cathedral-3.jpg", "/uploads/real/qd-cathedral-4.jpg",
+    "/uploads/real/qd-cathedral-5.jpg", "/uploads/real/qd-cathedral-6.jpg",
+    "/uploads/real/qd-cathedral-7.jpg", "/uploads/real/qd-cathedral-8.jpg",
+    "/uploads/real/qd-cathedral-9.jpg", "/uploads/real/qd-cathedral-10.jpg"
+  ],
+  "qingdao:qingdao-olympic-sailing": [
+    "/uploads/real/qd-sailing-1.jpg", "/uploads/real/qd-sailing-2.jpg",
+    "/uploads/real/qd-sailing-3.jpg", "/uploads/real/qd-sailing-4.jpg",
+    "/uploads/real/qd-sailing-5.jpg", "/uploads/real/qd-sailing-6.jpg",
+    "/uploads/real/qd-sailing-7.jpg", "/uploads/real/qd-sailing-8.jpg",
+    "/uploads/real/qd-sailing-9.jpg", "/uploads/real/qd-sailing-10.jpg"
+  ],
+  "qingdao:qingdao-underwater-world": [
+    "/uploads/real/qd-underwater-1.jpg", "/uploads/real/qd-underwater-2.jpg",
+    "/uploads/real/qd-underwater-3.jpg", "/uploads/real/qd-underwater-4.jpg",
+    "/uploads/real/qd-underwater-5.jpg", "/uploads/real/qd-underwater-6.jpg",
+    "/uploads/real/qd-underwater-7.jpg", "/uploads/real/qd-underwater-8.jpg",
+    "/uploads/real/qd-underwater-9.jpg", "/uploads/real/qd-underwater-10.jpg"
+  ],
+  "qingdao:xiaoyushan": [
+    "/uploads/real/qd-xiaoyu-1.jpg", "/uploads/real/qd-xiaoyu-2.jpg",
+    "/uploads/real/qd-xiaoyu-3.jpg", "/uploads/real/qd-xiaoyu-4.jpg",
+    "/uploads/real/qd-xiaoyu-5.jpg", "/uploads/real/qd-xiaoyu-6.jpg",
+    "/uploads/real/qd-xiaoyu-7.jpg", "/uploads/real/qd-xiaoyu-8.jpg",
+    "/uploads/real/qd-xiaoyu-9.jpg", "/uploads/real/qd-xiaoyu-10.jpg"
+  ],
+  "qingdao:jinshatan-qingdao": [
+    "/uploads/real/qd-beach-1.jpg", "/uploads/real/qd-beach-2.jpg",
+    "/uploads/real/qd-beach-3.jpg", "/uploads/real/qd-beach-4.jpg",
+    "/uploads/real/qd-beach-5.jpg", "/uploads/real/qd-beach-6.jpg",
+    "/uploads/real/qd-beach-7.jpg", "/uploads/real/qd-beach-8.jpg",
+    "/uploads/real/qd-beach-9.jpg", "/uploads/real/qd-beach-10.jpg"
+  ],
+  "qingdao:jimo-ancient-town": [
+    "/uploads/real/qd-jimo-1.jpg", "/uploads/real/qd-jimo-2.jpg",
+    "/uploads/real/qd-jimo-3.jpg", "/uploads/real/qd-jimo-4.jpg",
+    "/uploads/real/qd-jimo-5.jpg", "/uploads/real/qd-jimo-6.jpg",
+    "/uploads/real/qd-jimo-7.jpg", "/uploads/real/qd-jimo-8.jpg",
+    "/uploads/real/qd-jimo-9.jpg", "/uploads/real/qd-jimo-10.jpg"
   ],
   "luoyang:longmen-grottoes": [
     "/uploads/gallery/spot-b83fc3495bf00056.jpg",
@@ -2180,6 +2235,8 @@
       if (city.id === "datong" && ["datong-city-wall", "yingxian-pagoda", "nine-dragon-screen", "shanhua-temple", "hengshan", "jinghuagong-mine"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "xiamen" && ["gulangyu", "nanputuo-temple", "island-ring-road", "jimei-school-village", "zengcuoan", "xiamen-university"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "xiamen" && ["xiamen-botanical-garden", "hulishan-fort", "xiamen-garden-expo", "fangte-xiamen"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "qingdao" && ["zhanqiao-pier", "badaguan", "tsingtao-brewery", "laoshan", "qingdao-underwater-world", "jinshatan-qingdao", "jimo-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "qingdao" && ["st-michaels-cathedral", "qingdao-olympic-sailing", "xiaoyushan"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

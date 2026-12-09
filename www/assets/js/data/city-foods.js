@@ -360,12 +360,12 @@
       F("油条包麻糍", "Youtiao with rice cake", "Crisp fried dough wrapped around chewy glutinous rice cake and sugar.", "/uploads/real/jdz-food-youtiao-1.jpg", "360 Images"),
     ],
     qingdao: [
-      F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple."),
-      F("鲅鱼水饺", "Spanish-mackerel dumplings", "Juicy dumplings filled with minced mackerel and chives."),
-      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce."),
-      F("海菜凉粉", "Seaweed jelly", "A cool, translucent jelly made from seaweed, served with vinegar and garlic.", "/uploads/real/bing-qd-jelly-2.jpg", "Bing Images"),
-      F("青岛锅贴", "Qingdao potstickers", "Crisp-bottomed pork dumplings, a Qingdao snack staple.", "/uploads/real/bing-qd-guotie-3.jpg", "Bing Images"),
-      F("流亭猪蹄", "Liuting pig trotters", "Braised pig trotters with a sticky, savoury glaze.", "/uploads/real/bing-qd-trotter-2.jpg", "Bing Images"),
+      F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple.", "/uploads/real/qd-food-clam-1.jpg", "360 Images"),
+      F("鲅鱼水饺", "Spanish-mackerel dumplings", "Juicy dumplings filled with minced mackerel and chives.", "/uploads/real/qd-food-dumpling-1.jpg", "360 Images"),
+      F("排骨米饭", "Pork-rib rice", "Braised pork ribs served over rice with a savoury sauce.", "/uploads/real/qd-food-ribs-1.jpg", "360 Images"),
+      F("海菜凉粉", "Seaweed jelly", "A cool, translucent jelly made from seaweed, served with vinegar and garlic.", "/uploads/real/qd-food-jelly-1.jpg", "360 Images"),
+      F("青岛锅贴", "Qingdao potstickers", "Crisp-bottomed pork dumplings, a Qingdao snack staple.", "/uploads/real/qd-food-guotie-1.jpg", "360 Images"),
+      F("流亭猪蹄", "Liuting pig trotters", "Braised pig trotters with a sticky, savoury glaze.", "/uploads/real/qd-food-trotter-1.jpg", "360 Images"),
     ],
     luoyang: [
       F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
