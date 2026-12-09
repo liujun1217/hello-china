@@ -477,6 +477,13 @@
     "/uploads/real/yangzhou-museum-3.jpg", "/uploads/real/yangzhou-museum-4.jpg",
     "/uploads/real/yangzhou-museum-5.jpg", "/uploads/real/yangzhou-museum-6.jpg"
   ],
+  "yangzhou:zhuyu-bay": [
+    "/uploads/real/zhuyu-bay-1.jpg", "/uploads/real/zhuyu-bay-2.jpg",
+    "/uploads/real/zhuyu-bay-3.jpg", "/uploads/real/zhuyu-bay-4.jpg",
+    "/uploads/real/zhuyu-bay-5.jpg", "/uploads/real/zhuyu-bay-6.jpg",
+    "/uploads/real/zhuyu-bay-7.jpg", "/uploads/real/zhuyu-bay-8.jpg",
+    "/uploads/real/zhuyu-bay-9.jpg"
+  ],
   "zhenjiang:jinshan-temple": [
     "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
     "/uploads/real/real-d99c95c9cb3f7194.jpg",
@@ -897,6 +904,7 @@
       if (city.id === "yangzhou" && ["slender-west-lake", "geyuan-garden", "dongguan-street", "he-garden", "daming-temple", "grand-canal-museum-yangzhou"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "yangzhou" && a.id === "hanling-museum") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "yangzhou-museum") a.photoCredit = "User-provided";
+      if (city.id === "yangzhou" && a.id === "zhuyu-bay") a.photoCredit = "User-provided";
     });
   });
 })();
