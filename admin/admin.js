@@ -387,7 +387,7 @@
     state.cities = data.cities || [];
     var rows = state.cities.map(function (c, i) {
       return '<div class="city-row">' +
-        '<span class="city-pos">' + (i + 1) + "</span>" +
+        '<input class="city-pos-input" type="number" inputmode="numeric" min="1" max="' + state.cities.length + '" step="1" value="' + (i + 1) + '" data-id="' + esc(c.id) + '" aria-label="City order" title="Type a number to reorder">' +
         '<div class="city-copy"><b>' + esc((c.name && c.name.en) || c.id) + ' <em lang="zh-CN">' + esc(c.zh) + "</em></b>" +
           '<small>' + ((c.attractions || []).length) + " spots · " + esc((c.intro && c.intro.en) || "") + "</small></div>" +
         '<div class="city-actions">' +
@@ -399,7 +399,7 @@
 
     $("#content").innerHTML = '<div class="panel"><div class="panel-head"><h2>Hot cities</h2>' +
       "<span>The order controls the Spots tab in the app</span></div>" + rows +
-      '<p class="muted" style="margin:14px 0 0;font-size:12px">Edits cover the city name, tagline and introduction in all 8 app languages.</p></div>';
+      '<p class="muted" style="margin:14px 0 0;font-size:12px">Type a number in the box to move a city directly to that position, or use ↑ / ↓.</p></div>';
   }
 
   async function moveCity(id, delta) {
@@ -407,11 +407,20 @@
     var from = ids.indexOf(id);
     var to = from + delta;
     if (from < 0 || to < 0 || to >= ids.length) return;
-    ids[from] = ids[to];
-    ids[to] = id;
+    await setCityOrder(id, to + 1);
+  }
+
+  async function setCityOrder(id, position) {
+    var ids = state.cities.map(function (c) { return c.id; });
+    var from = ids.indexOf(id);
+    var to = Math.min(Math.max(1, Math.round(position)), ids.length) - 1;
+    if (from < 0 || to === from) return false;
+    ids.splice(from, 1);
+    ids.splice(to, 0, id);
     await api("/api/admin/cities/reorder", { method: "POST", body: { ids: ids } });
-    toast("City order updated");
+    toast("Moved to position " + (to + 1));
     await renderCities();
+    return true;
   }
 
   function renderCityTabs() {
@@ -1181,6 +1190,29 @@
   }
 
   /* ---------------- actions ---------------- */
+  document.addEventListener("keydown", function (e) {
+    if (e.target && e.target.matches && e.target.matches(".city-pos-input") && e.key === "Enter") {
+      e.preventDefault();
+      e.target.blur();
+    }
+  });
+  document.addEventListener("change", async function (e) {
+    var input = e.target.closest && e.target.closest(".city-pos-input");
+    if (!input) return;
+    var id = input.getAttribute("data-id");
+    var val = Number(input.value);
+    try {
+      if (!Number.isFinite(val)) throw new Error("Enter a valid position");
+      var moved = await setCityOrder(id, val);
+      if (!moved) {
+        var idx = state.cities.findIndex(function (c) { return c.id === id; });
+        input.value = idx + 1;
+      }
+    } catch (err) {
+      toast(err.message);
+      await renderCities();
+    }
+  });
   document.addEventListener("click", async function (e) {
     var btn = e.target.closest("[data-act]");
     if (!btn) return;
