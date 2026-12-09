@@ -2365,6 +2365,69 @@
     "/uploads/real/wlmq-flame-5.jpg", "/uploads/real/wlmq-flame-6.jpg",
     "/uploads/real/wlmq-flame-7.jpg", "/uploads/real/wlmq-flame-8.jpg",
     "/uploads/real/wlmq-flame-9.jpg", "/uploads/real/wlmq-flame-10.jpg"
+  ],
+  "shenzhen:window-of-the-world": [
+    "/uploads/real/sz-window-1.jpg", "/uploads/real/sz-window-2.jpg",
+    "/uploads/real/sz-window-3.jpg", "/uploads/real/sz-window-4.jpg",
+    "/uploads/real/sz-window-5.jpg", "/uploads/real/sz-window-6.jpg",
+    "/uploads/real/sz-window-7.jpg", "/uploads/real/sz-window-8.jpg",
+    "/uploads/real/sz-window-9.jpg", "/uploads/real/sz-window-10.jpg"
+  ],
+  "shenzhen:shenzhen-bay-park": [
+    "/uploads/real/sz-bay-1.jpg", "/uploads/real/sz-bay-2.jpg",
+    "/uploads/real/sz-bay-3.jpg", "/uploads/real/sz-bay-4.jpg",
+    "/uploads/real/sz-bay-5.jpg", "/uploads/real/sz-bay-6.jpg",
+    "/uploads/real/sz-bay-7.jpg", "/uploads/real/sz-bay-8.jpg",
+    "/uploads/real/sz-bay-9.jpg", "/uploads/real/sz-bay-10.jpg"
+  ],
+  "shenzhen:ping-an-finance-centre": [
+    "/uploads/real/sz-pingan-1.jpg", "/uploads/real/sz-pingan-2.jpg",
+    "/uploads/real/sz-pingan-3.jpg", "/uploads/real/sz-pingan-4.jpg",
+    "/uploads/real/sz-pingan-5.jpg", "/uploads/real/sz-pingan-6.jpg",
+    "/uploads/real/sz-pingan-7.jpg", "/uploads/real/sz-pingan-8.jpg",
+    "/uploads/real/sz-pingan-9.jpg", "/uploads/real/sz-pingan-10.jpg"
+  ],
+  "shenzhen:oct-loft": [
+    "/uploads/real/sz-octloft-1.jpg", "/uploads/real/sz-octloft-2.jpg",
+    "/uploads/real/sz-octloft-3.jpg", "/uploads/real/sz-octloft-4.jpg",
+    "/uploads/real/sz-octloft-5.jpg", "/uploads/real/sz-octloft-6.jpg",
+    "/uploads/real/sz-octloft-7.jpg", "/uploads/real/sz-octloft-8.jpg",
+    "/uploads/real/sz-octloft-9.jpg", "/uploads/real/sz-octloft-10.jpg"
+  ],
+  "shenzhen:dapeng-fortress": [
+    "/uploads/real/sz-dapeng-1.jpg", "/uploads/real/sz-dapeng-2.jpg",
+    "/uploads/real/sz-dapeng-3.jpg", "/uploads/real/sz-dapeng-4.jpg",
+    "/uploads/real/sz-dapeng-5.jpg", "/uploads/real/sz-dapeng-6.jpg",
+    "/uploads/real/sz-dapeng-7.jpg", "/uploads/real/sz-dapeng-8.jpg",
+    "/uploads/real/sz-dapeng-9.jpg", "/uploads/real/sz-dapeng-10.jpg"
+  ],
+  "shenzhen:oct-east": [
+    "/uploads/real/sz-octeast-1.jpg", "/uploads/real/sz-octeast-2.jpg",
+    "/uploads/real/sz-octeast-3.jpg", "/uploads/real/sz-octeast-4.jpg",
+    "/uploads/real/sz-octeast-5.jpg", "/uploads/real/sz-octeast-6.jpg",
+    "/uploads/real/sz-octeast-7.jpg", "/uploads/real/sz-octeast-8.jpg",
+    "/uploads/real/sz-octeast-9.jpg", "/uploads/real/sz-octeast-10.jpg"
+  ],
+  "shenzhen:lianhuashan-park": [
+    "/uploads/real/sz-lianhua-1.jpg", "/uploads/real/sz-lianhua-2.jpg",
+    "/uploads/real/sz-lianhua-3.jpg", "/uploads/real/sz-lianhua-4.jpg",
+    "/uploads/real/sz-lianhua-5.jpg", "/uploads/real/sz-lianhua-6.jpg",
+    "/uploads/real/sz-lianhua-7.jpg", "/uploads/real/sz-lianhua-8.jpg",
+    "/uploads/real/sz-lianhua-9.jpg", "/uploads/real/sz-lianhua-10.jpg"
+  ],
+  "shenzhen:shenzhen-museum": [
+    "/uploads/real/sz-museum-1.jpg", "/uploads/real/sz-museum-2.jpg",
+    "/uploads/real/sz-museum-3.jpg", "/uploads/real/sz-museum-4.jpg",
+    "/uploads/real/sz-museum-5.jpg", "/uploads/real/sz-museum-6.jpg",
+    "/uploads/real/sz-museum-7.jpg", "/uploads/real/sz-museum-8.jpg",
+    "/uploads/real/sz-museum-9.jpg", "/uploads/real/sz-museum-10.jpg"
+  ],
+  "shenzhen:nantou-ancient-town": [
+    "/uploads/real/sz-nantou-1.jpg", "/uploads/real/sz-nantou-2.jpg",
+    "/uploads/real/sz-nantou-3.jpg", "/uploads/real/sz-nantou-4.jpg",
+    "/uploads/real/sz-nantou-5.jpg", "/uploads/real/sz-nantou-6.jpg",
+    "/uploads/real/sz-nantou-7.jpg", "/uploads/real/sz-nantou-8.jpg",
+    "/uploads/real/sz-nantou-9.jpg", "/uploads/real/sz-nantou-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2450,6 +2513,7 @@
       if (city.id === "guangzhou" && ["canton-tower", "chen-clan-hall", "shamian-island", "yuexiu-park", "beijing-road", "yongqing-fang", "guangdong-museum", "sun-yat-sen-memorial-hall", "baiyun-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "chongqing" && ["hongya-cave", "three-gorges-museum", "ciqikou", "yangtze-cableway", "eling-no2-factory", "wulong-karst", "dazu-rock-carvings"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "chongqing" && ["liziba-monorail", "jiefangbei"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "shenzhen") a.photoCredit = "360 Images";
     });
   });
 })();
