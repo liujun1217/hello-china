@@ -2778,6 +2778,76 @@
     "/uploads/real/py-youjian-5.jpg", "/uploads/real/py-youjian-6.jpg",
     "/uploads/real/py-youjian-7.jpg", "/uploads/real/py-youjian-8.jpg",
     "/uploads/real/py-youjian-9.jpg", "/uploads/real/py-youjian-10.jpg"
+  ],
+  "zhangye:zhangye-danxia": [
+    "/uploads/real/zy-danxia-1.jpg", "/uploads/real/zy-danxia-2.jpg",
+    "/uploads/real/zy-danxia-3.jpg", "/uploads/real/zy-danxia-4.jpg",
+    "/uploads/real/zy-danxia-5.jpg", "/uploads/real/zy-danxia-6.jpg",
+    "/uploads/real/zy-danxia-7.jpg", "/uploads/real/zy-danxia-8.jpg",
+    "/uploads/real/zy-danxia-9.jpg", "/uploads/real/zy-danxia-10.jpg"
+  ],
+  "zhangye:giant-buddha-temple": [
+    "/uploads/real/zy-buddha-1.jpg", "/uploads/real/zy-buddha-2.jpg",
+    "/uploads/real/zy-buddha-3.jpg", "/uploads/real/zy-buddha-4.jpg",
+    "/uploads/real/zy-buddha-5.jpg", "/uploads/real/zy-buddha-6.jpg",
+    "/uploads/real/zy-buddha-7.jpg", "/uploads/real/zy-buddha-8.jpg",
+    "/uploads/real/zy-buddha-9.jpg", "/uploads/real/zy-buddha-10.jpg"
+  ],
+  "zhangye:shandan-horse-ranch": [
+    "/uploads/real/zy-ranch-1.jpg", "/uploads/real/zy-ranch-2.jpg",
+    "/uploads/real/zy-ranch-3.jpg", "/uploads/real/zy-ranch-4.jpg",
+    "/uploads/real/zy-ranch-5.jpg", "/uploads/real/zy-ranch-6.jpg",
+    "/uploads/real/zy-ranch-7.jpg", "/uploads/real/zy-ranch-8.jpg",
+    "/uploads/real/zy-ranch-9.jpg", "/uploads/real/zy-ranch-10.jpg"
+  ],
+  "zhangye:mati-temple": [
+    "/uploads/real/zy-mati-1.jpg", "/uploads/real/zy-mati-2.jpg",
+    "/uploads/real/zy-mati-3.jpg", "/uploads/real/zy-mati-4.jpg",
+    "/uploads/real/zy-mati-5.jpg", "/uploads/real/zy-mati-6.jpg",
+    "/uploads/real/zy-mati-7.jpg", "/uploads/real/zy-mati-8.jpg",
+    "/uploads/real/zy-mati-9.jpg", "/uploads/real/zy-mati-10.jpg"
+  ],
+  "zhangye:zhangye-wetland": [
+    "/uploads/real/zy-wetland-1.jpg", "/uploads/real/zy-wetland-2.jpg",
+    "/uploads/real/zy-wetland-3.jpg", "/uploads/real/zy-wetland-4.jpg",
+    "/uploads/real/zy-wetland-5.jpg", "/uploads/real/zy-wetland-6.jpg",
+    "/uploads/real/zy-wetland-7.jpg", "/uploads/real/zy-wetland-8.jpg",
+    "/uploads/real/zy-wetland-9.jpg", "/uploads/real/zy-wetland-10.jpg"
+  ],
+  "zhangye:pingshanhu-canyon": [
+    "/uploads/real/zy-canyon-1.jpg", "/uploads/real/zy-canyon-2.jpg",
+    "/uploads/real/zy-canyon-3.jpg", "/uploads/real/zy-canyon-4.jpg",
+    "/uploads/real/zy-canyon-5.jpg", "/uploads/real/zy-canyon-6.jpg",
+    "/uploads/real/zy-canyon-7.jpg", "/uploads/real/zy-canyon-8.jpg",
+    "/uploads/real/zy-canyon-9.jpg", "/uploads/real/zy-canyon-10.jpg"
+  ],
+  "zhangye:binggou-danxia": [
+    "/uploads/real/zy-binggou-1.jpg", "/uploads/real/zy-binggou-2.jpg",
+    "/uploads/real/zy-binggou-3.jpg", "/uploads/real/zy-binggou-4.jpg",
+    "/uploads/real/zy-binggou-5.jpg", "/uploads/real/zy-binggou-6.jpg",
+    "/uploads/real/zy-binggou-7.jpg", "/uploads/real/zy-binggou-8.jpg",
+    "/uploads/real/zy-binggou-9.jpg", "/uploads/real/zy-binggou-10.jpg"
+  ],
+  "zhangye:yanzhi-mountain": [
+    "/uploads/real/zy-yanzhi-1.jpg", "/uploads/real/zy-yanzhi-2.jpg",
+    "/uploads/real/zy-yanzhi-3.jpg", "/uploads/real/zy-yanzhi-4.jpg",
+    "/uploads/real/zy-yanzhi-5.jpg", "/uploads/real/zy-yanzhi-6.jpg",
+    "/uploads/real/zy-yanzhi-7.jpg", "/uploads/real/zy-yanzhi-8.jpg",
+    "/uploads/real/zy-yanzhi-9.jpg", "/uploads/real/zy-yanzhi-10.jpg"
+  ],
+  "zhangye:biandukou": [
+    "/uploads/real/zy-biandu-1.jpg", "/uploads/real/zy-biandu-2.jpg",
+    "/uploads/real/zy-biandu-3.jpg", "/uploads/real/zy-biandu-4.jpg",
+    "/uploads/real/zy-biandu-5.jpg", "/uploads/real/zy-biandu-6.jpg",
+    "/uploads/real/zy-biandu-7.jpg", "/uploads/real/zy-biandu-8.jpg",
+    "/uploads/real/zy-biandu-9.jpg", "/uploads/real/zy-biandu-10.jpg"
+  ],
+  "zhangye:zhangye-drum-tower": [
+    "/uploads/real/zy-tower-1.jpg", "/uploads/real/zy-tower-2.jpg",
+    "/uploads/real/zy-tower-3.jpg", "/uploads/real/zy-tower-4.jpg",
+    "/uploads/real/zy-tower-5.jpg", "/uploads/real/zy-tower-6.jpg",
+    "/uploads/real/zy-tower-7.jpg", "/uploads/real/zy-tower-8.jpg",
+    "/uploads/real/zy-tower-9.jpg", "/uploads/real/zy-tower-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2874,6 +2944,8 @@
       if (city.id === "quanzhou" && a.id === "xunpu-village") a.photoCredit = "360 Images";
       if (city.id === "pingyao" && ["pingyao-wall", "rishengchang", "ming-qing-street", "shuanglin-temple"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "pingyao" && ["zhenguo-temple", "pingyao-county-office", "pingyao-confucian-temple", "pingyao-chenghuang", "qingxu-temple", "youjian-pingyao"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "zhangye" && ["zhangye-danxia", "giant-buddha-temple", "pingshanhu-canyon", "binggou-danxia"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "zhangye" && ["shandan-horse-ranch", "mati-temple", "zhangye-wetland", "yanzhi-mountain", "biandukou", "zhangye-drum-tower"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

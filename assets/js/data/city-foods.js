@@ -530,12 +530,12 @@
       F("沙棘汁", "Sea-buckthorn juice", "A tart orange juice from wild sea-buckthorn berries.", "/uploads/real/py-food-juice-1.jpg", "360 Images"),
     ],
     zhangye: [
-      F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce."),
-      F("牛肉小饭", "Beef rice", "Small rice-like pasta pieces in a rich beef broth."),
-      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea."),
-      F("张掖臊面", "Zhangye saozi noodles", "Noodles in a thick minced-meat and vegetable sauce.", "/uploads/real/bing-zy-saozi-1.jpg", "Bing Images"),
-      F("羊肉粉皮面", "Lamb noodle soup", "Lamb broth with noodles and translucent bean-starch sheets.", "/uploads/real/bing-zy-lamb-3.jpg", "Bing Images"),
-      F("张掖酿皮", "Zhangye liangpi", "Cold wheat-starch noodles with chilli oil and vinegar.", "/uploads/real/bing-zy-liangpi-1.jpg", "Bing Images"),
+      F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce.", "/uploads/real/zy-food-cuoyu-1.jpg", "360 Images"),
+      F("牛肉小饭", "Beef rice", "Small rice-like pasta pieces in a rich beef broth.", "/uploads/real/zy-food-beef-1.jpg", "360 Images"),
+      F("临泽小枣", "Linze dates", "Sweet dried jujubes from Linze, eaten as a snack or in tea.", "/uploads/real/zy-food-jujube-1.jpg", "360 Images"),
+      F("张掖臊面", "Zhangye saozi noodles", "Noodles in a thick minced-meat and vegetable sauce.", "/uploads/real/zy-food-saozi-1.jpg", "360 Images"),
+      F("羊肉粉皮面", "Lamb noodle soup", "Lamb broth with noodles and translucent bean-starch sheets.", "/uploads/real/zy-food-lamb-1.jpg", "360 Images"),
+      F("张掖酿皮", "Zhangye liangpi", "Cold wheat-starch noodles with chilli oil and vinegar.", "/uploads/real/zy-food-liangpi-1.jpg", "360 Images"),
     ],
     fuzhou: [
       F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs."),
