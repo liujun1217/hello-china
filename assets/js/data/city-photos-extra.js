@@ -1380,19 +1380,60 @@
     "/uploads/real/real-24c8c458aae668e4.jpg"
   ],
   "sanya:yalong-bay": [
-    "/uploads/gallery/spot-fe662eb5c666f343.jpg",
-    "/uploads/gallery/city-sanya-b70c0ae87684.jpg",
-    "/uploads/gallery/city-sanya-40e33230f791.jpg"
+    "/uploads/real/sy-yalong-1.jpg", "/uploads/real/sy-yalong-2.jpg",
+    "/uploads/real/sy-yalong-3.jpg", "/uploads/real/sy-yalong-4.jpg",
+    "/uploads/real/sy-yalong-5.jpg", "/uploads/real/sy-yalong-6.jpg",
+    "/uploads/real/sy-yalong-7.jpg", "/uploads/real/sy-yalong-8.jpg",
+    "/uploads/real/sy-yalong-9.jpg", "/uploads/real/sy-yalong-10.jpg"
   ],
   "sanya:wuzhizhou-island": [
-    "/uploads/gallery/spot-c619ff35b405f874.jpg",
-    "/uploads/gallery/city-sanya-40e33230f791.jpg",
-    "/uploads/gallery/city-sanya-b70c0ae87684.jpg"
+    "/uploads/real/sy-wuzhizhou-1.jpg", "/uploads/real/sy-wuzhizhou-2.jpg",
+    "/uploads/real/sy-wuzhizhou-3.jpg", "/uploads/real/sy-wuzhizhou-4.jpg",
+    "/uploads/real/sy-wuzhizhou-5.jpg", "/uploads/real/sy-wuzhizhou-6.jpg",
+    "/uploads/real/sy-wuzhizhou-7.jpg", "/uploads/real/sy-wuzhizhou-8.jpg",
+    "/uploads/real/sy-wuzhizhou-9.jpg", "/uploads/real/sy-wuzhizhou-10.jpg"
   ],
   "sanya:nanshan": [
-    "/uploads/gallery/city-sanya-b70c0ae87684.jpg",
-    "/uploads/gallery/city-sanya-40e33230f791.jpg",
-    "/uploads/real/real-bee4b86ed0babfa1.jpg"
+    "/uploads/real/sy-nanshan-1.jpg", "/uploads/real/sy-nanshan-2.jpg",
+    "/uploads/real/sy-nanshan-3.jpg", "/uploads/real/sy-nanshan-4.jpg",
+    "/uploads/real/sy-nanshan-5.jpg", "/uploads/real/sy-nanshan-6.jpg",
+    "/uploads/real/sy-nanshan-7.jpg", "/uploads/real/sy-nanshan-8.jpg",
+    "/uploads/real/sy-nanshan-9.jpg", "/uploads/real/sy-nanshan-10.jpg"
+  ],
+  "sanya:tianya-haijiao": [
+    "/uploads/real/sy-tianya-1.jpg", "/uploads/real/sy-tianya-2.jpg",
+    "/uploads/real/sy-tianya-3.jpg", "/uploads/real/sy-tianya-4.jpg",
+    "/uploads/real/sy-tianya-5.jpg", "/uploads/real/sy-tianya-6.jpg",
+    "/uploads/real/sy-tianya-7.jpg", "/uploads/real/sy-tianya-8.jpg",
+    "/uploads/real/sy-tianya-9.jpg", "/uploads/real/sy-tianya-10.jpg"
+  ],
+  "sanya:dadonghai": [
+    "/uploads/real/sy-dadonghai-1.jpg", "/uploads/real/sy-dadonghai-2.jpg",
+    "/uploads/real/sy-dadonghai-3.jpg", "/uploads/real/sy-dadonghai-4.jpg",
+    "/uploads/real/sy-dadonghai-5.jpg", "/uploads/real/sy-dadonghai-6.jpg",
+    "/uploads/real/sy-dadonghai-7.jpg", "/uploads/real/sy-dadonghai-8.jpg",
+    "/uploads/real/sy-dadonghai-9.jpg", "/uploads/real/sy-dadonghai-10.jpg"
+  ],
+  "sanya:luhuitou": [
+    "/uploads/real/sy-luhuitou-1.jpg", "/uploads/real/sy-luhuitou-2.jpg",
+    "/uploads/real/sy-luhuitou-3.jpg", "/uploads/real/sy-luhuitou-4.jpg",
+    "/uploads/real/sy-luhuitou-5.jpg", "/uploads/real/sy-luhuitou-6.jpg",
+    "/uploads/real/sy-luhuitou-7.jpg", "/uploads/real/sy-luhuitou-8.jpg",
+    "/uploads/real/sy-luhuitou-9.jpg", "/uploads/real/sy-luhuitou-10.jpg"
+  ],
+  "sanya:binglang-valley": [
+    "/uploads/real/sy-binglang-1.jpg", "/uploads/real/sy-binglang-2.jpg",
+    "/uploads/real/sy-binglang-3.jpg", "/uploads/real/sy-binglang-4.jpg",
+    "/uploads/real/sy-binglang-5.jpg", "/uploads/real/sy-binglang-6.jpg",
+    "/uploads/real/sy-binglang-7.jpg", "/uploads/real/sy-binglang-8.jpg",
+    "/uploads/real/sy-binglang-9.jpg", "/uploads/real/sy-binglang-10.jpg"
+  ],
+  "sanya:atlantis-aquaventure": [
+    "/uploads/real/sy-atlantis-1.jpg", "/uploads/real/sy-atlantis-2.jpg",
+    "/uploads/real/sy-atlantis-3.jpg", "/uploads/real/sy-atlantis-4.jpg",
+    "/uploads/real/sy-atlantis-5.jpg", "/uploads/real/sy-atlantis-6.jpg",
+    "/uploads/real/sy-atlantis-7.jpg", "/uploads/real/sy-atlantis-8.jpg",
+    "/uploads/real/sy-atlantis-9.jpg", "/uploads/real/sy-atlantis-10.jpg"
   ],
   "chongqing:hongya-cave": [
     "/uploads/gallery/spot-6474989a12f60272.jpg",
@@ -1552,6 +1593,8 @@
       if (city.id === "jingdezhen" && ["yaoli-ancient-town", "china-ceramic-museum", "sanbao-valley", "longzhu-pavilion"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "zhangjiajie" && ["zhangjiajie-forest-park", "tianmen-mountain", "fenghuang-ancient-town", "tianzi-mountain", "jinbian-stream", "furong-town"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "zhangjiajie" && ["glass-bridge", "baofeng-lake", "yuanjiajie", "huanglong-cave"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "sanya" && ["yalong-bay", "nanshan", "tianya-haijiao", "dadonghai", "luhuitou", "atlantis-aquaventure"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "sanya" && ["wuzhizhou-island", "binglang-valley"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

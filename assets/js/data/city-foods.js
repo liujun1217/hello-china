@@ -405,9 +405,9 @@
       F("艇仔粥", "Sampan congee", "A smooth rice congee with fish, squid, peanuts, egg and spring onion.", "/uploads/real/bing-gz-congee-3.jpg", "Bing Images"),
     ],
     sanya: [
-      F("文昌鸡", "Wenchang chicken", "Tender poached chicken served with ginger-scallion sauce."),
-      F("和乐蟹", "Hele crab", "Steamed crab from Hainan's east coast, prized for its sweet roe."),
-      F("清补凉", "Qingbuliang", "A cooling dessert soup of coconut milk, beans, fruit and ice.")
+      F("文昌鸡", "Wenchang chicken", "Tender poached chicken served with ginger-scallion sauce.", "/uploads/real/sy-food-wenchang-1.jpg", "360 Images"),
+      F("和乐蟹", "Hele crab", "Steamed crab from Hainan's east coast, prized for its sweet roe.", "/uploads/real/sy-food-hele-1.jpg", "360 Images"),
+      F("清补凉", "Qingbuliang", "A cooling dessert soup of coconut milk, beans, fruit and ice.", "/uploads/real/sy-food-qingbuliang-1.jpg", "360 Images")
     ],
     chongqing: [
       F("重庆火锅", "Chongqing hotpot", "A fiery beef-tallow hotpot with numbing Sichuan pepper.", "/uploads/real/bing-cq-hotpot-2.jpg", "Bing Images"),
