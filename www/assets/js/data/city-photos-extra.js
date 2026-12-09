@@ -638,19 +638,74 @@
     "/uploads/real/tz-museum-9.jpg", "/uploads/real/tz-museum-10.jpg"
   ],
   "suqian:hongze-lake-wetland": [
-    "/uploads/gallery/city-suqian-148124125853.jpg",
-    "/uploads/real/real-7422e7c02a2bcc19.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/sq-hongze-1.jpg", "/uploads/real/sq-hongze-2.jpg",
+    "/uploads/real/sq-hongze-3.jpg", "/uploads/real/sq-hongze-4.jpg",
+    "/uploads/real/sq-hongze-5.jpg", "/uploads/real/sq-hongze-6.jpg",
+    "/uploads/real/sq-hongze-7.jpg", "/uploads/real/sq-hongze-8.jpg",
+    "/uploads/real/sq-hongze-9.jpg", "/uploads/real/sq-hongze-10.jpg"
   ],
   "suqian:santai-mountain": [
-    "/uploads/gallery/city-suqian-148124125853.jpg",
-    "/uploads/real/real-7422e7c02a2bcc19.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/sq-santai-1.jpg", "/uploads/real/sq-santai-2.jpg",
+    "/uploads/real/sq-santai-3.jpg", "/uploads/real/sq-santai-4.jpg",
+    "/uploads/real/sq-santai-5.jpg", "/uploads/real/sq-santai-6.jpg",
+    "/uploads/real/sq-santai-7.jpg", "/uploads/real/sq-santai-8.jpg",
+    "/uploads/real/sq-santai-9.jpg", "/uploads/real/sq-santai-10.jpg"
   ],
   "suqian:xiangwang-hometown": [
-    "/uploads/gallery/city-suqian-148124125853.jpg",
-    "/uploads/real/real-7422e7c02a2bcc19.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/sq-xiangwang-1.jpg", "/uploads/real/sq-xiangwang-2.jpg",
+    "/uploads/real/sq-xiangwang-3.jpg", "/uploads/real/sq-xiangwang-4.jpg",
+    "/uploads/real/sq-xiangwang-5.jpg", "/uploads/real/sq-xiangwang-6.jpg",
+    "/uploads/real/sq-xiangwang-7.jpg", "/uploads/real/sq-xiangwang-8.jpg",
+    "/uploads/real/sq-xiangwang-9.jpg", "/uploads/real/sq-xiangwang-10.jpg"
+  ],
+  "suqian:luoma-lake": [
+    "/uploads/real/sq-luoma-1.jpg", "/uploads/real/sq-luoma-2.jpg",
+    "/uploads/real/sq-luoma-3.jpg", "/uploads/real/sq-luoma-4.jpg",
+    "/uploads/real/sq-luoma-5.jpg", "/uploads/real/sq-luoma-6.jpg",
+    "/uploads/real/sq-luoma-7.jpg", "/uploads/real/sq-luoma-8.jpg",
+    "/uploads/real/sq-luoma-9.jpg", "/uploads/real/sq-luoma-10.jpg"
+  ],
+  "suqian:longwangmiao-palace": [
+    "/uploads/real/sq-longwang-1.jpg", "/uploads/real/sq-longwang-2.jpg",
+    "/uploads/real/sq-longwang-3.jpg", "/uploads/real/sq-longwang-4.jpg",
+    "/uploads/real/sq-longwang-5.jpg", "/uploads/real/sq-longwang-6.jpg",
+    "/uploads/real/sq-longwang-7.jpg", "/uploads/real/sq-longwang-8.jpg",
+    "/uploads/real/sq-longwang-9.jpg", "/uploads/real/sq-longwang-10.jpg"
+  ],
+  "suqian:yanghe-distillery": [
+    "/uploads/real/sq-yanghe-1.jpg", "/uploads/real/sq-yanghe-2.jpg",
+    "/uploads/real/sq-yanghe-3.jpg", "/uploads/real/sq-yanghe-4.jpg",
+    "/uploads/real/sq-yanghe-5.jpg", "/uploads/real/sq-yanghe-6.jpg",
+    "/uploads/real/sq-yanghe-7.jpg", "/uploads/real/sq-yanghe-8.jpg",
+    "/uploads/real/sq-yanghe-9.jpg", "/uploads/real/sq-yanghe-10.jpg"
+  ],
+  "suqian:shuanggou-distillery": [
+    "/uploads/real/sq-shuanggou-1.jpg", "/uploads/real/sq-shuanggou-2.jpg",
+    "/uploads/real/sq-shuanggou-3.jpg", "/uploads/real/sq-shuanggou-4.jpg",
+    "/uploads/real/sq-shuanggou-5.jpg", "/uploads/real/sq-shuanggou-6.jpg",
+    "/uploads/real/sq-shuanggou-7.jpg", "/uploads/real/sq-shuanggou-8.jpg",
+    "/uploads/real/sq-shuanggou-9.jpg", "/uploads/real/sq-shuanggou-10.jpg"
+  ],
+  "suqian:suqian-museum": [
+    "/uploads/real/sq-museum-1.jpg", "/uploads/real/sq-museum-2.jpg",
+    "/uploads/real/sq-museum-3.jpg", "/uploads/real/sq-museum-4.jpg",
+    "/uploads/real/sq-museum-5.jpg", "/uploads/real/sq-museum-6.jpg",
+    "/uploads/real/sq-museum-7.jpg", "/uploads/real/sq-museum-8.jpg",
+    "/uploads/real/sq-museum-9.jpg", "/uploads/real/sq-museum-10.jpg"
+  ],
+  "suqian:zaohe-ancient-town": [
+    "/uploads/real/sq-zaohe-1.jpg", "/uploads/real/sq-zaohe-2.jpg",
+    "/uploads/real/sq-zaohe-3.jpg", "/uploads/real/sq-zaohe-4.jpg",
+    "/uploads/real/sq-zaohe-5.jpg", "/uploads/real/sq-zaohe-6.jpg",
+    "/uploads/real/sq-zaohe-7.jpg", "/uploads/real/sq-zaohe-8.jpg",
+    "/uploads/real/sq-zaohe-9.jpg", "/uploads/real/sq-zaohe-10.jpg"
+  ],
+  "suqian:chengzi-lake": [
+    "/uploads/real/sq-chengzi-1.jpg", "/uploads/real/sq-chengzi-2.jpg",
+    "/uploads/real/sq-chengzi-3.jpg", "/uploads/real/sq-chengzi-4.jpg",
+    "/uploads/real/sq-chengzi-5.jpg", "/uploads/real/sq-chengzi-6.jpg",
+    "/uploads/real/sq-chengzi-7.jpg", "/uploads/real/sq-chengzi-8.jpg",
+    "/uploads/real/sq-chengzi-9.jpg", "/uploads/real/sq-chengzi-10.jpg"
   ],
   "tianjin:tianjin-eye": [
     "/uploads/gallery/spot-ee06a32e2c5964e1.jpg",
@@ -1033,6 +1088,7 @@
       if (city.id === "zhenjiang" && ["jinshan-temple", "beigu-mountain", "xijin-ferry", "zhenjiang-museum", "maoshan", "nanshan-zhenjiang"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "zhenjiang" && ["jiaoshan", "baohua-mountain", "vinegar-museum", "mifu-park"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "taizhou-js") a.photoCredit = "360 Images";
+      if (city.id === "suqian") a.photoCredit = "360 Images";
     });
   });
 })();
