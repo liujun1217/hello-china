@@ -592,10 +592,10 @@
       F("荞麦面", "Buckwheat noodles", "Earthy buckwheat noodles served cold or in a hot broth.", "/uploads/real/jzg-food-buckwheat-1.jpg", "360 Images"),
     ],
     emeishan: [
-      F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables."),
-      F("叶儿粑", "Leaf-wrapped rice cakes", "Glutinous rice cakes wrapped in leaves, filled with pork or sweet bean."),
-      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce."),
-      F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, liver and vegetables in a chilli-oil broth.", "/uploads/real/bing-ems-bobo-2.jpg", "Bing Images"),
+      F("峨眉豆腐脑", "Emei tofu pudding", "Silky tofu pudding with chilli oil, peanuts and preserved vegetables.", "/uploads/real/ems-food-douhua-1.jpg", "360 Images"),
+      F("叶儿粑", "Leaf-wrapped rice cakes", "Glutinous rice cakes wrapped in leaves, filled with pork or sweet bean.", "/uploads/real/ems-food-yebaba-1.jpg", "360 Images"),
+      F("雪魔芋", "Snow konjac", "Springy konjac cooked in a spicy Sichuan sauce.", "/uploads/real/ems-food-moyu-1.jpg", "360 Images"),
+      F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, liver and vegetables in a chilli-oil broth.", "/uploads/real/ems-food-bobo-1.jpg", "360 Images"),
     ],
     wudangshan: [
       F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic."),

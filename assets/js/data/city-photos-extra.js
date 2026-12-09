@@ -3310,6 +3310,55 @@
     "/uploads/real/jzg-longlake-5.jpg", "/uploads/real/jzg-longlake-6.jpg",
     "/uploads/real/jzg-longlake-7.jpg", "/uploads/real/jzg-longlake-8.jpg",
     "/uploads/real/jzg-longlake-9.jpg", "/uploads/real/jzg-longlake-10.jpg"
+  ],
+  "emeishan:emei-golden-summit": [
+    "/uploads/real/ems-summit-1.jpg", "/uploads/real/ems-summit-2.jpg",
+    "/uploads/real/ems-summit-3.jpg", "/uploads/real/ems-summit-4.jpg",
+    "/uploads/real/ems-summit-5.jpg", "/uploads/real/ems-summit-6.jpg",
+    "/uploads/real/ems-summit-7.jpg", "/uploads/real/ems-summit-8.jpg",
+    "/uploads/real/ems-summit-9.jpg", "/uploads/real/ems-summit-10.jpg"
+  ],
+  "emeishan:baoguo-temple": [
+    "/uploads/real/ems-baoguo-1.jpg", "/uploads/real/ems-baoguo-2.jpg",
+    "/uploads/real/ems-baoguo-3.jpg", "/uploads/real/ems-baoguo-4.jpg",
+    "/uploads/real/ems-baoguo-5.jpg", "/uploads/real/ems-baoguo-6.jpg",
+    "/uploads/real/ems-baoguo-7.jpg", "/uploads/real/ems-baoguo-8.jpg",
+    "/uploads/real/ems-baoguo-9.jpg", "/uploads/real/ems-baoguo-10.jpg"
+  ],
+  "emeishan:emei-lake": [
+    "/uploads/real/ems-lake-1.jpg", "/uploads/real/ems-lake-2.jpg",
+    "/uploads/real/ems-lake-3.jpg", "/uploads/real/ems-lake-4.jpg",
+    "/uploads/real/ems-lake-5.jpg", "/uploads/real/ems-lake-6.jpg",
+    "/uploads/real/ems-lake-7.jpg", "/uploads/real/ems-lake-8.jpg",
+    "/uploads/real/ems-lake-9.jpg", "/uploads/real/ems-lake-10.jpg"
+  ],
+  "emeishan:wannian-temple": [
+    "/uploads/real/ems-wannian-1.jpg", "/uploads/real/ems-wannian-2.jpg",
+    "/uploads/real/ems-wannian-3.jpg", "/uploads/real/ems-wannian-4.jpg",
+    "/uploads/real/ems-wannian-5.jpg", "/uploads/real/ems-wannian-6.jpg",
+    "/uploads/real/ems-wannian-7.jpg", "/uploads/real/ems-wannian-8.jpg",
+    "/uploads/real/ems-wannian-9.jpg", "/uploads/real/ems-wannian-10.jpg"
+  ],
+  "emeishan:qingyin-pavilion": [
+    "/uploads/real/ems-qingyin-1.jpg", "/uploads/real/ems-qingyin-2.jpg",
+    "/uploads/real/ems-qingyin-3.jpg", "/uploads/real/ems-qingyin-4.jpg",
+    "/uploads/real/ems-qingyin-5.jpg", "/uploads/real/ems-qingyin-6.jpg",
+    "/uploads/real/ems-qingyin-7.jpg", "/uploads/real/ems-qingyin-8.jpg",
+    "/uploads/real/ems-qingyin-9.jpg", "/uploads/real/ems-qingyin-10.jpg"
+  ],
+  "emeishan:tiger-cave-temple": [
+    "/uploads/real/ems-fuhu-1.jpg", "/uploads/real/ems-fuhu-2.jpg",
+    "/uploads/real/ems-fuhu-3.jpg", "/uploads/real/ems-fuhu-4.jpg",
+    "/uploads/real/ems-fuhu-5.jpg", "/uploads/real/ems-fuhu-6.jpg",
+    "/uploads/real/ems-fuhu-7.jpg", "/uploads/real/ems-fuhu-8.jpg",
+    "/uploads/real/ems-fuhu-9.jpg", "/uploads/real/ems-fuhu-10.jpg"
+  ],
+  "emeishan:dafo-chanlin": [
+    "/uploads/real/ems-dafo-1.jpg", "/uploads/real/ems-dafo-2.jpg",
+    "/uploads/real/ems-dafo-3.jpg", "/uploads/real/ems-dafo-4.jpg",
+    "/uploads/real/ems-dafo-5.jpg", "/uploads/real/ems-dafo-6.jpg",
+    "/uploads/real/ems-dafo-7.jpg", "/uploads/real/ems-dafo-8.jpg",
+    "/uploads/real/ems-dafo-9.jpg", "/uploads/real/ems-dafo-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3420,6 +3469,8 @@
       if (city.id === "gaoyou") a.photoCredit = "360 Images";
       if (city.id === "jiuzhaigou" && ["jiuzhaigou-valley", "huanglong", "jiuzhaigou-tibetan-village"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "jiuzhaigou" && ["zharu-valley", "shenxianchi", "nuorilang-waterfall", "five-flower-lake", "long-lake"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "emeishan" && ["emei-golden-summit", "baoguo-temple"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "emeishan" && ["emei-lake", "wannian-temple", "qingyin-pavilion", "tiger-cave-temple", "dafo-chanlin"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
