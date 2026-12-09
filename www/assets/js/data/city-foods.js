@@ -568,12 +568,12 @@
       F("庐州小笼", "Luzhou xiaolong", "Thin-skinned steamed pork buns with a juicy filling.", "/uploads/real/hf-food-xiaolong-1.jpg", "360 Images"),
     ],
     nanchang: [
-      F("南昌拌粉", "Nanchang mixed rice noodles", "Rice noodles tossed with pickles, peanuts, chilli and soy."),
-      F("瓦罐汤", "Clay-pot soup", "Slow-steamed soup in a small clay pot, often with pork and egg."),
-      F("藜蒿炒腊肉", "Artemisia with cured pork", "Springy wild greens stir-fried with smoky cured pork."),
-      F("南昌炒粉", "Nanchang fried rice noodles", "Rice noodles wok-fried with pork, greens and chilli.", "/uploads/real/bing-nc-fried-2.jpg", "Bing Images"),
-      F("白糖糕", "Sugar cake", "Soft steamed rice cakes dusted with white sugar.", "/uploads/real/bing-nc-sugar-1.jpg", "Bing Images"),
-      F("军山湖大闸蟹", "Junshan Lake crab", "Sweet freshwater crab from Junshan Lake, steamed with ginger.", "/uploads/real/bing-nc-crab-2.jpg", "Bing Images"),
+      F("南昌拌粉", "Nanchang mixed rice noodles", "Rice noodles tossed with pickles, peanuts, chilli and soy.", "/uploads/real/nc-food-noodles-1.jpg", "360 Images"),
+      F("瓦罐汤", "Clay-pot soup", "Slow-steamed soup in a small clay pot, often with pork and egg.", "/uploads/real/nc-food-soup-1.jpg", "360 Images"),
+      F("藜蒿炒腊肉", "Artemisia with cured pork", "Springy wild greens stir-fried with smoky cured pork.", "/uploads/real/nc-food-artemisia-1.jpg", "360 Images"),
+      F("南昌炒粉", "Nanchang fried rice noodles", "Rice noodles wok-fried with pork, greens and chilli.", "/uploads/real/nc-food-fried-1.jpg", "360 Images"),
+      F("白糖糕", "Sugar cake", "Soft steamed rice cakes dusted with white sugar.", "/uploads/real/nc-food-sugar-1.jpg", "360 Images"),
+      F("军山湖大闸蟹", "Junshan Lake crab", "Sweet freshwater crab from Junshan Lake, steamed with ginger.", "/uploads/real/nc-food-crab-1.jpg", "360 Images"),
     ],
     gaoyou: [
       F("高邮咸鸭蛋", "Gaoyou salted duck eggs", "Rich salted eggs with a bright orange, oily yolk."),

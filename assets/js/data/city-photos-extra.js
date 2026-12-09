@@ -3128,6 +3128,76 @@
     "/uploads/real/hf-bantang-5.jpg", "/uploads/real/hf-bantang-6.jpg",
     "/uploads/real/hf-bantang-7.jpg", "/uploads/real/hf-bantang-8.jpg",
     "/uploads/real/hf-bantang-9.jpg", "/uploads/real/hf-bantang-10.jpg"
+  ],
+  "nanchang:tengwang-pavilion": [
+    "/uploads/real/nc-tengwang-1.jpg", "/uploads/real/nc-tengwang-2.jpg",
+    "/uploads/real/nc-tengwang-3.jpg", "/uploads/real/nc-tengwang-4.jpg",
+    "/uploads/real/nc-tengwang-5.jpg", "/uploads/real/nc-tengwang-6.jpg",
+    "/uploads/real/nc-tengwang-7.jpg", "/uploads/real/nc-tengwang-8.jpg",
+    "/uploads/real/nc-tengwang-9.jpg", "/uploads/real/nc-tengwang-10.jpg"
+  ],
+  "nanchang:bayi-square": [
+    "/uploads/real/nc-bayi-1.jpg", "/uploads/real/nc-bayi-2.jpg",
+    "/uploads/real/nc-bayi-3.jpg", "/uploads/real/nc-bayi-4.jpg",
+    "/uploads/real/nc-bayi-5.jpg", "/uploads/real/nc-bayi-6.jpg",
+    "/uploads/real/nc-bayi-7.jpg", "/uploads/real/nc-bayi-8.jpg",
+    "/uploads/real/nc-bayi-9.jpg", "/uploads/real/nc-bayi-10.jpg"
+  ],
+  "nanchang:jiangxi-museum": [
+    "/uploads/real/nc-museum-1.jpg", "/uploads/real/nc-museum-2.jpg",
+    "/uploads/real/nc-museum-3.jpg", "/uploads/real/nc-museum-4.jpg",
+    "/uploads/real/nc-museum-5.jpg", "/uploads/real/nc-museum-6.jpg",
+    "/uploads/real/nc-museum-7.jpg", "/uploads/real/nc-museum-8.jpg",
+    "/uploads/real/nc-museum-9.jpg", "/uploads/real/nc-museum-10.jpg"
+  ],
+  "nanchang:nanchang-star-wheel": [
+    "/uploads/real/nc-star-1.jpg", "/uploads/real/nc-star-2.jpg",
+    "/uploads/real/nc-star-3.jpg", "/uploads/real/nc-star-4.jpg",
+    "/uploads/real/nc-star-5.jpg", "/uploads/real/nc-star-6.jpg",
+    "/uploads/real/nc-star-7.jpg", "/uploads/real/nc-star-8.jpg",
+    "/uploads/real/nc-star-9.jpg", "/uploads/real/nc-star-10.jpg"
+  ],
+  "nanchang:haihunhou-museum": [
+    "/uploads/real/nc-haihun-1.jpg", "/uploads/real/nc-haihun-2.jpg",
+    "/uploads/real/nc-haihun-3.jpg", "/uploads/real/nc-haihun-4.jpg",
+    "/uploads/real/nc-haihun-5.jpg", "/uploads/real/nc-haihun-6.jpg",
+    "/uploads/real/nc-haihun-7.jpg", "/uploads/real/nc-haihun-8.jpg",
+    "/uploads/real/nc-haihun-9.jpg", "/uploads/real/nc-haihun-10.jpg"
+  ],
+  "nanchang:badashanren": [
+    "/uploads/real/nc-badashanren-1.jpg", "/uploads/real/nc-badashanren-2.jpg",
+    "/uploads/real/nc-badashanren-3.jpg", "/uploads/real/nc-badashanren-4.jpg",
+    "/uploads/real/nc-badashanren-5.jpg", "/uploads/real/nc-badashanren-6.jpg",
+    "/uploads/real/nc-badashanren-7.jpg", "/uploads/real/nc-badashanren-8.jpg",
+    "/uploads/real/nc-badashanren-9.jpg", "/uploads/real/nc-badashanren-10.jpg"
+  ],
+  "nanchang:shengjin-tower": [
+    "/uploads/real/nc-shengjin-1.jpg", "/uploads/real/nc-shengjin-2.jpg",
+    "/uploads/real/nc-shengjin-3.jpg", "/uploads/real/nc-shengjin-4.jpg",
+    "/uploads/real/nc-shengjin-5.jpg", "/uploads/real/nc-shengjin-6.jpg",
+    "/uploads/real/nc-shengjin-7.jpg", "/uploads/real/nc-shengjin-8.jpg",
+    "/uploads/real/nc-shengjin-9.jpg", "/uploads/real/nc-shengjin-10.jpg"
+  ],
+  "nanchang:wanshou-palace": [
+    "/uploads/real/nc-wanshou-1.jpg", "/uploads/real/nc-wanshou-2.jpg",
+    "/uploads/real/nc-wanshou-3.jpg", "/uploads/real/nc-wanshou-4.jpg",
+    "/uploads/real/nc-wanshou-5.jpg", "/uploads/real/nc-wanshou-6.jpg",
+    "/uploads/real/nc-wanshou-7.jpg", "/uploads/real/nc-wanshou-8.jpg",
+    "/uploads/real/nc-wanshou-9.jpg", "/uploads/real/nc-wanshou-10.jpg"
+  ],
+  "nanchang:meiling": [
+    "/uploads/real/nc-meiling-1.jpg", "/uploads/real/nc-meiling-2.jpg",
+    "/uploads/real/nc-meiling-3.jpg", "/uploads/real/nc-meiling-4.jpg",
+    "/uploads/real/nc-meiling-5.jpg", "/uploads/real/nc-meiling-6.jpg",
+    "/uploads/real/nc-meiling-7.jpg", "/uploads/real/nc-meiling-8.jpg",
+    "/uploads/real/nc-meiling-9.jpg", "/uploads/real/nc-meiling-10.jpg"
+  ],
+  "nanchang:poyang-lake-wetland": [
+    "/uploads/real/nc-poyang-1.jpg", "/uploads/real/nc-poyang-2.jpg",
+    "/uploads/real/nc-poyang-3.jpg", "/uploads/real/nc-poyang-4.jpg",
+    "/uploads/real/nc-poyang-5.jpg", "/uploads/real/nc-poyang-6.jpg",
+    "/uploads/real/nc-poyang-7.jpg", "/uploads/real/nc-poyang-8.jpg",
+    "/uploads/real/nc-poyang-9.jpg", "/uploads/real/nc-poyang-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3233,6 +3303,8 @@
       if (city.id === "taiyuan" && ["yongzuo-temple", "tianlongshan-grottoes"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "taiyuan" && ["jinci-temple", "shanxi-museum", "mengshan-buddha", "taiyuan-ancient-county", "juweishan", "fenhe-park", "coal-museum", "donghu-vinegar"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "hefei") a.photoCredit = "360 Images";
+      if (city.id === "nanchang" && ["tengwang-pavilion", "bayi-square", "jiangxi-museum", "nanchang-star-wheel", "shengjin-tower", "wanshou-palace", "meiling", "poyang-lake-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "nanchang" && ["haihunhou-museum", "badashanren"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
