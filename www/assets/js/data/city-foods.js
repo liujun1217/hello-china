@@ -506,12 +506,12 @@
       F("官渡粑粑", "Guandu baba", "A pan-fried wheat-flour flatbread with sweet or savoury filling.", "/uploads/real/km-food-baba-1.jpg", "360 Images"),
     ],
     changsha: [
-      F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce."),
-      F("剁椒鱼头", "Fish head with chopped chilli", "Steamed fish head covered in fiery Hunan chilli."),
-      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup."),
-      F("口味虾", "Spicy crayfish", "Crayfish stir-fried with chilli, garlic and Hunan spices.", "/uploads/real/bing-cs-crayfish-3.jpg", "Bing Images"),
-      F("长沙米粉", "Changsha rice noodles", "Soft rice noodles in a pork or beef broth with pickles.", "/uploads/real/bing-cs-noodle-3.jpg", "Bing Images"),
-      F("姊妹团子", "Sister rice balls", "Steamed glutinous rice balls, one sweet and one savoury.", "/uploads/real/bing-cs-tuanzi-2.jpg", "Bing Images"),
+      F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce.", "/uploads/real/cs-food-tofu-1.jpg", "360 Images"),
+      F("剁椒鱼头", "Fish head with chopped chilli", "Steamed fish head covered in fiery Hunan chilli.", "/uploads/real/cs-food-fishhead-1.jpg", "360 Images"),
+      F("糖油粑粑", "Sugar-oil rice cakes", "Chewy fried rice cakes coated in caramel syrup.", "/uploads/real/cs-food-tangyou-1.jpg", "360 Images"),
+      F("口味虾", "Spicy crayfish", "Crayfish stir-fried with chilli, garlic and Hunan spices.", "/uploads/real/cs-food-crayfish-1.jpg", "360 Images"),
+      F("长沙米粉", "Changsha rice noodles", "Soft rice noodles in a pork or beef broth with pickles.", "/uploads/real/cs-food-noodle-1.jpg", "360 Images"),
+      F("姊妹团子", "Sister rice balls", "Steamed glutinous rice balls, one sweet and one savoury.", "/uploads/real/cs-food-tuanzi-1.jpg", "360 Images"),
     ],
     quanzhou: [
       F("面线糊", "Mee sua soup", "Fine rice noodles in a thick seafood broth with oyster and pork."),

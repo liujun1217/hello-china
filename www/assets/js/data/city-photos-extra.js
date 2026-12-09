@@ -2568,6 +2568,76 @@
     "/uploads/real/km-jiaozi-5.jpg", "/uploads/real/km-jiaozi-6.jpg",
     "/uploads/real/km-jiaozi-7.jpg", "/uploads/real/km-jiaozi-8.jpg",
     "/uploads/real/km-jiaozi-9.jpg", "/uploads/real/km-jiaozi-10.jpg"
+  ],
+  "changsha:yuelu-academy": [
+    "/uploads/real/cs-academy-1.jpg", "/uploads/real/cs-academy-2.jpg",
+    "/uploads/real/cs-academy-3.jpg", "/uploads/real/cs-academy-4.jpg",
+    "/uploads/real/cs-academy-5.jpg", "/uploads/real/cs-academy-6.jpg",
+    "/uploads/real/cs-academy-7.jpg", "/uploads/real/cs-academy-8.jpg",
+    "/uploads/real/cs-academy-9.jpg", "/uploads/real/cs-academy-10.jpg"
+  ],
+  "changsha:orange-isle": [
+    "/uploads/real/cs-orange-1.jpg", "/uploads/real/cs-orange-2.jpg",
+    "/uploads/real/cs-orange-3.jpg", "/uploads/real/cs-orange-4.jpg",
+    "/uploads/real/cs-orange-5.jpg", "/uploads/real/cs-orange-6.jpg",
+    "/uploads/real/cs-orange-7.jpg", "/uploads/real/cs-orange-8.jpg",
+    "/uploads/real/cs-orange-9.jpg", "/uploads/real/cs-orange-10.jpg"
+  ],
+  "changsha:hunan-museum": [
+    "/uploads/real/cs-museum-1.jpg", "/uploads/real/cs-museum-2.jpg",
+    "/uploads/real/cs-museum-3.jpg", "/uploads/real/cs-museum-4.jpg",
+    "/uploads/real/cs-museum-5.jpg", "/uploads/real/cs-museum-6.jpg",
+    "/uploads/real/cs-museum-7.jpg", "/uploads/real/cs-museum-8.jpg",
+    "/uploads/real/cs-museum-9.jpg", "/uploads/real/cs-museum-10.jpg"
+  ],
+  "changsha:yuelu-mountain": [
+    "/uploads/real/cs-mountain-1.jpg", "/uploads/real/cs-mountain-2.jpg",
+    "/uploads/real/cs-mountain-3.jpg", "/uploads/real/cs-mountain-4.jpg",
+    "/uploads/real/cs-mountain-5.jpg", "/uploads/real/cs-mountain-6.jpg",
+    "/uploads/real/cs-mountain-7.jpg", "/uploads/real/cs-mountain-8.jpg",
+    "/uploads/real/cs-mountain-9.jpg", "/uploads/real/cs-mountain-10.jpg"
+  ],
+  "changsha:taiping-old-street": [
+    "/uploads/real/cs-taiping-1.jpg", "/uploads/real/cs-taiping-2.jpg",
+    "/uploads/real/cs-taiping-3.jpg", "/uploads/real/cs-taiping-4.jpg",
+    "/uploads/real/cs-taiping-5.jpg", "/uploads/real/cs-taiping-6.jpg",
+    "/uploads/real/cs-taiping-7.jpg", "/uploads/real/cs-taiping-8.jpg",
+    "/uploads/real/cs-taiping-9.jpg", "/uploads/real/cs-taiping-10.jpg"
+  ],
+  "changsha:tianxin-pavilion": [
+    "/uploads/real/cs-tianxin-1.jpg", "/uploads/real/cs-tianxin-2.jpg",
+    "/uploads/real/cs-tianxin-3.jpg", "/uploads/real/cs-tianxin-4.jpg",
+    "/uploads/real/cs-tianxin-5.jpg", "/uploads/real/cs-tianxin-6.jpg",
+    "/uploads/real/cs-tianxin-7.jpg", "/uploads/real/cs-tianxin-8.jpg",
+    "/uploads/real/cs-tianxin-9.jpg", "/uploads/real/cs-tianxin-10.jpg"
+  ],
+  "changsha:tongguanyao": [
+    "/uploads/real/cs-tongguan-1.jpg", "/uploads/real/cs-tongguan-2.jpg",
+    "/uploads/real/cs-tongguan-3.jpg", "/uploads/real/cs-tongguan-4.jpg",
+    "/uploads/real/cs-tongguan-5.jpg", "/uploads/real/cs-tongguan-6.jpg",
+    "/uploads/real/cs-tongguan-7.jpg", "/uploads/real/cs-tongguan-8.jpg",
+    "/uploads/real/cs-tongguan-9.jpg", "/uploads/real/cs-tongguan-10.jpg"
+  ],
+  "changsha:jinggang-ancient-town": [
+    "/uploads/real/cs-jinggang-1.jpg", "/uploads/real/cs-jinggang-2.jpg",
+    "/uploads/real/cs-jinggang-3.jpg", "/uploads/real/cs-jinggang-4.jpg",
+    "/uploads/real/cs-jinggang-5.jpg", "/uploads/real/cs-jinggang-6.jpg",
+    "/uploads/real/cs-jinggang-7.jpg", "/uploads/real/cs-jinggang-8.jpg",
+    "/uploads/real/cs-jinggang-9.jpg", "/uploads/real/cs-jinggang-10.jpg"
+  ],
+  "changsha:yanghu-wetland": [
+    "/uploads/real/cs-yanghu-1.jpg", "/uploads/real/cs-yanghu-2.jpg",
+    "/uploads/real/cs-yanghu-3.jpg", "/uploads/real/cs-yanghu-4.jpg",
+    "/uploads/real/cs-yanghu-5.jpg", "/uploads/real/cs-yanghu-6.jpg",
+    "/uploads/real/cs-yanghu-7.jpg", "/uploads/real/cs-yanghu-8.jpg",
+    "/uploads/real/cs-yanghu-9.jpg", "/uploads/real/cs-yanghu-10.jpg"
+  ],
+  "changsha:changsha-window-world": [
+    "/uploads/real/cs-window-1.jpg", "/uploads/real/cs-window-2.jpg",
+    "/uploads/real/cs-window-3.jpg", "/uploads/real/cs-window-4.jpg",
+    "/uploads/real/cs-window-5.jpg", "/uploads/real/cs-window-6.jpg",
+    "/uploads/real/cs-window-7.jpg", "/uploads/real/cs-window-8.jpg",
+    "/uploads/real/cs-window-9.jpg", "/uploads/real/cs-window-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2658,6 +2728,8 @@
       if (city.id === "lijiang" && ["black-dragon-pool", "lashi-lake", "mufu-mansion", "baisha-old-town", "tiger-leaping-gorge", "lugu-lake"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "kunming" && ["yunnan-museum", "yunnan-ethnic-village", "western-hills-dragon-gate", "cuihu-park", "kunming-horticulture-expo", "jiuxiang"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "kunming" && ["stone-forest", "dianchi-lake", "jinma-biji", "jiaozi-snow-mountain"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "changsha" && ["yuelu-academy", "hunan-museum", "yuelu-mountain", "taiping-old-street", "jinggang-ancient-town", "yanghu-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "changsha" && ["orange-isle", "tianxin-pavilion", "tongguanyao", "changsha-window-world"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
