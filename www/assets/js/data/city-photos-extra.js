@@ -885,19 +885,74 @@
     "/uploads/city-xian-cover.jpg"
   ],
   "dalian:xinghai-square": [
-    "/uploads/gallery/spot-4e94a5ddd37d016f.jpg",
-    "/uploads/gallery/spot-d9469a4e8f45d3af.jpg",
-    "/uploads/gallery/spot-57a724dcf715bc7d.jpg"
+    "/uploads/real/dl-xinghai-1.jpg", "/uploads/real/dl-xinghai-2.jpg",
+    "/uploads/real/dl-xinghai-3.jpg", "/uploads/real/dl-xinghai-4.jpg",
+    "/uploads/real/dl-xinghai-5.jpg", "/uploads/real/dl-xinghai-6.jpg",
+    "/uploads/real/dl-xinghai-7.jpg", "/uploads/real/dl-xinghai-8.jpg",
+    "/uploads/real/dl-xinghai-9.jpg", "/uploads/real/dl-xinghai-10.jpg"
   ],
   "dalian:laohutan-ocean-park": [
-    "/uploads/gallery/city-dalian-5800cc6f889b.jpg",
-    "/uploads/gallery/city-dalian-fe5b19164194.jpg",
-    "/uploads/gallery/city-dalian-04900c6c5502.jpg"
+    "/uploads/real/dl-laohutan-1.jpg", "/uploads/real/dl-laohutan-2.jpg",
+    "/uploads/real/dl-laohutan-3.jpg", "/uploads/real/dl-laohutan-4.jpg",
+    "/uploads/real/dl-laohutan-5.jpg", "/uploads/real/dl-laohutan-6.jpg",
+    "/uploads/real/dl-laohutan-7.jpg", "/uploads/real/dl-laohutan-8.jpg",
+    "/uploads/real/dl-laohutan-9.jpg", "/uploads/real/dl-laohutan-10.jpg"
   ],
   "dalian:bangchuidao": [
-    "/uploads/gallery/city-dalian-fe5b19164194.jpg",
-    "/uploads/gallery/city-dalian-04900c6c5502.jpg",
-    "/uploads/gallery/city-dalian-5800cc6f889b.jpg"
+    "/uploads/real/dl-bangchui-1.jpg", "/uploads/real/dl-bangchui-2.jpg",
+    "/uploads/real/dl-bangchui-3.jpg", "/uploads/real/dl-bangchui-4.jpg",
+    "/uploads/real/dl-bangchui-5.jpg", "/uploads/real/dl-bangchui-6.jpg",
+    "/uploads/real/dl-bangchui-7.jpg", "/uploads/real/dl-bangchui-8.jpg",
+    "/uploads/real/dl-bangchui-9.jpg", "/uploads/real/dl-bangchui-10.jpg"
+  ],
+  "dalian:jinshitan": [
+    "/uploads/real/dl-jinshitan-1.jpg", "/uploads/real/dl-jinshitan-2.jpg",
+    "/uploads/real/dl-jinshitan-3.jpg", "/uploads/real/dl-jinshitan-4.jpg",
+    "/uploads/real/dl-jinshitan-5.jpg", "/uploads/real/dl-jinshitan-6.jpg",
+    "/uploads/real/dl-jinshitan-7.jpg", "/uploads/real/dl-jinshitan-8.jpg",
+    "/uploads/real/dl-jinshitan-9.jpg", "/uploads/real/dl-jinshitan-10.jpg"
+  ],
+  "dalian:lushun": [
+    "/uploads/real/dl-lushun-1.jpg", "/uploads/real/dl-lushun-2.jpg",
+    "/uploads/real/dl-lushun-3.jpg", "/uploads/real/dl-lushun-4.jpg",
+    "/uploads/real/dl-lushun-5.jpg", "/uploads/real/dl-lushun-6.jpg",
+    "/uploads/real/dl-lushun-7.jpg", "/uploads/real/dl-lushun-8.jpg",
+    "/uploads/real/dl-lushun-9.jpg", "/uploads/real/dl-lushun-10.jpg"
+  ],
+  "dalian:sunasia-ocean-world": [
+    "/uploads/real/dl-sunasia-1.jpg", "/uploads/real/dl-sunasia-2.jpg",
+    "/uploads/real/dl-sunasia-3.jpg", "/uploads/real/dl-sunasia-4.jpg",
+    "/uploads/real/dl-sunasia-5.jpg", "/uploads/real/dl-sunasia-6.jpg",
+    "/uploads/real/dl-sunasia-7.jpg", "/uploads/real/dl-sunasia-8.jpg",
+    "/uploads/real/dl-sunasia-9.jpg", "/uploads/real/dl-sunasia-10.jpg"
+  ],
+  "dalian:discoveryland": [
+    "/uploads/real/dl-discovery-1.jpg", "/uploads/real/dl-discovery-2.jpg",
+    "/uploads/real/dl-discovery-3.jpg", "/uploads/real/dl-discovery-4.jpg",
+    "/uploads/real/dl-discovery-5.jpg", "/uploads/real/dl-discovery-6.jpg",
+    "/uploads/real/dl-discovery-7.jpg", "/uploads/real/dl-discovery-8.jpg",
+    "/uploads/real/dl-discovery-9.jpg", "/uploads/real/dl-discovery-10.jpg"
+  ],
+  "dalian:dalian-forest-zoo": [
+    "/uploads/real/dl-zoo-1.jpg", "/uploads/real/dl-zoo-2.jpg",
+    "/uploads/real/dl-zoo-3.jpg", "/uploads/real/dl-zoo-4.jpg",
+    "/uploads/real/dl-zoo-5.jpg", "/uploads/real/dl-zoo-6.jpg",
+    "/uploads/real/dl-zoo-7.jpg", "/uploads/real/dl-zoo-8.jpg",
+    "/uploads/real/dl-zoo-9.jpg", "/uploads/real/dl-zoo-10.jpg"
+  ],
+  "dalian:russian-street": [
+    "/uploads/real/dl-russian-1.jpg", "/uploads/real/dl-russian-2.jpg",
+    "/uploads/real/dl-russian-3.jpg", "/uploads/real/dl-russian-4.jpg",
+    "/uploads/real/dl-russian-5.jpg", "/uploads/real/dl-russian-6.jpg",
+    "/uploads/real/dl-russian-7.jpg", "/uploads/real/dl-russian-8.jpg",
+    "/uploads/real/dl-russian-9.jpg", "/uploads/real/dl-russian-10.jpg"
+  ],
+  "dalian:bingyugou": [
+    "/uploads/real/dl-bingyu-1.jpg", "/uploads/real/dl-bingyu-2.jpg",
+    "/uploads/real/dl-bingyu-3.jpg", "/uploads/real/dl-bingyu-4.jpg",
+    "/uploads/real/dl-bingyu-5.jpg", "/uploads/real/dl-bingyu-6.jpg",
+    "/uploads/real/dl-bingyu-7.jpg", "/uploads/real/dl-bingyu-8.jpg",
+    "/uploads/real/dl-bingyu-9.jpg", "/uploads/real/dl-bingyu-10.jpg"
   ],
   "changchun:puppet-emperor-palace": [
     "/uploads/gallery/city-changchun-12f239d310cd.jpg",
@@ -1210,6 +1265,8 @@
       if (city.id === "tianjin" && ["italian-style-town", "porcelain-house", "panshan", "huangyaguan", "national-maritime-museum", "yangliuqing", "binhai-library"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "shijiazhuang" && ["zhengding-ancient-city", "hebei-museum", "cangyan-mountain", "longxing-temple", "rongguo-mansion"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "shijiazhuang" && ["zhaozhou-bridge", "xibaipo", "baoduzhai", "zhangshiyan", "tuoliang"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "dalian" && ["laohutan-ocean-park", "bangchuidao", "sunasia-ocean-world", "discoveryland", "russian-street"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "dalian" && ["xinghai-square", "jinshitan", "lushun", "dalian-forest-zoo", "bingyugou"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
