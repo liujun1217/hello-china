@@ -1025,19 +1025,74 @@
     "/uploads/real/cc-hongqi-9.jpg", "/uploads/real/cc-hongqi-10.jpg"
   ],
   "harbin:saint-sophia": [
-    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
-    "/uploads/real/real-94c2f1aeddc69aba.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/hrb-sophia-1.jpg", "/uploads/real/hrb-sophia-2.jpg",
+    "/uploads/real/hrb-sophia-3.jpg", "/uploads/real/hrb-sophia-4.jpg",
+    "/uploads/real/hrb-sophia-5.jpg", "/uploads/real/hrb-sophia-6.jpg",
+    "/uploads/real/hrb-sophia-7.jpg", "/uploads/real/hrb-sophia-8.jpg",
+    "/uploads/real/hrb-sophia-9.jpg", "/uploads/real/hrb-sophia-10.jpg"
   ],
   "harbin:central-street": [
-    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
-    "/uploads/real/real-94c2f1aeddc69aba.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/hrb-central-1.jpg", "/uploads/real/hrb-central-2.jpg",
+    "/uploads/real/hrb-central-3.jpg", "/uploads/real/hrb-central-4.jpg",
+    "/uploads/real/hrb-central-5.jpg", "/uploads/real/hrb-central-6.jpg",
+    "/uploads/real/hrb-central-7.jpg", "/uploads/real/hrb-central-8.jpg",
+    "/uploads/real/hrb-central-9.jpg", "/uploads/real/hrb-central-10.jpg"
   ],
   "harbin:ice-snow-world": [
-    "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
-    "/uploads/real/real-94c2f1aeddc69aba.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/hrb-ice-1.jpg", "/uploads/real/hrb-ice-2.jpg",
+    "/uploads/real/hrb-ice-3.jpg", "/uploads/real/hrb-ice-4.jpg",
+    "/uploads/real/hrb-ice-5.jpg", "/uploads/real/hrb-ice-6.jpg",
+    "/uploads/real/hrb-ice-7.jpg", "/uploads/real/hrb-ice-8.jpg",
+    "/uploads/real/hrb-ice-9.jpg", "/uploads/real/hrb-ice-10.jpg"
+  ],
+  "harbin:sun-island": [
+    "/uploads/real/hrb-sun-1.jpg", "/uploads/real/hrb-sun-2.jpg",
+    "/uploads/real/hrb-sun-3.jpg", "/uploads/real/hrb-sun-4.jpg",
+    "/uploads/real/hrb-sun-5.jpg", "/uploads/real/hrb-sun-6.jpg",
+    "/uploads/real/hrb-sun-7.jpg", "/uploads/real/hrb-sun-8.jpg",
+    "/uploads/real/hrb-sun-9.jpg", "/uploads/real/hrb-sun-10.jpg"
+  ],
+  "harbin:siberian-tiger-park": [
+    "/uploads/real/hrb-tiger-1.jpg", "/uploads/real/hrb-tiger-2.jpg",
+    "/uploads/real/hrb-tiger-3.jpg", "/uploads/real/hrb-tiger-4.jpg",
+    "/uploads/real/hrb-tiger-5.jpg", "/uploads/real/hrb-tiger-6.jpg",
+    "/uploads/real/hrb-tiger-7.jpg", "/uploads/real/hrb-tiger-8.jpg",
+    "/uploads/real/hrb-tiger-9.jpg", "/uploads/real/hrb-tiger-10.jpg"
+  ],
+  "harbin:songhua-river": [
+    "/uploads/real/hrb-songhua-1.jpg", "/uploads/real/hrb-songhua-2.jpg",
+    "/uploads/real/hrb-songhua-3.jpg", "/uploads/real/hrb-songhua-4.jpg",
+    "/uploads/real/hrb-songhua-5.jpg", "/uploads/real/hrb-songhua-6.jpg",
+    "/uploads/real/hrb-songhua-7.jpg", "/uploads/real/hrb-songhua-8.jpg",
+    "/uploads/real/hrb-songhua-9.jpg", "/uploads/real/hrb-songhua-10.jpg"
+  ],
+  "harbin:volga-manor": [
+    "/uploads/real/hrb-volga-1.jpg", "/uploads/real/hrb-volga-2.jpg",
+    "/uploads/real/hrb-volga-3.jpg", "/uploads/real/hrb-volga-4.jpg",
+    "/uploads/real/hrb-volga-5.jpg", "/uploads/real/hrb-volga-6.jpg",
+    "/uploads/real/hrb-volga-7.jpg", "/uploads/real/hrb-volga-8.jpg",
+    "/uploads/real/hrb-volga-9.jpg", "/uploads/real/hrb-volga-10.jpg"
+  ],
+  "harbin:unit-731-museum": [
+    "/uploads/real/hrb-unit731-1.jpg", "/uploads/real/hrb-unit731-2.jpg",
+    "/uploads/real/hrb-unit731-3.jpg", "/uploads/real/hrb-unit731-4.jpg",
+    "/uploads/real/hrb-unit731-5.jpg", "/uploads/real/hrb-unit731-6.jpg",
+    "/uploads/real/hrb-unit731-7.jpg", "/uploads/real/hrb-unit731-8.jpg",
+    "/uploads/real/hrb-unit731-9.jpg", "/uploads/real/hrb-unit731-10.jpg"
+  ],
+  "harbin:laodaowai": [
+    "/uploads/real/hrb-laodaowai-1.jpg", "/uploads/real/hrb-laodaowai-2.jpg",
+    "/uploads/real/hrb-laodaowai-3.jpg", "/uploads/real/hrb-laodaowai-4.jpg",
+    "/uploads/real/hrb-laodaowai-5.jpg", "/uploads/real/hrb-laodaowai-6.jpg",
+    "/uploads/real/hrb-laodaowai-7.jpg", "/uploads/real/hrb-laodaowai-8.jpg",
+    "/uploads/real/hrb-laodaowai-9.jpg", "/uploads/real/hrb-laodaowai-10.jpg"
+  ],
+  "harbin:yabuli": [
+    "/uploads/real/hrb-yabuli-1.jpg", "/uploads/real/hrb-yabuli-2.jpg",
+    "/uploads/real/hrb-yabuli-3.jpg", "/uploads/real/hrb-yabuli-4.jpg",
+    "/uploads/real/hrb-yabuli-5.jpg", "/uploads/real/hrb-yabuli-6.jpg",
+    "/uploads/real/hrb-yabuli-7.jpg", "/uploads/real/hrb-yabuli-8.jpg",
+    "/uploads/real/hrb-yabuli-9.jpg", "/uploads/real/hrb-yabuli-10.jpg"
   ],
   "huangshan:mount-huangshan": [
     "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg",
@@ -1324,6 +1379,8 @@
       if (city.id === "dalian" && ["xinghai-square", "jinshitan", "lushun", "dalian-forest-zoo", "bingyugou"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "changchun" && ["jingyuetan", "changchun-sculpture-park", "changying-century-city", "zheyoushan"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "changchun" && ["puppet-emperor-palace", "changchun-film-museum", "nanhu-park-changchun", "siberian-tiger-park-changchun", "lianhuashan-ski", "faw-hongqi-museum"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "harbin" && ["central-street", "ice-snow-world"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "harbin" && ["saint-sophia", "sun-island", "siberian-tiger-park", "songhua-river", "volga-manor", "unit-731-museum", "laodaowai", "yabuli"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
