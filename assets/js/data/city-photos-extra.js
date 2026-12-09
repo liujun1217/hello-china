@@ -466,6 +466,12 @@
     "/uploads/real/grand-canal-museum-yangzhou-7.jpg", "/uploads/real/grand-canal-museum-yangzhou-8.jpg", "/uploads/real/grand-canal-museum-yangzhou-9.jpg",
     "/uploads/real/grand-canal-museum-yangzhou-10.jpg"
   ],
+  "yangzhou:hanling-museum": [
+    "/uploads/real/hanling-1.jpg", "/uploads/real/hanling-2.jpg",
+    "/uploads/real/hanling-3.jpg", "/uploads/real/hanling-4.jpg",
+    "/uploads/real/hanling-5.jpg", "/uploads/real/hanling-6.jpg",
+    "/uploads/real/hanling-7.jpg", "/uploads/real/hanling-8.jpg"
+  ],
   "zhenjiang:jinshan-temple": [
     "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
     "/uploads/real/real-d99c95c9cb3f7194.jpg",
@@ -884,6 +890,7 @@
       if (city.id === "yancheng" && ["dazong-lake", "xixi-ancient-town", "holland-flower-sea", "huanghai-forest-park", "new-fourth-army-memorial"].includes(a.id)) a.photoCredit = "Bing Images / 360 Images";
       if (city.id === "yancheng" && a.id === "yancheng-reserve") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && ["slender-west-lake", "geyuan-garden", "dongguan-street", "he-garden", "daming-temple", "grand-canal-museum-yangzhou"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "yangzhou" && a.id === "hanling-museum") a.photoCredit = "User-provided";
     });
   });
 })();
