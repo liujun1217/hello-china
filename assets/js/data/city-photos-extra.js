@@ -484,6 +484,13 @@
     "/uploads/real/zhuyu-bay-7.jpg", "/uploads/real/zhuyu-bay-8.jpg",
     "/uploads/real/zhuyu-bay-9.jpg"
   ],
+  "yangzhou:shaobo-ancient-town": [
+    "/uploads/real/shaobo-1.jpg", "/uploads/real/shaobo-2.jpg",
+    "/uploads/real/shaobo-3.jpg", "/uploads/real/shaobo-4.jpg",
+    "/uploads/real/shaobo-5.jpg", "/uploads/real/shaobo-6.jpg",
+    "/uploads/real/shaobo-7.jpg", "/uploads/real/shaobo-8.jpg",
+    "/uploads/real/shaobo-9.jpg"
+  ],
   "zhenjiang:jinshan-temple": [
     "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
     "/uploads/real/real-d99c95c9cb3f7194.jpg",
@@ -905,6 +912,7 @@
       if (city.id === "yangzhou" && a.id === "hanling-museum") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "yangzhou-museum") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "zhuyu-bay") a.photoCredit = "User-provided";
+      if (city.id === "yangzhou" && a.id === "shaobo-ancient-town") a.photoCredit = "User-provided";
     });
   });
 })();
