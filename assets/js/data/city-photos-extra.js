@@ -1814,19 +1814,67 @@
     "/uploads/real/sy-atlantis-9.jpg", "/uploads/real/sy-atlantis-10.jpg"
   ],
   "chongqing:hongya-cave": [
-    "/uploads/gallery/spot-6474989a12f60272.jpg",
-    "/uploads/gallery/city-chongqing-f7b886459954.jpg",
-    "/uploads/gallery/city-chongqing-fc9d482008b0.jpg"
+    "/uploads/real/cq-hongya-1.jpg", "/uploads/real/cq-hongya-2.jpg",
+    "/uploads/real/cq-hongya-3.jpg", "/uploads/real/cq-hongya-4.jpg",
+    "/uploads/real/cq-hongya-5.jpg", "/uploads/real/cq-hongya-6.jpg",
+    "/uploads/real/cq-hongya-7.jpg", "/uploads/real/cq-hongya-8.jpg",
+    "/uploads/real/cq-hongya-9.jpg", "/uploads/real/cq-hongya-10.jpg"
   ],
   "chongqing:liziba-monorail": [
-    "/uploads/gallery/city-chongqing-fc9d482008b0.jpg",
-    "/uploads/gallery/city-chongqing-a71bdca15adb.jpg",
-    "/uploads/gallery/city-chongqing-f7b886459954.jpg"
+    "/uploads/real/cq-liziba-1.jpg", "/uploads/real/cq-liziba-2.jpg",
+    "/uploads/real/cq-liziba-3.jpg", "/uploads/real/cq-liziba-4.jpg",
+    "/uploads/real/cq-liziba-5.jpg", "/uploads/real/cq-liziba-6.jpg",
+    "/uploads/real/cq-liziba-7.jpg", "/uploads/real/cq-liziba-8.jpg",
+    "/uploads/real/cq-liziba-9.jpg", "/uploads/real/cq-liziba-10.jpg"
   ],
   "chongqing:three-gorges-museum": [
-    "/uploads/gallery/spot-d996dd1cae1a2cd5.jpg",
-    "/uploads/gallery/city-chongqing-a71bdca15adb.jpg",
-    "/uploads/gallery/city-chongqing-f7b886459954.jpg"
+    "/uploads/real/cq-museum-1.jpg", "/uploads/real/cq-museum-2.jpg",
+    "/uploads/real/cq-museum-3.jpg", "/uploads/real/cq-museum-4.jpg",
+    "/uploads/real/cq-museum-5.jpg", "/uploads/real/cq-museum-6.jpg",
+    "/uploads/real/cq-museum-7.jpg", "/uploads/real/cq-museum-8.jpg",
+    "/uploads/real/cq-museum-9.jpg", "/uploads/real/cq-museum-10.jpg"
+  ],
+  "chongqing:ciqikou": [
+    "/uploads/real/cq-ciqikou-1.jpg", "/uploads/real/cq-ciqikou-2.jpg",
+    "/uploads/real/cq-ciqikou-3.jpg", "/uploads/real/cq-ciqikou-4.jpg",
+    "/uploads/real/cq-ciqikou-5.jpg", "/uploads/real/cq-ciqikou-6.jpg",
+    "/uploads/real/cq-ciqikou-7.jpg", "/uploads/real/cq-ciqikou-8.jpg",
+    "/uploads/real/cq-ciqikou-9.jpg", "/uploads/real/cq-ciqikou-10.jpg"
+  ],
+  "chongqing:yangtze-cableway": [
+    "/uploads/real/cq-cableway-1.jpg", "/uploads/real/cq-cableway-2.jpg",
+    "/uploads/real/cq-cableway-3.jpg", "/uploads/real/cq-cableway-4.jpg",
+    "/uploads/real/cq-cableway-5.jpg", "/uploads/real/cq-cableway-6.jpg",
+    "/uploads/real/cq-cableway-7.jpg", "/uploads/real/cq-cableway-8.jpg",
+    "/uploads/real/cq-cableway-9.jpg", "/uploads/real/cq-cableway-10.jpg"
+  ],
+  "chongqing:eling-no2-factory": [
+    "/uploads/real/cq-eling-1.jpg", "/uploads/real/cq-eling-2.jpg",
+    "/uploads/real/cq-eling-3.jpg", "/uploads/real/cq-eling-4.jpg",
+    "/uploads/real/cq-eling-5.jpg", "/uploads/real/cq-eling-6.jpg",
+    "/uploads/real/cq-eling-7.jpg", "/uploads/real/cq-eling-8.jpg",
+    "/uploads/real/cq-eling-9.jpg", "/uploads/real/cq-eling-10.jpg"
+  ],
+  "chongqing:jiefangbei": [
+    "/uploads/real/cq-jiefangbei-1.jpg", "/uploads/real/cq-jiefangbei-2.jpg",
+    "/uploads/real/cq-jiefangbei-3.jpg", "/uploads/real/cq-jiefangbei-4.jpg",
+    "/uploads/real/cq-jiefangbei-5.jpg", "/uploads/real/cq-jiefangbei-6.jpg",
+    "/uploads/real/cq-jiefangbei-7.jpg", "/uploads/real/cq-jiefangbei-8.jpg",
+    "/uploads/real/cq-jiefangbei-9.jpg", "/uploads/real/cq-jiefangbei-10.jpg"
+  ],
+  "chongqing:wulong-karst": [
+    "/uploads/real/cq-wulong-1.jpg", "/uploads/real/cq-wulong-2.jpg",
+    "/uploads/real/cq-wulong-3.jpg", "/uploads/real/cq-wulong-4.jpg",
+    "/uploads/real/cq-wulong-5.jpg", "/uploads/real/cq-wulong-6.jpg",
+    "/uploads/real/cq-wulong-7.jpg", "/uploads/real/cq-wulong-8.jpg",
+    "/uploads/real/cq-wulong-9.jpg", "/uploads/real/cq-wulong-10.jpg"
+  ],
+  "chongqing:dazu-rock-carvings": [
+    "/uploads/real/cq-dazu-1.jpg", "/uploads/real/cq-dazu-2.jpg",
+    "/uploads/real/cq-dazu-3.jpg", "/uploads/real/cq-dazu-4.jpg",
+    "/uploads/real/cq-dazu-5.jpg", "/uploads/real/cq-dazu-6.jpg",
+    "/uploads/real/cq-dazu-7.jpg", "/uploads/real/cq-dazu-8.jpg",
+    "/uploads/real/cq-dazu-9.jpg", "/uploads/real/cq-dazu-10.jpg"
   ],
   "guiyang:jiaxiu-tower": [
     "/uploads/real/gy-jiaxiu-1.jpg", "/uploads/real/gy-jiaxiu-2.jpg",
@@ -2400,6 +2448,8 @@
       if (city.id === "wuhan" && ["yellow-crane-tower", "hubei-museum", "east-lake", "wuhan-yangtze-bridge", "tanhualin", "wuhan-university", "qingchuan-pavilion", "guqin-terrace", "hankou-riverside"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "wuhan" && a.id === "hubu-alley") a.photoCredit = "360 Images";
       if (city.id === "guangzhou" && ["canton-tower", "chen-clan-hall", "shamian-island", "yuexiu-park", "beijing-road", "yongqing-fang", "guangdong-museum", "sun-yat-sen-memorial-hall", "baiyun-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "chongqing" && ["hongya-cave", "three-gorges-museum", "ciqikou", "yangtze-cableway", "eling-no2-factory", "wulong-karst", "dazu-rock-carvings"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "chongqing" && ["liziba-monorail", "jiefangbei"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
