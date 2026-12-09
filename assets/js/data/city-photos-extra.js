@@ -123,58 +123,25 @@
     "/uploads/real/confucius-temple-8.jpg"
   ],
   "wuxi:lingshan-buddha": [
-    "/uploads/real/lingshan-buddha-1.jpg",
-    "/uploads/real/lingshan-buddha-2.jpg",
-    "/uploads/real/lingshan-buddha-3.jpg",
-    "/uploads/real/lingshan-buddha-4.jpg",
-    "/uploads/real/lingshan-buddha-5.jpg",
-    "/uploads/real/lingshan-buddha-6.jpg",
-    "/uploads/real/lingshan-buddha-7.jpg",
-    "/uploads/real/lingshan-buddha-8.jpg",
-    "/uploads/real/lingshan-buddha-9.jpg",
-    "/uploads/real/lingshan-buddha-10.jpg",
-    "/uploads/real/lingshan-buddha-11.jpg",
-    "/uploads/real/lingshan-buddha-12.jpg",
-    "/uploads/real/lingshan-buddha-13.jpg",
-    "/uploads/real/lingshan-buddha-14.jpg",
-    "/uploads/real/lingshan-buddha-15.jpg",
-    "/uploads/real/lingshan-buddha-16.jpg",
-    "/uploads/real/lingshan-buddha-17.jpg",
-    "/uploads/real/lingshan-buddha-18.jpg"
+    "/uploads/real/wx-lingshan-1.jpg", "/uploads/real/wx-lingshan-2.jpg",
+    "/uploads/real/wx-lingshan-3.jpg", "/uploads/real/wx-lingshan-4.jpg",
+    "/uploads/real/wx-lingshan-5.jpg", "/uploads/real/wx-lingshan-6.jpg",
+    "/uploads/real/wx-lingshan-7.jpg", "/uploads/real/wx-lingshan-8.jpg",
+    "/uploads/real/wx-lingshan-9.jpg", "/uploads/real/wx-lingshan-10.jpg"
   ],
   "wuxi:yuantouzhu": [
-    "/uploads/real/yuantouzhu-photo-1.jpg",
-    "/uploads/real/yuantouzhu-photo-2.jpg",
-    "/uploads/real/yuantouzhu-photo-3.jpg",
-    "/uploads/real/yuantouzhu-photo-4.jpg",
-    "/uploads/real/yuantouzhu-photo-5.jpg",
-    "/uploads/real/yuantouzhu-photo-6.jpg",
-    "/uploads/real/yuantouzhu-photo-7.jpg",
-    "/uploads/real/yuantouzhu-photo-8.jpg",
-    "/uploads/real/yuantouzhu-photo-9.jpg",
-    "/uploads/real/yuantouzhu-photo-10.jpg",
-    "/uploads/real/yuantouzhu-photo-11.jpg",
-    "/uploads/real/yuantouzhu-photo-12.jpg",
-    "/uploads/real/yuantouzhu-photo-13.jpg",
-    "/uploads/real/yuantouzhu-photo-14.jpg",
-    "/uploads/real/yuantouzhu-photo-15.jpg",
-    "/uploads/real/yuantouzhu-photo-16.jpg",
-    "/uploads/real/yuantouzhu-photo-17.jpg",
-    "/uploads/real/yuantouzhu-photo-18.jpg",
-    "/uploads/real/yuantouzhu-photo-19.jpg",
-    "/uploads/real/yuantouzhu-photo-20.jpg"
+    "/uploads/real/wx-yuantou-1.jpg", "/uploads/real/wx-yuantou-2.jpg",
+    "/uploads/real/wx-yuantou-3.jpg", "/uploads/real/wx-yuantou-4.jpg",
+    "/uploads/real/wx-yuantou-5.jpg", "/uploads/real/wx-yuantou-6.jpg",
+    "/uploads/real/wx-yuantou-7.jpg", "/uploads/real/wx-yuantou-8.jpg",
+    "/uploads/real/wx-yuantou-9.jpg", "/uploads/real/wx-yuantou-10.jpg"
   ],
   "wuxi:xihui-park": [
-    "/uploads/real/xihui-park-1.jpg",
-    "/uploads/real/xihui-park-2.jpg",
-    "/uploads/real/xihui-park-3.jpg",
-    "/uploads/real/xihui-park-4.jpg",
-    "/uploads/real/xihui-park-5.jpg",
-    "/uploads/real/xihui-park-6.jpg",
-    "/uploads/real/xihui-park-7.jpg",
-    "/uploads/real/xihui-park-8.jpg",
-    "/uploads/real/xihui-park-9.jpg",
-    "/uploads/real/xihui-park-10.jpg"
+    "/uploads/real/wx-xihui-1.jpg", "/uploads/real/wx-xihui-2.jpg",
+    "/uploads/real/wx-xihui-3.jpg", "/uploads/real/wx-xihui-4.jpg",
+    "/uploads/real/wx-xihui-5.jpg", "/uploads/real/wx-xihui-6.jpg",
+    "/uploads/real/wx-xihui-7.jpg", "/uploads/real/wx-xihui-8.jpg",
+    "/uploads/real/wx-xihui-9.jpg", "/uploads/real/wx-xihui-10.jpg"
   ],
   "xuzhou:guishan-han-tomb": [
     "/uploads/real/guishan-han-tomb-1.jpg", "/uploads/real/guishan-han-tomb-2.jpg", "/uploads/real/guishan-han-tomb-3.jpg",
@@ -3415,6 +3382,76 @@
     "/uploads/real/wds-xuanyue-5.jpg", "/uploads/real/wds-xuanyue-6.jpg",
     "/uploads/real/wds-xuanyue-7.jpg", "/uploads/real/wds-xuanyue-8.jpg",
     "/uploads/real/wds-xuanyue-9.jpg", "/uploads/real/wds-xuanyue-10.jpg"
+  ],
+  "wuxi:nianhua-bay": [
+    "/uploads/real/wx-nianhua-1.jpg", "/uploads/real/wx-nianhua-2.jpg",
+    "/uploads/real/wx-nianhua-3.jpg", "/uploads/real/wx-nianhua-4.jpg",
+    "/uploads/real/wx-nianhua-5.jpg", "/uploads/real/wx-nianhua-6.jpg",
+    "/uploads/real/wx-nianhua-7.jpg", "/uploads/real/wx-nianhua-8.jpg",
+    "/uploads/real/wx-nianhua-9.jpg", "/uploads/real/wx-nianhua-10.jpg"
+  ],
+  "wuxi:nanchang-street": [
+    "/uploads/real/wx-nanchang-1.jpg", "/uploads/real/wx-nanchang-2.jpg",
+    "/uploads/real/wx-nanchang-3.jpg", "/uploads/real/wx-nanchang-4.jpg",
+    "/uploads/real/wx-nanchang-5.jpg", "/uploads/real/wx-nanchang-6.jpg",
+    "/uploads/real/wx-nanchang-7.jpg", "/uploads/real/wx-nanchang-8.jpg",
+    "/uploads/real/wx-nanchang-9.jpg", "/uploads/real/wx-nanchang-10.jpg"
+  ],
+  "wuxi:huishan-ancient-town": [
+    "/uploads/real/wx-huishan-1.jpg", "/uploads/real/wx-huishan-2.jpg",
+    "/uploads/real/wx-huishan-3.jpg", "/uploads/real/wx-huishan-4.jpg",
+    "/uploads/real/wx-huishan-5.jpg", "/uploads/real/wx-huishan-6.jpg",
+    "/uploads/real/wx-huishan-7.jpg", "/uploads/real/wx-huishan-8.jpg",
+    "/uploads/real/wx-huishan-9.jpg", "/uploads/real/wx-huishan-10.jpg"
+  ],
+  "wuxi:dangkou-ancient-town": [
+    "/uploads/real/wx-dangkou-1.jpg", "/uploads/real/wx-dangkou-2.jpg",
+    "/uploads/real/wx-dangkou-3.jpg", "/uploads/real/wx-dangkou-4.jpg",
+    "/uploads/real/wx-dangkou-5.jpg", "/uploads/real/wx-dangkou-6.jpg",
+    "/uploads/real/wx-dangkou-7.jpg", "/uploads/real/wx-dangkou-8.jpg",
+    "/uploads/real/wx-dangkou-9.jpg", "/uploads/real/wx-dangkou-10.jpg"
+  ],
+  "wuxi:yixing-bamboo-sea": [
+    "/uploads/real/wx-bamboo-1.jpg", "/uploads/real/wx-bamboo-2.jpg",
+    "/uploads/real/wx-bamboo-3.jpg", "/uploads/real/wx-bamboo-4.jpg",
+    "/uploads/real/wx-bamboo-5.jpg", "/uploads/real/wx-bamboo-6.jpg",
+    "/uploads/real/wx-bamboo-7.jpg", "/uploads/real/wx-bamboo-8.jpg",
+    "/uploads/real/wx-bamboo-9.jpg", "/uploads/real/wx-bamboo-10.jpg"
+  ],
+  "wuxi:three-kingdoms-city": [
+    "/uploads/real/wx-sanguo-1.jpg", "/uploads/real/wx-sanguo-2.jpg",
+    "/uploads/real/wx-sanguo-3.jpg", "/uploads/real/wx-sanguo-4.jpg",
+    "/uploads/real/wx-sanguo-5.jpg", "/uploads/real/wx-sanguo-6.jpg",
+    "/uploads/real/wx-sanguo-7.jpg", "/uploads/real/wx-sanguo-8.jpg",
+    "/uploads/real/wx-sanguo-9.jpg", "/uploads/real/wx-sanguo-10.jpg"
+  ],
+  "wuxi:li-garden": [
+    "/uploads/real/wx-liyuan-1.jpg", "/uploads/real/wx-liyuan-2.jpg",
+    "/uploads/real/wx-liyuan-3.jpg", "/uploads/real/wx-liyuan-4.jpg",
+    "/uploads/real/wx-liyuan-5.jpg", "/uploads/real/wx-liyuan-6.jpg",
+    "/uploads/real/wx-liyuan-7.jpg", "/uploads/real/wx-liyuan-8.jpg",
+    "/uploads/real/wx-liyuan-9.jpg", "/uploads/real/wx-liyuan-10.jpg"
+  ],
+  "wuxi:shanjuan-cave": [
+    "/uploads/real/wx-shanjuan-1.jpg", "/uploads/real/wx-shanjuan-2.jpg",
+    "/uploads/real/wx-shanjuan-3.jpg", "/uploads/real/wx-shanjuan-4.jpg",
+    "/uploads/real/wx-shanjuan-5.jpg", "/uploads/real/wx-shanjuan-6.jpg",
+    "/uploads/real/wx-shanjuan-7.jpg", "/uploads/real/wx-shanjuan-8.jpg",
+    "/uploads/real/wx-shanjuan-9.jpg", "/uploads/real/wx-shanjuan-10.jpg"
+  ],
+  "wuxi:wuxi-museum": [
+    "/uploads/real/wx-museum-1.jpg", "/uploads/real/wx-museum-2.jpg",
+    "/uploads/real/wx-museum-3.jpg", "/uploads/real/wx-museum-4.jpg",
+    "/uploads/real/wx-museum-5.jpg", "/uploads/real/wx-museum-6.jpg",
+    "/uploads/real/wx-museum-7.jpg", "/uploads/real/wx-museum-8.jpg",
+    "/uploads/real/wx-museum-9.jpg", "/uploads/real/wx-museum-10.jpg"
+  ],
+  "wuxi:meili-town": [
+    "/uploads/real/wx-meili-1.jpg", "/uploads/real/wx-meili-2.jpg",
+    "/uploads/real/wx-meili-3.jpg", "/uploads/real/wx-meili-4.jpg",
+    "/uploads/real/wx-meili-5.jpg", "/uploads/real/wx-meili-6.jpg",
+    "/uploads/real/wx-meili-7.jpg", "/uploads/real/wx-meili-8.jpg",
+    "/uploads/real/wx-meili-9.jpg", "/uploads/real/wx-meili-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3529,6 +3566,8 @@
       if (city.id === "emeishan" && ["emei-lake", "wannian-temple", "qingyin-pavilion", "tiger-cave-temple", "dafo-chanlin"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "wudangshan" && ["wudang-golden-summit", "purple-cloud-palace"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "wudangshan" && ["nanyan-palace", "taizipo", "xiaoyaogu", "yuzhen-palace", "yuxu-palace", "xuanyue-gate"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "wuxi" && ["lingshan-buddha", "yuantouzhu", "nianhua-bay", "nanchang-street", "huishan-ancient-town", "dangkou-ancient-town", "three-kingdoms-city", "shanjuan-cave"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "wuxi" && ["xihui-park", "yixing-bamboo-sea", "li-garden", "wuxi-museum", "meili-town"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
