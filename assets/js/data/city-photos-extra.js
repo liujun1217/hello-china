@@ -870,19 +870,74 @@
     "/uploads/real/real-a6e30525f68c3223.jpg"
   ],
   "hohhot:dazhao-temple": [
-    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
-    "/uploads/real/real-a09bbcebe566621b.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/hhht-dazhao-1.jpg", "/uploads/real/hhht-dazhao-2.jpg",
+    "/uploads/real/hhht-dazhao-3.jpg", "/uploads/real/hhht-dazhao-4.jpg",
+    "/uploads/real/hhht-dazhao-5.jpg", "/uploads/real/hhht-dazhao-6.jpg",
+    "/uploads/real/hhht-dazhao-7.jpg", "/uploads/real/hhht-dazhao-8.jpg",
+    "/uploads/real/hhht-dazhao-9.jpg", "/uploads/real/hhht-dazhao-10.jpg"
   ],
   "hohhot:inner-mongolia-museum": [
-    "/uploads/gallery/spot-9313a298946de024.jpg",
-    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
-    "/uploads/real/real-a09bbcebe566621b.jpg"
+    "/uploads/real/hhht-museum-1.jpg", "/uploads/real/hhht-museum-2.jpg",
+    "/uploads/real/hhht-museum-3.jpg", "/uploads/real/hhht-museum-4.jpg",
+    "/uploads/real/hhht-museum-5.jpg", "/uploads/real/hhht-museum-6.jpg",
+    "/uploads/real/hhht-museum-7.jpg", "/uploads/real/hhht-museum-8.jpg",
+    "/uploads/real/hhht-museum-9.jpg", "/uploads/real/hhht-museum-10.jpg"
   ],
   "hohhot:huitengxile-grassland": [
-    "/uploads/gallery/city-hohhot-d264d4c49ae9.jpg",
-    "/uploads/real/real-a09bbcebe566621b.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/hhht-huiteng-1.jpg", "/uploads/real/hhht-huiteng-2.jpg",
+    "/uploads/real/hhht-huiteng-3.jpg", "/uploads/real/hhht-huiteng-4.jpg",
+    "/uploads/real/hhht-huiteng-5.jpg", "/uploads/real/hhht-huiteng-6.jpg",
+    "/uploads/real/hhht-huiteng-7.jpg", "/uploads/real/hhht-huiteng-8.jpg",
+    "/uploads/real/hhht-huiteng-9.jpg", "/uploads/real/hhht-huiteng-10.jpg"
+  ],
+  "hohhot:saishang-old-street": [
+    "/uploads/real/hhht-saishang-1.jpg", "/uploads/real/hhht-saishang-2.jpg",
+    "/uploads/real/hhht-saishang-3.jpg", "/uploads/real/hhht-saishang-4.jpg",
+    "/uploads/real/hhht-saishang-5.jpg", "/uploads/real/hhht-saishang-6.jpg",
+    "/uploads/real/hhht-saishang-7.jpg", "/uploads/real/hhht-saishang-8.jpg",
+    "/uploads/real/hhht-saishang-9.jpg", "/uploads/real/hhht-saishang-10.jpg"
+  ],
+  "hohhot:zhaojun-museum": [
+    "/uploads/real/hhht-zhaojun-1.jpg", "/uploads/real/hhht-zhaojun-2.jpg",
+    "/uploads/real/hhht-zhaojun-3.jpg", "/uploads/real/hhht-zhaojun-4.jpg",
+    "/uploads/real/hhht-zhaojun-5.jpg", "/uploads/real/hhht-zhaojun-6.jpg",
+    "/uploads/real/hhht-zhaojun-7.jpg", "/uploads/real/hhht-zhaojun-8.jpg",
+    "/uploads/real/hhht-zhaojun-9.jpg", "/uploads/real/hhht-zhaojun-10.jpg"
+  ],
+  "hohhot:shirite-zhao": [
+    "/uploads/real/hhht-shirite-1.jpg", "/uploads/real/hhht-shirite-2.jpg",
+    "/uploads/real/hhht-shirite-3.jpg", "/uploads/real/hhht-shirite-4.jpg",
+    "/uploads/real/hhht-shirite-5.jpg", "/uploads/real/hhht-shirite-6.jpg",
+    "/uploads/real/hhht-shirite-7.jpg", "/uploads/real/hhht-shirite-8.jpg",
+    "/uploads/real/hhht-shirite-9.jpg", "/uploads/real/hhht-shirite-10.jpg"
+  ],
+  "hohhot:general-office": [
+    "/uploads/real/hhht-general-1.jpg", "/uploads/real/hhht-general-2.jpg",
+    "/uploads/real/hhht-general-3.jpg", "/uploads/real/hhht-general-4.jpg",
+    "/uploads/real/hhht-general-5.jpg", "/uploads/real/hhht-general-6.jpg",
+    "/uploads/real/hhht-general-7.jpg", "/uploads/real/hhht-general-8.jpg",
+    "/uploads/real/hhht-general-9.jpg", "/uploads/real/hhht-general-10.jpg"
+  ],
+  "hohhot:hasuhai": [
+    "/uploads/real/hhht-hasuhai-1.jpg", "/uploads/real/hhht-hasuhai-2.jpg",
+    "/uploads/real/hhht-hasuhai-3.jpg", "/uploads/real/hhht-hasuhai-4.jpg",
+    "/uploads/real/hhht-hasuhai-5.jpg", "/uploads/real/hhht-hasuhai-6.jpg",
+    "/uploads/real/hhht-hasuhai-7.jpg", "/uploads/real/hhht-hasuhai-8.jpg",
+    "/uploads/real/hhht-hasuhai-9.jpg", "/uploads/real/hhht-hasuhai-10.jpg"
+  ],
+  "hohhot:xilamuren": [
+    "/uploads/real/hhht-xilamuren-1.jpg", "/uploads/real/hhht-xilamuren-2.jpg",
+    "/uploads/real/hhht-xilamuren-3.jpg", "/uploads/real/hhht-xilamuren-4.jpg",
+    "/uploads/real/hhht-xilamuren-5.jpg", "/uploads/real/hhht-xilamuren-6.jpg",
+    "/uploads/real/hhht-xilamuren-7.jpg", "/uploads/real/hhht-xilamuren-8.jpg",
+    "/uploads/real/hhht-xilamuren-9.jpg", "/uploads/real/hhht-xilamuren-10.jpg"
+  ],
+  "hohhot:five-pagoda-temple": [
+    "/uploads/real/hhht-pagoda-1.jpg", "/uploads/real/hhht-pagoda-2.jpg",
+    "/uploads/real/hhht-pagoda-3.jpg", "/uploads/real/hhht-pagoda-4.jpg",
+    "/uploads/real/hhht-pagoda-5.jpg", "/uploads/real/hhht-pagoda-6.jpg",
+    "/uploads/real/hhht-pagoda-7.jpg", "/uploads/real/hhht-pagoda-8.jpg",
+    "/uploads/real/hhht-pagoda-9.jpg", "/uploads/real/hhht-pagoda-10.jpg"
   ],
   "dalian:xinghai-square": [
     "/uploads/real/dl-xinghai-1.jpg", "/uploads/real/dl-xinghai-2.jpg",
@@ -2009,6 +2064,8 @@
       if (city.id === "yinchuan" && ["ningxia-museum", "huanghe-hengcheng", "shapotou"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "urumqi" && ["tianchi-lake", "xinjiang-museum", "grand-bazaar", "nanshan-pasture", "grape-valley", "karez-wells", "flaming-mountains"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "urumqi" && ["hongshan-park", "tianshan-grand-canyon", "jiaohe-ruins"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "hohhot" && ["dazhao-temple", "inner-mongolia-museum", "huitengxile-grassland", "shirite-zhao", "hasuhai"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "hohhot" && ["saishang-old-street", "zhaojun-museum", "general-office", "xilamuren", "five-pagoda-temple"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
