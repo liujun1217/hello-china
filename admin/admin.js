@@ -739,18 +739,55 @@
         '<label class="field"><span>English name</span><input id="foodEn" maxlength="100" value="' + esc(f.en || "") + '"></label>' +
       "</div>" +
       '<label class="field"><span>Description</span><textarea id="foodDesc" rows="4" maxlength="800">' + esc(f.desc || "") + "</textarea></label>" +
-      '<label class="field"><span>Photo URL (optional)</span><input id="foodImage" maxlength="300" placeholder="/uploads/real/..." value="' + esc(f.image || "") + '"></label>' +
-      '<p class="muted editor-note">If no photo URL is set, the app uses a representative photo based on the dish type. Upload files in Attractions first and paste the resulting /uploads/... URL here.</p>';
+      '<div class="photo-editor">' +
+        '<div class="photo-editor-head"><b>Food photo</b>' +
+          '<label class="mini upload-btn">Upload / replace<input id="foodPhotoFile" type="file" accept="image/jpeg,image/png,image/webp" hidden></label></div>' +
+        '<div class="food-photo-preview" id="foodPhotoPreview">' +
+          (f.image ? '<img src="' + esc(mediaURL(f.image)) + '" alt="">' : "<span>No photo yet</span>") +
+        "</div>" +
+        '<div class="photo-editor-head" style="margin-top:8px">' +
+          '<span class="muted editor-note">JPEG / PNG / WebP · max 8 MB</span>' +
+          '<button type="button" class="mini danger" data-remove-food-photo' + (f.image ? "" : " disabled") + ">Remove photo</button>" +
+        "</div>" +
+      "</div>" +
+      '<label class="field"><span>Photo URL</span><input id="foodImage" maxlength="300" placeholder="/uploads/real/..." value="' + esc(f.image || "") + '"></label>' +
+      '<label class="field"><span>Photo credit</span><input id="foodCredit" maxlength="60" placeholder="Bing Images / 360 Images" value="' + esc(f.credit || "") + '"></label>' +
+      '<p class="muted editor-note">Upload replaces the photo immediately and fills the URL below. You can also paste an existing /uploads/... path.</p>';
 
     $("#foodPick").addEventListener("change", function () {
       syncFoodsFromDom();
       state.cityFoodIndex = Number(this.value);
       renderFoodsEditor();
     });
-    ["foodZh", "foodEn", "foodDesc", "foodImage"].forEach(function (id) {
+    ["foodZh", "foodEn", "foodDesc", "foodImage", "foodCredit"].forEach(function (id) {
       var el = $("#" + id);
       if (el) el.addEventListener("input", syncFoodsFromDom);
     });
+    var foodPhotoInput = $("#foodPhotoFile");
+    if (foodPhotoInput) foodPhotoInput.addEventListener("change", function () { uploadFoodPhoto(this.files && this.files[0]); });
+  }
+
+  async function uploadFoodPhoto(file) {
+    var d = state.cityDraft;
+    if (!d || !d.foods || !file) return;
+    if (file.size > 8 * 1024 * 1024) { toast("Food photo must be under 8 MB"); return; }
+    syncFoodsFromDom();
+    var f = d.foods[state.cityFoodIndex];
+    if (!f) return;
+    toast("Uploading food photo…");
+    try {
+      var res = await fetch(apiURL("/api/admin/uploads"), {
+        method: "POST",
+        headers: { "Content-Type": file.type || "application/octet-stream", Authorization: "Bearer " + state.token },
+        body: file
+      });
+      var data = await res.json().catch(function () { return {}; });
+      if (res.status === 401) { logout(); return; }
+      if (!res.ok) { toast(data.message || "Upload failed"); return; }
+      f.image = data.url;
+      renderFoodsEditor();
+      toast("Food photo updated");
+    } catch (e) { toast("Upload failed"); }
   }
 
   function syncFoodsFromDom() {
@@ -764,6 +801,7 @@
     f.en = $("#foodEn").value.trim();
     f.desc = $("#foodDesc").value.trim();
     f.image = $("#foodImage").value.trim();
+    if ($("#foodCredit")) f.credit = $("#foodCredit").value.trim();
   }
 
   function renderHotelsEditor() {
@@ -1006,6 +1044,9 @@
       if (d.foods.length >= 60) return;
       d.foods.push(createFood());
       state.cityFoodIndex = d.foods.length - 1;
+    } else if (btn.hasAttribute("data-remove-food-photo")) {
+      var f = d.foods[state.cityFoodIndex];
+      if (f) f.image = "";
     } else if (btn.hasAttribute("data-remove-food")) {
       if (d.foods.length <= 1) return;
       d.foods.splice(state.cityFoodIndex, 1);
