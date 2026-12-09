@@ -1095,19 +1095,74 @@
     "/uploads/real/hrb-yabuli-9.jpg", "/uploads/real/hrb-yabuli-10.jpg"
   ],
   "huangshan:mount-huangshan": [
-    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg",
-    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg",
-    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg"
+    "/uploads/real/hs-huangshan-1.jpg", "/uploads/real/hs-huangshan-2.jpg",
+    "/uploads/real/hs-huangshan-3.jpg", "/uploads/real/hs-huangshan-4.jpg",
+    "/uploads/real/hs-huangshan-5.jpg", "/uploads/real/hs-huangshan-6.jpg",
+    "/uploads/real/hs-huangshan-7.jpg", "/uploads/real/hs-huangshan-8.jpg",
+    "/uploads/real/hs-huangshan-9.jpg", "/uploads/real/hs-huangshan-10.jpg"
   ],
   "huangshan:hongcun": [
-    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg",
-    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg",
-    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg"
+    "/uploads/real/hs-hongcun-1.jpg", "/uploads/real/hs-hongcun-2.jpg",
+    "/uploads/real/hs-hongcun-3.jpg", "/uploads/real/hs-hongcun-4.jpg",
+    "/uploads/real/hs-hongcun-5.jpg", "/uploads/real/hs-hongcun-6.jpg",
+    "/uploads/real/hs-hongcun-7.jpg", "/uploads/real/hs-hongcun-8.jpg",
+    "/uploads/real/hs-hongcun-9.jpg", "/uploads/real/hs-hongcun-10.jpg"
   ],
   "huangshan:tunxi-old-street": [
-    "/uploads/gallery/city-huangshan-2efb53d8e90b.jpg",
-    "/uploads/gallery/city-huangshan-1d0bf66da11c.jpg",
-    "/uploads/gallery/city-huangshan-0c9de288d2c7.jpg"
+    "/uploads/real/hs-tunxi-1.jpg", "/uploads/real/hs-tunxi-2.jpg",
+    "/uploads/real/hs-tunxi-3.jpg", "/uploads/real/hs-tunxi-4.jpg",
+    "/uploads/real/hs-tunxi-5.jpg", "/uploads/real/hs-tunxi-6.jpg",
+    "/uploads/real/hs-tunxi-7.jpg", "/uploads/real/hs-tunxi-8.jpg",
+    "/uploads/real/hs-tunxi-9.jpg", "/uploads/real/hs-tunxi-10.jpg"
+  ],
+  "huangshan:xidi": [
+    "/uploads/real/hs-xidi-1.jpg", "/uploads/real/hs-xidi-2.jpg",
+    "/uploads/real/hs-xidi-3.jpg", "/uploads/real/hs-xidi-4.jpg",
+    "/uploads/real/hs-xidi-5.jpg", "/uploads/real/hs-xidi-6.jpg",
+    "/uploads/real/hs-xidi-7.jpg", "/uploads/real/hs-xidi-8.jpg",
+    "/uploads/real/hs-xidi-9.jpg", "/uploads/real/hs-xidi-10.jpg"
+  ],
+  "huangshan:chengkan": [
+    "/uploads/real/hs-chengkan-1.jpg", "/uploads/real/hs-chengkan-2.jpg",
+    "/uploads/real/hs-chengkan-3.jpg", "/uploads/real/hs-chengkan-4.jpg",
+    "/uploads/real/hs-chengkan-5.jpg", "/uploads/real/hs-chengkan-6.jpg",
+    "/uploads/real/hs-chengkan-7.jpg", "/uploads/real/hs-chengkan-8.jpg",
+    "/uploads/real/hs-chengkan-9.jpg", "/uploads/real/hs-chengkan-10.jpg"
+  ],
+  "huangshan:huizhou-ancient-city": [
+    "/uploads/real/hs-huizhou-1.jpg", "/uploads/real/hs-huizhou-2.jpg",
+    "/uploads/real/hs-huizhou-3.jpg", "/uploads/real/hs-huizhou-4.jpg",
+    "/uploads/real/hs-huizhou-5.jpg", "/uploads/real/hs-huizhou-6.jpg",
+    "/uploads/real/hs-huizhou-7.jpg", "/uploads/real/hs-huizhou-8.jpg",
+    "/uploads/real/hs-huizhou-9.jpg", "/uploads/real/hs-huizhou-10.jpg"
+  ],
+  "huangshan:tangyue-arches": [
+    "/uploads/real/hs-tangyue-1.jpg", "/uploads/real/hs-tangyue-2.jpg",
+    "/uploads/real/hs-tangyue-3.jpg", "/uploads/real/hs-tangyue-4.jpg",
+    "/uploads/real/hs-tangyue-5.jpg", "/uploads/real/hs-tangyue-6.jpg",
+    "/uploads/real/hs-tangyue-7.jpg", "/uploads/real/hs-tangyue-8.jpg",
+    "/uploads/real/hs-tangyue-9.jpg", "/uploads/real/hs-tangyue-10.jpg"
+  ],
+  "huangshan:xinanjing-gallery": [
+    "/uploads/real/hs-xinan-1.jpg", "/uploads/real/hs-xinan-2.jpg",
+    "/uploads/real/hs-xinan-3.jpg", "/uploads/real/hs-xinan-4.jpg",
+    "/uploads/real/hs-xinan-5.jpg", "/uploads/real/hs-xinan-6.jpg",
+    "/uploads/real/hs-xinan-7.jpg", "/uploads/real/hs-xinan-8.jpg",
+    "/uploads/real/hs-xinan-9.jpg", "/uploads/real/hs-xinan-10.jpg"
+  ],
+  "huangshan:qiyun-mountain": [
+    "/uploads/real/hs-qiyun-1.jpg", "/uploads/real/hs-qiyun-2.jpg",
+    "/uploads/real/hs-qiyun-3.jpg", "/uploads/real/hs-qiyun-4.jpg",
+    "/uploads/real/hs-qiyun-5.jpg", "/uploads/real/hs-qiyun-6.jpg",
+    "/uploads/real/hs-qiyun-7.jpg", "/uploads/real/hs-qiyun-8.jpg",
+    "/uploads/real/hs-qiyun-9.jpg", "/uploads/real/hs-qiyun-10.jpg"
+  ],
+  "huangshan:feicui-valley": [
+    "/uploads/real/hs-feicui-1.jpg", "/uploads/real/hs-feicui-2.jpg",
+    "/uploads/real/hs-feicui-3.jpg", "/uploads/real/hs-feicui-4.jpg",
+    "/uploads/real/hs-feicui-5.jpg", "/uploads/real/hs-feicui-6.jpg",
+    "/uploads/real/hs-feicui-7.jpg", "/uploads/real/hs-feicui-8.jpg",
+    "/uploads/real/hs-feicui-9.jpg", "/uploads/real/hs-feicui-10.jpg"
   ],
   "xiamen:gulangyu": [
     "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
@@ -1381,6 +1436,8 @@
       if (city.id === "changchun" && ["puppet-emperor-palace", "changchun-film-museum", "nanhu-park-changchun", "siberian-tiger-park-changchun", "lianhuashan-ski", "faw-hongqi-museum"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "harbin" && ["central-street", "ice-snow-world"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "harbin" && ["saint-sophia", "sun-island", "siberian-tiger-park", "songhua-river", "volga-manor", "unit-731-museum", "laodaowai", "yabuli"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "huangshan" && ["mount-huangshan", "hongcun", "tunxi-old-street", "xidi", "huizhou-ancient-city", "tangyue-arches", "xinanjing-gallery", "qiyun-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "huangshan" && ["chengkan", "feicui-valley"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

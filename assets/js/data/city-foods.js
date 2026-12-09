@@ -336,12 +336,12 @@
       F("哈尔滨啤酒", "Harbin beer", "China's oldest beer brand, a light lager best served cold.", "/uploads/real/hrb-food-beer-1.jpg", "360 Images"),
     ],
     huangshan: [
-      F("臭鳜鱼", "Stinky mandarin fish", "Fermented mandarin fish with a pungent aroma and deep savoury flavour."),
-      F("毛豆腐", "Hairy tofu", "Fermented tofu with a fuzzy white mould, pan-fried until crisp."),
-      F("黄山烧饼", "Huangshan sesame cakes", "Small, crisp cakes filled with preserved vegetables and pork."),
-      F("徽州刀板香", "Huizhou cured pork", "Cured pork belly sliced and steamed, a Huizhou classic.", "/uploads/real/bing-hs-pork-1.jpg", "Bing Images"),
-      F("问政山笋", "Wenzheng bamboo shoots", "Tender spring bamboo shoots, stir-fried or braised with ham.", "/uploads/real/bing-hs-bamboo-1.jpg", "Bing Images"),
-      F("石头粿", "Stone cake", "A flat rice-flour cake grilled on a stone slab, with savoury filling.", "/uploads/real/bing-hs-cake-3.jpg", "Bing Images"),
+      F("臭鳜鱼", "Stinky mandarin fish", "Fermented mandarin fish with a pungent aroma and deep savoury flavour.", "/uploads/real/hs-food-stinky-1.jpg", "360 Images"),
+      F("毛豆腐", "Hairy tofu", "Fermented tofu with a fuzzy white mould, pan-fried until crisp.", "/uploads/real/hs-food-tofu-1.jpg", "360 Images"),
+      F("黄山烧饼", "Huangshan sesame cakes", "Small, crisp cakes filled with preserved vegetables and pork.", "/uploads/real/hs-food-shaobing-1.jpg", "360 Images"),
+      F("徽州刀板香", "Huizhou cured pork", "Cured pork belly sliced and steamed, a Huizhou classic.", "/uploads/real/hs-food-pork-1.jpg", "360 Images"),
+      F("问政山笋", "Wenzheng bamboo shoots", "Tender spring bamboo shoots, stir-fried or braised with ham.", "/uploads/real/hs-food-bamboo-1.jpg", "360 Images"),
+      F("石头粿", "Stone cake", "A flat rice-flour cake grilled on a stone slab, with savoury filling.", "/uploads/real/hs-food-cake-1.jpg", "360 Images"),
     ],
     xiamen: [
       F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth."),
