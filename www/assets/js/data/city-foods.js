@@ -522,12 +522,12 @@
       F("石花膏", "Stone-flower jelly", "A translucent seaweed jelly served chilled with syrup.", "/uploads/real/qz-food-shihua-1.jpg", "360 Images"),
     ],
     pingyao: [
-      F("平遥牛肉", "Pingyao beef", "Salt-cured beef sliced thin, a local speciality since the Ming dynasty."),
-      F("碗托", "Wantuo", "Cool buckwheat jelly cut into strips and dressed with vinegar and chilli."),
-      F("栲栳栳", "Kaolaolao", "Steamed oat-flour rolls served with a tomato or meat sauce."),
-      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved straight into boiling water, served with rich sauce.", "/uploads/real/bing-py-knife-1.jpg", "Bing Images"),
-      F("平遥长山药", "Pingyao yam", "Long, slender yams braised or steamed, a local specialty.", "/uploads/real/bing-py-yam-2.jpg", "Bing Images"),
-      F("沙棘汁", "Sea-buckthorn juice", "A tart orange juice from wild sea-buckthorn berries.", "/uploads/real/bing-py-juice-1.jpg", "Bing Images"),
+      F("平遥牛肉", "Pingyao beef", "Salt-cured beef sliced thin, a local speciality since the Ming dynasty.", "/uploads/real/py-food-beef-1.jpg", "360 Images"),
+      F("碗托", "Wantuo", "Cool buckwheat jelly cut into strips and dressed with vinegar and chilli.", "/uploads/real/py-food-wantuo-1.jpg", "360 Images"),
+      F("栲栳栳", "Kaolaolao", "Steamed oat-flour rolls served with a tomato or meat sauce.", "/uploads/real/py-food-kaolaolao-1.jpg", "360 Images"),
+      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved straight into boiling water, served with rich sauce.", "/uploads/real/py-food-knife-1.jpg", "360 Images"),
+      F("平遥长山药", "Pingyao yam", "Long, slender yams braised or steamed, a local specialty.", "/uploads/real/py-food-yam-1.jpg", "360 Images"),
+      F("沙棘汁", "Sea-buckthorn juice", "A tart orange juice from wild sea-buckthorn berries.", "/uploads/real/py-food-juice-1.jpg", "360 Images"),
     ],
     zhangye: [
       F("搓鱼面", "Cuoyu noodles", "Short, hand-rolled noodles served with a savoury sauce."),

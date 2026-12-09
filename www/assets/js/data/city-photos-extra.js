@@ -2708,6 +2708,76 @@
     "/uploads/real/qz-maritime-5.jpg", "/uploads/real/qz-maritime-6.jpg",
     "/uploads/real/qz-maritime-7.jpg", "/uploads/real/qz-maritime-8.jpg",
     "/uploads/real/qz-maritime-9.jpg", "/uploads/real/qz-maritime-10.jpg"
+  ],
+  "pingyao:pingyao-wall": [
+    "/uploads/real/py-wall-1.jpg", "/uploads/real/py-wall-2.jpg",
+    "/uploads/real/py-wall-3.jpg", "/uploads/real/py-wall-4.jpg",
+    "/uploads/real/py-wall-5.jpg", "/uploads/real/py-wall-6.jpg",
+    "/uploads/real/py-wall-7.jpg", "/uploads/real/py-wall-8.jpg",
+    "/uploads/real/py-wall-9.jpg", "/uploads/real/py-wall-10.jpg"
+  ],
+  "pingyao:rishengchang": [
+    "/uploads/real/py-risheng-1.jpg", "/uploads/real/py-risheng-2.jpg",
+    "/uploads/real/py-risheng-3.jpg", "/uploads/real/py-risheng-4.jpg",
+    "/uploads/real/py-risheng-5.jpg", "/uploads/real/py-risheng-6.jpg",
+    "/uploads/real/py-risheng-7.jpg", "/uploads/real/py-risheng-8.jpg",
+    "/uploads/real/py-risheng-9.jpg", "/uploads/real/py-risheng-10.jpg"
+  ],
+  "pingyao:ming-qing-street": [
+    "/uploads/real/py-street-1.jpg", "/uploads/real/py-street-2.jpg",
+    "/uploads/real/py-street-3.jpg", "/uploads/real/py-street-4.jpg",
+    "/uploads/real/py-street-5.jpg", "/uploads/real/py-street-6.jpg",
+    "/uploads/real/py-street-7.jpg", "/uploads/real/py-street-8.jpg",
+    "/uploads/real/py-street-9.jpg", "/uploads/real/py-street-10.jpg"
+  ],
+  "pingyao:shuanglin-temple": [
+    "/uploads/real/py-shuanglin-1.jpg", "/uploads/real/py-shuanglin-2.jpg",
+    "/uploads/real/py-shuanglin-3.jpg", "/uploads/real/py-shuanglin-4.jpg",
+    "/uploads/real/py-shuanglin-5.jpg", "/uploads/real/py-shuanglin-6.jpg",
+    "/uploads/real/py-shuanglin-7.jpg", "/uploads/real/py-shuanglin-8.jpg",
+    "/uploads/real/py-shuanglin-9.jpg", "/uploads/real/py-shuanglin-10.jpg"
+  ],
+  "pingyao:zhenguo-temple": [
+    "/uploads/real/py-zhenguo-1.jpg", "/uploads/real/py-zhenguo-2.jpg",
+    "/uploads/real/py-zhenguo-3.jpg", "/uploads/real/py-zhenguo-4.jpg",
+    "/uploads/real/py-zhenguo-5.jpg", "/uploads/real/py-zhenguo-6.jpg",
+    "/uploads/real/py-zhenguo-7.jpg", "/uploads/real/py-zhenguo-8.jpg",
+    "/uploads/real/py-zhenguo-9.jpg", "/uploads/real/py-zhenguo-10.jpg"
+  ],
+  "pingyao:pingyao-county-office": [
+    "/uploads/real/py-county-1.jpg", "/uploads/real/py-county-2.jpg",
+    "/uploads/real/py-county-3.jpg", "/uploads/real/py-county-4.jpg",
+    "/uploads/real/py-county-5.jpg", "/uploads/real/py-county-6.jpg",
+    "/uploads/real/py-county-7.jpg", "/uploads/real/py-county-8.jpg",
+    "/uploads/real/py-county-9.jpg", "/uploads/real/py-county-10.jpg"
+  ],
+  "pingyao:pingyao-confucian-temple": [
+    "/uploads/real/py-confucian-1.jpg", "/uploads/real/py-confucian-2.jpg",
+    "/uploads/real/py-confucian-3.jpg", "/uploads/real/py-confucian-4.jpg",
+    "/uploads/real/py-confucian-5.jpg", "/uploads/real/py-confucian-6.jpg",
+    "/uploads/real/py-confucian-7.jpg", "/uploads/real/py-confucian-8.jpg",
+    "/uploads/real/py-confucian-9.jpg", "/uploads/real/py-confucian-10.jpg"
+  ],
+  "pingyao:pingyao-chenghuang": [
+    "/uploads/real/py-chenghuang-1.jpg", "/uploads/real/py-chenghuang-2.jpg",
+    "/uploads/real/py-chenghuang-3.jpg", "/uploads/real/py-chenghuang-4.jpg",
+    "/uploads/real/py-chenghuang-5.jpg", "/uploads/real/py-chenghuang-6.jpg",
+    "/uploads/real/py-chenghuang-7.jpg", "/uploads/real/py-chenghuang-8.jpg",
+    "/uploads/real/py-chenghuang-9.jpg", "/uploads/real/py-chenghuang-10.jpg"
+  ],
+  "pingyao:qingxu-temple": [
+    "/uploads/real/py-qingxu-1.jpg", "/uploads/real/py-qingxu-2.jpg",
+    "/uploads/real/py-qingxu-3.jpg", "/uploads/real/py-qingxu-4.jpg",
+    "/uploads/real/py-qingxu-5.jpg", "/uploads/real/py-qingxu-6.jpg",
+    "/uploads/real/py-qingxu-7.jpg", "/uploads/real/py-qingxu-8.jpg",
+    "/uploads/real/py-qingxu-9.jpg", "/uploads/real/py-qingxu-10.jpg"
+  ],
+  "pingyao:youjian-pingyao": [
+    "/uploads/real/py-youjian-1.jpg", "/uploads/real/py-youjian-2.jpg",
+    "/uploads/real/py-youjian-3.jpg", "/uploads/real/py-youjian-4.jpg",
+    "/uploads/real/py-youjian-5.jpg", "/uploads/real/py-youjian-6.jpg",
+    "/uploads/real/py-youjian-7.jpg", "/uploads/real/py-youjian-8.jpg",
+    "/uploads/real/py-youjian-9.jpg", "/uploads/real/py-youjian-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2802,6 +2872,8 @@
       if (city.id === "changsha" && ["orange-isle", "tianxin-pavilion", "tongguanyao", "changsha-window-world"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "quanzhou" && a.id !== "xunpu-village") a.photoCredit = "Bing Images";
       if (city.id === "quanzhou" && a.id === "xunpu-village") a.photoCredit = "360 Images";
+      if (city.id === "pingyao" && ["pingyao-wall", "rishengchang", "ming-qing-street", "shuanglin-temple"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "pingyao" && ["zhenguo-temple", "pingyao-county-office", "pingyao-confucian-temple", "pingyao-chenghuang", "qingxu-temple", "youjian-pingyao"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
