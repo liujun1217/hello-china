@@ -498,12 +498,12 @@
       F("牦牛酸奶", "Yak yoghurt", "Thick, tangy yoghurt often topped with honey and nuts.", "/uploads/real/lj-food-yogurt-1.jpg", "360 Images"),
     ],
     kunming: [
-      F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table."),
-      F("汽锅鸡", "Steam-pot chicken", "Chicken steamed in a clay pot without added water, producing a clear broth."),
-      F("鲜花饼", "Flower cake", "Flaky pastry filled with rose-petal jam, a Yunnan gift favourite."),
-      F("菌子火锅", "Mushroom hotpot", "A fragrant broth poached with wild Yunnan mushrooms.", "/uploads/real/bing-km-mushroom-2.jpg", "Bing Images"),
-      F("宜良烤鸭", "Yiliang roast duck", "Crisp-skinned roast duck from Yiliang, served with pancakes.", "/uploads/real/bing-km-duck-1.jpg", "Bing Images"),
-      F("官渡粑粑", "Guandu baba", "A pan-fried wheat-flour flatbread with sweet or savoury filling.", "/uploads/real/bing-km-baba-1.jpg", "Bing Images"),
+      F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table.", "/uploads/real/km-food-noodles-1.jpg", "360 Images"),
+      F("汽锅鸡", "Steam-pot chicken", "Chicken steamed in a clay pot without added water, producing a clear broth.", "/uploads/real/km-food-chicken-1.jpg", "360 Images"),
+      F("鲜花饼", "Flower cake", "Flaky pastry filled with rose-petal jam, a Yunnan gift favourite.", "/uploads/real/km-food-flowercake-1.jpg", "360 Images"),
+      F("菌子火锅", "Mushroom hotpot", "A fragrant broth poached with wild Yunnan mushrooms.", "/uploads/real/km-food-mushroom-1.jpg", "360 Images"),
+      F("宜良烤鸭", "Yiliang roast duck", "Crisp-skinned roast duck from Yiliang, served with pancakes.", "/uploads/real/km-food-duck-1.jpg", "360 Images"),
+      F("官渡粑粑", "Guandu baba", "A pan-fried wheat-flour flatbread with sweet or savoury filling.", "/uploads/real/km-food-baba-1.jpg", "360 Images"),
     ],
     changsha: [
       F("臭豆腐", "Stinky tofu", "Fermented tofu fried until crisp and served with chilli sauce."),

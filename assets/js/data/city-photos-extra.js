@@ -2498,6 +2498,76 @@
     "/uploads/real/lj-lugu-5.jpg", "/uploads/real/lj-lugu-6.jpg",
     "/uploads/real/lj-lugu-7.jpg", "/uploads/real/lj-lugu-8.jpg",
     "/uploads/real/lj-lugu-9.jpg", "/uploads/real/lj-lugu-10.jpg"
+  ],
+  "kunming:stone-forest": [
+    "/uploads/real/km-stone-1.jpg", "/uploads/real/km-stone-2.jpg",
+    "/uploads/real/km-stone-3.jpg", "/uploads/real/km-stone-4.jpg",
+    "/uploads/real/km-stone-5.jpg", "/uploads/real/km-stone-6.jpg",
+    "/uploads/real/km-stone-7.jpg", "/uploads/real/km-stone-8.jpg",
+    "/uploads/real/km-stone-9.jpg", "/uploads/real/km-stone-10.jpg"
+  ],
+  "kunming:dianchi-lake": [
+    "/uploads/real/km-dianchi-1.jpg", "/uploads/real/km-dianchi-2.jpg",
+    "/uploads/real/km-dianchi-3.jpg", "/uploads/real/km-dianchi-4.jpg",
+    "/uploads/real/km-dianchi-5.jpg", "/uploads/real/km-dianchi-6.jpg",
+    "/uploads/real/km-dianchi-7.jpg", "/uploads/real/km-dianchi-8.jpg",
+    "/uploads/real/km-dianchi-9.jpg", "/uploads/real/km-dianchi-10.jpg"
+  ],
+  "kunming:yunnan-museum": [
+    "/uploads/real/km-museum-1.jpg", "/uploads/real/km-museum-2.jpg",
+    "/uploads/real/km-museum-3.jpg", "/uploads/real/km-museum-4.jpg",
+    "/uploads/real/km-museum-5.jpg", "/uploads/real/km-museum-6.jpg",
+    "/uploads/real/km-museum-7.jpg", "/uploads/real/km-museum-8.jpg",
+    "/uploads/real/km-museum-9.jpg", "/uploads/real/km-museum-10.jpg"
+  ],
+  "kunming:yunnan-ethnic-village": [
+    "/uploads/real/km-village-1.jpg", "/uploads/real/km-village-2.jpg",
+    "/uploads/real/km-village-3.jpg", "/uploads/real/km-village-4.jpg",
+    "/uploads/real/km-village-5.jpg", "/uploads/real/km-village-6.jpg",
+    "/uploads/real/km-village-7.jpg", "/uploads/real/km-village-8.jpg",
+    "/uploads/real/km-village-9.jpg", "/uploads/real/km-village-10.jpg"
+  ],
+  "kunming:western-hills-dragon-gate": [
+    "/uploads/real/km-west-1.jpg", "/uploads/real/km-west-2.jpg",
+    "/uploads/real/km-west-3.jpg", "/uploads/real/km-west-4.jpg",
+    "/uploads/real/km-west-5.jpg", "/uploads/real/km-west-6.jpg",
+    "/uploads/real/km-west-7.jpg", "/uploads/real/km-west-8.jpg",
+    "/uploads/real/km-west-9.jpg", "/uploads/real/km-west-10.jpg"
+  ],
+  "kunming:cuihu-park": [
+    "/uploads/real/km-cuihu-1.jpg", "/uploads/real/km-cuihu-2.jpg",
+    "/uploads/real/km-cuihu-3.jpg", "/uploads/real/km-cuihu-4.jpg",
+    "/uploads/real/km-cuihu-5.jpg", "/uploads/real/km-cuihu-6.jpg",
+    "/uploads/real/km-cuihu-7.jpg", "/uploads/real/km-cuihu-8.jpg",
+    "/uploads/real/km-cuihu-9.jpg", "/uploads/real/km-cuihu-10.jpg"
+  ],
+  "kunming:jinma-biji": [
+    "/uploads/real/km-jinma-1.jpg", "/uploads/real/km-jinma-2.jpg",
+    "/uploads/real/km-jinma-3.jpg", "/uploads/real/km-jinma-4.jpg",
+    "/uploads/real/km-jinma-5.jpg", "/uploads/real/km-jinma-6.jpg",
+    "/uploads/real/km-jinma-7.jpg", "/uploads/real/km-jinma-8.jpg",
+    "/uploads/real/km-jinma-9.jpg", "/uploads/real/km-jinma-10.jpg"
+  ],
+  "kunming:kunming-horticulture-expo": [
+    "/uploads/real/km-expo-1.jpg", "/uploads/real/km-expo-2.jpg",
+    "/uploads/real/km-expo-3.jpg", "/uploads/real/km-expo-4.jpg",
+    "/uploads/real/km-expo-5.jpg", "/uploads/real/km-expo-6.jpg",
+    "/uploads/real/km-expo-7.jpg", "/uploads/real/km-expo-8.jpg",
+    "/uploads/real/km-expo-9.jpg", "/uploads/real/km-expo-10.jpg"
+  ],
+  "kunming:jiuxiang": [
+    "/uploads/real/km-jiuxiang-1.jpg", "/uploads/real/km-jiuxiang-2.jpg",
+    "/uploads/real/km-jiuxiang-3.jpg", "/uploads/real/km-jiuxiang-4.jpg",
+    "/uploads/real/km-jiuxiang-5.jpg", "/uploads/real/km-jiuxiang-6.jpg",
+    "/uploads/real/km-jiuxiang-7.jpg", "/uploads/real/km-jiuxiang-8.jpg",
+    "/uploads/real/km-jiuxiang-9.jpg", "/uploads/real/km-jiuxiang-10.jpg"
+  ],
+  "kunming:jiaozi-snow-mountain": [
+    "/uploads/real/km-jiaozi-1.jpg", "/uploads/real/km-jiaozi-2.jpg",
+    "/uploads/real/km-jiaozi-3.jpg", "/uploads/real/km-jiaozi-4.jpg",
+    "/uploads/real/km-jiaozi-5.jpg", "/uploads/real/km-jiaozi-6.jpg",
+    "/uploads/real/km-jiaozi-7.jpg", "/uploads/real/km-jiaozi-8.jpg",
+    "/uploads/real/km-jiaozi-9.jpg", "/uploads/real/km-jiaozi-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2586,6 +2656,8 @@
       if (city.id === "shenzhen") a.photoCredit = "360 Images";
       if (city.id === "lijiang" && ["lijiang-old-town", "jade-dragon-mountain", "shuhe-ancient-town", "blue-moon-valley"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "lijiang" && ["black-dragon-pool", "lashi-lake", "mufu-mansion", "baisha-old-town", "tiger-leaping-gorge", "lugu-lake"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "kunming" && ["yunnan-museum", "yunnan-ethnic-village", "western-hills-dragon-gate", "cuihu-park", "kunming-horticulture-expo", "jiuxiang"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "kunming" && ["stone-forest", "dianchi-lake", "jinma-biji", "jiaozi-snow-mountain"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
