@@ -44,6 +44,12 @@
     return apiBase() + path;
   }
 
+  function mediaURL(path) {
+    if (!path) return "";
+    if (/^(?:https?:)?\/\//.test(path) || path.indexOf("data:") === 0) return path;
+    return apiBase() + (path.charAt(0) === "/" ? path : "/" + path);
+  }
+
   async function api(path, opts) {
     opts = opts || {};
     var headers = { "Content-Type": "application/json" };
@@ -435,7 +441,7 @@
     var box = $("#cityHeroPreview");
     if (!d || !box) return;
     box.innerHTML = d.heroPhoto
-      ? '<img src="' + esc(d.heroPhoto) + '" alt="">'
+      ? '<img src="' + esc(mediaURL(d.heroPhoto)) + '" alt="">'
       : '<span>Using SVG illustration</span>';
     var remove = $("#cityHeroRemove");
     if (remove) remove.disabled = !d.heroPhoto;
@@ -566,7 +572,7 @@
           '<label class="mini upload-btn">Upload photos<input id="attrPhotos" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden></label></div>' +
         '<div class="photo-grid">' +
           photos.map(function (url) {
-            return '<div class="photo-thumb"><img src="' + esc(url) + '" alt="">' +
+            return '<div class="photo-thumb"><img src="' + esc(mediaURL(url)) + '" alt="">' +
               '<button type="button" data-remove-photo="' + esc(url) + '" aria-label="Remove photo">×</button></div>';
           }).join("") +
         "</div>" +
