@@ -855,19 +855,74 @@
     "/uploads/real/sjz-tuoliang-9.jpg", "/uploads/real/sjz-tuoliang-10.jpg"
   ],
   "datong:yungang-grottoes": [
-    "/uploads/gallery/spot-90d02d10b2d84438.jpg",
-    "/uploads/gallery/spot-e11b782821541f1c.jpg",
-    "/uploads/gallery/spot-d93afba1db46e9c1.jpg"
+    "/uploads/real/dt-yungang-1.jpg", "/uploads/real/dt-yungang-2.jpg",
+    "/uploads/real/dt-yungang-3.jpg", "/uploads/real/dt-yungang-4.jpg",
+    "/uploads/real/dt-yungang-5.jpg", "/uploads/real/dt-yungang-6.jpg",
+    "/uploads/real/dt-yungang-7.jpg", "/uploads/real/dt-yungang-8.jpg",
+    "/uploads/real/dt-yungang-9.jpg", "/uploads/real/dt-yungang-10.jpg"
   ],
   "datong:hanging-temple": [
-    "/uploads/gallery/spot-def3b488932c2bf8.jpg",
-    "/uploads/gallery/spot-b66b52f08f276fe5.jpg",
-    "/uploads/gallery/city-datong-331612924bef.jpg"
+    "/uploads/real/dt-hanging-1.jpg", "/uploads/real/dt-hanging-2.jpg",
+    "/uploads/real/dt-hanging-3.jpg", "/uploads/real/dt-hanging-4.jpg",
+    "/uploads/real/dt-hanging-5.jpg", "/uploads/real/dt-hanging-6.jpg",
+    "/uploads/real/dt-hanging-7.jpg", "/uploads/real/dt-hanging-8.jpg",
+    "/uploads/real/dt-hanging-9.jpg", "/uploads/real/dt-hanging-10.jpg"
   ],
   "datong:datong-city-wall": [
-    "/uploads/gallery/city-datong-39d5a799866f.jpg",
-    "/uploads/gallery/city-datong-331612924bef.jpg",
-    "/uploads/real/real-a6e30525f68c3223.jpg"
+    "/uploads/real/dt-wall-1.jpg", "/uploads/real/dt-wall-2.jpg",
+    "/uploads/real/dt-wall-3.jpg", "/uploads/real/dt-wall-4.jpg",
+    "/uploads/real/dt-wall-5.jpg", "/uploads/real/dt-wall-6.jpg",
+    "/uploads/real/dt-wall-7.jpg", "/uploads/real/dt-wall-8.jpg",
+    "/uploads/real/dt-wall-9.jpg", "/uploads/real/dt-wall-10.jpg"
+  ],
+  "datong:huayan-temple": [
+    "/uploads/real/dt-huayan-1.jpg", "/uploads/real/dt-huayan-2.jpg",
+    "/uploads/real/dt-huayan-3.jpg", "/uploads/real/dt-huayan-4.jpg",
+    "/uploads/real/dt-huayan-5.jpg", "/uploads/real/dt-huayan-6.jpg",
+    "/uploads/real/dt-huayan-7.jpg", "/uploads/real/dt-huayan-8.jpg",
+    "/uploads/real/dt-huayan-9.jpg", "/uploads/real/dt-huayan-10.jpg"
+  ],
+  "datong:yingxian-pagoda": [
+    "/uploads/real/dt-pagoda-1.jpg", "/uploads/real/dt-pagoda-2.jpg",
+    "/uploads/real/dt-pagoda-3.jpg", "/uploads/real/dt-pagoda-4.jpg",
+    "/uploads/real/dt-pagoda-5.jpg", "/uploads/real/dt-pagoda-6.jpg",
+    "/uploads/real/dt-pagoda-7.jpg", "/uploads/real/dt-pagoda-8.jpg",
+    "/uploads/real/dt-pagoda-9.jpg", "/uploads/real/dt-pagoda-10.jpg"
+  ],
+  "datong:datong-volcanoes": [
+    "/uploads/real/dt-volcano-1.jpg", "/uploads/real/dt-volcano-2.jpg",
+    "/uploads/real/dt-volcano-3.jpg", "/uploads/real/dt-volcano-4.jpg",
+    "/uploads/real/dt-volcano-5.jpg", "/uploads/real/dt-volcano-6.jpg",
+    "/uploads/real/dt-volcano-7.jpg", "/uploads/real/dt-volcano-8.jpg",
+    "/uploads/real/dt-volcano-9.jpg", "/uploads/real/dt-volcano-10.jpg"
+  ],
+  "datong:nine-dragon-screen": [
+    "/uploads/real/dt-screen-1.jpg", "/uploads/real/dt-screen-2.jpg",
+    "/uploads/real/dt-screen-3.jpg", "/uploads/real/dt-screen-4.jpg",
+    "/uploads/real/dt-screen-5.jpg", "/uploads/real/dt-screen-6.jpg",
+    "/uploads/real/dt-screen-7.jpg", "/uploads/real/dt-screen-8.jpg",
+    "/uploads/real/dt-screen-9.jpg", "/uploads/real/dt-screen-10.jpg"
+  ],
+  "datong:shanhua-temple": [
+    "/uploads/real/dt-shanhua-1.jpg", "/uploads/real/dt-shanhua-2.jpg",
+    "/uploads/real/dt-shanhua-3.jpg", "/uploads/real/dt-shanhua-4.jpg",
+    "/uploads/real/dt-shanhua-5.jpg", "/uploads/real/dt-shanhua-6.jpg",
+    "/uploads/real/dt-shanhua-7.jpg", "/uploads/real/dt-shanhua-8.jpg",
+    "/uploads/real/dt-shanhua-9.jpg", "/uploads/real/dt-shanhua-10.jpg"
+  ],
+  "datong:hengshan": [
+    "/uploads/real/dt-hengshan-1.jpg", "/uploads/real/dt-hengshan-2.jpg",
+    "/uploads/real/dt-hengshan-3.jpg", "/uploads/real/dt-hengshan-4.jpg",
+    "/uploads/real/dt-hengshan-5.jpg", "/uploads/real/dt-hengshan-6.jpg",
+    "/uploads/real/dt-hengshan-7.jpg", "/uploads/real/dt-hengshan-8.jpg",
+    "/uploads/real/dt-hengshan-9.jpg", "/uploads/real/dt-hengshan-10.jpg"
+  ],
+  "datong:jinghuagong-mine": [
+    "/uploads/real/dt-mine-1.jpg", "/uploads/real/dt-mine-2.jpg",
+    "/uploads/real/dt-mine-3.jpg", "/uploads/real/dt-mine-4.jpg",
+    "/uploads/real/dt-mine-5.jpg", "/uploads/real/dt-mine-6.jpg",
+    "/uploads/real/dt-mine-7.jpg", "/uploads/real/dt-mine-8.jpg",
+    "/uploads/real/dt-mine-9.jpg", "/uploads/real/dt-mine-10.jpg"
   ],
   "hohhot:dazhao-temple": [
     "/uploads/real/hhht-dazhao-1.jpg", "/uploads/real/hhht-dazhao-2.jpg",
@@ -2066,6 +2121,8 @@
       if (city.id === "urumqi" && ["hongshan-park", "tianshan-grand-canyon", "jiaohe-ruins"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "hohhot" && ["dazhao-temple", "inner-mongolia-museum", "huitengxile-grassland", "shirite-zhao", "hasuhai"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "hohhot" && ["saishang-old-street", "zhaojun-museum", "general-office", "xilamuren", "five-pagoda-temple"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "datong" && ["yungang-grottoes", "hanging-temple", "huayan-temple", "datong-volcanoes"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "datong" && ["datong-city-wall", "yingxian-pagoda", "nine-dragon-screen", "shanhua-temple", "hengshan", "jinghuagong-mine"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
