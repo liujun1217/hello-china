@@ -3058,6 +3058,76 @@
     "/uploads/real/ty-vinegar-5.jpg", "/uploads/real/ty-vinegar-6.jpg",
     "/uploads/real/ty-vinegar-7.jpg", "/uploads/real/ty-vinegar-8.jpg",
     "/uploads/real/ty-vinegar-9.jpg", "/uploads/real/ty-vinegar-10.jpg"
+  ],
+  "hefei:baogong-temple": [
+    "/uploads/real/hf-baogong-1.jpg", "/uploads/real/hf-baogong-2.jpg",
+    "/uploads/real/hf-baogong-3.jpg", "/uploads/real/hf-baogong-4.jpg",
+    "/uploads/real/hf-baogong-5.jpg", "/uploads/real/hf-baogong-6.jpg",
+    "/uploads/real/hf-baogong-7.jpg", "/uploads/real/hf-baogong-8.jpg",
+    "/uploads/real/hf-baogong-9.jpg", "/uploads/real/hf-baogong-10.jpg"
+  ],
+  "hefei:anhui-museum": [
+    "/uploads/real/hf-museum-1.jpg", "/uploads/real/hf-museum-2.jpg",
+    "/uploads/real/hf-museum-3.jpg", "/uploads/real/hf-museum-4.jpg",
+    "/uploads/real/hf-museum-5.jpg", "/uploads/real/hf-museum-6.jpg",
+    "/uploads/real/hf-museum-7.jpg", "/uploads/real/hf-museum-8.jpg",
+    "/uploads/real/hf-museum-9.jpg", "/uploads/real/hf-museum-10.jpg"
+  ],
+  "hefei:sanhe-ancient-town": [
+    "/uploads/real/hf-sanhe-1.jpg", "/uploads/real/hf-sanhe-2.jpg",
+    "/uploads/real/hf-sanhe-3.jpg", "/uploads/real/hf-sanhe-4.jpg",
+    "/uploads/real/hf-sanhe-5.jpg", "/uploads/real/hf-sanhe-6.jpg",
+    "/uploads/real/hf-sanhe-7.jpg", "/uploads/real/hf-sanhe-8.jpg",
+    "/uploads/real/hf-sanhe-9.jpg", "/uploads/real/hf-sanhe-10.jpg"
+  ],
+  "hefei:xiaoyaojin-park": [
+    "/uploads/real/hf-xiaoyao-1.jpg", "/uploads/real/hf-xiaoyao-2.jpg",
+    "/uploads/real/hf-xiaoyao-3.jpg", "/uploads/real/hf-xiaoyao-4.jpg",
+    "/uploads/real/hf-xiaoyao-5.jpg", "/uploads/real/hf-xiaoyao-6.jpg",
+    "/uploads/real/hf-xiaoyao-7.jpg", "/uploads/real/hf-xiaoyao-8.jpg",
+    "/uploads/real/hf-xiaoyao-9.jpg", "/uploads/real/hf-xiaoyao-10.jpg"
+  ],
+  "hefei:chaohu-lake": [
+    "/uploads/real/hf-chaohu-1.jpg", "/uploads/real/hf-chaohu-2.jpg",
+    "/uploads/real/hf-chaohu-3.jpg", "/uploads/real/hf-chaohu-4.jpg",
+    "/uploads/real/hf-chaohu-5.jpg", "/uploads/real/hf-chaohu-6.jpg",
+    "/uploads/real/hf-chaohu-7.jpg", "/uploads/real/hf-chaohu-8.jpg",
+    "/uploads/real/hf-chaohu-9.jpg", "/uploads/real/hf-chaohu-10.jpg"
+  ],
+  "hefei:li-hongzhang-residence": [
+    "/uploads/real/hf-lihongzhang-1.jpg", "/uploads/real/hf-lihongzhang-2.jpg",
+    "/uploads/real/hf-lihongzhang-3.jpg", "/uploads/real/hf-lihongzhang-4.jpg",
+    "/uploads/real/hf-lihongzhang-5.jpg", "/uploads/real/hf-lihongzhang-6.jpg",
+    "/uploads/real/hf-lihongzhang-7.jpg", "/uploads/real/hf-lihongzhang-8.jpg",
+    "/uploads/real/hf-lihongzhang-9.jpg", "/uploads/real/hf-lihongzhang-10.jpg"
+  ],
+  "hefei:hefei-sunac": [
+    "/uploads/real/hf-sunac-1.jpg", "/uploads/real/hf-sunac-2.jpg",
+    "/uploads/real/hf-sunac-3.jpg", "/uploads/real/hf-sunac-4.jpg",
+    "/uploads/real/hf-sunac-5.jpg", "/uploads/real/hf-sunac-6.jpg",
+    "/uploads/real/hf-sunac-7.jpg", "/uploads/real/hf-sunac-8.jpg",
+    "/uploads/real/hf-sunac-9.jpg", "/uploads/real/hf-sunac-10.jpg"
+  ],
+  "hefei:huiyuan-garden": [
+    "/uploads/real/hf-huiyuan-1.jpg", "/uploads/real/hf-huiyuan-2.jpg",
+    "/uploads/real/hf-huiyuan-3.jpg", "/uploads/real/hf-huiyuan-4.jpg",
+    "/uploads/real/hf-huiyuan-5.jpg", "/uploads/real/hf-huiyuan-6.jpg",
+    "/uploads/real/hf-huiyuan-7.jpg", "/uploads/real/hf-huiyuan-8.jpg",
+    "/uploads/real/hf-huiyuan-9.jpg", "/uploads/real/hf-huiyuan-10.jpg"
+  ],
+  "hefei:zipeng-mountain": [
+    "/uploads/real/hf-zipeng-1.jpg", "/uploads/real/hf-zipeng-2.jpg",
+    "/uploads/real/hf-zipeng-3.jpg", "/uploads/real/hf-zipeng-4.jpg",
+    "/uploads/real/hf-zipeng-5.jpg", "/uploads/real/hf-zipeng-6.jpg",
+    "/uploads/real/hf-zipeng-7.jpg", "/uploads/real/hf-zipeng-8.jpg",
+    "/uploads/real/hf-zipeng-9.jpg", "/uploads/real/hf-zipeng-10.jpg"
+  ],
+  "hefei:bantang-hot-spring": [
+    "/uploads/real/hf-bantang-1.jpg", "/uploads/real/hf-bantang-2.jpg",
+    "/uploads/real/hf-bantang-3.jpg", "/uploads/real/hf-bantang-4.jpg",
+    "/uploads/real/hf-bantang-5.jpg", "/uploads/real/hf-bantang-6.jpg",
+    "/uploads/real/hf-bantang-7.jpg", "/uploads/real/hf-bantang-8.jpg",
+    "/uploads/real/hf-bantang-9.jpg", "/uploads/real/hf-bantang-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3162,6 +3232,7 @@
       if (city.id === "ningbo" && ["dongqian-lake", "xuedou-mountain", "ningbo-museum", "cicheng", "xiangshan-studio", "zhaobaoshan"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "taiyuan" && ["yongzuo-temple", "tianlongshan-grottoes"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "taiyuan" && ["jinci-temple", "shanxi-museum", "mengshan-buddha", "taiyuan-ancient-county", "juweishan", "fenhe-park", "coal-museum", "donghu-vinegar"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "hefei") a.photoCredit = "360 Images";
     });
   });
 })();

@@ -561,11 +561,11 @@
       F("山西老陈醋", "Shanxi aged vinegar", "Deep, mellow black vinegar aged for years, a Shanxi staple.", "/uploads/real/ty-food-vinegarfood-1.jpg", "360 Images"),
     ],
     hefei: [
-      F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze."),
-      F("三河米饺", "Sanhe rice dumplings", "Crisp rice-flour dumplings filled with pork and shrimp."),
-      F("小龙虾", "Crayfish", "Spicy garlic crayfish, a summer night-market favourite."),
-      F("吴山贡鹅", "Wushan tribute goose", "Braised goose with a rich, peppery master sauce.", "/uploads/real/bing-hf-goose-2.jpg", "Bing Images"),
-      F("庐州小笼", "Luzhou xiaolong", "Thin-skinned steamed pork buns with a juicy filling.", "/uploads/real/bing-hf-xiaolong-2.jpg", "Bing Images"),
+      F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze.", "/uploads/real/hf-food-duck-1.jpg", "360 Images"),
+      F("三河米饺", "Sanhe rice dumplings", "Crisp rice-flour dumplings filled with pork and shrimp.", "/uploads/real/hf-food-mijiao-1.jpg", "360 Images"),
+      F("小龙虾", "Crayfish", "Spicy garlic crayfish, a summer night-market favourite.", "/uploads/real/hf-food-crayfish-1.jpg", "360 Images"),
+      F("吴山贡鹅", "Wushan tribute goose", "Braised goose with a rich, peppery master sauce.", "/uploads/real/hf-food-goose-1.jpg", "360 Images"),
+      F("庐州小笼", "Luzhou xiaolong", "Thin-skinned steamed pork buns with a juicy filling.", "/uploads/real/hf-food-xiaolong-1.jpg", "360 Images"),
     ],
     nanchang: [
       F("南昌拌粉", "Nanchang mixed rice noodles", "Rice noodles tossed with pickles, peanuts, chilli and soy."),
