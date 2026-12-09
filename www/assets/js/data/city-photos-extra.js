@@ -1521,19 +1521,74 @@
     "/uploads/real/gy-xiangzhi-9.jpg", "/uploads/real/gy-xiangzhi-10.jpg"
   ],
   "dali:erhai-lake": [
-    "/uploads/gallery/spot-80df57886bf54944.jpg",
-    "/uploads/gallery/spot-1ba102dbcf118d75.jpg",
-    "/uploads/real/real-1ba102dbcf118d75.jpg"
+    "/uploads/real/dali-erhai-1.jpg", "/uploads/real/dali-erhai-2.jpg",
+    "/uploads/real/dali-erhai-3.jpg", "/uploads/real/dali-erhai-4.jpg",
+    "/uploads/real/dali-erhai-5.jpg", "/uploads/real/dali-erhai-6.jpg",
+    "/uploads/real/dali-erhai-7.jpg", "/uploads/real/dali-erhai-8.jpg",
+    "/uploads/real/dali-erhai-9.jpg", "/uploads/real/dali-erhai-10.jpg"
   ],
   "dali:dali-ancient-city": [
-    "/uploads/real/real-1ba102dbcf118d75.jpg",
-    "/uploads/city-shanghai-cover.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/dali-dali-1.jpg", "/uploads/real/dali-dali-2.jpg",
+    "/uploads/real/dali-dali-3.jpg", "/uploads/real/dali-dali-4.jpg",
+    "/uploads/real/dali-dali-5.jpg", "/uploads/real/dali-dali-6.jpg",
+    "/uploads/real/dali-dali-7.jpg", "/uploads/real/dali-dali-8.jpg",
+    "/uploads/real/dali-dali-9.jpg", "/uploads/real/dali-dali-10.jpg"
   ],
   "dali:three-pagodas": [
-    "/uploads/gallery/spot-9c861ba8ef47151a.jpg",
-    "/uploads/real/real-1ba102dbcf118d75.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/dali-pagoda-1.jpg", "/uploads/real/dali-pagoda-2.jpg",
+    "/uploads/real/dali-pagoda-3.jpg", "/uploads/real/dali-pagoda-4.jpg",
+    "/uploads/real/dali-pagoda-5.jpg", "/uploads/real/dali-pagoda-6.jpg",
+    "/uploads/real/dali-pagoda-7.jpg", "/uploads/real/dali-pagoda-8.jpg",
+    "/uploads/real/dali-pagoda-9.jpg", "/uploads/real/dali-pagoda-10.jpg"
+  ],
+  "dali:cangshan": [
+    "/uploads/real/dali-cangshan-1.jpg", "/uploads/real/dali-cangshan-2.jpg",
+    "/uploads/real/dali-cangshan-3.jpg", "/uploads/real/dali-cangshan-4.jpg",
+    "/uploads/real/dali-cangshan-5.jpg", "/uploads/real/dali-cangshan-6.jpg",
+    "/uploads/real/dali-cangshan-7.jpg", "/uploads/real/dali-cangshan-8.jpg",
+    "/uploads/real/dali-cangshan-9.jpg", "/uploads/real/dali-cangshan-10.jpg"
+  ],
+  "dali:xizhou-ancient-town": [
+    "/uploads/real/dali-xizhou-1.jpg", "/uploads/real/dali-xizhou-2.jpg",
+    "/uploads/real/dali-xizhou-3.jpg", "/uploads/real/dali-xizhou-4.jpg",
+    "/uploads/real/dali-xizhou-5.jpg", "/uploads/real/dali-xizhou-6.jpg",
+    "/uploads/real/dali-xizhou-7.jpg", "/uploads/real/dali-xizhou-8.jpg",
+    "/uploads/real/dali-xizhou-9.jpg", "/uploads/real/dali-xizhou-10.jpg"
+  ],
+  "dali:shuanglang": [
+    "/uploads/real/dali-shuanglang-1.jpg", "/uploads/real/dali-shuanglang-2.jpg",
+    "/uploads/real/dali-shuanglang-3.jpg", "/uploads/real/dali-shuanglang-4.jpg",
+    "/uploads/real/dali-shuanglang-5.jpg", "/uploads/real/dali-shuanglang-6.jpg",
+    "/uploads/real/dali-shuanglang-7.jpg", "/uploads/real/dali-shuanglang-8.jpg",
+    "/uploads/real/dali-shuanglang-9.jpg", "/uploads/real/dali-shuanglang-10.jpg"
+  ],
+  "dali:shaxi": [
+    "/uploads/real/dali-shaxi-1.jpg", "/uploads/real/dali-shaxi-2.jpg",
+    "/uploads/real/dali-shaxi-3.jpg", "/uploads/real/dali-shaxi-4.jpg",
+    "/uploads/real/dali-shaxi-5.jpg", "/uploads/real/dali-shaxi-6.jpg",
+    "/uploads/real/dali-shaxi-7.jpg", "/uploads/real/dali-shaxi-8.jpg",
+    "/uploads/real/dali-shaxi-9.jpg", "/uploads/real/dali-shaxi-10.jpg"
+  ],
+  "dali:butterfly-spring": [
+    "/uploads/real/dali-butterfly-1.jpg", "/uploads/real/dali-butterfly-2.jpg",
+    "/uploads/real/dali-butterfly-3.jpg", "/uploads/real/dali-butterfly-4.jpg",
+    "/uploads/real/dali-butterfly-5.jpg", "/uploads/real/dali-butterfly-6.jpg",
+    "/uploads/real/dali-butterfly-7.jpg", "/uploads/real/dali-butterfly-8.jpg",
+    "/uploads/real/dali-butterfly-9.jpg", "/uploads/real/dali-butterfly-10.jpg"
+  ],
+  "dali:tianlong-studios": [
+    "/uploads/real/dali-tianlong-1.jpg", "/uploads/real/dali-tianlong-2.jpg",
+    "/uploads/real/dali-tianlong-3.jpg", "/uploads/real/dali-tianlong-4.jpg",
+    "/uploads/real/dali-tianlong-5.jpg", "/uploads/real/dali-tianlong-6.jpg",
+    "/uploads/real/dali-tianlong-7.jpg", "/uploads/real/dali-tianlong-8.jpg",
+    "/uploads/real/dali-tianlong-9.jpg", "/uploads/real/dali-tianlong-10.jpg"
+  ],
+  "dali:jizushan": [
+    "/uploads/real/dali-jizu-1.jpg", "/uploads/real/dali-jizu-2.jpg",
+    "/uploads/real/dali-jizu-3.jpg", "/uploads/real/dali-jizu-4.jpg",
+    "/uploads/real/dali-jizu-5.jpg", "/uploads/real/dali-jizu-6.jpg",
+    "/uploads/real/dali-jizu-7.jpg", "/uploads/real/dali-jizu-8.jpg",
+    "/uploads/real/dali-jizu-9.jpg", "/uploads/real/dali-jizu-10.jpg"
   ],
   "lhasa:potala-palace": [
     "/uploads/gallery/spot-193b95632d6c25e8.jpg",
@@ -1652,6 +1707,8 @@
       if (city.id === "sanya" && ["wuzhizhou-island", "binglang-valley"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "guiyang" && ["jiaxiu-tower", "qingyan-ancient-town", "tianhe-pool", "guizhou-museum", "duocai-guizhou-city"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "guiyang" && ["qianling-park", "huaxi-park", "aha-lake", "yangming-cave", "xiangzhigou"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "dali" && ["erhai-lake", "dali-ancient-city", "three-pagodas", "cangshan", "shuanglang", "shaxi", "butterfly-spring"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "dali" && ["xizhou-ancient-town", "tianlong-studios", "jizushan"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
