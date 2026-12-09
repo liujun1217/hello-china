@@ -3698,6 +3698,222 @@
     "/uploads/real/cz-hongmei-8.jpg",
     "/uploads/real/cz-hongmei-9.jpg",
     "/uploads/real/cz-hongmei-10.jpg"
+  ],
+  "beijing:forbidden-city": [
+    "/uploads/real/bj-forbidden-1.jpg",
+    "/uploads/real/bj-forbidden-2.jpg",
+    "/uploads/real/bj-forbidden-3.jpg",
+    "/uploads/real/bj-forbidden-4.jpg",
+    "/uploads/real/bj-forbidden-5.jpg",
+    "/uploads/real/bj-forbidden-6.jpg",
+    "/uploads/real/bj-forbidden-7.jpg",
+    "/uploads/real/bj-forbidden-8.jpg",
+    "/uploads/real/bj-forbidden-9.jpg",
+    "/uploads/real/bj-forbidden-10.jpg"
+  ],
+  "beijing:mutianyu": [
+    "/uploads/real/bj-mutianyu-1.jpg",
+    "/uploads/real/bj-mutianyu-2.jpg",
+    "/uploads/real/bj-mutianyu-3.jpg",
+    "/uploads/real/bj-mutianyu-4.jpg",
+    "/uploads/real/bj-mutianyu-5.jpg",
+    "/uploads/real/bj-mutianyu-6.jpg",
+    "/uploads/real/bj-mutianyu-7.jpg",
+    "/uploads/real/bj-mutianyu-8.jpg",
+    "/uploads/real/bj-mutianyu-9.jpg",
+    "/uploads/real/bj-mutianyu-10.jpg"
+  ],
+  "beijing:temple-of-heaven": [
+    "/uploads/real/bj-temple-1.jpg",
+    "/uploads/real/bj-temple-2.jpg",
+    "/uploads/real/bj-temple-3.jpg",
+    "/uploads/real/bj-temple-4.jpg",
+    "/uploads/real/bj-temple-5.jpg",
+    "/uploads/real/bj-temple-6.jpg",
+    "/uploads/real/bj-temple-7.jpg",
+    "/uploads/real/bj-temple-8.jpg",
+    "/uploads/real/bj-temple-9.jpg",
+    "/uploads/real/bj-temple-10.jpg"
+  ],
+  "beijing:summer-palace": [
+    "/uploads/real/bj-summer-1.jpg",
+    "/uploads/real/bj-summer-2.jpg",
+    "/uploads/real/bj-summer-3.jpg",
+    "/uploads/real/bj-summer-4.jpg",
+    "/uploads/real/bj-summer-5.jpg",
+    "/uploads/real/bj-summer-6.jpg",
+    "/uploads/real/bj-summer-7.jpg",
+    "/uploads/real/bj-summer-8.jpg",
+    "/uploads/real/bj-summer-9.jpg",
+    "/uploads/real/bj-summer-10.jpg"
+  ],
+  "beijing:beihai-park": [
+    "/uploads/real/bj-beihai-1.jpg",
+    "/uploads/real/bj-beihai-2.jpg",
+    "/uploads/real/bj-beihai-3.jpg",
+    "/uploads/real/bj-beihai-4.jpg",
+    "/uploads/real/bj-beihai-5.jpg",
+    "/uploads/real/bj-beihai-6.jpg",
+    "/uploads/real/bj-beihai-7.jpg",
+    "/uploads/real/bj-beihai-8.jpg",
+    "/uploads/real/bj-beihai-9.jpg",
+    "/uploads/real/bj-beihai-10.jpg"
+  ],
+  "beijing:yuanmingyuan": [
+    "/uploads/real/bj-yuanmingyuan-1.jpg",
+    "/uploads/real/bj-yuanmingyuan-2.jpg",
+    "/uploads/real/bj-yuanmingyuan-3.jpg",
+    "/uploads/real/bj-yuanmingyuan-4.jpg",
+    "/uploads/real/bj-yuanmingyuan-5.jpg",
+    "/uploads/real/bj-yuanmingyuan-6.jpg",
+    "/uploads/real/bj-yuanmingyuan-7.jpg",
+    "/uploads/real/bj-yuanmingyuan-8.jpg",
+    "/uploads/real/bj-yuanmingyuan-9.jpg",
+    "/uploads/real/bj-yuanmingyuan-10.jpg"
+  ],
+  "beijing:yonghe-temple": [
+    "/uploads/real/bj-yonghe-1.jpg",
+    "/uploads/real/bj-yonghe-2.jpg",
+    "/uploads/real/bj-yonghe-3.jpg",
+    "/uploads/real/bj-yonghe-4.jpg",
+    "/uploads/real/bj-yonghe-5.jpg",
+    "/uploads/real/bj-yonghe-6.jpg",
+    "/uploads/real/bj-yonghe-7.jpg",
+    "/uploads/real/bj-yonghe-8.jpg",
+    "/uploads/real/bj-yonghe-9.jpg",
+    "/uploads/real/bj-yonghe-10.jpg"
+  ],
+  "beijing:shichahai": [
+    "/uploads/real/bj-shichahai-1.jpg",
+    "/uploads/real/bj-shichahai-2.jpg",
+    "/uploads/real/bj-shichahai-3.jpg",
+    "/uploads/real/bj-shichahai-4.jpg",
+    "/uploads/real/bj-shichahai-5.jpg",
+    "/uploads/real/bj-shichahai-6.jpg",
+    "/uploads/real/bj-shichahai-7.jpg",
+    "/uploads/real/bj-shichahai-8.jpg",
+    "/uploads/real/bj-shichahai-9.jpg",
+    "/uploads/real/bj-shichahai-10.jpg"
+  ],
+  "beijing:798-art-zone": [
+    "/uploads/real/bj-798-1.jpg",
+    "/uploads/real/bj-798-2.jpg",
+    "/uploads/real/bj-798-3.jpg",
+    "/uploads/real/bj-798-4.jpg",
+    "/uploads/real/bj-798-5.jpg",
+    "/uploads/real/bj-798-6.jpg",
+    "/uploads/real/bj-798-7.jpg",
+    "/uploads/real/bj-798-8.jpg",
+    "/uploads/real/bj-798-9.jpg",
+    "/uploads/real/bj-798-10.jpg"
+  ],
+  "beijing:national-museum-china": [
+    "/uploads/real/bj-museum-1.jpg",
+    "/uploads/real/bj-museum-2.jpg",
+    "/uploads/real/bj-museum-3.jpg",
+    "/uploads/real/bj-museum-4.jpg",
+    "/uploads/real/bj-museum-5.jpg",
+    "/uploads/real/bj-museum-6.jpg",
+    "/uploads/real/bj-museum-7.jpg",
+    "/uploads/real/bj-museum-8.jpg",
+    "/uploads/real/bj-museum-9.jpg",
+    "/uploads/real/bj-museum-10.jpg"
+  ],
+  "shanghai:the-bund": [
+    "/uploads/real/sh-bund-1.jpg",
+    "/uploads/real/sh-bund-2.jpg",
+    "/uploads/real/sh-bund-3.jpg",
+    "/uploads/real/sh-bund-4.jpg",
+    "/uploads/real/sh-bund-5.jpg",
+    "/uploads/real/sh-bund-6.jpg",
+    "/uploads/real/sh-bund-7.jpg",
+    "/uploads/real/sh-bund-8.jpg",
+    "/uploads/real/sh-bund-9.jpg",
+    "/uploads/real/sh-bund-10.jpg"
+  ],
+  "shanghai:yu-garden": [
+    "/uploads/real/sh-yuyuan-1.jpg",
+    "/uploads/real/sh-yuyuan-2.jpg",
+    "/uploads/real/sh-yuyuan-3.jpg",
+    "/uploads/real/sh-yuyuan-4.jpg",
+    "/uploads/real/sh-yuyuan-5.jpg",
+    "/uploads/real/sh-yuyuan-6.jpg",
+    "/uploads/real/sh-yuyuan-7.jpg",
+    "/uploads/real/sh-yuyuan-8.jpg",
+    "/uploads/real/sh-yuyuan-9.jpg",
+    "/uploads/real/sh-yuyuan-10.jpg"
+  ],
+  "shanghai:shanghai-museum": [
+    "/uploads/real/sh-museum-1.jpg",
+    "/uploads/real/sh-museum-2.jpg",
+    "/uploads/real/sh-museum-3.jpg",
+    "/uploads/real/sh-museum-4.jpg",
+    "/uploads/real/sh-museum-5.jpg",
+    "/uploads/real/sh-museum-6.jpg",
+    "/uploads/real/sh-museum-7.jpg",
+    "/uploads/real/sh-museum-8.jpg",
+    "/uploads/real/sh-museum-9.jpg",
+    "/uploads/real/sh-museum-10.jpg"
+  ],
+  "shanghai:wukang-road": [
+    "/uploads/real/sh-wukang-1.jpg",
+    "/uploads/real/sh-wukang-2.jpg",
+    "/uploads/real/sh-wukang-3.jpg",
+    "/uploads/real/sh-wukang-4.jpg",
+    "/uploads/real/sh-wukang-5.jpg",
+    "/uploads/real/sh-wukang-6.jpg",
+    "/uploads/real/sh-wukang-7.jpg",
+    "/uploads/real/sh-wukang-8.jpg",
+    "/uploads/real/sh-wukang-9.jpg",
+    "/uploads/real/sh-wukang-10.jpg"
+  ],
+  "shanghai:tianzifang": [
+    "/uploads/real/sh-tianzifang-1.jpg",
+    "/uploads/real/sh-tianzifang-2.jpg",
+    "/uploads/real/sh-tianzifang-3.jpg",
+    "/uploads/real/sh-tianzifang-4.jpg",
+    "/uploads/real/sh-tianzifang-5.jpg",
+    "/uploads/real/sh-tianzifang-6.jpg",
+    "/uploads/real/sh-tianzifang-7.jpg",
+    "/uploads/real/sh-tianzifang-8.jpg",
+    "/uploads/real/sh-tianzifang-9.jpg",
+    "/uploads/real/sh-tianzifang-10.jpg"
+  ],
+  "shanghai:shanghai-tower": [
+    "/uploads/real/sh-tower-1.jpg",
+    "/uploads/real/sh-tower-2.jpg",
+    "/uploads/real/sh-tower-3.jpg",
+    "/uploads/real/sh-tower-4.jpg",
+    "/uploads/real/sh-tower-5.jpg",
+    "/uploads/real/sh-tower-6.jpg",
+    "/uploads/real/sh-tower-7.jpg",
+    "/uploads/real/sh-tower-8.jpg",
+    "/uploads/real/sh-tower-9.jpg",
+    "/uploads/real/sh-tower-10.jpg"
+  ],
+  "shanghai:zhujiajiao": [
+    "/uploads/real/sh-zhujiajiao-1.jpg",
+    "/uploads/real/sh-zhujiajiao-2.jpg",
+    "/uploads/real/sh-zhujiajiao-3.jpg",
+    "/uploads/real/sh-zhujiajiao-4.jpg",
+    "/uploads/real/sh-zhujiajiao-5.jpg",
+    "/uploads/real/sh-zhujiajiao-6.jpg",
+    "/uploads/real/sh-zhujiajiao-7.jpg",
+    "/uploads/real/sh-zhujiajiao-8.jpg",
+    "/uploads/real/sh-zhujiajiao-9.jpg",
+    "/uploads/real/sh-zhujiajiao-10.jpg"
+  ],
+  "shanghai:shanghai-disneyland": [
+    "/uploads/real/sh-disney-1.jpg",
+    "/uploads/real/sh-disney-2.jpg",
+    "/uploads/real/sh-disney-3.jpg",
+    "/uploads/real/sh-disney-4.jpg",
+    "/uploads/real/sh-disney-5.jpg",
+    "/uploads/real/sh-disney-6.jpg",
+    "/uploads/real/sh-disney-7.jpg",
+    "/uploads/real/sh-disney-8.jpg",
+    "/uploads/real/sh-disney-9.jpg",
+    "/uploads/real/sh-disney-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3816,6 +4032,10 @@
       if (city.id === "wuxi" && ["xihui-park", "yixing-bamboo-sea", "li-garden", "wuxi-museum", "meili-town"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "changzhou" && ["china-dinosaur-park", "yancheng-spring-autumn", "tianmu-lake", "nanshan-bamboo-sea", "yushui-hotspring"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "changzhou" && ["tianning-temple", "qingguo-lane", "fantawild-changzhou", "changzhou-museum", "oriental-salt-lake", "maoshan", "hongmei-park"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "beijing" && ["forbidden-city", "summer-palace", "shichahai", "national-museum-china"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "beijing" && ["mutianyu", "temple-of-heaven", "beihai-park", "yuanmingyuan", "yonghe-temple", "798-art-zone"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "shanghai" && ["the-bund", "yu-garden", "shanghai-museum", "wukang-road", "shanghai-tower", "shanghai-disneyland"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "shanghai" && ["tianzifang", "zhujiajiao"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
