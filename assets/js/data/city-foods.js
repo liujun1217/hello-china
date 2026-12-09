@@ -234,7 +234,7 @@
       F("东台西瓜", "Dongtai watermelon", "Sweet, crisp watermelon from Dongtai, a summer speciality.", "/uploads/real/bing-yc-melon-1.jpg", "360 Images"),
     ],
     yangzhou: [
-      F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion."),
+      F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion.", "/uploads/real/yangzhou-fried-rice-1.jpg", "User-provided"),
       F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth."),
       F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning."),
       F("文思豆腐", "Wensi tofu", "Tofu cut into hair-thin shreds and served in a delicate clear soup.", "/uploads/real/bing-yz-wensi-2.jpg", "Bing Images"),
