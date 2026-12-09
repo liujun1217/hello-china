@@ -3359,6 +3359,62 @@
     "/uploads/real/ems-dafo-5.jpg", "/uploads/real/ems-dafo-6.jpg",
     "/uploads/real/ems-dafo-7.jpg", "/uploads/real/ems-dafo-8.jpg",
     "/uploads/real/ems-dafo-9.jpg", "/uploads/real/ems-dafo-10.jpg"
+  ],
+  "wudangshan:wudang-golden-summit": [
+    "/uploads/real/wds-summit-1.jpg", "/uploads/real/wds-summit-2.jpg",
+    "/uploads/real/wds-summit-3.jpg", "/uploads/real/wds-summit-4.jpg",
+    "/uploads/real/wds-summit-5.jpg", "/uploads/real/wds-summit-6.jpg",
+    "/uploads/real/wds-summit-7.jpg", "/uploads/real/wds-summit-8.jpg",
+    "/uploads/real/wds-summit-9.jpg", "/uploads/real/wds-summit-10.jpg"
+  ],
+  "wudangshan:purple-cloud-palace": [
+    "/uploads/real/wds-zixiao-1.jpg", "/uploads/real/wds-zixiao-2.jpg",
+    "/uploads/real/wds-zixiao-3.jpg", "/uploads/real/wds-zixiao-4.jpg",
+    "/uploads/real/wds-zixiao-5.jpg", "/uploads/real/wds-zixiao-6.jpg",
+    "/uploads/real/wds-zixiao-7.jpg", "/uploads/real/wds-zixiao-8.jpg",
+    "/uploads/real/wds-zixiao-9.jpg", "/uploads/real/wds-zixiao-10.jpg"
+  ],
+  "wudangshan:nanyan-palace": [
+    "/uploads/real/wds-nanyan-1.jpg", "/uploads/real/wds-nanyan-2.jpg",
+    "/uploads/real/wds-nanyan-3.jpg", "/uploads/real/wds-nanyan-4.jpg",
+    "/uploads/real/wds-nanyan-5.jpg", "/uploads/real/wds-nanyan-6.jpg",
+    "/uploads/real/wds-nanyan-7.jpg", "/uploads/real/wds-nanyan-8.jpg",
+    "/uploads/real/wds-nanyan-9.jpg", "/uploads/real/wds-nanyan-10.jpg"
+  ],
+  "wudangshan:taizipo": [
+    "/uploads/real/wds-taizipo-1.jpg", "/uploads/real/wds-taizipo-2.jpg",
+    "/uploads/real/wds-taizipo-3.jpg", "/uploads/real/wds-taizipo-4.jpg",
+    "/uploads/real/wds-taizipo-5.jpg", "/uploads/real/wds-taizipo-6.jpg",
+    "/uploads/real/wds-taizipo-7.jpg", "/uploads/real/wds-taizipo-8.jpg",
+    "/uploads/real/wds-taizipo-9.jpg", "/uploads/real/wds-taizipo-10.jpg"
+  ],
+  "wudangshan:xiaoyaogu": [
+    "/uploads/real/wds-xiaoyao-1.jpg", "/uploads/real/wds-xiaoyao-2.jpg",
+    "/uploads/real/wds-xiaoyao-3.jpg", "/uploads/real/wds-xiaoyao-4.jpg",
+    "/uploads/real/wds-xiaoyao-5.jpg", "/uploads/real/wds-xiaoyao-6.jpg",
+    "/uploads/real/wds-xiaoyao-7.jpg", "/uploads/real/wds-xiaoyao-8.jpg",
+    "/uploads/real/wds-xiaoyao-9.jpg", "/uploads/real/wds-xiaoyao-10.jpg"
+  ],
+  "wudangshan:yuzhen-palace": [
+    "/uploads/real/wds-yuzhen-1.jpg", "/uploads/real/wds-yuzhen-2.jpg",
+    "/uploads/real/wds-yuzhen-3.jpg", "/uploads/real/wds-yuzhen-4.jpg",
+    "/uploads/real/wds-yuzhen-5.jpg", "/uploads/real/wds-yuzhen-6.jpg",
+    "/uploads/real/wds-yuzhen-7.jpg", "/uploads/real/wds-yuzhen-8.jpg",
+    "/uploads/real/wds-yuzhen-9.jpg", "/uploads/real/wds-yuzhen-10.jpg"
+  ],
+  "wudangshan:yuxu-palace": [
+    "/uploads/real/wds-yuxu-1.jpg", "/uploads/real/wds-yuxu-2.jpg",
+    "/uploads/real/wds-yuxu-3.jpg", "/uploads/real/wds-yuxu-4.jpg",
+    "/uploads/real/wds-yuxu-5.jpg", "/uploads/real/wds-yuxu-6.jpg",
+    "/uploads/real/wds-yuxu-7.jpg", "/uploads/real/wds-yuxu-8.jpg",
+    "/uploads/real/wds-yuxu-9.jpg", "/uploads/real/wds-yuxu-10.jpg"
+  ],
+  "wudangshan:xuanyue-gate": [
+    "/uploads/real/wds-xuanyue-1.jpg", "/uploads/real/wds-xuanyue-2.jpg",
+    "/uploads/real/wds-xuanyue-3.jpg", "/uploads/real/wds-xuanyue-4.jpg",
+    "/uploads/real/wds-xuanyue-5.jpg", "/uploads/real/wds-xuanyue-6.jpg",
+    "/uploads/real/wds-xuanyue-7.jpg", "/uploads/real/wds-xuanyue-8.jpg",
+    "/uploads/real/wds-xuanyue-9.jpg", "/uploads/real/wds-xuanyue-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3471,6 +3527,8 @@
       if (city.id === "jiuzhaigou" && ["zharu-valley", "shenxianchi", "nuorilang-waterfall", "five-flower-lake", "long-lake"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "emeishan" && ["emei-golden-summit", "baoguo-temple"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "emeishan" && ["emei-lake", "wannian-temple", "qingyin-pavilion", "tiger-cave-temple", "dafo-chanlin"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "wudangshan" && ["wudang-golden-summit", "purple-cloud-palace"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "wudangshan" && ["nanyan-palace", "taizipo", "xiaoyaogu", "yuzhen-palace", "yuxu-palace", "xuanyue-gate"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

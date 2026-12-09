@@ -598,9 +598,9 @@
       F("钵钵鸡", "Bobo chicken", "Cold skewers of chicken, liver and vegetables in a chilli-oil broth.", "/uploads/real/ems-food-bobo-1.jpg", "360 Images"),
     ],
     wudangshan: [
-      F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic."),
-      F("郧阳三合汤", "Yunyang three-in-one soup", "A hearty broth with beef, dumplings and sweet-potato noodles."),
-      F("房县黄酒", "Fangxian yellow wine", "A sweet, low-alcohol rice wine from nearby Fangxian.")
+      F("道家斋菜", "Taoist vegetarian dishes", "Temple-style vegetables, tofu and mushrooms cooked without meat or garlic.", "/uploads/real/wds-food-zhai-1.jpg", "360 Images"),
+      F("郧阳三合汤", "Yunyang three-in-one soup", "A hearty broth with beef, dumplings and sweet-potato noodles.", "/uploads/real/wds-food-santang-1.jpg", "360 Images"),
+      F("房县黄酒", "Fangxian yellow wine", "A sweet, low-alcohol rice wine from nearby Fangxian.", "/uploads/real/wds-food-wine-1.jpg", "360 Images")
     ]
   };
   window.HELLO_CHINA_CITY_FOODS = M;
