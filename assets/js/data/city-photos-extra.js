@@ -568,19 +568,74 @@
     "/uploads/real/zj-mifu-9.jpg", "/uploads/real/zj-mifu-10.jpg"
   ],
   "taizhou-js:fengcheng-river": [
-    "/uploads/city-beijing-cover.jpg",
-    "/uploads/city-shanghai-cover.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/tz-fengcheng-1.jpg", "/uploads/real/tz-fengcheng-2.jpg",
+    "/uploads/real/tz-fengcheng-3.jpg", "/uploads/real/tz-fengcheng-4.jpg",
+    "/uploads/real/tz-fengcheng-5.jpg", "/uploads/real/tz-fengcheng-6.jpg",
+    "/uploads/real/tz-fengcheng-7.jpg", "/uploads/real/tz-fengcheng-8.jpg",
+    "/uploads/real/tz-fengcheng-9.jpg", "/uploads/real/tz-fengcheng-10.jpg"
   ],
   "taizhou-js:mei-lanfang-memorial": [
-    "/uploads/city-beijing-cover.jpg",
-    "/uploads/city-shanghai-cover.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/tz-meilanfang-1.jpg", "/uploads/real/tz-meilanfang-2.jpg",
+    "/uploads/real/tz-meilanfang-3.jpg", "/uploads/real/tz-meilanfang-4.jpg",
+    "/uploads/real/tz-meilanfang-5.jpg", "/uploads/real/tz-meilanfang-6.jpg",
+    "/uploads/real/tz-meilanfang-7.jpg", "/uploads/real/tz-meilanfang-8.jpg",
+    "/uploads/real/tz-meilanfang-9.jpg", "/uploads/real/tz-meilanfang-10.jpg"
   ],
   "taizhou-js:qiaoyuan-garden": [
-    "/uploads/city-beijing-cover.jpg",
-    "/uploads/city-xian-cover.jpg",
-    "/uploads/city-chengdu-cover.jpg"
+    "/uploads/real/tz-qiaoyuan-1.jpg", "/uploads/real/tz-qiaoyuan-2.jpg",
+    "/uploads/real/tz-qiaoyuan-3.jpg", "/uploads/real/tz-qiaoyuan-4.jpg",
+    "/uploads/real/tz-qiaoyuan-5.jpg", "/uploads/real/tz-qiaoyuan-6.jpg",
+    "/uploads/real/tz-qiaoyuan-7.jpg", "/uploads/real/tz-qiaoyuan-8.jpg",
+    "/uploads/real/tz-qiaoyuan-9.jpg", "/uploads/real/tz-qiaoyuan-10.jpg"
+  ],
+  "taizhou-js:taizhou-old-street": [
+    "/uploads/real/tz-oldstreet-1.jpg", "/uploads/real/tz-oldstreet-2.jpg",
+    "/uploads/real/tz-oldstreet-3.jpg", "/uploads/real/tz-oldstreet-4.jpg",
+    "/uploads/real/tz-oldstreet-5.jpg", "/uploads/real/tz-oldstreet-6.jpg",
+    "/uploads/real/tz-oldstreet-7.jpg", "/uploads/real/tz-oldstreet-8.jpg",
+    "/uploads/real/tz-oldstreet-9.jpg", "/uploads/real/tz-oldstreet-10.jpg"
+  ],
+  "taizhou-js:xinghua-qianduo": [
+    "/uploads/real/tz-qianduo-1.jpg", "/uploads/real/tz-qianduo-2.jpg",
+    "/uploads/real/tz-qianduo-3.jpg", "/uploads/real/tz-qianduo-4.jpg",
+    "/uploads/real/tz-qianduo-5.jpg", "/uploads/real/tz-qianduo-6.jpg",
+    "/uploads/real/tz-qianduo-7.jpg", "/uploads/real/tz-qianduo-8.jpg",
+    "/uploads/real/tz-qianduo-9.jpg", "/uploads/real/tz-qianduo-10.jpg"
+  ],
+  "taizhou-js:qinhu-wetland": [
+    "/uploads/real/tz-qinhu-1.jpg", "/uploads/real/tz-qinhu-2.jpg",
+    "/uploads/real/tz-qinhu-3.jpg", "/uploads/real/tz-qinhu-4.jpg",
+    "/uploads/real/tz-qinhu-5.jpg", "/uploads/real/tz-qinhu-6.jpg",
+    "/uploads/real/tz-qinhu-7.jpg", "/uploads/real/tz-qinhu-8.jpg",
+    "/uploads/real/tz-qinhu-9.jpg", "/uploads/real/tz-qinhu-10.jpg"
+  ],
+  "taizhou-js:qintong-ancient-town": [
+    "/uploads/real/tz-qintong-1.jpg", "/uploads/real/tz-qintong-2.jpg",
+    "/uploads/real/tz-qintong-3.jpg", "/uploads/real/tz-qintong-4.jpg",
+    "/uploads/real/tz-qintong-5.jpg", "/uploads/real/tz-qintong-6.jpg",
+    "/uploads/real/tz-qintong-7.jpg", "/uploads/real/tz-qintong-8.jpg",
+    "/uploads/real/tz-qintong-9.jpg", "/uploads/real/tz-qintong-10.jpg"
+  ],
+  "taizhou-js:lizhong-water-forest": [
+    "/uploads/real/tz-lizhong-1.jpg", "/uploads/real/tz-lizhong-2.jpg",
+    "/uploads/real/tz-lizhong-3.jpg", "/uploads/real/tz-lizhong-4.jpg",
+    "/uploads/real/tz-lizhong-5.jpg", "/uploads/real/tz-lizhong-6.jpg",
+    "/uploads/real/tz-lizhong-7.jpg", "/uploads/real/tz-lizhong-8.jpg",
+    "/uploads/real/tz-lizhong-9.jpg", "/uploads/real/tz-lizhong-10.jpg"
+  ],
+  "taizhou-js:guangxiao-temple": [
+    "/uploads/real/tz-guangxiao-1.jpg", "/uploads/real/tz-guangxiao-2.jpg",
+    "/uploads/real/tz-guangxiao-3.jpg", "/uploads/real/tz-guangxiao-4.jpg",
+    "/uploads/real/tz-guangxiao-5.jpg", "/uploads/real/tz-guangxiao-6.jpg",
+    "/uploads/real/tz-guangxiao-7.jpg", "/uploads/real/tz-guangxiao-8.jpg",
+    "/uploads/real/tz-guangxiao-9.jpg", "/uploads/real/tz-guangxiao-10.jpg"
+  ],
+  "taizhou-js:taizhou-museum": [
+    "/uploads/real/tz-museum-1.jpg", "/uploads/real/tz-museum-2.jpg",
+    "/uploads/real/tz-museum-3.jpg", "/uploads/real/tz-museum-4.jpg",
+    "/uploads/real/tz-museum-5.jpg", "/uploads/real/tz-museum-6.jpg",
+    "/uploads/real/tz-museum-7.jpg", "/uploads/real/tz-museum-8.jpg",
+    "/uploads/real/tz-museum-9.jpg", "/uploads/real/tz-museum-10.jpg"
   ],
   "suqian:hongze-lake-wetland": [
     "/uploads/gallery/city-suqian-148124125853.jpg",
@@ -977,6 +1032,7 @@
       if (city.id === "yangzhou" && a.id === "sui-yangdi-tomb") a.photoCredit = "User-provided";
       if (city.id === "zhenjiang" && ["jinshan-temple", "beigu-mountain", "xijin-ferry", "zhenjiang-museum", "maoshan", "nanshan-zhenjiang"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "zhenjiang" && ["jiaoshan", "baohua-mountain", "vinegar-museum", "mifu-park"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "taizhou-js") a.photoCredit = "360 Images";
     });
   });
 })();
