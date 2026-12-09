@@ -368,12 +368,12 @@
       F("流亭猪蹄", "Liuting pig trotters", "Braised pig trotters with a sticky, savoury glaze.", "/uploads/real/qd-food-trotter-1.jpg", "360 Images"),
     ],
     luoyang: [
-      F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition."),
-      F("牛肉汤", "Beef soup", "A rich beef-bone broth served with flatbread for breakfast."),
-      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers."),
-      F("浆面条", "Jiang noodles", "Noodles in a tangy fermented bean-milk broth, a Luoyang comfort food.", "/uploads/real/bing-ly-jiang-3.jpg", "Bing Images"),
-      F("不翻汤", "Bofan soup", "A peppery soup with mung-bean pancake, tofu and vegetables.", "/uploads/real/bing-ly-bofan-1.jpg", "Bing Images"),
-      F("牡丹燕菜", "Peony yancai", "A banquet dish of shredded radish and broth shaped like a peony.", "/uploads/real/bing-ly-yan-1.jpg", "Bing Images"),
+      F("洛阳水席", "Luoyang water banquet", "A sequence of soupy dishes served one after another, a Tang-era tradition.", "/uploads/real/ly-food-banquet-1.jpg", "360 Images"),
+      F("牛肉汤", "Beef soup", "A rich beef-bone broth served with flatbread for breakfast.", "/uploads/real/ly-food-beef-1.jpg", "360 Images"),
+      F("牡丹饼", "Peony cake", "A flaky pastry inspired by Luoyang's peony flowers.", "/uploads/real/ly-food-peonycake-1.jpg", "360 Images"),
+      F("浆面条", "Jiang noodles", "Noodles in a tangy fermented bean-milk broth, a Luoyang comfort food.", "/uploads/real/ly-food-jiang-1.jpg", "360 Images"),
+      F("不翻汤", "Bofan soup", "A peppery soup with mung-bean pancake, tofu and vegetables.", "/uploads/real/ly-food-bofan-1.jpg", "360 Images"),
+      F("牡丹燕菜", "Peony yancai", "A banquet dish of shredded radish and broth shaped like a peony.", "/uploads/real/ly-food-yancai-1.jpg", "360 Images"),
     ],
     wuhan: [
       F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),

@@ -1485,19 +1485,74 @@
     "/uploads/real/qd-jimo-9.jpg", "/uploads/real/qd-jimo-10.jpg"
   ],
   "luoyang:longmen-grottoes": [
-    "/uploads/gallery/spot-b83fc3495bf00056.jpg",
-    "/uploads/gallery/spot-b4b077648368f8b2.jpg",
-    "/uploads/gallery/spot-4d9f6977e7b25dd0.jpg"
+    "/uploads/real/ly-longmen-1.jpg", "/uploads/real/ly-longmen-2.jpg",
+    "/uploads/real/ly-longmen-3.jpg", "/uploads/real/ly-longmen-4.jpg",
+    "/uploads/real/ly-longmen-5.jpg", "/uploads/real/ly-longmen-6.jpg",
+    "/uploads/real/ly-longmen-7.jpg", "/uploads/real/ly-longmen-8.jpg",
+    "/uploads/real/ly-longmen-9.jpg", "/uploads/real/ly-longmen-10.jpg"
   ],
   "luoyang:white-horse-temple": [
-    "/uploads/gallery/spot-b06eb9cbf46c7abb.jpg",
-    "/uploads/gallery/spot-691bd22bc7cf076b.jpg",
-    "/uploads/gallery/spot-fdee4f6da5b81bc4.jpg"
+    "/uploads/real/ly-whitehorse-1.jpg", "/uploads/real/ly-whitehorse-2.jpg",
+    "/uploads/real/ly-whitehorse-3.jpg", "/uploads/real/ly-whitehorse-4.jpg",
+    "/uploads/real/ly-whitehorse-5.jpg", "/uploads/real/ly-whitehorse-6.jpg",
+    "/uploads/real/ly-whitehorse-7.jpg", "/uploads/real/ly-whitehorse-8.jpg",
+    "/uploads/real/ly-whitehorse-9.jpg", "/uploads/real/ly-whitehorse-10.jpg"
   ],
   "luoyang:luoyang-old-town": [
-    "/uploads/gallery/city-luoyang-7d3565c1825d.jpg",
-    "/uploads/gallery/city-luoyang-c8ab5eecb740.jpg",
-    "/uploads/real/real-b6efde08046757b8.jpg"
+    "/uploads/real/ly-oldtown-1.jpg", "/uploads/real/ly-oldtown-2.jpg",
+    "/uploads/real/ly-oldtown-3.jpg", "/uploads/real/ly-oldtown-4.jpg",
+    "/uploads/real/ly-oldtown-5.jpg", "/uploads/real/ly-oldtown-6.jpg",
+    "/uploads/real/ly-oldtown-7.jpg", "/uploads/real/ly-oldtown-8.jpg",
+    "/uploads/real/ly-oldtown-9.jpg", "/uploads/real/ly-oldtown-10.jpg"
+  ],
+  "luoyang:luoyang-museum": [
+    "/uploads/real/ly-museum-1.jpg", "/uploads/real/ly-museum-2.jpg",
+    "/uploads/real/ly-museum-3.jpg", "/uploads/real/ly-museum-4.jpg",
+    "/uploads/real/ly-museum-5.jpg", "/uploads/real/ly-museum-6.jpg",
+    "/uploads/real/ly-museum-7.jpg", "/uploads/real/ly-museum-8.jpg",
+    "/uploads/real/ly-museum-9.jpg", "/uploads/real/ly-museum-10.jpg"
+  ],
+  "luoyang:guanlin": [
+    "/uploads/real/ly-guanlin-1.jpg", "/uploads/real/ly-guanlin-2.jpg",
+    "/uploads/real/ly-guanlin-3.jpg", "/uploads/real/ly-guanlin-4.jpg",
+    "/uploads/real/ly-guanlin-5.jpg", "/uploads/real/ly-guanlin-6.jpg",
+    "/uploads/real/ly-guanlin-7.jpg", "/uploads/real/ly-guanlin-8.jpg",
+    "/uploads/real/ly-guanlin-9.jpg", "/uploads/real/ly-guanlin-10.jpg"
+  ],
+  "luoyang:yingtianmen": [
+    "/uploads/real/ly-yingtian-1.jpg", "/uploads/real/ly-yingtian-2.jpg",
+    "/uploads/real/ly-yingtian-3.jpg", "/uploads/real/ly-yingtian-4.jpg",
+    "/uploads/real/ly-yingtian-5.jpg", "/uploads/real/ly-yingtian-6.jpg",
+    "/uploads/real/ly-yingtian-7.jpg", "/uploads/real/ly-yingtian-8.jpg",
+    "/uploads/real/ly-yingtian-9.jpg", "/uploads/real/ly-yingtian-10.jpg"
+  ],
+  "luoyang:mingtang-tiantang": [
+    "/uploads/real/ly-mingtang-1.jpg", "/uploads/real/ly-mingtang-2.jpg",
+    "/uploads/real/ly-mingtang-3.jpg", "/uploads/real/ly-mingtang-4.jpg",
+    "/uploads/real/ly-mingtang-5.jpg", "/uploads/real/ly-mingtang-6.jpg",
+    "/uploads/real/ly-mingtang-7.jpg", "/uploads/real/ly-mingtang-8.jpg",
+    "/uploads/real/ly-mingtang-9.jpg", "/uploads/real/ly-mingtang-10.jpg"
+  ],
+  "luoyang:lijingmen": [
+    "/uploads/real/ly-lijing-1.jpg", "/uploads/real/ly-lijing-2.jpg",
+    "/uploads/real/ly-lijing-3.jpg", "/uploads/real/ly-lijing-4.jpg",
+    "/uploads/real/ly-lijing-5.jpg", "/uploads/real/ly-lijing-6.jpg",
+    "/uploads/real/ly-lijing-7.jpg", "/uploads/real/ly-lijing-8.jpg",
+    "/uploads/real/ly-lijing-9.jpg", "/uploads/real/ly-lijing-10.jpg"
+  ],
+  "luoyang:luoyi-old-town": [
+    "/uploads/real/ly-luoyi-1.jpg", "/uploads/real/ly-luoyi-2.jpg",
+    "/uploads/real/ly-luoyi-3.jpg", "/uploads/real/ly-luoyi-4.jpg",
+    "/uploads/real/ly-luoyi-5.jpg", "/uploads/real/ly-luoyi-6.jpg",
+    "/uploads/real/ly-luoyi-7.jpg", "/uploads/real/ly-luoyi-8.jpg",
+    "/uploads/real/ly-luoyi-9.jpg", "/uploads/real/ly-luoyi-10.jpg"
+  ],
+  "luoyang:laojunshan": [
+    "/uploads/real/ly-laojun-1.jpg", "/uploads/real/ly-laojun-2.jpg",
+    "/uploads/real/ly-laojun-3.jpg", "/uploads/real/ly-laojun-4.jpg",
+    "/uploads/real/ly-laojun-5.jpg", "/uploads/real/ly-laojun-6.jpg",
+    "/uploads/real/ly-laojun-7.jpg", "/uploads/real/ly-laojun-8.jpg",
+    "/uploads/real/ly-laojun-9.jpg", "/uploads/real/ly-laojun-10.jpg"
   ],
   "wuhan:yellow-crane-tower": [
     "/uploads/gallery/spot-ac65ac385d407a76.jpg",
@@ -2237,6 +2292,8 @@
       if (city.id === "xiamen" && ["xiamen-botanical-garden", "hulishan-fort", "xiamen-garden-expo", "fangte-xiamen"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "qingdao" && ["zhanqiao-pier", "badaguan", "tsingtao-brewery", "laoshan", "qingdao-underwater-world", "jinshatan-qingdao", "jimo-ancient-town"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "qingdao" && ["st-michaels-cathedral", "qingdao-olympic-sailing", "xiaoyushan"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "luoyang" && ["longmen-grottoes", "white-horse-temple", "luoyang-museum", "guanlin", "yingtianmen", "lijingmen", "luoyi-old-town", "laojunshan"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "luoyang" && ["luoyang-old-town", "mingtang-tiantang"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
