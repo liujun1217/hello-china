@@ -491,6 +491,12 @@
     "/uploads/real/shaobo-7.jpg", "/uploads/real/shaobo-8.jpg",
     "/uploads/real/shaobo-9.jpg"
   ],
+  "yangzhou:sui-yangdi-tomb": [
+    "/uploads/real/sui-yangdi-1.jpg", "/uploads/real/sui-yangdi-2.jpg",
+    "/uploads/real/sui-yangdi-3.jpg", "/uploads/real/sui-yangdi-4.jpg",
+    "/uploads/real/sui-yangdi-5.jpg", "/uploads/real/sui-yangdi-6.jpg",
+    "/uploads/real/sui-yangdi-7.jpg", "/uploads/real/sui-yangdi-8.jpg"
+  ],
   "zhenjiang:jinshan-temple": [
     "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
     "/uploads/real/real-d99c95c9cb3f7194.jpg",
@@ -913,6 +919,7 @@
       if (city.id === "yangzhou" && a.id === "yangzhou-museum") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "zhuyu-bay") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "shaobo-ancient-town") a.photoCredit = "User-provided";
+      if (city.id === "yangzhou" && a.id === "sui-yangdi-tomb") a.photoCredit = "User-provided";
     });
   });
 })();
