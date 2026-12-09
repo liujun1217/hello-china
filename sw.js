@@ -1,5 +1,5 @@
 /* 你好中国 · Hello China — offline cache */
-const CACHE = "hello-china-v169";
+const CACHE = "hello-china-v170";
 const ASSETS = [
   "./",
   "./index.html",

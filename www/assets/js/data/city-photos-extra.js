@@ -1555,19 +1555,74 @@
     "/uploads/real/ly-laojun-9.jpg", "/uploads/real/ly-laojun-10.jpg"
   ],
   "wuhan:yellow-crane-tower": [
-    "/uploads/gallery/spot-ac65ac385d407a76.jpg",
-    "/uploads/gallery/spot-0baabf14ed343e20.jpg",
-    "/uploads/gallery/spot-14ccd8c5c6d7cd4d.jpg"
+    "/uploads/real/wh-yellow-1.jpg", "/uploads/real/wh-yellow-2.jpg",
+    "/uploads/real/wh-yellow-3.jpg", "/uploads/real/wh-yellow-4.jpg",
+    "/uploads/real/wh-yellow-5.jpg", "/uploads/real/wh-yellow-6.jpg",
+    "/uploads/real/wh-yellow-7.jpg", "/uploads/real/wh-yellow-8.jpg",
+    "/uploads/real/wh-yellow-9.jpg", "/uploads/real/wh-yellow-10.jpg"
   ],
   "wuhan:hubei-museum": [
-    "/uploads/gallery/spot-8844f013dad86dde.jpg",
-    "/uploads/gallery/spot-a5711f490539ab66.jpg",
-    "/uploads/gallery/spot-1fc8f241da76b781.jpg"
+    "/uploads/real/wh-museum-1.jpg", "/uploads/real/wh-museum-2.jpg",
+    "/uploads/real/wh-museum-3.jpg", "/uploads/real/wh-museum-4.jpg",
+    "/uploads/real/wh-museum-5.jpg", "/uploads/real/wh-museum-6.jpg",
+    "/uploads/real/wh-museum-7.jpg", "/uploads/real/wh-museum-8.jpg",
+    "/uploads/real/wh-museum-9.jpg", "/uploads/real/wh-museum-10.jpg"
   ],
   "wuhan:east-lake": [
-    "/uploads/real/real-f0996196cb6ff987.jpg",
-    "/uploads/city-xian-cover.jpg",
-    "/uploads/city-chengdu-cover.jpg"
+    "/uploads/real/wh-eastlake-1.jpg", "/uploads/real/wh-eastlake-2.jpg",
+    "/uploads/real/wh-eastlake-3.jpg", "/uploads/real/wh-eastlake-4.jpg",
+    "/uploads/real/wh-eastlake-5.jpg", "/uploads/real/wh-eastlake-6.jpg",
+    "/uploads/real/wh-eastlake-7.jpg", "/uploads/real/wh-eastlake-8.jpg",
+    "/uploads/real/wh-eastlake-9.jpg", "/uploads/real/wh-eastlake-10.jpg"
+  ],
+  "wuhan:wuhan-yangtze-bridge": [
+    "/uploads/real/wh-bridge-1.jpg", "/uploads/real/wh-bridge-2.jpg",
+    "/uploads/real/wh-bridge-3.jpg", "/uploads/real/wh-bridge-4.jpg",
+    "/uploads/real/wh-bridge-5.jpg", "/uploads/real/wh-bridge-6.jpg",
+    "/uploads/real/wh-bridge-7.jpg", "/uploads/real/wh-bridge-8.jpg",
+    "/uploads/real/wh-bridge-9.jpg", "/uploads/real/wh-bridge-10.jpg"
+  ],
+  "wuhan:tanhualin": [
+    "/uploads/real/wh-tanhualin-1.jpg", "/uploads/real/wh-tanhualin-2.jpg",
+    "/uploads/real/wh-tanhualin-3.jpg", "/uploads/real/wh-tanhualin-4.jpg",
+    "/uploads/real/wh-tanhualin-5.jpg", "/uploads/real/wh-tanhualin-6.jpg",
+    "/uploads/real/wh-tanhualin-7.jpg", "/uploads/real/wh-tanhualin-8.jpg",
+    "/uploads/real/wh-tanhualin-9.jpg", "/uploads/real/wh-tanhualin-10.jpg"
+  ],
+  "wuhan:wuhan-university": [
+    "/uploads/real/wh-university-1.jpg", "/uploads/real/wh-university-2.jpg",
+    "/uploads/real/wh-university-3.jpg", "/uploads/real/wh-university-4.jpg",
+    "/uploads/real/wh-university-5.jpg", "/uploads/real/wh-university-6.jpg",
+    "/uploads/real/wh-university-7.jpg", "/uploads/real/wh-university-8.jpg",
+    "/uploads/real/wh-university-9.jpg", "/uploads/real/wh-university-10.jpg"
+  ],
+  "wuhan:hubu-alley": [
+    "/uploads/real/wh-hubu-1.jpg", "/uploads/real/wh-hubu-2.jpg",
+    "/uploads/real/wh-hubu-3.jpg", "/uploads/real/wh-hubu-4.jpg",
+    "/uploads/real/wh-hubu-5.jpg", "/uploads/real/wh-hubu-6.jpg",
+    "/uploads/real/wh-hubu-7.jpg", "/uploads/real/wh-hubu-8.jpg",
+    "/uploads/real/wh-hubu-9.jpg", "/uploads/real/wh-hubu-10.jpg"
+  ],
+  "wuhan:qingchuan-pavilion": [
+    "/uploads/real/wh-qingchuan-1.jpg", "/uploads/real/wh-qingchuan-2.jpg",
+    "/uploads/real/wh-qingchuan-3.jpg", "/uploads/real/wh-qingchuan-4.jpg",
+    "/uploads/real/wh-qingchuan-5.jpg", "/uploads/real/wh-qingchuan-6.jpg",
+    "/uploads/real/wh-qingchuan-7.jpg", "/uploads/real/wh-qingchuan-8.jpg",
+    "/uploads/real/wh-qingchuan-9.jpg", "/uploads/real/wh-qingchuan-10.jpg"
+  ],
+  "wuhan:guqin-terrace": [
+    "/uploads/real/wh-guqin-1.jpg", "/uploads/real/wh-guqin-2.jpg",
+    "/uploads/real/wh-guqin-3.jpg", "/uploads/real/wh-guqin-4.jpg",
+    "/uploads/real/wh-guqin-5.jpg", "/uploads/real/wh-guqin-6.jpg",
+    "/uploads/real/wh-guqin-7.jpg", "/uploads/real/wh-guqin-8.jpg",
+    "/uploads/real/wh-guqin-9.jpg", "/uploads/real/wh-guqin-10.jpg"
+  ],
+  "wuhan:hankou-riverside": [
+    "/uploads/real/wh-hankou-1.jpg", "/uploads/real/wh-hankou-2.jpg",
+    "/uploads/real/wh-hankou-3.jpg", "/uploads/real/wh-hankou-4.jpg",
+    "/uploads/real/wh-hankou-5.jpg", "/uploads/real/wh-hankou-6.jpg",
+    "/uploads/real/wh-hankou-7.jpg", "/uploads/real/wh-hankou-8.jpg",
+    "/uploads/real/wh-hankou-9.jpg", "/uploads/real/wh-hankou-10.jpg"
   ],
   "zhangjiajie:zhangjiajie-forest-park": [
     "/uploads/real/zjj-forest-1.jpg", "/uploads/real/zjj-forest-2.jpg",
@@ -2294,6 +2349,8 @@
       if (city.id === "qingdao" && ["st-michaels-cathedral", "qingdao-olympic-sailing", "xiaoyushan"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "luoyang" && ["longmen-grottoes", "white-horse-temple", "luoyang-museum", "guanlin", "yingtianmen", "lijingmen", "luoyi-old-town", "laojunshan"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "luoyang" && ["luoyang-old-town", "mingtang-tiantang"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "wuhan" && ["yellow-crane-tower", "hubei-museum", "east-lake", "wuhan-yangtze-bridge", "tanhualin", "wuhan-university", "qingchuan-pavilion", "guqin-terrace", "hankou-riverside"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "wuhan" && a.id === "hubu-alley") a.photoCredit = "360 Images";
     });
   });
 })();

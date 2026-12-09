@@ -376,12 +376,12 @@
       F("牡丹燕菜", "Peony yancai", "A banquet dish of shredded radish and broth shaped like a peony.", "/uploads/real/ly-food-yancai-1.jpg", "360 Images"),
     ],
     wuhan: [
-      F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon."),
-      F("豆皮", "Doupi", "A crisp rice-and-egg wrapper filled with glutinous rice and pork."),
-      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack."),
-      F("排骨藕汤", "Pork-rib lotus-root soup", "A milky, slow-cooked soup of pork ribs and lotus root.", "/uploads/real/bing-wh-soup-3.jpg", "Bing Images"),
-      F("武昌鱼", "Wuchang fish", "Freshwater bream steamed or braised with chilli and ginger.", "/uploads/real/bing-wh-fish-1.jpg", "Bing Images"),
-      F("面窝", "Mianwo", "A crisp, savoury rice-flour ring, a Wuhan breakfast favourite.", "/uploads/real/bing-wh-mianwo-1.jpg", "Bing Images"),
+      F("热干面", "Hot dry noodles", "Sesame-coated noodles with pickles and chilli, Wuhan's breakfast icon.", "/uploads/real/wh-food-hotdry-1.jpg", "360 Images"),
+      F("豆皮", "Doupi", "A crisp rice-and-egg wrapper filled with glutinous rice and pork.", "/uploads/real/wh-food-doupi-1.jpg", "360 Images"),
+      F("鸭脖", "Duck neck", "Spicy braised duck neck, a popular beer snack.", "/uploads/real/wh-food-duckneck-1.jpg", "360 Images"),
+      F("排骨藕汤", "Pork-rib lotus-root soup", "A milky, slow-cooked soup of pork ribs and lotus root.", "/uploads/real/wh-food-soup-1.jpg", "360 Images"),
+      F("武昌鱼", "Wuchang fish", "Freshwater bream steamed or braised with chilli and ginger.", "/uploads/real/wh-food-fish-1.jpg", "360 Images"),
+      F("面窝", "Mianwo", "A crisp, savoury rice-flour ring, a Wuhan breakfast favourite.", "/uploads/real/wh-food-mianwo-1.jpg", "360 Images"),
     ],
     zhangjiajie: [
       F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli.", "/uploads/real/zjj-food-sand-1.jpg", "360 Images"),
