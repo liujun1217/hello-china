@@ -708,19 +708,81 @@
     "/uploads/real/sq-chengzi-9.jpg", "/uploads/real/sq-chengzi-10.jpg"
   ],
   "tianjin:tianjin-eye": [
-    "/uploads/gallery/spot-ee06a32e2c5964e1.jpg",
-    "/uploads/gallery/city-tianjin-24b32a649616.jpg",
-    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg"
+    "/uploads/real/tj-eye-1.jpg", "/uploads/real/tj-eye-2.jpg",
+    "/uploads/real/tj-eye-3.jpg", "/uploads/real/tj-eye-4.jpg",
+    "/uploads/real/tj-eye-5.jpg", "/uploads/real/tj-eye-6.jpg",
+    "/uploads/real/tj-eye-7.jpg", "/uploads/real/tj-eye-8.jpg",
+    "/uploads/real/tj-eye-9.jpg", "/uploads/real/tj-eye-10.jpg"
   ],
   "tianjin:italian-style-town": [
-    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg",
-    "/uploads/gallery/city-tianjin-ea27a60bc02b.jpg",
-    "/uploads/gallery/city-tianjin-24b32a649616.jpg"
+    "/uploads/real/tj-italian-1.jpg", "/uploads/real/tj-italian-2.jpg",
+    "/uploads/real/tj-italian-3.jpg", "/uploads/real/tj-italian-4.jpg",
+    "/uploads/real/tj-italian-5.jpg", "/uploads/real/tj-italian-6.jpg",
+    "/uploads/real/tj-italian-7.jpg", "/uploads/real/tj-italian-8.jpg",
+    "/uploads/real/tj-italian-9.jpg", "/uploads/real/tj-italian-10.jpg"
   ],
   "tianjin:five-great-avenues": [
-    "/uploads/gallery/city-tianjin-ea27a60bc02b.jpg",
-    "/uploads/gallery/city-tianjin-24b32a649616.jpg",
-    "/uploads/gallery/city-tianjin-28b54e07c0c8.jpg"
+    "/uploads/real/tj-wudadao-1.jpg", "/uploads/real/tj-wudadao-2.jpg",
+    "/uploads/real/tj-wudadao-3.jpg", "/uploads/real/tj-wudadao-4.jpg",
+    "/uploads/real/tj-wudadao-5.jpg", "/uploads/real/tj-wudadao-6.jpg",
+    "/uploads/real/tj-wudadao-7.jpg", "/uploads/real/tj-wudadao-8.jpg",
+    "/uploads/real/tj-wudadao-9.jpg", "/uploads/real/tj-wudadao-10.jpg"
+  ],
+  "tianjin:porcelain-house": [
+    "/uploads/real/tj-porcelain-1.jpg", "/uploads/real/tj-porcelain-2.jpg",
+    "/uploads/real/tj-porcelain-3.jpg", "/uploads/real/tj-porcelain-4.jpg",
+    "/uploads/real/tj-porcelain-5.jpg", "/uploads/real/tj-porcelain-6.jpg",
+    "/uploads/real/tj-porcelain-7.jpg", "/uploads/real/tj-porcelain-8.jpg",
+    "/uploads/real/tj-porcelain-9.jpg", "/uploads/real/tj-porcelain-10.jpg"
+  ],
+  "tianjin:ancient-culture-street": [
+    "/uploads/real/tj-guwenhua-1.jpg", "/uploads/real/tj-guwenhua-2.jpg",
+    "/uploads/real/tj-guwenhua-3.jpg", "/uploads/real/tj-guwenhua-4.jpg",
+    "/uploads/real/tj-guwenhua-5.jpg", "/uploads/real/tj-guwenhua-6.jpg",
+    "/uploads/real/tj-guwenhua-7.jpg", "/uploads/real/tj-guwenhua-8.jpg",
+    "/uploads/real/tj-guwenhua-9.jpg", "/uploads/real/tj-guwenhua-10.jpg"
+  ],
+  "tianjin:tianjin-museum": [
+    "/uploads/real/tj-tjmuseum-1.jpg", "/uploads/real/tj-tjmuseum-2.jpg",
+    "/uploads/real/tj-tjmuseum-3.jpg", "/uploads/real/tj-tjmuseum-4.jpg",
+    "/uploads/real/tj-tjmuseum-5.jpg", "/uploads/real/tj-tjmuseum-6.jpg",
+    "/uploads/real/tj-tjmuseum-7.jpg", "/uploads/real/tj-tjmuseum-8.jpg",
+    "/uploads/real/tj-tjmuseum-9.jpg", "/uploads/real/tj-tjmuseum-10.jpg"
+  ],
+  "tianjin:panshan": [
+    "/uploads/real/tj-panshan-1.jpg", "/uploads/real/tj-panshan-2.jpg",
+    "/uploads/real/tj-panshan-3.jpg", "/uploads/real/tj-panshan-4.jpg",
+    "/uploads/real/tj-panshan-5.jpg", "/uploads/real/tj-panshan-6.jpg",
+    "/uploads/real/tj-panshan-7.jpg", "/uploads/real/tj-panshan-8.jpg",
+    "/uploads/real/tj-panshan-9.jpg", "/uploads/real/tj-panshan-10.jpg"
+  ],
+  "tianjin:huangyaguan": [
+    "/uploads/real/tj-huangyaguan-1.jpg", "/uploads/real/tj-huangyaguan-2.jpg",
+    "/uploads/real/tj-huangyaguan-3.jpg", "/uploads/real/tj-huangyaguan-4.jpg",
+    "/uploads/real/tj-huangyaguan-5.jpg", "/uploads/real/tj-huangyaguan-6.jpg",
+    "/uploads/real/tj-huangyaguan-7.jpg", "/uploads/real/tj-huangyaguan-8.jpg",
+    "/uploads/real/tj-huangyaguan-9.jpg", "/uploads/real/tj-huangyaguan-10.jpg"
+  ],
+  "tianjin:national-maritime-museum": [
+    "/uploads/real/tj-maritime-1.jpg", "/uploads/real/tj-maritime-2.jpg",
+    "/uploads/real/tj-maritime-3.jpg", "/uploads/real/tj-maritime-4.jpg",
+    "/uploads/real/tj-maritime-5.jpg", "/uploads/real/tj-maritime-6.jpg",
+    "/uploads/real/tj-maritime-7.jpg", "/uploads/real/tj-maritime-8.jpg",
+    "/uploads/real/tj-maritime-9.jpg", "/uploads/real/tj-maritime-10.jpg"
+  ],
+  "tianjin:yangliuqing": [
+    "/uploads/real/tj-yangliuqing-1.jpg", "/uploads/real/tj-yangliuqing-2.jpg",
+    "/uploads/real/tj-yangliuqing-3.jpg", "/uploads/real/tj-yangliuqing-4.jpg",
+    "/uploads/real/tj-yangliuqing-5.jpg", "/uploads/real/tj-yangliuqing-6.jpg",
+    "/uploads/real/tj-yangliuqing-7.jpg", "/uploads/real/tj-yangliuqing-8.jpg",
+    "/uploads/real/tj-yangliuqing-9.jpg", "/uploads/real/tj-yangliuqing-10.jpg"
+  ],
+  "tianjin:binhai-library": [
+    "/uploads/real/tj-binhai-1.jpg", "/uploads/real/tj-binhai-2.jpg",
+    "/uploads/real/tj-binhai-3.jpg", "/uploads/real/tj-binhai-4.jpg",
+    "/uploads/real/tj-binhai-5.jpg", "/uploads/real/tj-binhai-6.jpg",
+    "/uploads/real/tj-binhai-7.jpg", "/uploads/real/tj-binhai-8.jpg",
+    "/uploads/real/tj-binhai-9.jpg", "/uploads/real/tj-binhai-10.jpg"
   ],
   "shijiazhuang:zhaozhou-bridge": [
     "/uploads/gallery/city-shijiazhuang-62786e6f04ac.jpg",
@@ -1089,6 +1151,8 @@
       if (city.id === "zhenjiang" && ["jiaoshan", "baohua-mountain", "vinegar-museum", "mifu-park"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "taizhou-js") a.photoCredit = "360 Images";
       if (city.id === "suqian") a.photoCredit = "360 Images";
+      if (city.id === "tianjin" && ["tianjin-eye", "five-great-avenues", "ancient-culture-street", "tianjin-museum"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "tianjin" && ["italian-style-town", "porcelain-house", "panshan", "huangyaguan", "national-maritime-museum", "yangliuqing", "binhai-library"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
