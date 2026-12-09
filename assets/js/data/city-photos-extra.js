@@ -498,19 +498,74 @@
     "/uploads/real/sui-yangdi-7.jpg", "/uploads/real/sui-yangdi-8.jpg"
   ],
   "zhenjiang:jinshan-temple": [
-    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
-    "/uploads/real/real-d99c95c9cb3f7194.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/zj-jinshan-1.jpg", "/uploads/real/zj-jinshan-2.jpg",
+    "/uploads/real/zj-jinshan-3.jpg", "/uploads/real/zj-jinshan-4.jpg",
+    "/uploads/real/zj-jinshan-5.jpg", "/uploads/real/zj-jinshan-6.jpg",
+    "/uploads/real/zj-jinshan-7.jpg", "/uploads/real/zj-jinshan-8.jpg",
+    "/uploads/real/zj-jinshan-9.jpg", "/uploads/real/zj-jinshan-10.jpg"
   ],
   "zhenjiang:beigu-mountain": [
-    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
-    "/uploads/real/real-d99c95c9cb3f7194.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/zj-beigu-1.jpg", "/uploads/real/zj-beigu-2.jpg",
+    "/uploads/real/zj-beigu-3.jpg", "/uploads/real/zj-beigu-4.jpg",
+    "/uploads/real/zj-beigu-5.jpg", "/uploads/real/zj-beigu-6.jpg",
+    "/uploads/real/zj-beigu-7.jpg", "/uploads/real/zj-beigu-8.jpg",
+    "/uploads/real/zj-beigu-9.jpg", "/uploads/real/zj-beigu-10.jpg"
   ],
   "zhenjiang:xijin-ferry": [
-    "/uploads/gallery/city-zhenjiang-85e3100ed4bc.jpg",
-    "/uploads/real/real-d99c95c9cb3f7194.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/zj-xijin-1.jpg", "/uploads/real/zj-xijin-2.jpg",
+    "/uploads/real/zj-xijin-3.jpg", "/uploads/real/zj-xijin-4.jpg",
+    "/uploads/real/zj-xijin-5.jpg", "/uploads/real/zj-xijin-6.jpg",
+    "/uploads/real/zj-xijin-7.jpg", "/uploads/real/zj-xijin-8.jpg",
+    "/uploads/real/zj-xijin-9.jpg", "/uploads/real/zj-xijin-10.jpg"
+  ],
+  "zhenjiang:zhenjiang-museum": [
+    "/uploads/real/zj-museum-1.jpg", "/uploads/real/zj-museum-2.jpg",
+    "/uploads/real/zj-museum-3.jpg", "/uploads/real/zj-museum-4.jpg",
+    "/uploads/real/zj-museum-5.jpg", "/uploads/real/zj-museum-6.jpg",
+    "/uploads/real/zj-museum-7.jpg", "/uploads/real/zj-museum-8.jpg",
+    "/uploads/real/zj-museum-9.jpg", "/uploads/real/zj-museum-10.jpg"
+  ],
+  "zhenjiang:maoshan": [
+    "/uploads/real/zj-maoshan-1.jpg", "/uploads/real/zj-maoshan-2.jpg",
+    "/uploads/real/zj-maoshan-3.jpg", "/uploads/real/zj-maoshan-4.jpg",
+    "/uploads/real/zj-maoshan-5.jpg", "/uploads/real/zj-maoshan-6.jpg",
+    "/uploads/real/zj-maoshan-7.jpg", "/uploads/real/zj-maoshan-8.jpg",
+    "/uploads/real/zj-maoshan-9.jpg", "/uploads/real/zj-maoshan-10.jpg"
+  ],
+  "zhenjiang:jiaoshan": [
+    "/uploads/real/zj-jiaoshan-1.jpg", "/uploads/real/zj-jiaoshan-2.jpg",
+    "/uploads/real/zj-jiaoshan-3.jpg", "/uploads/real/zj-jiaoshan-4.jpg",
+    "/uploads/real/zj-jiaoshan-5.jpg", "/uploads/real/zj-jiaoshan-6.jpg",
+    "/uploads/real/zj-jiaoshan-7.jpg", "/uploads/real/zj-jiaoshan-8.jpg",
+    "/uploads/real/zj-jiaoshan-9.jpg", "/uploads/real/zj-jiaoshan-10.jpg"
+  ],
+  "zhenjiang:baohua-mountain": [
+    "/uploads/real/zj-baohua-1.jpg", "/uploads/real/zj-baohua-2.jpg",
+    "/uploads/real/zj-baohua-3.jpg", "/uploads/real/zj-baohua-4.jpg",
+    "/uploads/real/zj-baohua-5.jpg", "/uploads/real/zj-baohua-6.jpg",
+    "/uploads/real/zj-baohua-7.jpg", "/uploads/real/zj-baohua-8.jpg",
+    "/uploads/real/zj-baohua-9.jpg", "/uploads/real/zj-baohua-10.jpg"
+  ],
+  "zhenjiang:nanshan-zhenjiang": [
+    "/uploads/real/zj-nanshan-1.jpg", "/uploads/real/zj-nanshan-2.jpg",
+    "/uploads/real/zj-nanshan-3.jpg", "/uploads/real/zj-nanshan-4.jpg",
+    "/uploads/real/zj-nanshan-5.jpg", "/uploads/real/zj-nanshan-6.jpg",
+    "/uploads/real/zj-nanshan-7.jpg", "/uploads/real/zj-nanshan-8.jpg",
+    "/uploads/real/zj-nanshan-9.jpg", "/uploads/real/zj-nanshan-10.jpg"
+  ],
+  "zhenjiang:vinegar-museum": [
+    "/uploads/real/zj-vinegar-1.jpg", "/uploads/real/zj-vinegar-2.jpg",
+    "/uploads/real/zj-vinegar-3.jpg", "/uploads/real/zj-vinegar-4.jpg",
+    "/uploads/real/zj-vinegar-5.jpg", "/uploads/real/zj-vinegar-6.jpg",
+    "/uploads/real/zj-vinegar-7.jpg", "/uploads/real/zj-vinegar-8.jpg",
+    "/uploads/real/zj-vinegar-9.jpg", "/uploads/real/zj-vinegar-10.jpg"
+  ],
+  "zhenjiang:mifu-park": [
+    "/uploads/real/zj-mifu-1.jpg", "/uploads/real/zj-mifu-2.jpg",
+    "/uploads/real/zj-mifu-3.jpg", "/uploads/real/zj-mifu-4.jpg",
+    "/uploads/real/zj-mifu-5.jpg", "/uploads/real/zj-mifu-6.jpg",
+    "/uploads/real/zj-mifu-7.jpg", "/uploads/real/zj-mifu-8.jpg",
+    "/uploads/real/zj-mifu-9.jpg", "/uploads/real/zj-mifu-10.jpg"
   ],
   "taizhou-js:fengcheng-river": [
     "/uploads/city-beijing-cover.jpg",
@@ -920,6 +975,8 @@
       if (city.id === "yangzhou" && a.id === "zhuyu-bay") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "shaobo-ancient-town") a.photoCredit = "User-provided";
       if (city.id === "yangzhou" && a.id === "sui-yangdi-tomb") a.photoCredit = "User-provided";
+      if (city.id === "zhenjiang" && ["jinshan-temple", "beigu-mountain", "xijin-ferry", "zhenjiang-museum", "maoshan", "nanshan-zhenjiang"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "zhenjiang" && ["jiaoshan", "baohua-mountain", "vinegar-museum", "mifu-park"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
