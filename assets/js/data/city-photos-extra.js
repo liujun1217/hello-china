@@ -1295,19 +1295,74 @@
     "/uploads/city-chengdu-cover.jpg"
   ],
   "zhangjiajie:zhangjiajie-forest-park": [
-    "/uploads/gallery/spot-30d8f3ea20812f2e.jpg",
-    "/uploads/gallery/spot-d42846f3c90c8043.jpg",
-    "/uploads/gallery/spot-77dc7513fc2efee2.jpg"
+    "/uploads/real/zjj-forest-1.jpg", "/uploads/real/zjj-forest-2.jpg",
+    "/uploads/real/zjj-forest-3.jpg", "/uploads/real/zjj-forest-4.jpg",
+    "/uploads/real/zjj-forest-5.jpg", "/uploads/real/zjj-forest-6.jpg",
+    "/uploads/real/zjj-forest-7.jpg", "/uploads/real/zjj-forest-8.jpg",
+    "/uploads/real/zjj-forest-9.jpg", "/uploads/real/zjj-forest-10.jpg"
   ],
   "zhangjiajie:tianmen-mountain": [
-    "/uploads/gallery/spot-747abfa44b751ba0.jpg",
-    "/uploads/gallery/spot-d01ff4eb2b990bd0.jpg",
-    "/uploads/gallery/spot-f2df63d9176c965f.jpg"
+    "/uploads/real/zjj-tianmen-1.jpg", "/uploads/real/zjj-tianmen-2.jpg",
+    "/uploads/real/zjj-tianmen-3.jpg", "/uploads/real/zjj-tianmen-4.jpg",
+    "/uploads/real/zjj-tianmen-5.jpg", "/uploads/real/zjj-tianmen-6.jpg",
+    "/uploads/real/zjj-tianmen-7.jpg", "/uploads/real/zjj-tianmen-8.jpg",
+    "/uploads/real/zjj-tianmen-9.jpg", "/uploads/real/zjj-tianmen-10.jpg"
   ],
   "zhangjiajie:glass-bridge": [
-    "/uploads/gallery/city-zhangjiajie-1399bd1d5062.jpg",
-    "/uploads/gallery/city-zhangjiajie-8ee07749420d.jpg",
-    "/uploads/real/real-77dc7513fc2efee2.jpg"
+    "/uploads/real/zjj-glass-1.jpg", "/uploads/real/zjj-glass-2.jpg",
+    "/uploads/real/zjj-glass-3.jpg", "/uploads/real/zjj-glass-4.jpg",
+    "/uploads/real/zjj-glass-5.jpg", "/uploads/real/zjj-glass-6.jpg",
+    "/uploads/real/zjj-glass-7.jpg", "/uploads/real/zjj-glass-8.jpg",
+    "/uploads/real/zjj-glass-9.jpg", "/uploads/real/zjj-glass-10.jpg"
+  ],
+  "zhangjiajie:fenghuang-ancient-town": [
+    "/uploads/real/zjj-fenghuang-1.jpg", "/uploads/real/zjj-fenghuang-2.jpg",
+    "/uploads/real/zjj-fenghuang-3.jpg", "/uploads/real/zjj-fenghuang-4.jpg",
+    "/uploads/real/zjj-fenghuang-5.jpg", "/uploads/real/zjj-fenghuang-6.jpg",
+    "/uploads/real/zjj-fenghuang-7.jpg", "/uploads/real/zjj-fenghuang-8.jpg",
+    "/uploads/real/zjj-fenghuang-9.jpg", "/uploads/real/zjj-fenghuang-10.jpg"
+  ],
+  "zhangjiajie:baofeng-lake": [
+    "/uploads/real/zjj-baofeng-1.jpg", "/uploads/real/zjj-baofeng-2.jpg",
+    "/uploads/real/zjj-baofeng-3.jpg", "/uploads/real/zjj-baofeng-4.jpg",
+    "/uploads/real/zjj-baofeng-5.jpg", "/uploads/real/zjj-baofeng-6.jpg",
+    "/uploads/real/zjj-baofeng-7.jpg", "/uploads/real/zjj-baofeng-8.jpg",
+    "/uploads/real/zjj-baofeng-9.jpg", "/uploads/real/zjj-baofeng-10.jpg"
+  ],
+  "zhangjiajie:yuanjiajie": [
+    "/uploads/real/zjj-yuanjiajie-1.jpg", "/uploads/real/zjj-yuanjiajie-2.jpg",
+    "/uploads/real/zjj-yuanjiajie-3.jpg", "/uploads/real/zjj-yuanjiajie-4.jpg",
+    "/uploads/real/zjj-yuanjiajie-5.jpg", "/uploads/real/zjj-yuanjiajie-6.jpg",
+    "/uploads/real/zjj-yuanjiajie-7.jpg", "/uploads/real/zjj-yuanjiajie-8.jpg",
+    "/uploads/real/zjj-yuanjiajie-9.jpg", "/uploads/real/zjj-yuanjiajie-10.jpg"
+  ],
+  "zhangjiajie:tianzi-mountain": [
+    "/uploads/real/zjj-tianzi-1.jpg", "/uploads/real/zjj-tianzi-2.jpg",
+    "/uploads/real/zjj-tianzi-3.jpg", "/uploads/real/zjj-tianzi-4.jpg",
+    "/uploads/real/zjj-tianzi-5.jpg", "/uploads/real/zjj-tianzi-6.jpg",
+    "/uploads/real/zjj-tianzi-7.jpg", "/uploads/real/zjj-tianzi-8.jpg",
+    "/uploads/real/zjj-tianzi-9.jpg", "/uploads/real/zjj-tianzi-10.jpg"
+  ],
+  "zhangjiajie:jinbian-stream": [
+    "/uploads/real/zjj-jinbian-1.jpg", "/uploads/real/zjj-jinbian-2.jpg",
+    "/uploads/real/zjj-jinbian-3.jpg", "/uploads/real/zjj-jinbian-4.jpg",
+    "/uploads/real/zjj-jinbian-5.jpg", "/uploads/real/zjj-jinbian-6.jpg",
+    "/uploads/real/zjj-jinbian-7.jpg", "/uploads/real/zjj-jinbian-8.jpg",
+    "/uploads/real/zjj-jinbian-9.jpg", "/uploads/real/zjj-jinbian-10.jpg"
+  ],
+  "zhangjiajie:huanglong-cave": [
+    "/uploads/real/zjj-huanglong-1.jpg", "/uploads/real/zjj-huanglong-2.jpg",
+    "/uploads/real/zjj-huanglong-3.jpg", "/uploads/real/zjj-huanglong-4.jpg",
+    "/uploads/real/zjj-huanglong-5.jpg", "/uploads/real/zjj-huanglong-6.jpg",
+    "/uploads/real/zjj-huanglong-7.jpg", "/uploads/real/zjj-huanglong-8.jpg",
+    "/uploads/real/zjj-huanglong-9.jpg", "/uploads/real/zjj-huanglong-10.jpg"
+  ],
+  "zhangjiajie:furong-town": [
+    "/uploads/real/zjj-furong-1.jpg", "/uploads/real/zjj-furong-2.jpg",
+    "/uploads/real/zjj-furong-3.jpg", "/uploads/real/zjj-furong-4.jpg",
+    "/uploads/real/zjj-furong-5.jpg", "/uploads/real/zjj-furong-6.jpg",
+    "/uploads/real/zjj-furong-7.jpg", "/uploads/real/zjj-furong-8.jpg",
+    "/uploads/real/zjj-furong-9.jpg", "/uploads/real/zjj-furong-10.jpg"
   ],
   "guangzhou:canton-tower": [
     "/uploads/gallery/spot-886cdfb4c6611ac6.jpg",
@@ -1495,6 +1550,8 @@
       if (city.id === "huangshan" && ["chengkan", "feicui-valley"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "jingdezhen" && ["imperial-kiln-museum", "ancient-kiln-museum", "taoxichuan", "fuliang-county-office", "taoyangli", "gaoling-village"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "jingdezhen" && ["yaoli-ancient-town", "china-ceramic-museum", "sanbao-valley", "longzhu-pavilion"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "zhangjiajie" && ["zhangjiajie-forest-park", "tianmen-mountain", "fenghuang-ancient-town", "tianzi-mountain", "jinbian-stream", "furong-town"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "zhangjiajie" && ["glass-bridge", "baofeng-lake", "yuanjiajie", "huanglong-cave"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

@@ -384,12 +384,12 @@
       F("面窝", "Mianwo", "A crisp, savoury rice-flour ring, a Wuhan breakfast favourite.", "/uploads/real/bing-wh-mianwo-1.jpg", "Bing Images"),
     ],
     zhangjiajie: [
-      F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli."),
-      F("腊肉", "Smoked pork", "Wood-smoked pork stir-fried with garlic shoots and chilli."),
-      F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil."),
-      F("血豆腐", "Blood tofu", "Pork blood curd stir-fried with garlic shoots and chilli.", "/uploads/real/bing-zjj-blood-1.jpg", "Bing Images"),
-      F("酸鱼", "Sour fish", "Fish fermented with rice and chilli, then fried or steamed.", "/uploads/real/bing-zjj-sourfish-2.jpg", "Bing Images"),
-      F("社饭", "She rice", "A spring rice dish with wild herbs, bacon and peanuts.", "/uploads/real/bing-zjj-she-2.jpg", "Bing Images"),
+      F("三下锅", "Sanduoguo", "A dry pot of pork, tofu and vegetables cooked with chilli.", "/uploads/real/zjj-food-sand-1.jpg", "360 Images"),
+      F("腊肉", "Smoked pork", "Wood-smoked pork stir-fried with garlic shoots and chilli.", "/uploads/real/zjj-food-larou-1.jpg", "360 Images"),
+      F("葛根粉", "Kudzu noodles", "Cool, slippery noodles made from kudzu starch, served with chilli oil.", "/uploads/real/zjj-food-gegen-1.jpg", "360 Images"),
+      F("血豆腐", "Blood tofu", "Pork blood curd stir-fried with garlic shoots and chilli.", "/uploads/real/zjj-food-blood-1.jpg", "360 Images"),
+      F("酸鱼", "Sour fish", "Fish fermented with rice and chilli, then fried or steamed.", "/uploads/real/zjj-food-sourfish-1.jpg", "360 Images"),
+      F("社饭", "She rice", "A spring rice dish with wild herbs, bacon and peanuts.", "/uploads/real/zjj-food-she-1.jpg", "360 Images"),
     ],
     guangzhou: [
       F("广式早茶", "Cantonese morning tea", "Dim sum with tea: har gow, siu mai, rice rolls and more.", "/uploads/real/bing-gz-morningtea-3.jpg", "Bing Images"),
