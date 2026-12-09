@@ -454,12 +454,12 @@
       F("沙葱牛肉饼", "Sand-onion beef pie", "A crisp fried pie filled with beef and wild sand onion.", "/uploads/real/dh-food-pie-1.jpg", "360 Images"),
     ],
     xining: [
-      F("手抓羊肉", "Hand-grabbed lamb", "Boiled lamb eaten with salt and garlic, a Qinghai staple."),
-      F("尕面片", "Ga mianpian", "Small hand-pinched noodle pieces in a vegetable and lamb broth."),
-      F("青海酸奶", "Qinghai yoghurt", "Thick, tangy set yoghurt, often served with a little sugar."),
-      F("酿皮", "Liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and garlic.", "/uploads/real/bing-xn-liangpi-1.jpg", "Bing Images"),
-      F("甜醅", "Tianpei", "Sweet fermented oats, served chilled as a snack or dessert.", "/uploads/real/bing-xn-tianpei-1.jpg", "Bing Images"),
-      F("烤羊肉串", "Lamb skewers", "Cumin-dusted lamb skewers grilled over charcoal.", "/uploads/real/bing-xn-skewer-3.jpg", "Bing Images"),
+      F("手抓羊肉", "Hand-grabbed lamb", "Boiled lamb eaten with salt and garlic, a Qinghai staple.", "/uploads/real/xn-food-lamb-1.jpg", "360 Images"),
+      F("尕面片", "Ga mianpian", "Small hand-pinched noodle pieces in a vegetable and lamb broth.", "/uploads/real/xn-food-noodles-1.jpg", "360 Images"),
+      F("青海酸奶", "Qinghai yoghurt", "Thick, tangy set yoghurt, often served with a little sugar.", "/uploads/real/xn-food-yogurt-1.jpg", "360 Images"),
+      F("酿皮", "Liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and garlic.", "/uploads/real/xn-food-liangpi-1.jpg", "360 Images"),
+      F("甜醅", "Tianpei", "Sweet fermented oats, served chilled as a snack or dessert.", "/uploads/real/xn-food-tianpei-1.jpg", "360 Images"),
+      F("烤羊肉串", "Lamb skewers", "Cumin-dusted lamb skewers grilled over charcoal.", "/uploads/real/xn-food-skewer-1.jpg", "360 Images"),
     ],
     yinchuan: [
       F("手抓羊肉", "Hand-grabbed lamb", "Tender Ningxia lamb boiled simply and eaten with salt."),

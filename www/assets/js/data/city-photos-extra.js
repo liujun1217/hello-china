@@ -1731,19 +1731,74 @@
     "/uploads/real/dh-museum-9.jpg", "/uploads/real/dh-museum-10.jpg"
   ],
   "xining:kumbum-monastery": [
-    "/uploads/gallery/spot-c7d4f9a5f7c4c8e8.jpg",
-    "/uploads/gallery/spot-2984fb9b65909780.jpg",
-    "/uploads/gallery/spot-dfcf3d96c2195521.jpg"
+    "/uploads/real/xn-kumbum-1.jpg", "/uploads/real/xn-kumbum-2.jpg",
+    "/uploads/real/xn-kumbum-3.jpg", "/uploads/real/xn-kumbum-4.jpg",
+    "/uploads/real/xn-kumbum-5.jpg", "/uploads/real/xn-kumbum-6.jpg",
+    "/uploads/real/xn-kumbum-7.jpg", "/uploads/real/xn-kumbum-8.jpg",
+    "/uploads/real/xn-kumbum-9.jpg", "/uploads/real/xn-kumbum-10.jpg"
   ],
   "xining:qinghai-lake": [
-    "/uploads/gallery/spot-19a639a5659e3f8d.jpg",
-    "/uploads/gallery/spot-34d2c2b6f94d19a8.jpg",
-    "/uploads/gallery/spot-2198ee0bc8e2672a.jpg"
+    "/uploads/real/xn-qinghai-1.jpg", "/uploads/real/xn-qinghai-2.jpg",
+    "/uploads/real/xn-qinghai-3.jpg", "/uploads/real/xn-qinghai-4.jpg",
+    "/uploads/real/xn-qinghai-5.jpg", "/uploads/real/xn-qinghai-6.jpg",
+    "/uploads/real/xn-qinghai-7.jpg", "/uploads/real/xn-qinghai-8.jpg",
+    "/uploads/real/xn-qinghai-9.jpg", "/uploads/real/xn-qinghai-10.jpg"
   ],
   "xining:dongguan-mosque": [
-    "/uploads/gallery/spot-5ad787ba04940cfa.jpg",
-    "/uploads/gallery/spot-fe9ee7e0d241e1e3.jpg",
-    "/uploads/gallery/spot-62cef4fa171943b0.jpg"
+    "/uploads/real/xn-dongguan-1.jpg", "/uploads/real/xn-dongguan-2.jpg",
+    "/uploads/real/xn-dongguan-3.jpg", "/uploads/real/xn-dongguan-4.jpg",
+    "/uploads/real/xn-dongguan-5.jpg", "/uploads/real/xn-dongguan-6.jpg",
+    "/uploads/real/xn-dongguan-7.jpg", "/uploads/real/xn-dongguan-8.jpg",
+    "/uploads/real/xn-dongguan-9.jpg", "/uploads/real/xn-dongguan-10.jpg"
+  ],
+  "xining:chaka-salt-lake": [
+    "/uploads/real/xn-chaka-1.jpg", "/uploads/real/xn-chaka-2.jpg",
+    "/uploads/real/xn-chaka-3.jpg", "/uploads/real/xn-chaka-4.jpg",
+    "/uploads/real/xn-chaka-5.jpg", "/uploads/real/xn-chaka-6.jpg",
+    "/uploads/real/xn-chaka-7.jpg", "/uploads/real/xn-chaka-8.jpg",
+    "/uploads/real/xn-chaka-9.jpg", "/uploads/real/xn-chaka-10.jpg"
+  ],
+  "xining:qinghai-museum": [
+    "/uploads/real/xn-museum-1.jpg", "/uploads/real/xn-museum-2.jpg",
+    "/uploads/real/xn-museum-3.jpg", "/uploads/real/xn-museum-4.jpg",
+    "/uploads/real/xn-museum-5.jpg", "/uploads/real/xn-museum-6.jpg",
+    "/uploads/real/xn-museum-7.jpg", "/uploads/real/xn-museum-8.jpg",
+    "/uploads/real/xn-museum-9.jpg", "/uploads/real/xn-museum-10.jpg"
+  ],
+  "xining:riyue-mountain": [
+    "/uploads/real/xn-riyue-1.jpg", "/uploads/real/xn-riyue-2.jpg",
+    "/uploads/real/xn-riyue-3.jpg", "/uploads/real/xn-riyue-4.jpg",
+    "/uploads/real/xn-riyue-5.jpg", "/uploads/real/xn-riyue-6.jpg",
+    "/uploads/real/xn-riyue-7.jpg", "/uploads/real/xn-riyue-8.jpg",
+    "/uploads/real/xn-riyue-9.jpg", "/uploads/real/xn-riyue-10.jpg"
+  ],
+  "xining:kanbula": [
+    "/uploads/real/xn-kanbula-1.jpg", "/uploads/real/xn-kanbula-2.jpg",
+    "/uploads/real/xn-kanbula-3.jpg", "/uploads/real/xn-kanbula-4.jpg",
+    "/uploads/real/xn-kanbula-5.jpg", "/uploads/real/xn-kanbula-6.jpg",
+    "/uploads/real/xn-kanbula-7.jpg", "/uploads/real/xn-kanbula-8.jpg",
+    "/uploads/real/xn-kanbula-9.jpg", "/uploads/real/xn-kanbula-10.jpg"
+  ],
+  "xining:mengda-pool": [
+    "/uploads/real/xn-mengda-1.jpg", "/uploads/real/xn-mengda-2.jpg",
+    "/uploads/real/xn-mengda-3.jpg", "/uploads/real/xn-mengda-4.jpg",
+    "/uploads/real/xn-mengda-5.jpg", "/uploads/real/xn-mengda-6.jpg",
+    "/uploads/real/xn-mengda-7.jpg", "/uploads/real/xn-mengda-8.jpg",
+    "/uploads/real/xn-mengda-9.jpg", "/uploads/real/xn-mengda-10.jpg"
+  ],
+  "xining:laoye-mountain": [
+    "/uploads/real/xn-laoye-1.jpg", "/uploads/real/xn-laoye-2.jpg",
+    "/uploads/real/xn-laoye-3.jpg", "/uploads/real/xn-laoye-4.jpg",
+    "/uploads/real/xn-laoye-5.jpg", "/uploads/real/xn-laoye-6.jpg",
+    "/uploads/real/xn-laoye-7.jpg", "/uploads/real/xn-laoye-8.jpg",
+    "/uploads/real/xn-laoye-9.jpg", "/uploads/real/xn-laoye-10.jpg"
+  ],
+  "xining:plateau-wildlife-park": [
+    "/uploads/real/xn-zoo-1.jpg", "/uploads/real/xn-zoo-2.jpg",
+    "/uploads/real/xn-zoo-3.jpg", "/uploads/real/xn-zoo-4.jpg",
+    "/uploads/real/xn-zoo-5.jpg", "/uploads/real/xn-zoo-6.jpg",
+    "/uploads/real/xn-zoo-7.jpg", "/uploads/real/xn-zoo-8.jpg",
+    "/uploads/real/xn-zoo-9.jpg", "/uploads/real/xn-zoo-10.jpg"
   ],
   "yinchuan:western-xia-tombs": [
     "/uploads/gallery/city-yinchuan-3adb8a59b2fd.jpg",
@@ -1823,6 +1878,8 @@
       if (city.id === "lhasa" && ["jokhang-temple", "barkhor-street", "sera-monastery", "drepung-monastery", "yamdrok-lake"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "dunhuang" && ["mogao-caves", "yardang-geopark", "yangguan-pass", "dunhuang-old-city", "yulin-caves"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "dunhuang" && ["mingsha-crescent", "shazhou-night-market", "yumen-pass", "west-thousand-buddha-caves", "dunhuang-museum"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "xining" && ["kumbum-monastery", "qinghai-lake", "dongguan-mosque", "chaka-salt-lake", "qinghai-museum", "riyue-mountain", "kanbula"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "xining" && ["mengda-pool", "laoye-mountain", "plateau-wildlife-park"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
