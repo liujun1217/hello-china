@@ -3198,6 +3198,62 @@
     "/uploads/real/nc-poyang-5.jpg", "/uploads/real/nc-poyang-6.jpg",
     "/uploads/real/nc-poyang-7.jpg", "/uploads/real/nc-poyang-8.jpg",
     "/uploads/real/nc-poyang-9.jpg", "/uploads/real/nc-poyang-10.jpg"
+  ],
+  "gaoyou:gaoyou-lake": [
+    "/uploads/real/gy2-lake-1.jpg", "/uploads/real/gy2-lake-2.jpg",
+    "/uploads/real/gy2-lake-3.jpg", "/uploads/real/gy2-lake-4.jpg",
+    "/uploads/real/gy2-lake-5.jpg", "/uploads/real/gy2-lake-6.jpg",
+    "/uploads/real/gy2-lake-7.jpg", "/uploads/real/gy2-lake-8.jpg",
+    "/uploads/real/gy2-lake-9.jpg", "/uploads/real/gy2-lake-10.jpg"
+  ],
+  "gaoyou:yucheng-post": [
+    "/uploads/real/gy2-post-1.jpg", "/uploads/real/gy2-post-2.jpg",
+    "/uploads/real/gy2-post-3.jpg", "/uploads/real/gy2-post-4.jpg",
+    "/uploads/real/gy2-post-5.jpg", "/uploads/real/gy2-post-6.jpg",
+    "/uploads/real/gy2-post-7.jpg", "/uploads/real/gy2-post-8.jpg",
+    "/uploads/real/gy2-post-9.jpg", "/uploads/real/gy2-post-10.jpg"
+  ],
+  "gaoyou:nanmen-street": [
+    "/uploads/real/gy2-street-1.jpg", "/uploads/real/gy2-street-2.jpg",
+    "/uploads/real/gy2-street-3.jpg", "/uploads/real/gy2-street-4.jpg",
+    "/uploads/real/gy2-street-5.jpg", "/uploads/real/gy2-street-6.jpg",
+    "/uploads/real/gy2-street-7.jpg", "/uploads/real/gy2-street-8.jpg",
+    "/uploads/real/gy2-street-9.jpg", "/uploads/real/gy2-street-10.jpg"
+  ],
+  "gaoyou:wenyoutai": [
+    "/uploads/real/gy2-wenyou-1.jpg", "/uploads/real/gy2-wenyou-2.jpg",
+    "/uploads/real/gy2-wenyou-3.jpg", "/uploads/real/gy2-wenyou-4.jpg",
+    "/uploads/real/gy2-wenyou-5.jpg", "/uploads/real/gy2-wenyou-6.jpg",
+    "/uploads/real/gy2-wenyou-7.jpg", "/uploads/real/gy2-wenyou-8.jpg",
+    "/uploads/real/gy2-wenyou-9.jpg", "/uploads/real/gy2-wenyou-10.jpg"
+  ],
+  "gaoyou:zhenguo-temple-gaoyou": [
+    "/uploads/real/gy2-temple-1.jpg", "/uploads/real/gy2-temple-2.jpg",
+    "/uploads/real/gy2-temple-3.jpg", "/uploads/real/gy2-temple-4.jpg",
+    "/uploads/real/gy2-temple-5.jpg", "/uploads/real/gy2-temple-6.jpg",
+    "/uploads/real/gy2-temple-7.jpg", "/uploads/real/gy2-temple-8.jpg",
+    "/uploads/real/gy2-temple-9.jpg", "/uploads/real/gy2-temple-10.jpg"
+  ],
+  "gaoyou:wang-zengqi-memorial": [
+    "/uploads/real/gy2-memorial-1.jpg", "/uploads/real/gy2-memorial-2.jpg",
+    "/uploads/real/gy2-memorial-3.jpg", "/uploads/real/gy2-memorial-4.jpg",
+    "/uploads/real/gy2-memorial-5.jpg", "/uploads/real/gy2-memorial-6.jpg",
+    "/uploads/real/gy2-memorial-7.jpg", "/uploads/real/gy2-memorial-8.jpg",
+    "/uploads/real/gy2-memorial-9.jpg", "/uploads/real/gy2-memorial-10.jpg"
+  ],
+  "gaoyou:gaoyou-pawnshop": [
+    "/uploads/real/gy2-pawnshop-1.jpg", "/uploads/real/gy2-pawnshop-2.jpg",
+    "/uploads/real/gy2-pawnshop-3.jpg", "/uploads/real/gy2-pawnshop-4.jpg",
+    "/uploads/real/gy2-pawnshop-5.jpg", "/uploads/real/gy2-pawnshop-6.jpg",
+    "/uploads/real/gy2-pawnshop-7.jpg", "/uploads/real/gy2-pawnshop-8.jpg",
+    "/uploads/real/gy2-pawnshop-9.jpg", "/uploads/real/gy2-pawnshop-10.jpg"
+  ],
+  "gaoyou:jieshou-old-town": [
+    "/uploads/real/gy2-jieshou-1.jpg", "/uploads/real/gy2-jieshou-2.jpg",
+    "/uploads/real/gy2-jieshou-3.jpg", "/uploads/real/gy2-jieshou-4.jpg",
+    "/uploads/real/gy2-jieshou-5.jpg", "/uploads/real/gy2-jieshou-6.jpg",
+    "/uploads/real/gy2-jieshou-7.jpg", "/uploads/real/gy2-jieshou-8.jpg",
+    "/uploads/real/gy2-jieshou-9.jpg", "/uploads/real/gy2-jieshou-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3305,6 +3361,7 @@
       if (city.id === "hefei") a.photoCredit = "360 Images";
       if (city.id === "nanchang" && ["tengwang-pavilion", "bayi-square", "jiangxi-museum", "nanchang-star-wheel", "shengjin-tower", "wanshou-palace", "meiling", "poyang-lake-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nanchang" && ["haihunhou-museum", "badashanren"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "gaoyou") a.photoCredit = "360 Images";
     });
   });
 })();

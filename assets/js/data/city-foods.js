@@ -576,12 +576,12 @@
       F("军山湖大闸蟹", "Junshan Lake crab", "Sweet freshwater crab from Junshan Lake, steamed with ginger.", "/uploads/real/nc-food-crab-1.jpg", "360 Images"),
     ],
     gaoyou: [
-      F("高邮咸鸭蛋", "Gaoyou salted duck eggs", "Rich salted eggs with a bright orange, oily yolk."),
-      F("蒲包肉", "Pu-bao pork", "Pork wrapped in reed leaves and braised, a local delicacy."),
-      F("高邮湖大闸蟹", "Gaoyou Lake crab", "Sweet freshwater crab from Gaoyou Lake, best steamed."),
-      F("高邮汪豆腐", "Gaoyou Wang tofu", "Silky tofu simmered in a rich, savoury sauce with herbs.", "/uploads/real/bing-gy2-tofu-2.jpg", "Bing Images"),
-      F("界首茶干", "Jieshou dried tofu", "Firm, smoked tofu slices served as a snack or with tea.", "/uploads/real/bing-gy2-dried-1.jpg", "Bing Images"),
-      F("高邮阳春面", "Gaoyou plain noodles", "Thin noodles in a clear spring-onion and lard broth.", "/uploads/real/bing-gy2-noodle-1.jpg", "Bing Images"),
+      F("高邮咸鸭蛋", "Gaoyou salted duck eggs", "Rich salted eggs with a bright orange, oily yolk.", "/uploads/real/gy2-food-egg-1.jpg", "360 Images"),
+      F("蒲包肉", "Pu-bao pork", "Pork wrapped in reed leaves and braised, a local delicacy.", "/uploads/real/gy2-food-pork-1.jpg", "360 Images"),
+      F("高邮湖大闸蟹", "Gaoyou Lake crab", "Sweet freshwater crab from Gaoyou Lake, best steamed.", "/uploads/real/gy2-food-crab-1.jpg", "360 Images"),
+      F("高邮汪豆腐", "Gaoyou Wang tofu", "Silky tofu simmered in a rich, savoury sauce with herbs.", "/uploads/real/gy2-food-tofu-1.jpg", "360 Images"),
+      F("界首茶干", "Jieshou dried tofu", "Firm, smoked tofu slices served as a snack or with tea.", "/uploads/real/gy2-food-dried-1.jpg", "360 Images"),
+      F("高邮阳春面", "Gaoyou plain noodles", "Thin noodles in a clear spring-onion and lard broth.", "/uploads/real/gy2-food-noodle-1.jpg", "360 Images"),
     ],
     jiuzhaigou: [
       F("牦牛肉", "Yak beef", "Lean, robust yak meat, often dried or stir-fried with chilli."),
