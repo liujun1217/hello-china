@@ -423,12 +423,12 @@
       F("万州烤鱼", "Wanzhou grilled fish", "Whole fish grilled then simmered in a spicy, aromatic broth with vegetables.", "/uploads/real/bing-cq-kaoyu-2.jpg", "Bing Images"),
     ],
     guiyang: [
-      F("酸汤鱼", "Sour-soup fish", "River fish simmered in a tangy tomato-and-fermented-chilli broth."),
-      F("肠旺面", "Changwang noodles", "Noodles with pork intestine, blood curd and red chilli oil."),
-      F("丝娃娃", "Siwawa", "Thin rice wrappers filled with shredded vegetables and a sour dip."),
-      F("豆腐圆子", "Tofu balls", "Crisp fried tofu balls filled with a soft, savoury centre.", "/uploads/real/bing-gy-tofuball-2.jpg", "Bing Images"),
-      F("恋爱豆腐果", "Grilled tofu pockets", "Grilled tofu pockets stuffed with chilli, herbs and pickles.", "/uploads/real/bing-gy-lianai-1.jpg", "Bing Images"),
-      F("糕粑稀饭", "Gaoba porridge", "A sweet porridge of rice, bean paste, nuts and dried fruit.", "/uploads/real/bing-gy-gaoba-2.jpg", "Bing Images"),
+      F("酸汤鱼", "Sour-soup fish", "River fish simmered in a tangy tomato-and-fermented-chilli broth.", "/uploads/real/gy-food-suantang-1.jpg", "360 Images"),
+      F("肠旺面", "Changwang noodles", "Noodles with pork intestine, blood curd and red chilli oil.", "/uploads/real/gy-food-changwang-1.jpg", "360 Images"),
+      F("丝娃娃", "Siwawa", "Thin rice wrappers filled with shredded vegetables and a sour dip.", "/uploads/real/gy-food-siwawa-1.jpg", "360 Images"),
+      F("豆腐圆子", "Tofu balls", "Crisp fried tofu balls filled with a soft, savoury centre.", "/uploads/real/gy-food-tofuball-1.jpg", "360 Images"),
+      F("恋爱豆腐果", "Grilled tofu pockets", "Grilled tofu pockets stuffed with chilli, herbs and pickles.", "/uploads/real/gy-food-lianai-1.jpg", "360 Images"),
+      F("糕粑稀饭", "Gaoba porridge", "A sweet porridge of rice, bean paste, nuts and dried fruit.", "/uploads/real/gy-food-gaoba-1.jpg", "360 Images"),
     ],
     dali: [
       F("乳扇", "Rushan cheese", "Stretched cow's-milk cheese, grilled or fried and served with rose sugar."),

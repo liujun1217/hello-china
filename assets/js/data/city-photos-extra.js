@@ -1451,19 +1451,74 @@
     "/uploads/gallery/city-chongqing-f7b886459954.jpg"
   ],
   "guiyang:jiaxiu-tower": [
-    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
-    "/uploads/real/real-fc87f34fb864f16b.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/gy-jiaxiu-1.jpg", "/uploads/real/gy-jiaxiu-2.jpg",
+    "/uploads/real/gy-jiaxiu-3.jpg", "/uploads/real/gy-jiaxiu-4.jpg",
+    "/uploads/real/gy-jiaxiu-5.jpg", "/uploads/real/gy-jiaxiu-6.jpg",
+    "/uploads/real/gy-jiaxiu-7.jpg", "/uploads/real/gy-jiaxiu-8.jpg",
+    "/uploads/real/gy-jiaxiu-9.jpg", "/uploads/real/gy-jiaxiu-10.jpg"
   ],
   "guiyang:qianling-park": [
-    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
-    "/uploads/real/real-fc87f34fb864f16b.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/gy-qianling-1.jpg", "/uploads/real/gy-qianling-2.jpg",
+    "/uploads/real/gy-qianling-3.jpg", "/uploads/real/gy-qianling-4.jpg",
+    "/uploads/real/gy-qianling-5.jpg", "/uploads/real/gy-qianling-6.jpg",
+    "/uploads/real/gy-qianling-7.jpg", "/uploads/real/gy-qianling-8.jpg",
+    "/uploads/real/gy-qianling-9.jpg", "/uploads/real/gy-qianling-10.jpg"
   ],
   "guiyang:qingyan-ancient-town": [
-    "/uploads/gallery/city-guiyang-977678cdd1ec.jpg",
-    "/uploads/real/real-fc87f34fb864f16b.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/gy-qingyan-1.jpg", "/uploads/real/gy-qingyan-2.jpg",
+    "/uploads/real/gy-qingyan-3.jpg", "/uploads/real/gy-qingyan-4.jpg",
+    "/uploads/real/gy-qingyan-5.jpg", "/uploads/real/gy-qingyan-6.jpg",
+    "/uploads/real/gy-qingyan-7.jpg", "/uploads/real/gy-qingyan-8.jpg",
+    "/uploads/real/gy-qingyan-9.jpg", "/uploads/real/gy-qingyan-10.jpg"
+  ],
+  "guiyang:tianhe-pool": [
+    "/uploads/real/gy-tianhe-1.jpg", "/uploads/real/gy-tianhe-2.jpg",
+    "/uploads/real/gy-tianhe-3.jpg", "/uploads/real/gy-tianhe-4.jpg",
+    "/uploads/real/gy-tianhe-5.jpg", "/uploads/real/gy-tianhe-6.jpg",
+    "/uploads/real/gy-tianhe-7.jpg", "/uploads/real/gy-tianhe-8.jpg",
+    "/uploads/real/gy-tianhe-9.jpg", "/uploads/real/gy-tianhe-10.jpg"
+  ],
+  "guiyang:guizhou-museum": [
+    "/uploads/real/gy-museum-1.jpg", "/uploads/real/gy-museum-2.jpg",
+    "/uploads/real/gy-museum-3.jpg", "/uploads/real/gy-museum-4.jpg",
+    "/uploads/real/gy-museum-5.jpg", "/uploads/real/gy-museum-6.jpg",
+    "/uploads/real/gy-museum-7.jpg", "/uploads/real/gy-museum-8.jpg",
+    "/uploads/real/gy-museum-9.jpg", "/uploads/real/gy-museum-10.jpg"
+  ],
+  "guiyang:huaxi-park": [
+    "/uploads/real/gy-huaxi-1.jpg", "/uploads/real/gy-huaxi-2.jpg",
+    "/uploads/real/gy-huaxi-3.jpg", "/uploads/real/gy-huaxi-4.jpg",
+    "/uploads/real/gy-huaxi-5.jpg", "/uploads/real/gy-huaxi-6.jpg",
+    "/uploads/real/gy-huaxi-7.jpg", "/uploads/real/gy-huaxi-8.jpg",
+    "/uploads/real/gy-huaxi-9.jpg", "/uploads/real/gy-huaxi-10.jpg"
+  ],
+  "guiyang:duocai-guizhou-city": [
+    "/uploads/real/gy-duocai-1.jpg", "/uploads/real/gy-duocai-2.jpg",
+    "/uploads/real/gy-duocai-3.jpg", "/uploads/real/gy-duocai-4.jpg",
+    "/uploads/real/gy-duocai-5.jpg", "/uploads/real/gy-duocai-6.jpg",
+    "/uploads/real/gy-duocai-7.jpg", "/uploads/real/gy-duocai-8.jpg",
+    "/uploads/real/gy-duocai-9.jpg", "/uploads/real/gy-duocai-10.jpg"
+  ],
+  "guiyang:aha-lake": [
+    "/uploads/real/gy-aha-1.jpg", "/uploads/real/gy-aha-2.jpg",
+    "/uploads/real/gy-aha-3.jpg", "/uploads/real/gy-aha-4.jpg",
+    "/uploads/real/gy-aha-5.jpg", "/uploads/real/gy-aha-6.jpg",
+    "/uploads/real/gy-aha-7.jpg", "/uploads/real/gy-aha-8.jpg",
+    "/uploads/real/gy-aha-9.jpg", "/uploads/real/gy-aha-10.jpg"
+  ],
+  "guiyang:yangming-cave": [
+    "/uploads/real/gy-yangming-1.jpg", "/uploads/real/gy-yangming-2.jpg",
+    "/uploads/real/gy-yangming-3.jpg", "/uploads/real/gy-yangming-4.jpg",
+    "/uploads/real/gy-yangming-5.jpg", "/uploads/real/gy-yangming-6.jpg",
+    "/uploads/real/gy-yangming-7.jpg", "/uploads/real/gy-yangming-8.jpg",
+    "/uploads/real/gy-yangming-9.jpg", "/uploads/real/gy-yangming-10.jpg"
+  ],
+  "guiyang:xiangzhigou": [
+    "/uploads/real/gy-xiangzhi-1.jpg", "/uploads/real/gy-xiangzhi-2.jpg",
+    "/uploads/real/gy-xiangzhi-3.jpg", "/uploads/real/gy-xiangzhi-4.jpg",
+    "/uploads/real/gy-xiangzhi-5.jpg", "/uploads/real/gy-xiangzhi-6.jpg",
+    "/uploads/real/gy-xiangzhi-7.jpg", "/uploads/real/gy-xiangzhi-8.jpg",
+    "/uploads/real/gy-xiangzhi-9.jpg", "/uploads/real/gy-xiangzhi-10.jpg"
   ],
   "dali:erhai-lake": [
     "/uploads/gallery/spot-80df57886bf54944.jpg",
@@ -1595,6 +1650,8 @@
       if (city.id === "zhangjiajie" && ["glass-bridge", "baofeng-lake", "yuanjiajie", "huanglong-cave"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "sanya" && ["yalong-bay", "nanshan", "tianya-haijiao", "dadonghai", "luhuitou", "atlantis-aquaventure"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "sanya" && ["wuzhizhou-island", "binglang-valley"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "guiyang" && ["jiaxiu-tower", "qingyan-ancient-town", "tianhe-pool", "guizhou-museum", "duocai-guizhou-city"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "guiyang" && ["qianling-park", "huaxi-park", "aha-lake", "yangming-cave", "xiangzhigou"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
