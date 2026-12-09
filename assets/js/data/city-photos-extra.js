@@ -2848,6 +2848,76 @@
     "/uploads/real/zy-tower-5.jpg", "/uploads/real/zy-tower-6.jpg",
     "/uploads/real/zy-tower-7.jpg", "/uploads/real/zy-tower-8.jpg",
     "/uploads/real/zy-tower-9.jpg", "/uploads/real/zy-tower-10.jpg"
+  ],
+  "fuzhou:three-lanes-seven-alleys": [
+    "/uploads/real/fz-three-1.jpg", "/uploads/real/fz-three-2.jpg",
+    "/uploads/real/fz-three-3.jpg", "/uploads/real/fz-three-4.jpg",
+    "/uploads/real/fz-three-5.jpg", "/uploads/real/fz-three-6.jpg",
+    "/uploads/real/fz-three-7.jpg", "/uploads/real/fz-three-8.jpg",
+    "/uploads/real/fz-three-9.jpg", "/uploads/real/fz-three-10.jpg"
+  ],
+  "fuzhou:gushan": [
+    "/uploads/real/fz-gushan-1.jpg", "/uploads/real/fz-gushan-2.jpg",
+    "/uploads/real/fz-gushan-3.jpg", "/uploads/real/fz-gushan-4.jpg",
+    "/uploads/real/fz-gushan-5.jpg", "/uploads/real/fz-gushan-6.jpg",
+    "/uploads/real/fz-gushan-7.jpg", "/uploads/real/fz-gushan-8.jpg",
+    "/uploads/real/fz-gushan-9.jpg", "/uploads/real/fz-gushan-10.jpg"
+  ],
+  "fuzhou:jinshan-temple": [
+    "/uploads/real/fz-jinshan-1.jpg", "/uploads/real/fz-jinshan-2.jpg",
+    "/uploads/real/fz-jinshan-3.jpg", "/uploads/real/fz-jinshan-4.jpg",
+    "/uploads/real/fz-jinshan-5.jpg", "/uploads/real/fz-jinshan-6.jpg",
+    "/uploads/real/fz-jinshan-7.jpg", "/uploads/real/fz-jinshan-8.jpg",
+    "/uploads/real/fz-jinshan-9.jpg", "/uploads/real/fz-jinshan-10.jpg"
+  ],
+  "fuzhou:shangxiahang": [
+    "/uploads/real/fz-shangxia-1.jpg", "/uploads/real/fz-shangxia-2.jpg",
+    "/uploads/real/fz-shangxia-3.jpg", "/uploads/real/fz-shangxia-4.jpg",
+    "/uploads/real/fz-shangxia-5.jpg", "/uploads/real/fz-shangxia-6.jpg",
+    "/uploads/real/fz-shangxia-7.jpg", "/uploads/real/fz-shangxia-8.jpg",
+    "/uploads/real/fz-shangxia-9.jpg", "/uploads/real/fz-shangxia-10.jpg"
+  ],
+  "fuzhou:fuzhou-forest-park": [
+    "/uploads/real/fz-forest-1.jpg", "/uploads/real/fz-forest-2.jpg",
+    "/uploads/real/fz-forest-3.jpg", "/uploads/real/fz-forest-4.jpg",
+    "/uploads/real/fz-forest-5.jpg", "/uploads/real/fz-forest-6.jpg",
+    "/uploads/real/fz-forest-7.jpg", "/uploads/real/fz-forest-8.jpg",
+    "/uploads/real/fz-forest-9.jpg", "/uploads/real/fz-forest-10.jpg"
+  ],
+  "fuzhou:pingtan-island": [
+    "/uploads/real/fz-pingtan-1.jpg", "/uploads/real/fz-pingtan-2.jpg",
+    "/uploads/real/fz-pingtan-3.jpg", "/uploads/real/fz-pingtan-4.jpg",
+    "/uploads/real/fz-pingtan-5.jpg", "/uploads/real/fz-pingtan-6.jpg",
+    "/uploads/real/fz-pingtan-7.jpg", "/uploads/real/fz-pingtan-8.jpg",
+    "/uploads/real/fz-pingtan-9.jpg", "/uploads/real/fz-pingtan-10.jpg"
+  ],
+  "fuzhou:guling": [
+    "/uploads/real/fz-guling-1.jpg", "/uploads/real/fz-guling-2.jpg",
+    "/uploads/real/fz-guling-3.jpg", "/uploads/real/fz-guling-4.jpg",
+    "/uploads/real/fz-guling-5.jpg", "/uploads/real/fz-guling-6.jpg",
+    "/uploads/real/fz-guling-7.jpg", "/uploads/real/fz-guling-8.jpg",
+    "/uploads/real/fz-guling-9.jpg", "/uploads/real/fz-guling-10.jpg"
+  ],
+  "fuzhou:yantai-hill": [
+    "/uploads/real/fz-yantai-1.jpg", "/uploads/real/fz-yantai-2.jpg",
+    "/uploads/real/fz-yantai-3.jpg", "/uploads/real/fz-yantai-4.jpg",
+    "/uploads/real/fz-yantai-5.jpg", "/uploads/real/fz-yantai-6.jpg",
+    "/uploads/real/fz-yantai-7.jpg", "/uploads/real/fz-yantai-8.jpg",
+    "/uploads/real/fz-yantai-9.jpg", "/uploads/real/fz-yantai-10.jpg"
+  ],
+  "fuzhou:yunding": [
+    "/uploads/real/fz-yunding-1.jpg", "/uploads/real/fz-yunding-2.jpg",
+    "/uploads/real/fz-yunding-3.jpg", "/uploads/real/fz-yunding-4.jpg",
+    "/uploads/real/fz-yunding-5.jpg", "/uploads/real/fz-yunding-6.jpg",
+    "/uploads/real/fz-yunding-7.jpg", "/uploads/real/fz-yunding-8.jpg",
+    "/uploads/real/fz-yunding-9.jpg", "/uploads/real/fz-yunding-10.jpg"
+  ],
+  "fuzhou:lin-zexu-memorial": [
+    "/uploads/real/fz-lin-1.jpg", "/uploads/real/fz-lin-2.jpg",
+    "/uploads/real/fz-lin-3.jpg", "/uploads/real/fz-lin-4.jpg",
+    "/uploads/real/fz-lin-5.jpg", "/uploads/real/fz-lin-6.jpg",
+    "/uploads/real/fz-lin-7.jpg", "/uploads/real/fz-lin-8.jpg",
+    "/uploads/real/fz-lin-9.jpg", "/uploads/real/fz-lin-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2946,6 +3016,8 @@
       if (city.id === "pingyao" && ["zhenguo-temple", "pingyao-county-office", "pingyao-confucian-temple", "pingyao-chenghuang", "qingxu-temple", "youjian-pingyao"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "zhangye" && ["zhangye-danxia", "giant-buddha-temple", "pingshanhu-canyon", "binggou-danxia"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "zhangye" && ["shandan-horse-ranch", "mati-temple", "zhangye-wetland", "yanzhi-mountain", "biandukou", "zhangye-drum-tower"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "fuzhou" && ["three-lanes-seven-alleys", "gushan", "shangxiahang", "fuzhou-forest-park", "pingtan-island", "guling", "yunding"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "fuzhou" && ["jinshan-temple", "yantai-hill", "lin-zexu-memorial"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

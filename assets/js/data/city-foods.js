@@ -538,11 +538,11 @@
       F("张掖酿皮", "Zhangye liangpi", "Cold wheat-starch noodles with chilli oil and vinegar.", "/uploads/real/zy-food-liangpi-1.jpg", "360 Images"),
     ],
     fuzhou: [
-      F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs."),
-      F("福州鱼丸", "Fuzhou fish balls", "Springy fish balls with a pork filling, served in soup."),
-      F("锅边糊", "Guobian hu", "Rice-milk pancakes scraped into a seafood broth, a breakfast favourite."),
-      F("荔枝肉", "Lychee pork", "Crisp pork pieces in a sweet-sour sauce shaped like lychees.", "/uploads/real/bing-fz-lychee-3.jpg", "Bing Images"),
-      F("芋泥", "Taro paste", "Silky sweet taro puree, often served warm at banquets.", "/uploads/real/bing-fz-taro-3.jpg", "Bing Images"),
+      F("佛跳墙", "Buddha Jumps Over the Wall", "A rich banquet soup of abalone, sea cucumber, pork and herbs.", "/uploads/real/fz-food-buddha-1.jpg", "360 Images"),
+      F("福州鱼丸", "Fuzhou fish balls", "Springy fish balls with a pork filling, served in soup.", "/uploads/real/fz-food-fishball-1.jpg", "360 Images"),
+      F("锅边糊", "Guobian hu", "Rice-milk pancakes scraped into a seafood broth, a breakfast favourite.", "/uploads/real/fz-food-guobian-1.jpg", "360 Images"),
+      F("荔枝肉", "Lychee pork", "Crisp pork pieces in a sweet-sour sauce shaped like lychees.", "/uploads/real/fz-food-lychee-1.jpg", "360 Images"),
+      F("芋泥", "Taro paste", "Silky sweet taro puree, often served warm at banquets.", "/uploads/real/fz-food-taro-1.jpg", "360 Images"),
     ],
     ningbo: [
       F("宁波汤圆", "Ningbo tangyuan", "Glutinous rice balls filled with black sesame and sugar."),
