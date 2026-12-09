@@ -1,9 +1,9 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hello,China 路 Operations</title>
+<title>Hello,China · Operations</title>
 <link rel="icon" href="../assets/img/favicon-64.png" sizes="64x64" type="image/png">
 <link rel="stylesheet" href="./admin.css?v=10">
 </head>
@@ -11,7 +11,7 @@
 <div id="loginView" class="login-view">
   <form class="login-card" id="loginForm" autocomplete="off" novalidate>
     <div class="login-brand">
-      <span class="mark">浣?/span>
+      <span class="mark">你</span>
       <div><b>Hello,China</b><small>Operations console</small></div>
     </div>
     <h1>Sign in</h1>
@@ -20,14 +20,14 @@
     <label class="field"><span>Password</span><input id="loginPassword" type="password" autocomplete="new-password" placeholder="Enter admin password"></label>
     <p class="form-error" id="loginError" hidden></p>
     <button class="primary" type="submit">Sign in</button>
-    <p class="api-status" id="apiStatus">Checking API鈥?/p>
-    <a class="back-link" href="../">鈫?Back to app</a>
+    <p class="api-status" id="apiStatus">Checking API…</p>
+    <a class="back-link" href="../">← Back to app</a>
   </form>
 </div>
 
 <div id="appView" hidden>
   <aside class="sidebar">
-    <div class="side-brand"><span class="mark">浣?/span><div><b>Hello,China</b><small>Operations</small></div></div>
+    <div class="side-brand"><span class="mark">你</span><div><b>Hello,China</b><small>Operations</small></div></div>
     <nav id="nav">
       <button data-view="overview" class="active">Overview</button>
       <button data-view="users">Users</button>
@@ -40,7 +40,7 @@
       <button data-view="settings">Settings</button>
     </nav>
     <div class="side-foot">
-      <a href="../" target="_blank" rel="noopener">Open app 鈫?/a>
+      <a href="../" target="_blank" rel="noopener">Open app ↗</a>
       <button id="logoutBtn" class="link">Sign out</button>
     </div>
   </aside>
@@ -64,7 +64,7 @@
   <form class="modal-card" id="cityForm" autocomplete="off" novalidate>
     <div class="modal-head">
       <div><h2 id="cityModalTitle">Edit city</h2><p class="muted" id="cityModalSub"></p></div>
-      <button class="icon-btn" type="button" id="cityClose" aria-label="Close">脳</button>
+      <button class="icon-btn" type="button" id="cityClose" aria-label="Close">×</button>
     </div>
     <div class="city-sections" id="citySections" role="tablist">
       <button type="button" data-city-section="basics" class="active">Basics</button>
@@ -107,4 +107,3 @@
 <script src="./admin.js?v=10"></script>
 </body>
 </html>
-
