@@ -2638,6 +2638,76 @@
     "/uploads/real/cs-window-5.jpg", "/uploads/real/cs-window-6.jpg",
     "/uploads/real/cs-window-7.jpg", "/uploads/real/cs-window-8.jpg",
     "/uploads/real/cs-window-9.jpg", "/uploads/real/cs-window-10.jpg"
+  ],
+  "quanzhou:kaiyuan-temple": [
+    "/uploads/real/qz-kaiyuan-1.jpg", "/uploads/real/qz-kaiyuan-2.jpg",
+    "/uploads/real/qz-kaiyuan-3.jpg", "/uploads/real/qz-kaiyuan-4.jpg",
+    "/uploads/real/qz-kaiyuan-5.jpg", "/uploads/real/qz-kaiyuan-6.jpg",
+    "/uploads/real/qz-kaiyuan-7.jpg", "/uploads/real/qz-kaiyuan-8.jpg",
+    "/uploads/real/qz-kaiyuan-9.jpg", "/uploads/real/qz-kaiyuan-10.jpg"
+  ],
+  "quanzhou:west-street": [
+    "/uploads/real/qz-west-1.jpg", "/uploads/real/qz-west-2.jpg",
+    "/uploads/real/qz-west-3.jpg", "/uploads/real/qz-west-4.jpg",
+    "/uploads/real/qz-west-5.jpg", "/uploads/real/qz-west-6.jpg",
+    "/uploads/real/qz-west-7.jpg", "/uploads/real/qz-west-8.jpg",
+    "/uploads/real/qz-west-9.jpg", "/uploads/real/qz-west-10.jpg"
+  ],
+  "quanzhou:luoyang-bridge": [
+    "/uploads/real/qz-bridge-1.jpg", "/uploads/real/qz-bridge-2.jpg",
+    "/uploads/real/qz-bridge-3.jpg", "/uploads/real/qz-bridge-4.jpg",
+    "/uploads/real/qz-bridge-5.jpg", "/uploads/real/qz-bridge-6.jpg",
+    "/uploads/real/qz-bridge-7.jpg", "/uploads/real/qz-bridge-8.jpg",
+    "/uploads/real/qz-bridge-9.jpg", "/uploads/real/qz-bridge-10.jpg"
+  ],
+  "quanzhou:qingyuan-mountain": [
+    "/uploads/real/qz-qingyuan-1.jpg", "/uploads/real/qz-qingyuan-2.jpg",
+    "/uploads/real/qz-qingyuan-3.jpg", "/uploads/real/qz-qingyuan-4.jpg",
+    "/uploads/real/qz-qingyuan-5.jpg", "/uploads/real/qz-qingyuan-6.jpg",
+    "/uploads/real/qz-qingyuan-7.jpg", "/uploads/real/qz-qingyuan-8.jpg",
+    "/uploads/real/qz-qingyuan-9.jpg", "/uploads/real/qz-qingyuan-10.jpg"
+  ],
+  "quanzhou:xunpu-village": [
+    "/uploads/real/qz-xunpu-1.jpg", "/uploads/real/qz-xunpu-2.jpg",
+    "/uploads/real/qz-xunpu-3.jpg", "/uploads/real/qz-xunpu-4.jpg",
+    "/uploads/real/qz-xunpu-5.jpg", "/uploads/real/qz-xunpu-6.jpg",
+    "/uploads/real/qz-xunpu-7.jpg", "/uploads/real/qz-xunpu-8.jpg",
+    "/uploads/real/qz-xunpu-9.jpg", "/uploads/real/qz-xunpu-10.jpg"
+  ],
+  "quanzhou:quanzhou-shaolin": [
+    "/uploads/real/qz-shaolin-1.jpg", "/uploads/real/qz-shaolin-2.jpg",
+    "/uploads/real/qz-shaolin-3.jpg", "/uploads/real/qz-shaolin-4.jpg",
+    "/uploads/real/qz-shaolin-5.jpg", "/uploads/real/qz-shaolin-6.jpg",
+    "/uploads/real/qz-shaolin-7.jpg", "/uploads/real/qz-shaolin-8.jpg",
+    "/uploads/real/qz-shaolin-9.jpg", "/uploads/real/qz-shaolin-10.jpg"
+  ],
+  "quanzhou:tianhou-palace": [
+    "/uploads/real/qz-tianhou-1.jpg", "/uploads/real/qz-tianhou-2.jpg",
+    "/uploads/real/qz-tianhou-3.jpg", "/uploads/real/qz-tianhou-4.jpg",
+    "/uploads/real/qz-tianhou-5.jpg", "/uploads/real/qz-tianhou-6.jpg",
+    "/uploads/real/qz-tianhou-7.jpg", "/uploads/real/qz-tianhou-8.jpg",
+    "/uploads/real/qz-tianhou-9.jpg", "/uploads/real/qz-tianhou-10.jpg"
+  ],
+  "quanzhou:chongwu-fort": [
+    "/uploads/real/qz-chongwu-1.jpg", "/uploads/real/qz-chongwu-2.jpg",
+    "/uploads/real/qz-chongwu-3.jpg", "/uploads/real/qz-chongwu-4.jpg",
+    "/uploads/real/qz-chongwu-5.jpg", "/uploads/real/qz-chongwu-6.jpg",
+    "/uploads/real/qz-chongwu-7.jpg", "/uploads/real/qz-chongwu-8.jpg",
+    "/uploads/real/qz-chongwu-9.jpg", "/uploads/real/qz-chongwu-10.jpg"
+  ],
+  "quanzhou:caishi-residences": [
+    "/uploads/real/qz-caishi-1.jpg", "/uploads/real/qz-caishi-2.jpg",
+    "/uploads/real/qz-caishi-3.jpg", "/uploads/real/qz-caishi-4.jpg",
+    "/uploads/real/qz-caishi-5.jpg", "/uploads/real/qz-caishi-6.jpg",
+    "/uploads/real/qz-caishi-7.jpg", "/uploads/real/qz-caishi-8.jpg",
+    "/uploads/real/qz-caishi-9.jpg", "/uploads/real/qz-caishi-10.jpg"
+  ],
+  "quanzhou:maritime-museum-quanzhou": [
+    "/uploads/real/qz-maritime-1.jpg", "/uploads/real/qz-maritime-2.jpg",
+    "/uploads/real/qz-maritime-3.jpg", "/uploads/real/qz-maritime-4.jpg",
+    "/uploads/real/qz-maritime-5.jpg", "/uploads/real/qz-maritime-6.jpg",
+    "/uploads/real/qz-maritime-7.jpg", "/uploads/real/qz-maritime-8.jpg",
+    "/uploads/real/qz-maritime-9.jpg", "/uploads/real/qz-maritime-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2730,6 +2800,8 @@
       if (city.id === "kunming" && ["stone-forest", "dianchi-lake", "jinma-biji", "jiaozi-snow-mountain"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "changsha" && ["yuelu-academy", "hunan-museum", "yuelu-mountain", "taiping-old-street", "jinggang-ancient-town", "yanghu-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "changsha" && ["orange-isle", "tianxin-pavilion", "tongguanyao", "changsha-window-world"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "quanzhou" && a.id !== "xunpu-village") a.photoCredit = "Bing Images";
+      if (city.id === "quanzhou" && a.id === "xunpu-village") a.photoCredit = "360 Images";
     });
   });
 })();
