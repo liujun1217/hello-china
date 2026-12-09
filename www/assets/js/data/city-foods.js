@@ -446,12 +446,12 @@
       F("糌粑", "Tsampa", "Roasted barley flour mixed with butter tea, a Tibetan staple.", "/uploads/real/ls-food-tsampa-1.jpg", "360 Images"),
     ],
     dunhuang: [
-      F("驴肉黄面", "Donkey-meat yellow noodles", "Chewy noodles with sliced donkey meat and a savoury sauce."),
-      F("杏皮水", "Apricot juice", "A sweet-sour chilled drink made from dried apricots."),
-      F("羊肉粉汤", "Lamb noodle soup", "A warming lamb broth with noodles, eaten with flatbread."),
-      F("胡羊焖饼", "Braised lamb with flatbread", "Lamb stewed with spices and topped with soaked flatbread.", "/uploads/real/bing-dh-lamb-2.jpg", "Bing Images"),
-      F("敦煌酿皮", "Dunhuang liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and cucumber.", "/uploads/real/bing-dh-liangpi-1.jpg", "Bing Images"),
-      F("沙葱牛肉饼", "Sand-onion beef pie", "A crisp fried pie filled with beef and wild sand onion.", "/uploads/real/bing-dh-pie-2.jpg", "Bing Images"),
+      F("驴肉黄面", "Donkey-meat yellow noodles", "Chewy noodles with sliced donkey meat and a savoury sauce.", "/uploads/real/dh-food-donkey-1.jpg", "360 Images"),
+      F("杏皮水", "Apricot juice", "A sweet-sour chilled drink made from dried apricots.", "/uploads/real/dh-food-apricot-1.jpg", "360 Images"),
+      F("羊肉粉汤", "Lamb noodle soup", "A warming lamb broth with noodles, eaten with flatbread.", "/uploads/real/dh-food-lamb-1.jpg", "360 Images"),
+      F("胡羊焖饼", "Braised lamb with flatbread", "Lamb stewed with spices and topped with soaked flatbread.", "/uploads/real/dh-food-hu-1.jpg", "360 Images"),
+      F("敦煌酿皮", "Dunhuang liangpi", "Cold wheat-starch noodles with chilli oil, vinegar and cucumber.", "/uploads/real/dh-food-liangpi-1.jpg", "360 Images"),
+      F("沙葱牛肉饼", "Sand-onion beef pie", "A crisp fried pie filled with beef and wild sand onion.", "/uploads/real/dh-food-pie-1.jpg", "360 Images"),
     ],
     xining: [
       F("手抓羊肉", "Hand-grabbed lamb", "Boiled lamb eaten with salt and garlic, a Qinghai staple."),

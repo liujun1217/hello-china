@@ -1661,19 +1661,74 @@
     "/uploads/real/ls-museum-9.jpg", "/uploads/real/ls-museum-10.jpg"
   ],
   "dunhuang:mogao-caves": [
-    "/uploads/gallery/spot-d22f4955d0785470.jpg",
-    "/uploads/gallery/spot-86b9fd1cae582c71.jpg",
-    "/uploads/gallery/spot-903565883601205e.jpg"
+    "/uploads/real/dh-mogao-1.jpg", "/uploads/real/dh-mogao-2.jpg",
+    "/uploads/real/dh-mogao-3.jpg", "/uploads/real/dh-mogao-4.jpg",
+    "/uploads/real/dh-mogao-5.jpg", "/uploads/real/dh-mogao-6.jpg",
+    "/uploads/real/dh-mogao-7.jpg", "/uploads/real/dh-mogao-8.jpg",
+    "/uploads/real/dh-mogao-9.jpg", "/uploads/real/dh-mogao-10.jpg"
   ],
   "dunhuang:mingsha-crescent": [
-    "/uploads/real/real-9e40a104aaafac02.jpg",
-    "/uploads/city-shanghai-cover.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/dh-mingsha-1.jpg", "/uploads/real/dh-mingsha-2.jpg",
+    "/uploads/real/dh-mingsha-3.jpg", "/uploads/real/dh-mingsha-4.jpg",
+    "/uploads/real/dh-mingsha-5.jpg", "/uploads/real/dh-mingsha-6.jpg",
+    "/uploads/real/dh-mingsha-7.jpg", "/uploads/real/dh-mingsha-8.jpg",
+    "/uploads/real/dh-mingsha-9.jpg", "/uploads/real/dh-mingsha-10.jpg"
   ],
   "dunhuang:shazhou-night-market": [
-    "/uploads/real/real-9e40a104aaafac02.jpg",
-    "/uploads/city-xian-cover.jpg",
-    "/uploads/city-chengdu-cover.jpg"
+    "/uploads/real/dh-night-1.jpg", "/uploads/real/dh-night-2.jpg",
+    "/uploads/real/dh-night-3.jpg", "/uploads/real/dh-night-4.jpg",
+    "/uploads/real/dh-night-5.jpg", "/uploads/real/dh-night-6.jpg",
+    "/uploads/real/dh-night-7.jpg", "/uploads/real/dh-night-8.jpg",
+    "/uploads/real/dh-night-9.jpg", "/uploads/real/dh-night-10.jpg"
+  ],
+  "dunhuang:yumen-pass": [
+    "/uploads/real/dh-yumen-1.jpg", "/uploads/real/dh-yumen-2.jpg",
+    "/uploads/real/dh-yumen-3.jpg", "/uploads/real/dh-yumen-4.jpg",
+    "/uploads/real/dh-yumen-5.jpg", "/uploads/real/dh-yumen-6.jpg",
+    "/uploads/real/dh-yumen-7.jpg", "/uploads/real/dh-yumen-8.jpg",
+    "/uploads/real/dh-yumen-9.jpg", "/uploads/real/dh-yumen-10.jpg"
+  ],
+  "dunhuang:yardang-geopark": [
+    "/uploads/real/dh-yardang-1.jpg", "/uploads/real/dh-yardang-2.jpg",
+    "/uploads/real/dh-yardang-3.jpg", "/uploads/real/dh-yardang-4.jpg",
+    "/uploads/real/dh-yardang-5.jpg", "/uploads/real/dh-yardang-6.jpg",
+    "/uploads/real/dh-yardang-7.jpg", "/uploads/real/dh-yardang-8.jpg",
+    "/uploads/real/dh-yardang-9.jpg", "/uploads/real/dh-yardang-10.jpg"
+  ],
+  "dunhuang:yangguan-pass": [
+    "/uploads/real/dh-yangguan-1.jpg", "/uploads/real/dh-yangguan-2.jpg",
+    "/uploads/real/dh-yangguan-3.jpg", "/uploads/real/dh-yangguan-4.jpg",
+    "/uploads/real/dh-yangguan-5.jpg", "/uploads/real/dh-yangguan-6.jpg",
+    "/uploads/real/dh-yangguan-7.jpg", "/uploads/real/dh-yangguan-8.jpg",
+    "/uploads/real/dh-yangguan-9.jpg", "/uploads/real/dh-yangguan-10.jpg"
+  ],
+  "dunhuang:dunhuang-old-city": [
+    "/uploads/real/dh-oldcity-1.jpg", "/uploads/real/dh-oldcity-2.jpg",
+    "/uploads/real/dh-oldcity-3.jpg", "/uploads/real/dh-oldcity-4.jpg",
+    "/uploads/real/dh-oldcity-5.jpg", "/uploads/real/dh-oldcity-6.jpg",
+    "/uploads/real/dh-oldcity-7.jpg", "/uploads/real/dh-oldcity-8.jpg",
+    "/uploads/real/dh-oldcity-9.jpg", "/uploads/real/dh-oldcity-10.jpg"
+  ],
+  "dunhuang:west-thousand-buddha-caves": [
+    "/uploads/real/dh-west-1.jpg", "/uploads/real/dh-west-2.jpg",
+    "/uploads/real/dh-west-3.jpg", "/uploads/real/dh-west-4.jpg",
+    "/uploads/real/dh-west-5.jpg", "/uploads/real/dh-west-6.jpg",
+    "/uploads/real/dh-west-7.jpg", "/uploads/real/dh-west-8.jpg",
+    "/uploads/real/dh-west-9.jpg", "/uploads/real/dh-west-10.jpg"
+  ],
+  "dunhuang:yulin-caves": [
+    "/uploads/real/dh-yulin-1.jpg", "/uploads/real/dh-yulin-2.jpg",
+    "/uploads/real/dh-yulin-3.jpg", "/uploads/real/dh-yulin-4.jpg",
+    "/uploads/real/dh-yulin-5.jpg", "/uploads/real/dh-yulin-6.jpg",
+    "/uploads/real/dh-yulin-7.jpg", "/uploads/real/dh-yulin-8.jpg",
+    "/uploads/real/dh-yulin-9.jpg", "/uploads/real/dh-yulin-10.jpg"
+  ],
+  "dunhuang:dunhuang-museum": [
+    "/uploads/real/dh-museum-1.jpg", "/uploads/real/dh-museum-2.jpg",
+    "/uploads/real/dh-museum-3.jpg", "/uploads/real/dh-museum-4.jpg",
+    "/uploads/real/dh-museum-5.jpg", "/uploads/real/dh-museum-6.jpg",
+    "/uploads/real/dh-museum-7.jpg", "/uploads/real/dh-museum-8.jpg",
+    "/uploads/real/dh-museum-9.jpg", "/uploads/real/dh-museum-10.jpg"
   ],
   "xining:kumbum-monastery": [
     "/uploads/gallery/spot-c7d4f9a5f7c4c8e8.jpg",
@@ -1766,6 +1821,8 @@
       if (city.id === "dali" && ["xizhou-ancient-town", "tianlong-studios", "jizushan"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "lhasa" && ["potala-palace", "norbulingka", "ganden-monastery", "namtso", "tibet-museum"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "lhasa" && ["jokhang-temple", "barkhor-street", "sera-monastery", "drepung-monastery", "yamdrok-lake"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "dunhuang" && ["mogao-caves", "yardang-geopark", "yangguan-pass", "dunhuang-old-city", "yulin-caves"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "dunhuang" && ["mingsha-crescent", "shazhou-night-market", "yumen-pass", "west-thousand-buddha-caves", "dunhuang-museum"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
