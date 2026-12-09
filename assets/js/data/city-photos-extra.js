@@ -1180,19 +1180,74 @@
     "/uploads/city-xian-cover.jpg"
   ],
   "jingdezhen:imperial-kiln-museum": [
-    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
-    "/uploads/real/real-692867c980143c86.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/jdz-imperial-1.jpg", "/uploads/real/jdz-imperial-2.jpg",
+    "/uploads/real/jdz-imperial-3.jpg", "/uploads/real/jdz-imperial-4.jpg",
+    "/uploads/real/jdz-imperial-5.jpg", "/uploads/real/jdz-imperial-6.jpg",
+    "/uploads/real/jdz-imperial-7.jpg", "/uploads/real/jdz-imperial-8.jpg",
+    "/uploads/real/jdz-imperial-9.jpg", "/uploads/real/jdz-imperial-10.jpg"
   ],
   "jingdezhen:ancient-kiln-museum": [
-    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
-    "/uploads/real/real-692867c980143c86.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/jdz-ancient-1.jpg", "/uploads/real/jdz-ancient-2.jpg",
+    "/uploads/real/jdz-ancient-3.jpg", "/uploads/real/jdz-ancient-4.jpg",
+    "/uploads/real/jdz-ancient-5.jpg", "/uploads/real/jdz-ancient-6.jpg",
+    "/uploads/real/jdz-ancient-7.jpg", "/uploads/real/jdz-ancient-8.jpg",
+    "/uploads/real/jdz-ancient-9.jpg", "/uploads/real/jdz-ancient-10.jpg"
   ],
   "jingdezhen:taoxichuan": [
-    "/uploads/gallery/city-jingdezhen-27d30bb017c2.jpg",
-    "/uploads/real/real-692867c980143c86.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/jdz-taoxi-1.jpg", "/uploads/real/jdz-taoxi-2.jpg",
+    "/uploads/real/jdz-taoxi-3.jpg", "/uploads/real/jdz-taoxi-4.jpg",
+    "/uploads/real/jdz-taoxi-5.jpg", "/uploads/real/jdz-taoxi-6.jpg",
+    "/uploads/real/jdz-taoxi-7.jpg", "/uploads/real/jdz-taoxi-8.jpg",
+    "/uploads/real/jdz-taoxi-9.jpg", "/uploads/real/jdz-taoxi-10.jpg"
+  ],
+  "jingdezhen:yaoli-ancient-town": [
+    "/uploads/real/jdz-yaoli-1.jpg", "/uploads/real/jdz-yaoli-2.jpg",
+    "/uploads/real/jdz-yaoli-3.jpg", "/uploads/real/jdz-yaoli-4.jpg",
+    "/uploads/real/jdz-yaoli-5.jpg", "/uploads/real/jdz-yaoli-6.jpg",
+    "/uploads/real/jdz-yaoli-7.jpg", "/uploads/real/jdz-yaoli-8.jpg",
+    "/uploads/real/jdz-yaoli-9.jpg", "/uploads/real/jdz-yaoli-10.jpg"
+  ],
+  "jingdezhen:fuliang-county-office": [
+    "/uploads/real/jdz-fuliang-1.jpg", "/uploads/real/jdz-fuliang-2.jpg",
+    "/uploads/real/jdz-fuliang-3.jpg", "/uploads/real/jdz-fuliang-4.jpg",
+    "/uploads/real/jdz-fuliang-5.jpg", "/uploads/real/jdz-fuliang-6.jpg",
+    "/uploads/real/jdz-fuliang-7.jpg", "/uploads/real/jdz-fuliang-8.jpg",
+    "/uploads/real/jdz-fuliang-9.jpg", "/uploads/real/jdz-fuliang-10.jpg"
+  ],
+  "jingdezhen:china-ceramic-museum": [
+    "/uploads/real/jdz-ceramic-1.jpg", "/uploads/real/jdz-ceramic-2.jpg",
+    "/uploads/real/jdz-ceramic-3.jpg", "/uploads/real/jdz-ceramic-4.jpg",
+    "/uploads/real/jdz-ceramic-5.jpg", "/uploads/real/jdz-ceramic-6.jpg",
+    "/uploads/real/jdz-ceramic-7.jpg", "/uploads/real/jdz-ceramic-8.jpg",
+    "/uploads/real/jdz-ceramic-9.jpg", "/uploads/real/jdz-ceramic-10.jpg"
+  ],
+  "jingdezhen:sanbao-valley": [
+    "/uploads/real/jdz-sanbao-1.jpg", "/uploads/real/jdz-sanbao-2.jpg",
+    "/uploads/real/jdz-sanbao-3.jpg", "/uploads/real/jdz-sanbao-4.jpg",
+    "/uploads/real/jdz-sanbao-5.jpg", "/uploads/real/jdz-sanbao-6.jpg",
+    "/uploads/real/jdz-sanbao-7.jpg", "/uploads/real/jdz-sanbao-8.jpg",
+    "/uploads/real/jdz-sanbao-9.jpg", "/uploads/real/jdz-sanbao-10.jpg"
+  ],
+  "jingdezhen:taoyangli": [
+    "/uploads/real/jdz-taoyang-1.jpg", "/uploads/real/jdz-taoyang-2.jpg",
+    "/uploads/real/jdz-taoyang-3.jpg", "/uploads/real/jdz-taoyang-4.jpg",
+    "/uploads/real/jdz-taoyang-5.jpg", "/uploads/real/jdz-taoyang-6.jpg",
+    "/uploads/real/jdz-taoyang-7.jpg", "/uploads/real/jdz-taoyang-8.jpg",
+    "/uploads/real/jdz-taoyang-9.jpg", "/uploads/real/jdz-taoyang-10.jpg"
+  ],
+  "jingdezhen:longzhu-pavilion": [
+    "/uploads/real/jdz-longzhu-1.jpg", "/uploads/real/jdz-longzhu-2.jpg",
+    "/uploads/real/jdz-longzhu-3.jpg", "/uploads/real/jdz-longzhu-4.jpg",
+    "/uploads/real/jdz-longzhu-5.jpg", "/uploads/real/jdz-longzhu-6.jpg",
+    "/uploads/real/jdz-longzhu-7.jpg", "/uploads/real/jdz-longzhu-8.jpg",
+    "/uploads/real/jdz-longzhu-9.jpg", "/uploads/real/jdz-longzhu-10.jpg"
+  ],
+  "jingdezhen:gaoling-village": [
+    "/uploads/real/jdz-gaoling-1.jpg", "/uploads/real/jdz-gaoling-2.jpg",
+    "/uploads/real/jdz-gaoling-3.jpg", "/uploads/real/jdz-gaoling-4.jpg",
+    "/uploads/real/jdz-gaoling-5.jpg", "/uploads/real/jdz-gaoling-6.jpg",
+    "/uploads/real/jdz-gaoling-7.jpg", "/uploads/real/jdz-gaoling-8.jpg",
+    "/uploads/real/jdz-gaoling-9.jpg", "/uploads/real/jdz-gaoling-10.jpg"
   ],
   "qingdao:zhanqiao-pier": [
     "/uploads/gallery/spot-3deca73c29b8a536.jpg",
@@ -1438,6 +1493,8 @@
       if (city.id === "harbin" && ["saint-sophia", "sun-island", "siberian-tiger-park", "songhua-river", "volga-manor", "unit-731-museum", "laodaowai", "yabuli"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "huangshan" && ["mount-huangshan", "hongcun", "tunxi-old-street", "xidi", "huizhou-ancient-city", "tangyue-arches", "xinanjing-gallery", "qiyun-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "huangshan" && ["chengkan", "feicui-valley"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "jingdezhen" && ["imperial-kiln-museum", "ancient-kiln-museum", "taoxichuan", "fuliang-county-office", "taoyangli", "gaoling-village"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "jingdezhen" && ["yaoli-ancient-town", "china-ceramic-museum", "sanbao-valley", "longzhu-pavilion"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

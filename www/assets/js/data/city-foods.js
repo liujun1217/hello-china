@@ -352,12 +352,12 @@
       F("烧肉粽", "Pork zongzi", "A savoury rice dumpling filled with pork, mushroom and egg yolk.", "/uploads/real/bing-xm-zongzi-1.jpg", "Bing Images"),
     ],
     jingdezhen: [
-      F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce."),
-      F("碱水粑", "Alkaline rice cake", "Sliced rice cake stir-fried with pork and vegetables."),
-      F("瓷泥煨鸡", "Clay-baked chicken", "Chicken wrapped in lotus leaves and clay, then slow-baked."),
-      F("景德镇板鸡", "Jingdezhen pressed chicken", "Poached chicken pressed firm and sliced, served cold with chilli dip.", "/uploads/real/bing-jd-chicken-1.jpg", "Bing Images"),
-      F("饺子粑", "Jiaozi ba", "Steamed rice-flour dumplings filled with tofu, radish or pork.", "/uploads/real/bing-jd-jiaozi-1.jpg", "Bing Images"),
-      F("油条包麻糍", "Youtiao with rice cake", "Crisp fried dough wrapped around chewy glutinous rice cake and sugar.", "/uploads/real/bing-jd-youtiao-2.jpg", "Bing Images"),
+      F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce.", "/uploads/real/jdz-food-coldnoodle-1.jpg", "360 Images"),
+      F("碱水粑", "Alkaline rice cake", "Sliced rice cake stir-fried with pork and vegetables.", "/uploads/real/jdz-food-jianshui-1.jpg", "360 Images"),
+      F("瓷泥煨鸡", "Clay-baked chicken", "Chicken wrapped in lotus leaves and clay, then slow-baked.", "/uploads/real/jdz-food-chicken-1.jpg", "360 Images"),
+      F("景德镇板鸡", "Jingdezhen pressed chicken", "Poached chicken pressed firm and sliced, served cold with chilli dip.", "/uploads/real/jdz-food-banji-1.jpg", "360 Images"),
+      F("饺子粑", "Jiaozi ba", "Steamed rice-flour dumplings filled with tofu, radish or pork.", "/uploads/real/jdz-food-jiaozi-1.jpg", "360 Images"),
+      F("油条包麻糍", "Youtiao with rice cake", "Crisp fried dough wrapped around chewy glutinous rice cake and sugar.", "/uploads/real/jdz-food-youtiao-1.jpg", "360 Images"),
     ],
     qingdao: [
       F("辣炒蛤蜊", "Spicy clams", "Fresh clams stir-fried with chilli and garlic, a beer-garden staple."),
