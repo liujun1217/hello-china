@@ -1695,19 +1695,67 @@
     "/uploads/real/zjj-furong-9.jpg", "/uploads/real/zjj-furong-10.jpg"
   ],
   "guangzhou:canton-tower": [
-    "/uploads/gallery/spot-886cdfb4c6611ac6.jpg",
-    "/uploads/gallery/spot-ac3b918dc1b6e1f6.jpg",
-    "/uploads/gallery/spot-316269854be64d6a.jpg"
+    "/uploads/real/gz-tower-1.jpg", "/uploads/real/gz-tower-2.jpg",
+    "/uploads/real/gz-tower-3.jpg", "/uploads/real/gz-tower-4.jpg",
+    "/uploads/real/gz-tower-5.jpg", "/uploads/real/gz-tower-6.jpg",
+    "/uploads/real/gz-tower-7.jpg", "/uploads/real/gz-tower-8.jpg",
+    "/uploads/real/gz-tower-9.jpg", "/uploads/real/gz-tower-10.jpg"
   ],
   "guangzhou:chen-clan-hall": [
-    "/uploads/gallery/spot-f358db06ef1ae66a.jpg",
-    "/uploads/gallery/spot-3c5e3f190e858609.jpg",
-    "/uploads/gallery/city-guangzhou-46a8b3ba5ad7.jpg"
+    "/uploads/real/gz-chen-1.jpg", "/uploads/real/gz-chen-2.jpg",
+    "/uploads/real/gz-chen-3.jpg", "/uploads/real/gz-chen-4.jpg",
+    "/uploads/real/gz-chen-5.jpg", "/uploads/real/gz-chen-6.jpg",
+    "/uploads/real/gz-chen-7.jpg", "/uploads/real/gz-chen-8.jpg",
+    "/uploads/real/gz-chen-9.jpg", "/uploads/real/gz-chen-10.jpg"
   ],
   "guangzhou:shamian-island": [
-    "/uploads/gallery/city-guangzhou-5e09ed1bbdb1.jpg",
-    "/uploads/gallery/city-guangzhou-46a8b3ba5ad7.jpg",
-    "/uploads/real/real-24c8c458aae668e4.jpg"
+    "/uploads/real/gz-shamian-1.jpg", "/uploads/real/gz-shamian-2.jpg",
+    "/uploads/real/gz-shamian-3.jpg", "/uploads/real/gz-shamian-4.jpg",
+    "/uploads/real/gz-shamian-5.jpg", "/uploads/real/gz-shamian-6.jpg",
+    "/uploads/real/gz-shamian-7.jpg", "/uploads/real/gz-shamian-8.jpg",
+    "/uploads/real/gz-shamian-9.jpg", "/uploads/real/gz-shamian-10.jpg"
+  ],
+  "guangzhou:yuexiu-park": [
+    "/uploads/real/gz-yuexiu-1.jpg", "/uploads/real/gz-yuexiu-2.jpg",
+    "/uploads/real/gz-yuexiu-3.jpg", "/uploads/real/gz-yuexiu-4.jpg",
+    "/uploads/real/gz-yuexiu-5.jpg", "/uploads/real/gz-yuexiu-6.jpg",
+    "/uploads/real/gz-yuexiu-7.jpg", "/uploads/real/gz-yuexiu-8.jpg",
+    "/uploads/real/gz-yuexiu-9.jpg", "/uploads/real/gz-yuexiu-10.jpg"
+  ],
+  "guangzhou:beijing-road": [
+    "/uploads/real/gz-beijing-1.jpg", "/uploads/real/gz-beijing-2.jpg",
+    "/uploads/real/gz-beijing-3.jpg", "/uploads/real/gz-beijing-4.jpg",
+    "/uploads/real/gz-beijing-5.jpg", "/uploads/real/gz-beijing-6.jpg",
+    "/uploads/real/gz-beijing-7.jpg", "/uploads/real/gz-beijing-8.jpg",
+    "/uploads/real/gz-beijing-9.jpg", "/uploads/real/gz-beijing-10.jpg"
+  ],
+  "guangzhou:yongqing-fang": [
+    "/uploads/real/gz-yongqing-1.jpg", "/uploads/real/gz-yongqing-2.jpg",
+    "/uploads/real/gz-yongqing-3.jpg", "/uploads/real/gz-yongqing-4.jpg",
+    "/uploads/real/gz-yongqing-5.jpg", "/uploads/real/gz-yongqing-6.jpg",
+    "/uploads/real/gz-yongqing-7.jpg", "/uploads/real/gz-yongqing-8.jpg",
+    "/uploads/real/gz-yongqing-9.jpg", "/uploads/real/gz-yongqing-10.jpg"
+  ],
+  "guangzhou:guangdong-museum": [
+    "/uploads/real/gz-museum-1.jpg", "/uploads/real/gz-museum-2.jpg",
+    "/uploads/real/gz-museum-3.jpg", "/uploads/real/gz-museum-4.jpg",
+    "/uploads/real/gz-museum-5.jpg", "/uploads/real/gz-museum-6.jpg",
+    "/uploads/real/gz-museum-7.jpg", "/uploads/real/gz-museum-8.jpg",
+    "/uploads/real/gz-museum-9.jpg", "/uploads/real/gz-museum-10.jpg"
+  ],
+  "guangzhou:sun-yat-sen-memorial-hall": [
+    "/uploads/real/gz-zhongshan-1.jpg", "/uploads/real/gz-zhongshan-2.jpg",
+    "/uploads/real/gz-zhongshan-3.jpg", "/uploads/real/gz-zhongshan-4.jpg",
+    "/uploads/real/gz-zhongshan-5.jpg", "/uploads/real/gz-zhongshan-6.jpg",
+    "/uploads/real/gz-zhongshan-7.jpg", "/uploads/real/gz-zhongshan-8.jpg",
+    "/uploads/real/gz-zhongshan-9.jpg", "/uploads/real/gz-zhongshan-10.jpg"
+  ],
+  "guangzhou:baiyun-mountain": [
+    "/uploads/real/gz-baiyun-1.jpg", "/uploads/real/gz-baiyun-2.jpg",
+    "/uploads/real/gz-baiyun-3.jpg", "/uploads/real/gz-baiyun-4.jpg",
+    "/uploads/real/gz-baiyun-5.jpg", "/uploads/real/gz-baiyun-6.jpg",
+    "/uploads/real/gz-baiyun-7.jpg", "/uploads/real/gz-baiyun-8.jpg",
+    "/uploads/real/gz-baiyun-9.jpg", "/uploads/real/gz-baiyun-10.jpg"
   ],
   "sanya:yalong-bay": [
     "/uploads/real/sy-yalong-1.jpg", "/uploads/real/sy-yalong-2.jpg",
@@ -2351,6 +2399,7 @@
       if (city.id === "luoyang" && ["luoyang-old-town", "mingtang-tiantang"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "wuhan" && ["yellow-crane-tower", "hubei-museum", "east-lake", "wuhan-yangtze-bridge", "tanhualin", "wuhan-university", "qingchuan-pavilion", "guqin-terrace", "hankou-riverside"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "wuhan" && a.id === "hubu-alley") a.photoCredit = "360 Images";
+      if (city.id === "guangzhou" && ["canton-tower", "chen-clan-hall", "shamian-island", "yuexiu-park", "beijing-road", "yongqing-fang", "guangdong-museum", "sun-yat-sen-memorial-hall", "baiyun-mountain"].includes(a.id)) a.photoCredit = "Bing Images";
     });
   });
 })();
