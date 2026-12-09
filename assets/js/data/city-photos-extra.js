@@ -955,19 +955,74 @@
     "/uploads/real/dl-bingyu-9.jpg", "/uploads/real/dl-bingyu-10.jpg"
   ],
   "changchun:puppet-emperor-palace": [
-    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
-    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
-    "/uploads/real/real-ed1d216ff719fc12.jpg"
+    "/uploads/real/cc-palace-1.jpg", "/uploads/real/cc-palace-2.jpg",
+    "/uploads/real/cc-palace-3.jpg", "/uploads/real/cc-palace-4.jpg",
+    "/uploads/real/cc-palace-5.jpg", "/uploads/real/cc-palace-6.jpg",
+    "/uploads/real/cc-palace-7.jpg", "/uploads/real/cc-palace-8.jpg",
+    "/uploads/real/cc-palace-9.jpg", "/uploads/real/cc-palace-10.jpg"
   ],
   "changchun:jingyuetan": [
-    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
-    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
-    "/uploads/real/real-ed1d216ff719fc12.jpg"
+    "/uploads/real/cc-jingyuetan-1.jpg", "/uploads/real/cc-jingyuetan-2.jpg",
+    "/uploads/real/cc-jingyuetan-3.jpg", "/uploads/real/cc-jingyuetan-4.jpg",
+    "/uploads/real/cc-jingyuetan-5.jpg", "/uploads/real/cc-jingyuetan-6.jpg",
+    "/uploads/real/cc-jingyuetan-7.jpg", "/uploads/real/cc-jingyuetan-8.jpg",
+    "/uploads/real/cc-jingyuetan-9.jpg", "/uploads/real/cc-jingyuetan-10.jpg"
   ],
   "changchun:changchun-film-museum": [
-    "/uploads/gallery/city-changchun-12f239d310cd.jpg",
-    "/uploads/gallery/city-changchun-77c5710f9feb.jpg",
-    "/uploads/real/real-ed1d216ff719fc12.jpg"
+    "/uploads/real/cc-film-1.jpg", "/uploads/real/cc-film-2.jpg",
+    "/uploads/real/cc-film-3.jpg", "/uploads/real/cc-film-4.jpg",
+    "/uploads/real/cc-film-5.jpg", "/uploads/real/cc-film-6.jpg",
+    "/uploads/real/cc-film-7.jpg", "/uploads/real/cc-film-8.jpg",
+    "/uploads/real/cc-film-9.jpg", "/uploads/real/cc-film-10.jpg"
+  ],
+  "changchun:changchun-sculpture-park": [
+    "/uploads/real/cc-sculpture-1.jpg", "/uploads/real/cc-sculpture-2.jpg",
+    "/uploads/real/cc-sculpture-3.jpg", "/uploads/real/cc-sculpture-4.jpg",
+    "/uploads/real/cc-sculpture-5.jpg", "/uploads/real/cc-sculpture-6.jpg",
+    "/uploads/real/cc-sculpture-7.jpg", "/uploads/real/cc-sculpture-8.jpg",
+    "/uploads/real/cc-sculpture-9.jpg", "/uploads/real/cc-sculpture-10.jpg"
+  ],
+  "changchun:nanhu-park-changchun": [
+    "/uploads/real/cc-nanhu-1.jpg", "/uploads/real/cc-nanhu-2.jpg",
+    "/uploads/real/cc-nanhu-3.jpg", "/uploads/real/cc-nanhu-4.jpg",
+    "/uploads/real/cc-nanhu-5.jpg", "/uploads/real/cc-nanhu-6.jpg",
+    "/uploads/real/cc-nanhu-7.jpg", "/uploads/real/cc-nanhu-8.jpg",
+    "/uploads/real/cc-nanhu-9.jpg", "/uploads/real/cc-nanhu-10.jpg"
+  ],
+  "changchun:changying-century-city": [
+    "/uploads/real/cc-changying-1.jpg", "/uploads/real/cc-changying-2.jpg",
+    "/uploads/real/cc-changying-3.jpg", "/uploads/real/cc-changying-4.jpg",
+    "/uploads/real/cc-changying-5.jpg", "/uploads/real/cc-changying-6.jpg",
+    "/uploads/real/cc-changying-7.jpg", "/uploads/real/cc-changying-8.jpg",
+    "/uploads/real/cc-changying-9.jpg", "/uploads/real/cc-changying-10.jpg"
+  ],
+  "changchun:zheyoushan": [
+    "/uploads/real/cc-zheyoushan-1.jpg", "/uploads/real/cc-zheyoushan-2.jpg",
+    "/uploads/real/cc-zheyoushan-3.jpg", "/uploads/real/cc-zheyoushan-4.jpg",
+    "/uploads/real/cc-zheyoushan-5.jpg", "/uploads/real/cc-zheyoushan-6.jpg",
+    "/uploads/real/cc-zheyoushan-7.jpg", "/uploads/real/cc-zheyoushan-8.jpg",
+    "/uploads/real/cc-zheyoushan-9.jpg", "/uploads/real/cc-zheyoushan-10.jpg"
+  ],
+  "changchun:siberian-tiger-park-changchun": [
+    "/uploads/real/cc-tiger-1.jpg", "/uploads/real/cc-tiger-2.jpg",
+    "/uploads/real/cc-tiger-3.jpg", "/uploads/real/cc-tiger-4.jpg",
+    "/uploads/real/cc-tiger-5.jpg", "/uploads/real/cc-tiger-6.jpg",
+    "/uploads/real/cc-tiger-7.jpg", "/uploads/real/cc-tiger-8.jpg",
+    "/uploads/real/cc-tiger-9.jpg", "/uploads/real/cc-tiger-10.jpg"
+  ],
+  "changchun:lianhuashan-ski": [
+    "/uploads/real/cc-lianhua-1.jpg", "/uploads/real/cc-lianhua-2.jpg",
+    "/uploads/real/cc-lianhua-3.jpg", "/uploads/real/cc-lianhua-4.jpg",
+    "/uploads/real/cc-lianhua-5.jpg", "/uploads/real/cc-lianhua-6.jpg",
+    "/uploads/real/cc-lianhua-7.jpg", "/uploads/real/cc-lianhua-8.jpg",
+    "/uploads/real/cc-lianhua-9.jpg", "/uploads/real/cc-lianhua-10.jpg"
+  ],
+  "changchun:faw-hongqi-museum": [
+    "/uploads/real/cc-hongqi-1.jpg", "/uploads/real/cc-hongqi-2.jpg",
+    "/uploads/real/cc-hongqi-3.jpg", "/uploads/real/cc-hongqi-4.jpg",
+    "/uploads/real/cc-hongqi-5.jpg", "/uploads/real/cc-hongqi-6.jpg",
+    "/uploads/real/cc-hongqi-7.jpg", "/uploads/real/cc-hongqi-8.jpg",
+    "/uploads/real/cc-hongqi-9.jpg", "/uploads/real/cc-hongqi-10.jpg"
   ],
   "harbin:saint-sophia": [
     "/uploads/gallery/city-harbin-94c2f1aeddc6.jpg",
@@ -1267,6 +1322,8 @@
       if (city.id === "shijiazhuang" && ["zhaozhou-bridge", "xibaipo", "baoduzhai", "zhangshiyan", "tuoliang"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "dalian" && ["laohutan-ocean-park", "bangchuidao", "sunasia-ocean-world", "discoveryland", "russian-street"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "dalian" && ["xinghai-square", "jinshitan", "lushun", "dalian-forest-zoo", "bingyugou"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "changchun" && ["jingyuetan", "changchun-sculpture-park", "changying-century-city", "zheyoushan"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "changchun" && ["puppet-emperor-palace", "changchun-film-museum", "nanhu-park-changchun", "siberian-tiger-park-changchun", "lianhuashan-ski", "faw-hongqi-museum"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

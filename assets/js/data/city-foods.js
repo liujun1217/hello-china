@@ -319,12 +319,12 @@
       F("海肠捞饭", "Sea-intestine rice", "Rice topped with stir-fried sea intestine, chives and egg.", "/uploads/real/dl-food-intestine-1.jpg", "360 Images"),
     ],
     changchun: [
-      F("锅包肉", "Guo bao rou", "Crisp pork slices in a sweet-sour sauce, a Dongbei classic."),
-      F("熏肉大饼", "Smoked-meat pancake", "Thin pancake rolled around smoked pork and spring onion."),
-      F("长春蹄花丝", "Pig's-trotter shreds", "Cold shredded pork trotter with a springy, savoury texture."),
-      F("鸡汤豆腐串", "Chicken-soup tofu skewers", "Tofu skin skewers simmered in a light chicken broth.", "/uploads/real/bing-cc-tofu-2.jpg", "Bing Images"),
-      F("长春炒粉", "Changchun fried starch noodles", "Chewy starch noodles stir-fried with vegetables and chilli.", "/uploads/real/bing-cc-chaofen-1.jpg", "Bing Images"),
-      F("东北乱炖", "Northeast mixed stew", "A hearty stew of pork, potato, corn, beans and vegetables.", "/uploads/real/bing-cc-stew-1.jpg", "Bing Images"),
+      F("锅包肉", "Guo bao rou", "Crisp pork slices in a sweet-sour sauce, a Dongbei classic.", "/uploads/real/cc-food-guobaorou-1.jpg", "360 Images"),
+      F("熏肉大饼", "Smoked-meat pancake", "Thin pancake rolled around smoked pork and spring onion.", "/uploads/real/cc-food-xunrou-1.jpg", "360 Images"),
+      F("长春蹄花丝", "Pig's-trotter shreds", "Cold shredded pork trotter with a springy, savoury texture.", "/uploads/real/cc-food-tihua-1.jpg", "360 Images"),
+      F("鸡汤豆腐串", "Chicken-soup tofu skewers", "Tofu skin skewers simmered in a light chicken broth.", "/uploads/real/cc-food-tofu-1.jpg", "360 Images"),
+      F("长春炒粉", "Changchun fried starch noodles", "Chewy starch noodles stir-fried with vegetables and chilli.", "/uploads/real/cc-food-chaofen-1.jpg", "360 Images"),
+      F("东北乱炖", "Northeast mixed stew", "A hearty stew of pork, potato, corn, beans and vegetables.", "/uploads/real/cc-food-stew-1.jpg", "360 Images"),
     ],
     harbin: [
       F("红肠", "Harbin red sausage", "Smoky, garlicky sausage influenced by Russian charcuterie."),
