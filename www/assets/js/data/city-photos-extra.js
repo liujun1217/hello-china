@@ -1591,19 +1591,74 @@
     "/uploads/real/dali-jizu-9.jpg", "/uploads/real/dali-jizu-10.jpg"
   ],
   "lhasa:potala-palace": [
-    "/uploads/gallery/spot-193b95632d6c25e8.jpg",
-    "/uploads/gallery/spot-1e6f62bcd7844e70.jpg",
-    "/uploads/gallery/spot-14ee9eafc0185404.jpg"
+    "/uploads/real/ls-potala-1.jpg", "/uploads/real/ls-potala-2.jpg",
+    "/uploads/real/ls-potala-3.jpg", "/uploads/real/ls-potala-4.jpg",
+    "/uploads/real/ls-potala-5.jpg", "/uploads/real/ls-potala-6.jpg",
+    "/uploads/real/ls-potala-7.jpg", "/uploads/real/ls-potala-8.jpg",
+    "/uploads/real/ls-potala-9.jpg", "/uploads/real/ls-potala-10.jpg"
   ],
   "lhasa:jokhang-temple": [
-    "/uploads/gallery/city-lhasa-917127040122.jpg",
-    "/uploads/gallery/city-lhasa-35e202e8b0bb.jpg",
-    "/uploads/gallery/city-lhasa-dd63b0c51539.jpg"
+    "/uploads/real/ls-jokhang-1.jpg", "/uploads/real/ls-jokhang-2.jpg",
+    "/uploads/real/ls-jokhang-3.jpg", "/uploads/real/ls-jokhang-4.jpg",
+    "/uploads/real/ls-jokhang-5.jpg", "/uploads/real/ls-jokhang-6.jpg",
+    "/uploads/real/ls-jokhang-7.jpg", "/uploads/real/ls-jokhang-8.jpg",
+    "/uploads/real/ls-jokhang-9.jpg", "/uploads/real/ls-jokhang-10.jpg"
   ],
   "lhasa:barkhor-street": [
-    "/uploads/gallery/city-lhasa-35e202e8b0bb.jpg",
-    "/uploads/gallery/city-lhasa-dd63b0c51539.jpg",
-    "/uploads/gallery/city-lhasa-917127040122.jpg"
+    "/uploads/real/ls-barkhor-1.jpg", "/uploads/real/ls-barkhor-2.jpg",
+    "/uploads/real/ls-barkhor-3.jpg", "/uploads/real/ls-barkhor-4.jpg",
+    "/uploads/real/ls-barkhor-5.jpg", "/uploads/real/ls-barkhor-6.jpg",
+    "/uploads/real/ls-barkhor-7.jpg", "/uploads/real/ls-barkhor-8.jpg",
+    "/uploads/real/ls-barkhor-9.jpg", "/uploads/real/ls-barkhor-10.jpg"
+  ],
+  "lhasa:sera-monastery": [
+    "/uploads/real/ls-sera-1.jpg", "/uploads/real/ls-sera-2.jpg",
+    "/uploads/real/ls-sera-3.jpg", "/uploads/real/ls-sera-4.jpg",
+    "/uploads/real/ls-sera-5.jpg", "/uploads/real/ls-sera-6.jpg",
+    "/uploads/real/ls-sera-7.jpg", "/uploads/real/ls-sera-8.jpg",
+    "/uploads/real/ls-sera-9.jpg", "/uploads/real/ls-sera-10.jpg"
+  ],
+  "lhasa:norbulingka": [
+    "/uploads/real/ls-norbu-1.jpg", "/uploads/real/ls-norbu-2.jpg",
+    "/uploads/real/ls-norbu-3.jpg", "/uploads/real/ls-norbu-4.jpg",
+    "/uploads/real/ls-norbu-5.jpg", "/uploads/real/ls-norbu-6.jpg",
+    "/uploads/real/ls-norbu-7.jpg", "/uploads/real/ls-norbu-8.jpg",
+    "/uploads/real/ls-norbu-9.jpg", "/uploads/real/ls-norbu-10.jpg"
+  ],
+  "lhasa:drepung-monastery": [
+    "/uploads/real/ls-drepung-1.jpg", "/uploads/real/ls-drepung-2.jpg",
+    "/uploads/real/ls-drepung-3.jpg", "/uploads/real/ls-drepung-4.jpg",
+    "/uploads/real/ls-drepung-5.jpg", "/uploads/real/ls-drepung-6.jpg",
+    "/uploads/real/ls-drepung-7.jpg", "/uploads/real/ls-drepung-8.jpg",
+    "/uploads/real/ls-drepung-9.jpg", "/uploads/real/ls-drepung-10.jpg"
+  ],
+  "lhasa:ganden-monastery": [
+    "/uploads/real/ls-ganden-1.jpg", "/uploads/real/ls-ganden-2.jpg",
+    "/uploads/real/ls-ganden-3.jpg", "/uploads/real/ls-ganden-4.jpg",
+    "/uploads/real/ls-ganden-5.jpg", "/uploads/real/ls-ganden-6.jpg",
+    "/uploads/real/ls-ganden-7.jpg", "/uploads/real/ls-ganden-8.jpg",
+    "/uploads/real/ls-ganden-9.jpg", "/uploads/real/ls-ganden-10.jpg"
+  ],
+  "lhasa:namtso": [
+    "/uploads/real/ls-namtso-1.jpg", "/uploads/real/ls-namtso-2.jpg",
+    "/uploads/real/ls-namtso-3.jpg", "/uploads/real/ls-namtso-4.jpg",
+    "/uploads/real/ls-namtso-5.jpg", "/uploads/real/ls-namtso-6.jpg",
+    "/uploads/real/ls-namtso-7.jpg", "/uploads/real/ls-namtso-8.jpg",
+    "/uploads/real/ls-namtso-9.jpg", "/uploads/real/ls-namtso-10.jpg"
+  ],
+  "lhasa:yamdrok-lake": [
+    "/uploads/real/ls-yamdrok-1.jpg", "/uploads/real/ls-yamdrok-2.jpg",
+    "/uploads/real/ls-yamdrok-3.jpg", "/uploads/real/ls-yamdrok-4.jpg",
+    "/uploads/real/ls-yamdrok-5.jpg", "/uploads/real/ls-yamdrok-6.jpg",
+    "/uploads/real/ls-yamdrok-7.jpg", "/uploads/real/ls-yamdrok-8.jpg",
+    "/uploads/real/ls-yamdrok-9.jpg", "/uploads/real/ls-yamdrok-10.jpg"
+  ],
+  "lhasa:tibet-museum": [
+    "/uploads/real/ls-museum-1.jpg", "/uploads/real/ls-museum-2.jpg",
+    "/uploads/real/ls-museum-3.jpg", "/uploads/real/ls-museum-4.jpg",
+    "/uploads/real/ls-museum-5.jpg", "/uploads/real/ls-museum-6.jpg",
+    "/uploads/real/ls-museum-7.jpg", "/uploads/real/ls-museum-8.jpg",
+    "/uploads/real/ls-museum-9.jpg", "/uploads/real/ls-museum-10.jpg"
   ],
   "dunhuang:mogao-caves": [
     "/uploads/gallery/spot-d22f4955d0785470.jpg",
@@ -1709,6 +1764,8 @@
       if (city.id === "guiyang" && ["qianling-park", "huaxi-park", "aha-lake", "yangming-cave", "xiangzhigou"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "dali" && ["erhai-lake", "dali-ancient-city", "three-pagodas", "cangshan", "shuanglang", "shaxi", "butterfly-spring"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "dali" && ["xizhou-ancient-town", "tianlong-studios", "jizushan"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "lhasa" && ["potala-palace", "norbulingka", "ganden-monastery", "namtso", "tibet-museum"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "lhasa" && ["jokhang-temple", "barkhor-street", "sera-monastery", "drepung-monastery", "yamdrok-lake"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
