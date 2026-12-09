@@ -344,12 +344,12 @@
       F("石头粿", "Stone cake", "A flat rice-flour cake grilled on a stone slab, with savoury filling.", "/uploads/real/hs-food-cake-1.jpg", "360 Images"),
     ],
     xiamen: [
-      F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth."),
-      F("海蛎煎", "Oyster omelette", "Oysters, egg and sweet potato starch fried into a crisp omelette."),
-      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard."),
-      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.", "/uploads/real/bing-xm-duck-2.jpg", "Bing Images"),
-      F("花生汤", "Peanut soup", "A sweet, creamy soup of slow-cooked peanuts.", "/uploads/real/bing-xm-peanut-3.jpg", "Bing Images"),
-      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling filled with pork, mushroom and egg yolk.", "/uploads/real/bing-xm-zongzi-1.jpg", "Bing Images"),
+      F("沙茶面", "Satay noodles", "Noodles in a rich peanut-and-seafood satay broth.", "/uploads/real/xm-food-sate-1.jpg", "360 Images"),
+      F("海蛎煎", "Oyster omelette", "Oysters, egg and sweet potato starch fried into a crisp omelette.", "/uploads/real/xm-food-oyster-1.jpg", "360 Images"),
+      F("土笋冻", "Worm jelly", "A chilled jelly made from marine sandworms, served with soy and mustard.", "/uploads/real/xm-food-jelly-1.jpg", "360 Images"),
+      F("姜母鸭", "Ginger duck", "Duck braised with old ginger and sesame oil, a warming Fujian dish.", "/uploads/real/xm-food-duck-1.jpg", "360 Images"),
+      F("花生汤", "Peanut soup", "A sweet, creamy soup of slow-cooked peanuts.", "/uploads/real/xm-food-peanut-1.jpg", "360 Images"),
+      F("烧肉粽", "Pork zongzi", "A savoury rice dumpling filled with pork, mushroom and egg yolk.", "/uploads/real/xm-food-zongzi-1.jpg", "360 Images"),
     ],
     jingdezhen: [
       F("冷粉", "Cold rice noodles", "Chilled rice noodles with chilli, pickles and a tangy sauce.", "/uploads/real/jdz-food-coldnoodle-1.jpg", "360 Images"),

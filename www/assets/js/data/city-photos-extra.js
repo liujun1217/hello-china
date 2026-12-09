@@ -1275,19 +1275,74 @@
     "/uploads/real/hs-feicui-9.jpg", "/uploads/real/hs-feicui-10.jpg"
   ],
   "xiamen:gulangyu": [
-    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
-    "/uploads/real/real-26356f10049d849a.jpg",
-    "/uploads/city-beijing-cover.jpg"
+    "/uploads/real/xm-gulangyu-1.jpg", "/uploads/real/xm-gulangyu-2.jpg",
+    "/uploads/real/xm-gulangyu-3.jpg", "/uploads/real/xm-gulangyu-4.jpg",
+    "/uploads/real/xm-gulangyu-5.jpg", "/uploads/real/xm-gulangyu-6.jpg",
+    "/uploads/real/xm-gulangyu-7.jpg", "/uploads/real/xm-gulangyu-8.jpg",
+    "/uploads/real/xm-gulangyu-9.jpg", "/uploads/real/xm-gulangyu-10.jpg"
   ],
   "xiamen:nanputuo-temple": [
-    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
-    "/uploads/real/real-26356f10049d849a.jpg",
-    "/uploads/city-shanghai-cover.jpg"
+    "/uploads/real/xm-nanputuo-1.jpg", "/uploads/real/xm-nanputuo-2.jpg",
+    "/uploads/real/xm-nanputuo-3.jpg", "/uploads/real/xm-nanputuo-4.jpg",
+    "/uploads/real/xm-nanputuo-5.jpg", "/uploads/real/xm-nanputuo-6.jpg",
+    "/uploads/real/xm-nanputuo-7.jpg", "/uploads/real/xm-nanputuo-8.jpg",
+    "/uploads/real/xm-nanputuo-9.jpg", "/uploads/real/xm-nanputuo-10.jpg"
   ],
   "xiamen:xiamen-botanical-garden": [
-    "/uploads/gallery/city-xiamen-7fc390cfec0c.jpg",
-    "/uploads/real/real-26356f10049d849a.jpg",
-    "/uploads/city-xian-cover.jpg"
+    "/uploads/real/xm-botanic-1.jpg", "/uploads/real/xm-botanic-2.jpg",
+    "/uploads/real/xm-botanic-3.jpg", "/uploads/real/xm-botanic-4.jpg",
+    "/uploads/real/xm-botanic-5.jpg", "/uploads/real/xm-botanic-6.jpg",
+    "/uploads/real/xm-botanic-7.jpg", "/uploads/real/xm-botanic-8.jpg",
+    "/uploads/real/xm-botanic-9.jpg", "/uploads/real/xm-botanic-10.jpg"
+  ],
+  "xiamen:island-ring-road": [
+    "/uploads/real/xm-ring-1.jpg", "/uploads/real/xm-ring-2.jpg",
+    "/uploads/real/xm-ring-3.jpg", "/uploads/real/xm-ring-4.jpg",
+    "/uploads/real/xm-ring-5.jpg", "/uploads/real/xm-ring-6.jpg",
+    "/uploads/real/xm-ring-7.jpg", "/uploads/real/xm-ring-8.jpg",
+    "/uploads/real/xm-ring-9.jpg", "/uploads/real/xm-ring-10.jpg"
+  ],
+  "xiamen:jimei-school-village": [
+    "/uploads/real/xm-jimei-1.jpg", "/uploads/real/xm-jimei-2.jpg",
+    "/uploads/real/xm-jimei-3.jpg", "/uploads/real/xm-jimei-4.jpg",
+    "/uploads/real/xm-jimei-5.jpg", "/uploads/real/xm-jimei-6.jpg",
+    "/uploads/real/xm-jimei-7.jpg", "/uploads/real/xm-jimei-8.jpg",
+    "/uploads/real/xm-jimei-9.jpg", "/uploads/real/xm-jimei-10.jpg"
+  ],
+  "xiamen:zengcuoan": [
+    "/uploads/real/xm-zengcuoan-1.jpg", "/uploads/real/xm-zengcuoan-2.jpg",
+    "/uploads/real/xm-zengcuoan-3.jpg", "/uploads/real/xm-zengcuoan-4.jpg",
+    "/uploads/real/xm-zengcuoan-5.jpg", "/uploads/real/xm-zengcuoan-6.jpg",
+    "/uploads/real/xm-zengcuoan-7.jpg", "/uploads/real/xm-zengcuoan-8.jpg",
+    "/uploads/real/xm-zengcuoan-9.jpg", "/uploads/real/xm-zengcuoan-10.jpg"
+  ],
+  "xiamen:hulishan-fort": [
+    "/uploads/real/xm-fort-1.jpg", "/uploads/real/xm-fort-2.jpg",
+    "/uploads/real/xm-fort-3.jpg", "/uploads/real/xm-fort-4.jpg",
+    "/uploads/real/xm-fort-5.jpg", "/uploads/real/xm-fort-6.jpg",
+    "/uploads/real/xm-fort-7.jpg", "/uploads/real/xm-fort-8.jpg",
+    "/uploads/real/xm-fort-9.jpg", "/uploads/real/xm-fort-10.jpg"
+  ],
+  "xiamen:xiamen-university": [
+    "/uploads/real/xm-xmu-1.jpg", "/uploads/real/xm-xmu-2.jpg",
+    "/uploads/real/xm-xmu-3.jpg", "/uploads/real/xm-xmu-4.jpg",
+    "/uploads/real/xm-xmu-5.jpg", "/uploads/real/xm-xmu-6.jpg",
+    "/uploads/real/xm-xmu-7.jpg", "/uploads/real/xm-xmu-8.jpg",
+    "/uploads/real/xm-xmu-9.jpg", "/uploads/real/xm-xmu-10.jpg"
+  ],
+  "xiamen:xiamen-garden-expo": [
+    "/uploads/real/xm-expo-1.jpg", "/uploads/real/xm-expo-2.jpg",
+    "/uploads/real/xm-expo-3.jpg", "/uploads/real/xm-expo-4.jpg",
+    "/uploads/real/xm-expo-5.jpg", "/uploads/real/xm-expo-6.jpg",
+    "/uploads/real/xm-expo-7.jpg", "/uploads/real/xm-expo-8.jpg",
+    "/uploads/real/xm-expo-9.jpg", "/uploads/real/xm-expo-10.jpg"
+  ],
+  "xiamen:fangte-xiamen": [
+    "/uploads/real/xm-fangte-1.jpg", "/uploads/real/xm-fangte-2.jpg",
+    "/uploads/real/xm-fangte-3.jpg", "/uploads/real/xm-fangte-4.jpg",
+    "/uploads/real/xm-fangte-5.jpg", "/uploads/real/xm-fangte-6.jpg",
+    "/uploads/real/xm-fangte-7.jpg", "/uploads/real/xm-fangte-8.jpg",
+    "/uploads/real/xm-fangte-9.jpg", "/uploads/real/xm-fangte-10.jpg"
   ],
   "jingdezhen:imperial-kiln-museum": [
     "/uploads/real/jdz-imperial-1.jpg", "/uploads/real/jdz-imperial-2.jpg",
@@ -2123,6 +2178,8 @@
       if (city.id === "hohhot" && ["saishang-old-street", "zhaojun-museum", "general-office", "xilamuren", "five-pagoda-temple"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "datong" && ["yungang-grottoes", "hanging-temple", "huayan-temple", "datong-volcanoes"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "datong" && ["datong-city-wall", "yingxian-pagoda", "nine-dragon-screen", "shanhua-temple", "hengshan", "jinghuagong-mine"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "xiamen" && ["gulangyu", "nanputuo-temple", "island-ring-road", "jimei-school-village", "zengcuoan", "xiamen-university"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "xiamen" && ["xiamen-botanical-garden", "hulishan-fort", "xiamen-garden-expo", "fangte-xiamen"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
