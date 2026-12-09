@@ -235,7 +235,7 @@
     ],
     yangzhou: [
       F("扬州炒饭", "Yangzhou fried rice", "Light, fluffy rice with egg, shrimp, ham and spring onion.", "/uploads/real/yangzhou-fried-rice-1.jpg", "User-provided"),
-      F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth."),
+      F("蟹粉狮子头", "Crab lion's head", "A large, tender pork meatball enriched with crab roe, served in broth.", "/uploads/real/yangzhou-lions-head-1.jpg", "User-provided"),
       F("扬州早茶", "Yangzhou morning tea", "Steamed buns, dumplings and tea enjoyed slowly in the morning."),
       F("文思豆腐", "Wensi tofu", "Tofu cut into hair-thin shreds and served in a delicate clear soup.", "/uploads/real/bing-yz-wensi-2.jpg", "Bing Images"),
       F("扬州老鹅", "Yangzhou salted goose", "Salted goose braised with spices, served cold and sliced.", "/uploads/real/bing-yz-goose-2.jpg", "Bing Images"),
