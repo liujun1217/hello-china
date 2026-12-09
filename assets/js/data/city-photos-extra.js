@@ -2988,6 +2988,76 @@
     "/uploads/real/nb-zhaobao-5.jpg", "/uploads/real/nb-zhaobao-6.jpg",
     "/uploads/real/nb-zhaobao-7.jpg", "/uploads/real/nb-zhaobao-8.jpg",
     "/uploads/real/nb-zhaobao-9.jpg", "/uploads/real/nb-zhaobao-10.jpg"
+  ],
+  "taiyuan:jinci-temple": [
+    "/uploads/real/ty-jinci-1.jpg", "/uploads/real/ty-jinci-2.jpg",
+    "/uploads/real/ty-jinci-3.jpg", "/uploads/real/ty-jinci-4.jpg",
+    "/uploads/real/ty-jinci-5.jpg", "/uploads/real/ty-jinci-6.jpg",
+    "/uploads/real/ty-jinci-7.jpg", "/uploads/real/ty-jinci-8.jpg",
+    "/uploads/real/ty-jinci-9.jpg", "/uploads/real/ty-jinci-10.jpg"
+  ],
+  "taiyuan:shanxi-museum": [
+    "/uploads/real/ty-museum-1.jpg", "/uploads/real/ty-museum-2.jpg",
+    "/uploads/real/ty-museum-3.jpg", "/uploads/real/ty-museum-4.jpg",
+    "/uploads/real/ty-museum-5.jpg", "/uploads/real/ty-museum-6.jpg",
+    "/uploads/real/ty-museum-7.jpg", "/uploads/real/ty-museum-8.jpg",
+    "/uploads/real/ty-museum-9.jpg", "/uploads/real/ty-museum-10.jpg"
+  ],
+  "taiyuan:yongzuo-temple": [
+    "/uploads/real/ty-yongzuo-1.jpg", "/uploads/real/ty-yongzuo-2.jpg",
+    "/uploads/real/ty-yongzuo-3.jpg", "/uploads/real/ty-yongzuo-4.jpg",
+    "/uploads/real/ty-yongzuo-5.jpg", "/uploads/real/ty-yongzuo-6.jpg",
+    "/uploads/real/ty-yongzuo-7.jpg", "/uploads/real/ty-yongzuo-8.jpg",
+    "/uploads/real/ty-yongzuo-9.jpg", "/uploads/real/ty-yongzuo-10.jpg"
+  ],
+  "taiyuan:mengshan-buddha": [
+    "/uploads/real/ty-mengshan-1.jpg", "/uploads/real/ty-mengshan-2.jpg",
+    "/uploads/real/ty-mengshan-3.jpg", "/uploads/real/ty-mengshan-4.jpg",
+    "/uploads/real/ty-mengshan-5.jpg", "/uploads/real/ty-mengshan-6.jpg",
+    "/uploads/real/ty-mengshan-7.jpg", "/uploads/real/ty-mengshan-8.jpg",
+    "/uploads/real/ty-mengshan-9.jpg", "/uploads/real/ty-mengshan-10.jpg"
+  ],
+  "taiyuan:taiyuan-ancient-county": [
+    "/uploads/real/ty-ancient-1.jpg", "/uploads/real/ty-ancient-2.jpg",
+    "/uploads/real/ty-ancient-3.jpg", "/uploads/real/ty-ancient-4.jpg",
+    "/uploads/real/ty-ancient-5.jpg", "/uploads/real/ty-ancient-6.jpg",
+    "/uploads/real/ty-ancient-7.jpg", "/uploads/real/ty-ancient-8.jpg",
+    "/uploads/real/ty-ancient-9.jpg", "/uploads/real/ty-ancient-10.jpg"
+  ],
+  "taiyuan:tianlongshan-grottoes": [
+    "/uploads/real/ty-tianlong-1.jpg", "/uploads/real/ty-tianlong-2.jpg",
+    "/uploads/real/ty-tianlong-3.jpg", "/uploads/real/ty-tianlong-4.jpg",
+    "/uploads/real/ty-tianlong-5.jpg", "/uploads/real/ty-tianlong-6.jpg",
+    "/uploads/real/ty-tianlong-7.jpg", "/uploads/real/ty-tianlong-8.jpg",
+    "/uploads/real/ty-tianlong-9.jpg", "/uploads/real/ty-tianlong-10.jpg"
+  ],
+  "taiyuan:juweishan": [
+    "/uploads/real/ty-juewei-1.jpg", "/uploads/real/ty-juewei-2.jpg",
+    "/uploads/real/ty-juewei-3.jpg", "/uploads/real/ty-juewei-4.jpg",
+    "/uploads/real/ty-juewei-5.jpg", "/uploads/real/ty-juewei-6.jpg",
+    "/uploads/real/ty-juewei-7.jpg", "/uploads/real/ty-juewei-8.jpg",
+    "/uploads/real/ty-juewei-9.jpg", "/uploads/real/ty-juewei-10.jpg"
+  ],
+  "taiyuan:fenhe-park": [
+    "/uploads/real/ty-fenhe-1.jpg", "/uploads/real/ty-fenhe-2.jpg",
+    "/uploads/real/ty-fenhe-3.jpg", "/uploads/real/ty-fenhe-4.jpg",
+    "/uploads/real/ty-fenhe-5.jpg", "/uploads/real/ty-fenhe-6.jpg",
+    "/uploads/real/ty-fenhe-7.jpg", "/uploads/real/ty-fenhe-8.jpg",
+    "/uploads/real/ty-fenhe-9.jpg", "/uploads/real/ty-fenhe-10.jpg"
+  ],
+  "taiyuan:coal-museum": [
+    "/uploads/real/ty-coal-1.jpg", "/uploads/real/ty-coal-2.jpg",
+    "/uploads/real/ty-coal-3.jpg", "/uploads/real/ty-coal-4.jpg",
+    "/uploads/real/ty-coal-5.jpg", "/uploads/real/ty-coal-6.jpg",
+    "/uploads/real/ty-coal-7.jpg", "/uploads/real/ty-coal-8.jpg",
+    "/uploads/real/ty-coal-9.jpg", "/uploads/real/ty-coal-10.jpg"
+  ],
+  "taiyuan:donghu-vinegar": [
+    "/uploads/real/ty-vinegar-1.jpg", "/uploads/real/ty-vinegar-2.jpg",
+    "/uploads/real/ty-vinegar-3.jpg", "/uploads/real/ty-vinegar-4.jpg",
+    "/uploads/real/ty-vinegar-5.jpg", "/uploads/real/ty-vinegar-6.jpg",
+    "/uploads/real/ty-vinegar-7.jpg", "/uploads/real/ty-vinegar-8.jpg",
+    "/uploads/real/ty-vinegar-9.jpg", "/uploads/real/ty-vinegar-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3090,6 +3160,8 @@
       if (city.id === "fuzhou" && ["jinshan-temple", "yantai-hill", "lin-zexu-memorial"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "ningbo" && ["tianyi-pavilion", "laowaitan", "xikou", "ayuwang-temple"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "ningbo" && ["dongqian-lake", "xuedou-mountain", "ningbo-museum", "cicheng", "xiangshan-studio", "zhaobaoshan"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "taiyuan" && ["yongzuo-temple", "tianlongshan-grottoes"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "taiyuan" && ["jinci-temple", "shanxi-museum", "mengshan-buddha", "taiyuan-ancient-county", "juweishan", "fenhe-park", "coal-museum", "donghu-vinegar"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

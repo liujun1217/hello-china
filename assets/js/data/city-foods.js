@@ -553,12 +553,12 @@
       F("宁波灰汁团", "Ash-water rice balls", "Chewy rice balls made with alkaline ash water, served cool.", "/uploads/real/nb-food-huizhi-1.jpg", "360 Images"),
     ],
     taiyuan: [
-      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce."),
-      F("过油肉", "Guoyou rou", "Sliced pork fried with wood-ear mushrooms and spring onion."),
-      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine."),
-      F("莜面栲栳栳", "Oat rolls", "Steamed oat-flour rolls served with a savoury dipping sauce.", "/uploads/real/bing-ty-oat-1.jpg", "Bing Images"),
-      F("太原羊杂割", "Taiyuan lamb offal soup", "A peppery broth of lamb offal, vermicelli and coriander.", "/uploads/real/bing-ty-offal-3.jpg", "Bing Images"),
-      F("山西老陈醋", "Shanxi aged vinegar", "Deep, mellow black vinegar aged for years, a Shanxi staple.", "/uploads/real/bing-ty-vinegar-3.jpg", "Bing Images"),
+      F("刀削面", "Knife-cut noodles", "Chewy noodles shaved into boiling water, served with tomato or meat sauce.", "/uploads/real/ty-food-knife-1.jpg", "360 Images"),
+      F("过油肉", "Guoyou rou", "Sliced pork fried with wood-ear mushrooms and spring onion.", "/uploads/real/ty-food-guoyou-1.jpg", "360 Images"),
+      F("头脑", "Tounao", "A warming breakfast soup of mutton, yam, lotus root and yellow wine.", "/uploads/real/ty-food-tounao-1.jpg", "360 Images"),
+      F("莜面栲栳栳", "Oat rolls", "Steamed oat-flour rolls served with a savoury dipping sauce.", "/uploads/real/ty-food-oat-1.jpg", "360 Images"),
+      F("太原羊杂割", "Taiyuan lamb offal soup", "A peppery broth of lamb offal, vermicelli and coriander.", "/uploads/real/ty-food-offal-1.jpg", "360 Images"),
+      F("山西老陈醋", "Shanxi aged vinegar", "Deep, mellow black vinegar aged for years, a Shanxi staple.", "/uploads/real/ty-food-vinegarfood-1.jpg", "360 Images"),
     ],
     hefei: [
       F("庐州烤鸭", "Luzhou roast duck", "Hefei-style roast duck with crisp skin and a savoury glaze."),
