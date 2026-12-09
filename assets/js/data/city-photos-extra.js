@@ -2428,6 +2428,76 @@
     "/uploads/real/sz-nantou-5.jpg", "/uploads/real/sz-nantou-6.jpg",
     "/uploads/real/sz-nantou-7.jpg", "/uploads/real/sz-nantou-8.jpg",
     "/uploads/real/sz-nantou-9.jpg", "/uploads/real/sz-nantou-10.jpg"
+  ],
+  "lijiang:lijiang-old-town": [
+    "/uploads/real/lj-oldtown-1.jpg", "/uploads/real/lj-oldtown-2.jpg",
+    "/uploads/real/lj-oldtown-3.jpg", "/uploads/real/lj-oldtown-4.jpg",
+    "/uploads/real/lj-oldtown-5.jpg", "/uploads/real/lj-oldtown-6.jpg",
+    "/uploads/real/lj-oldtown-7.jpg", "/uploads/real/lj-oldtown-8.jpg",
+    "/uploads/real/lj-oldtown-9.jpg", "/uploads/real/lj-oldtown-10.jpg"
+  ],
+  "lijiang:jade-dragon-mountain": [
+    "/uploads/real/lj-jade-1.jpg", "/uploads/real/lj-jade-2.jpg",
+    "/uploads/real/lj-jade-3.jpg", "/uploads/real/lj-jade-4.jpg",
+    "/uploads/real/lj-jade-5.jpg", "/uploads/real/lj-jade-6.jpg",
+    "/uploads/real/lj-jade-7.jpg", "/uploads/real/lj-jade-8.jpg",
+    "/uploads/real/lj-jade-9.jpg", "/uploads/real/lj-jade-10.jpg"
+  ],
+  "lijiang:black-dragon-pool": [
+    "/uploads/real/lj-black-1.jpg", "/uploads/real/lj-black-2.jpg",
+    "/uploads/real/lj-black-3.jpg", "/uploads/real/lj-black-4.jpg",
+    "/uploads/real/lj-black-5.jpg", "/uploads/real/lj-black-6.jpg",
+    "/uploads/real/lj-black-7.jpg", "/uploads/real/lj-black-8.jpg",
+    "/uploads/real/lj-black-9.jpg", "/uploads/real/lj-black-10.jpg"
+  ],
+  "lijiang:shuhe-ancient-town": [
+    "/uploads/real/lj-shuhe-1.jpg", "/uploads/real/lj-shuhe-2.jpg",
+    "/uploads/real/lj-shuhe-3.jpg", "/uploads/real/lj-shuhe-4.jpg",
+    "/uploads/real/lj-shuhe-5.jpg", "/uploads/real/lj-shuhe-6.jpg",
+    "/uploads/real/lj-shuhe-7.jpg", "/uploads/real/lj-shuhe-8.jpg",
+    "/uploads/real/lj-shuhe-9.jpg", "/uploads/real/lj-shuhe-10.jpg"
+  ],
+  "lijiang:lashi-lake": [
+    "/uploads/real/lj-lashi-1.jpg", "/uploads/real/lj-lashi-2.jpg",
+    "/uploads/real/lj-lashi-3.jpg", "/uploads/real/lj-lashi-4.jpg",
+    "/uploads/real/lj-lashi-5.jpg", "/uploads/real/lj-lashi-6.jpg",
+    "/uploads/real/lj-lashi-7.jpg", "/uploads/real/lj-lashi-8.jpg",
+    "/uploads/real/lj-lashi-9.jpg", "/uploads/real/lj-lashi-10.jpg"
+  ],
+  "lijiang:mufu-mansion": [
+    "/uploads/real/lj-mufu-1.jpg", "/uploads/real/lj-mufu-2.jpg",
+    "/uploads/real/lj-mufu-3.jpg", "/uploads/real/lj-mufu-4.jpg",
+    "/uploads/real/lj-mufu-5.jpg", "/uploads/real/lj-mufu-6.jpg",
+    "/uploads/real/lj-mufu-7.jpg", "/uploads/real/lj-mufu-8.jpg",
+    "/uploads/real/lj-mufu-9.jpg", "/uploads/real/lj-mufu-10.jpg"
+  ],
+  "lijiang:baisha-old-town": [
+    "/uploads/real/lj-baisha-1.jpg", "/uploads/real/lj-baisha-2.jpg",
+    "/uploads/real/lj-baisha-3.jpg", "/uploads/real/lj-baisha-4.jpg",
+    "/uploads/real/lj-baisha-5.jpg", "/uploads/real/lj-baisha-6.jpg",
+    "/uploads/real/lj-baisha-7.jpg", "/uploads/real/lj-baisha-8.jpg",
+    "/uploads/real/lj-baisha-9.jpg", "/uploads/real/lj-baisha-10.jpg"
+  ],
+  "lijiang:blue-moon-valley": [
+    "/uploads/real/lj-blue-1.jpg", "/uploads/real/lj-blue-2.jpg",
+    "/uploads/real/lj-blue-3.jpg", "/uploads/real/lj-blue-4.jpg",
+    "/uploads/real/lj-blue-5.jpg", "/uploads/real/lj-blue-6.jpg",
+    "/uploads/real/lj-blue-7.jpg", "/uploads/real/lj-blue-8.jpg",
+    "/uploads/real/lj-blue-9.jpg", "/uploads/real/lj-blue-10.jpg"
+  ],
+  "lijiang:tiger-leaping-gorge": [
+    "/uploads/real/lj-tiger-1.jpg", "/uploads/real/lj-tiger-2.jpg",
+    "/uploads/real/lj-tiger-3.jpg", "/uploads/real/lj-tiger-4.jpg",
+    "/uploads/real/lj-tiger-5.jpg", "/uploads/real/lj-tiger-6.jpg",
+    "/uploads/real/lj-tiger-7.jpg", "/uploads/real/lj-tiger-8.jpg",
+    "/uploads/real/lj-tiger-9.jpg", "/uploads/real/lj-tiger-10.jpg"
+  ],
+  "lijiang:lugu-lake": [
+    "/uploads/real/lj-lugu-1.jpg", "/uploads/real/lj-lugu-2.jpg",
+    "/uploads/real/lj-lugu-3.jpg", "/uploads/real/lj-lugu-4.jpg",
+    "/uploads/real/lj-lugu-5.jpg", "/uploads/real/lj-lugu-6.jpg",
+    "/uploads/real/lj-lugu-7.jpg", "/uploads/real/lj-lugu-8.jpg",
+    "/uploads/real/lj-lugu-9.jpg", "/uploads/real/lj-lugu-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -2514,6 +2584,8 @@
       if (city.id === "chongqing" && ["hongya-cave", "three-gorges-museum", "ciqikou", "yangtze-cableway", "eling-no2-factory", "wulong-karst", "dazu-rock-carvings"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "chongqing" && ["liziba-monorail", "jiefangbei"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "shenzhen") a.photoCredit = "360 Images";
+      if (city.id === "lijiang" && ["lijiang-old-town", "jade-dragon-mountain", "shuhe-ancient-town", "blue-moon-valley"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "lijiang" && ["black-dragon-pool", "lashi-lake", "mufu-mansion", "baisha-old-town", "tiger-leaping-gorge", "lugu-lake"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();

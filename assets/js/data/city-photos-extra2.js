@@ -21,6 +21,7 @@
     wudangshan: ["/uploads/real/new-wudangshan-1.jpg", "/uploads/real/new-wudangshan-2.jpg", "/uploads/real/new-wudangshan-3.jpg"]
   };
   var cities = (window.HELLO_CHINA_CITIES && window.HELLO_CHINA_CITIES.cities) || [];
+  var spotMap = window.HELLO_CHINA_SPOT_GALLERIES || {};
   Object.keys(galleries).forEach(function (id) {
     var photos = galleries[id];
     map.cities[id] = { photo: photos[0], credit: "Pexels" };
@@ -29,6 +30,7 @@
     city.heroPhoto = photos[0];
     city.heroPhotoCredit = "Pexels";
     (city.attractions || []).forEach(function (a) {
+      if (spotMap[id + ":" + a.id]) return;
       a.photos = photos.slice();
       a.photoCredit = "Pexels";
     });

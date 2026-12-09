@@ -490,12 +490,12 @@
       F("龙岗黄酒鸡", "Longgang yellow-wine chicken", "Chicken simmered with ginger and sweet yellow rice wine, a Hakka comfort dish.", "/uploads/real/sz-food-winechicken-1.jpg", "360 Images"),
     ],
     lijiang: [
-      F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth."),
-      F("纳西烤鱼", "Naxi grilled fish", "Whole fish grilled with herbs and chilli, a Naxi speciality."),
-      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs."),
-      F("丽江粑粑", "Lijiang baba", "A flaky layered pancake, sweet or savoury, baked on a griddle.", "/uploads/real/bing-lj-baba-2.jpg", "Bing Images"),
-      F("米灌肠", "Rice sausage", "Pork sausage stuffed with rice and blood, sliced and fried.", "/uploads/real/bing-lj-sausage-3.jpg", "Bing Images"),
-      F("牦牛酸奶", "Yak yoghurt", "Thick, tangy yoghurt often topped with honey and nuts.", "/uploads/real/bing-lj-yogurt-2.jpg", "Bing Images"),
+      F("腊排骨火锅", "Cured-rib hotpot", "Salted pork ribs simmered with vegetables in a rich broth.", "/uploads/real/lj-food-ribs-1.jpg", "360 Images"),
+      F("纳西烤鱼", "Naxi grilled fish", "Whole fish grilled with herbs and chilli, a Naxi speciality.", "/uploads/real/lj-food-fish-1.jpg", "360 Images"),
+      F("鸡豆凉粉", "Chickpea jelly", "Cool chickpea-flour jelly with vinegar, chilli and herbs.", "/uploads/real/lj-food-jelly-1.jpg", "360 Images"),
+      F("丽江粑粑", "Lijiang baba", "A flaky layered pancake, sweet or savoury, baked on a griddle.", "/uploads/real/lj-food-baba-1.jpg", "360 Images"),
+      F("米灌肠", "Rice sausage", "Pork sausage stuffed with rice and blood, sliced and fried.", "/uploads/real/lj-food-sausage-1.jpg", "360 Images"),
+      F("牦牛酸奶", "Yak yoghurt", "Thick, tangy yoghurt often topped with honey and nuts.", "/uploads/real/lj-food-yogurt-1.jpg", "360 Images"),
     ],
     kunming: [
       F("过桥米线", "Crossing-the-bridge noodles", "Hot broth, rice noodles and raw ingredients assembled at the table."),
