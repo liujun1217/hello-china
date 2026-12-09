@@ -2918,6 +2918,76 @@
     "/uploads/real/fz-lin-5.jpg", "/uploads/real/fz-lin-6.jpg",
     "/uploads/real/fz-lin-7.jpg", "/uploads/real/fz-lin-8.jpg",
     "/uploads/real/fz-lin-9.jpg", "/uploads/real/fz-lin-10.jpg"
+  ],
+  "ningbo:tianyi-pavilion": [
+    "/uploads/real/nb-tianyi-1.jpg", "/uploads/real/nb-tianyi-2.jpg",
+    "/uploads/real/nb-tianyi-3.jpg", "/uploads/real/nb-tianyi-4.jpg",
+    "/uploads/real/nb-tianyi-5.jpg", "/uploads/real/nb-tianyi-6.jpg",
+    "/uploads/real/nb-tianyi-7.jpg", "/uploads/real/nb-tianyi-8.jpg",
+    "/uploads/real/nb-tianyi-9.jpg", "/uploads/real/nb-tianyi-10.jpg"
+  ],
+  "ningbo:laowaitan": [
+    "/uploads/real/nb-laowaitan-1.jpg", "/uploads/real/nb-laowaitan-2.jpg",
+    "/uploads/real/nb-laowaitan-3.jpg", "/uploads/real/nb-laowaitan-4.jpg",
+    "/uploads/real/nb-laowaitan-5.jpg", "/uploads/real/nb-laowaitan-6.jpg",
+    "/uploads/real/nb-laowaitan-7.jpg", "/uploads/real/nb-laowaitan-8.jpg",
+    "/uploads/real/nb-laowaitan-9.jpg", "/uploads/real/nb-laowaitan-10.jpg"
+  ],
+  "ningbo:xikou": [
+    "/uploads/real/nb-xikou-1.jpg", "/uploads/real/nb-xikou-2.jpg",
+    "/uploads/real/nb-xikou-3.jpg", "/uploads/real/nb-xikou-4.jpg",
+    "/uploads/real/nb-xikou-5.jpg", "/uploads/real/nb-xikou-6.jpg",
+    "/uploads/real/nb-xikou-7.jpg", "/uploads/real/nb-xikou-8.jpg",
+    "/uploads/real/nb-xikou-9.jpg", "/uploads/real/nb-xikou-10.jpg"
+  ],
+  "ningbo:dongqian-lake": [
+    "/uploads/real/nb-dongqian-1.jpg", "/uploads/real/nb-dongqian-2.jpg",
+    "/uploads/real/nb-dongqian-3.jpg", "/uploads/real/nb-dongqian-4.jpg",
+    "/uploads/real/nb-dongqian-5.jpg", "/uploads/real/nb-dongqian-6.jpg",
+    "/uploads/real/nb-dongqian-7.jpg", "/uploads/real/nb-dongqian-8.jpg",
+    "/uploads/real/nb-dongqian-9.jpg", "/uploads/real/nb-dongqian-10.jpg"
+  ],
+  "ningbo:ayuwang-temple": [
+    "/uploads/real/nb-ayuwang-1.jpg", "/uploads/real/nb-ayuwang-2.jpg",
+    "/uploads/real/nb-ayuwang-3.jpg", "/uploads/real/nb-ayuwang-4.jpg",
+    "/uploads/real/nb-ayuwang-5.jpg", "/uploads/real/nb-ayuwang-6.jpg",
+    "/uploads/real/nb-ayuwang-7.jpg", "/uploads/real/nb-ayuwang-8.jpg",
+    "/uploads/real/nb-ayuwang-9.jpg", "/uploads/real/nb-ayuwang-10.jpg"
+  ],
+  "ningbo:xuedou-mountain": [
+    "/uploads/real/nb-xuedou-1.jpg", "/uploads/real/nb-xuedou-2.jpg",
+    "/uploads/real/nb-xuedou-3.jpg", "/uploads/real/nb-xuedou-4.jpg",
+    "/uploads/real/nb-xuedou-5.jpg", "/uploads/real/nb-xuedou-6.jpg",
+    "/uploads/real/nb-xuedou-7.jpg", "/uploads/real/nb-xuedou-8.jpg",
+    "/uploads/real/nb-xuedou-9.jpg", "/uploads/real/nb-xuedou-10.jpg"
+  ],
+  "ningbo:ningbo-museum": [
+    "/uploads/real/nb-museum-1.jpg", "/uploads/real/nb-museum-2.jpg",
+    "/uploads/real/nb-museum-3.jpg", "/uploads/real/nb-museum-4.jpg",
+    "/uploads/real/nb-museum-5.jpg", "/uploads/real/nb-museum-6.jpg",
+    "/uploads/real/nb-museum-7.jpg", "/uploads/real/nb-museum-8.jpg",
+    "/uploads/real/nb-museum-9.jpg", "/uploads/real/nb-museum-10.jpg"
+  ],
+  "ningbo:cicheng": [
+    "/uploads/real/nb-cicheng-1.jpg", "/uploads/real/nb-cicheng-2.jpg",
+    "/uploads/real/nb-cicheng-3.jpg", "/uploads/real/nb-cicheng-4.jpg",
+    "/uploads/real/nb-cicheng-5.jpg", "/uploads/real/nb-cicheng-6.jpg",
+    "/uploads/real/nb-cicheng-7.jpg", "/uploads/real/nb-cicheng-8.jpg",
+    "/uploads/real/nb-cicheng-9.jpg", "/uploads/real/nb-cicheng-10.jpg"
+  ],
+  "ningbo:xiangshan-studio": [
+    "/uploads/real/nb-xiangshan-1.jpg", "/uploads/real/nb-xiangshan-2.jpg",
+    "/uploads/real/nb-xiangshan-3.jpg", "/uploads/real/nb-xiangshan-4.jpg",
+    "/uploads/real/nb-xiangshan-5.jpg", "/uploads/real/nb-xiangshan-6.jpg",
+    "/uploads/real/nb-xiangshan-7.jpg", "/uploads/real/nb-xiangshan-8.jpg",
+    "/uploads/real/nb-xiangshan-9.jpg", "/uploads/real/nb-xiangshan-10.jpg"
+  ],
+  "ningbo:zhaobaoshan": [
+    "/uploads/real/nb-zhaobao-1.jpg", "/uploads/real/nb-zhaobao-2.jpg",
+    "/uploads/real/nb-zhaobao-3.jpg", "/uploads/real/nb-zhaobao-4.jpg",
+    "/uploads/real/nb-zhaobao-5.jpg", "/uploads/real/nb-zhaobao-6.jpg",
+    "/uploads/real/nb-zhaobao-7.jpg", "/uploads/real/nb-zhaobao-8.jpg",
+    "/uploads/real/nb-zhaobao-9.jpg", "/uploads/real/nb-zhaobao-10.jpg"
   ]
 };
   window.HELLO_CHINA_SPOT_GALLERIES = MAP;
@@ -3018,6 +3088,8 @@
       if (city.id === "zhangye" && ["shandan-horse-ranch", "mati-temple", "zhangye-wetland", "yanzhi-mountain", "biandukou", "zhangye-drum-tower"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "fuzhou" && ["three-lanes-seven-alleys", "gushan", "shangxiahang", "fuzhou-forest-park", "pingtan-island", "guling", "yunding"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "fuzhou" && ["jinshan-temple", "yantai-hill", "lin-zexu-memorial"].includes(a.id)) a.photoCredit = "360 Images";
+      if (city.id === "ningbo" && ["tianyi-pavilion", "laowaitan", "xikou", "ayuwang-temple"].includes(a.id)) a.photoCredit = "Bing Images";
+      if (city.id === "ningbo" && ["dongqian-lake", "xuedou-mountain", "ningbo-museum", "cicheng", "xiangshan-studio", "zhaobaoshan"].includes(a.id)) a.photoCredit = "360 Images";
     });
   });
 })();
