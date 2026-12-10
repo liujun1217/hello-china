@@ -17,6 +17,12 @@ export const PLANS = {
   month: { id: "month", days: 30, cents: 5990, currency: "USD", label: "30 days" }
 };
 
+export const APPLE_PRODUCT_IDS = {
+  day: "com.hellochina.app.pass.day1.1",
+  week: "com.hellochina.app.pass.day7.1",
+  month: "com.hellochina.app.pass.day30.1"
+};
+
 export class AppError extends Error {
   constructor(status, code, message, extra) {
     super(message || code);
@@ -1148,11 +1154,15 @@ export function createCore(options = {}) {
     });
     const data = await res.json();
     if (data.status !== 0) throw new AppError(402, "invalid_receipt");
-    const productId = process.env["APPLE_PRODUCT_" + plan.toUpperCase()] || "";
+    const productId = process.env["APPLE_PRODUCT_" + plan.toUpperCase()] || APPLE_PRODUCT_IDS[plan] || "";
     const items = (data.latest_receipt_info || []).filter((i) => !productId || i.product_id === productId);
-    const latest = items.sort((a, b) => Number(b.expires_date_ms) - Number(a.expires_date_ms))[0];
+    const latest = items.sort((a, b) => Number(b.purchase_date_ms || b.expires_date_ms) - Number(a.purchase_date_ms || a.expires_date_ms))[0];
     if (!latest) throw new AppError(402, "product_mismatch");
-    return { transactionId: "apple_" + latest.transaction_id, amountCents: PLANS[plan].cents };
+    return {
+      transactionId: "apple_" + latest.transaction_id,
+      amountCents: PLANS[plan].cents,
+      purchaseDateMs: Number(latest.purchase_date_ms) || 0
+    };
   }
 
   async function purchase({ user, plan, provider, receipt }) {
@@ -1171,6 +1181,10 @@ export function createCore(options = {}) {
       throw new AppError(501, "google_not_configured", "Google Play verification is not configured");
     } else {
       throw new AppError(400, "invalid_provider");
+    }
+
+    if (provider === "apple" && verified.purchaseDateMs && Date.now() - verified.purchaseDateMs > p.days * DAY) {
+      throw new AppError(409, "pass_expired", "This pass has already expired");
     }
 
     const existing = db.prepare("SELECT id FROM subscriptions WHERE transaction_id = ?").get(verified.transactionId);

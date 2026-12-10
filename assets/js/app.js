@@ -23,6 +23,12 @@
     fr: "fr-FR", de: "de-DE", ru: "ru-RU", ar: "ar-SA"
   };
 
+  var IAP_PRODUCT_IDS = {
+    day: "com.hellochina.app.pass.day1.1",
+    week: "com.hellochina.app.pass.day7.1",
+    month: "com.hellochina.app.pass.day30.1"
+  };
+
   /* ---------------------------------------------------------- utils */
   function $(sel, root) { return (root || document).querySelector(sel); }
 
@@ -1189,9 +1195,10 @@
         if (!window.HelloChinaIAP || typeof window.HelloChinaIAP.purchase !== "function") {
           throw new Error("native_bridge_missing");
         }
+        if (!IAP_PRODUCT_IDS[state.subPlan]) throw new Error("invalid_plan");
         var native = await window.HelloChinaIAP.purchase({
           plan: state.subPlan,
-          productId: "com.hellochina." + state.subPlan
+          productId: IAP_PRODUCT_IDS[state.subPlan]
         });
         receipt = native && (native.receipt || native.purchaseToken || native.transactionId);
         if (!receipt) throw new Error("native_bridge_missing");
