@@ -24,9 +24,9 @@
   };
 
   var IAP_PRODUCT_IDS = {
-    day: "com.hellochina.app.pass.day1.1",
-    week: "com.hellochina.app.pass.day7.1",
-    month: "com.hellochina.app.pass.day30.1"
+    day: "com.hellochina.app.pass.day1.v2",
+    week: "com.hellochina.app.pass.day7.v2",
+    month: "com.hellochina.app.pass.day30.v2"
   };
 
   /* ---------------------------------------------------------- utils */

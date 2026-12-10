@@ -18,9 +18,9 @@ export const PLANS = {
 };
 
 export const APPLE_PRODUCT_IDS = {
-  day: "com.hellochina.app.pass.day1.1",
-  week: "com.hellochina.app.pass.day7.1",
-  month: "com.hellochina.app.pass.day30.1"
+  day: "com.hellochina.app.pass.day1.v2",
+  week: "com.hellochina.app.pass.day7.v2",
+  month: "com.hellochina.app.pass.day30.v2"
 };
 
 export class AppError extends Error {
@@ -1155,7 +1155,17 @@ export function createCore(options = {}) {
     const data = await res.json();
     if (data.status !== 0) throw new AppError(402, "invalid_receipt");
     const productId = process.env["APPLE_PRODUCT_" + plan.toUpperCase()] || APPLE_PRODUCT_IDS[plan] || "";
-    const items = (data.latest_receipt_info || []).filter((i) => !productId || i.product_id === productId);
+    const all = [
+      ...(data.latest_receipt_info || []),
+      ...((data.receipt && data.receipt.in_app) || [])
+    ];
+    const seen = new Set();
+    const items = all.filter((i) => {
+      if (productId && i.product_id !== productId) return false;
+      if (!i.transaction_id || seen.has(String(i.transaction_id))) return false;
+      seen.add(String(i.transaction_id));
+      return true;
+    });
     const latest = items.sort((a, b) => Number(b.purchase_date_ms || b.expires_date_ms) - Number(a.purchase_date_ms || a.expires_date_ms))[0];
     if (!latest) throw new AppError(402, "product_mismatch");
     return {
