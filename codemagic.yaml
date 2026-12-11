@@ -1,0 +1,67 @@
+workflows:
+  ios-testflight:
+    name: iOS TestFlight
+    instance_type: mac_mini_m1
+    max_build_duration: 90
+
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.hellochina.app
+      node: 22
+      xcode: latest
+      cocoapods: default
+      vars:
+        MARKETING_VERSION: "2.72"
+
+    cache:
+      cache_paths:
+        - ~/.pnpm-store
+        - ~/Library/Caches/CocoaPods
+
+    scripts:
+      - name: Install pnpm
+        script: |
+          npm install -g pnpm
+
+      - name: Install dependencies
+        script: |
+          pnpm install --frozen-lockfile
+
+      - name: Build web assets
+        script: |
+          node tools/build-web.mjs
+
+      - name: Sync Capacitor iOS
+        script: |
+          pnpm exec cap sync ios
+
+      - name: Install CocoaPods
+        script: |
+          cd ios/App
+          pod install
+
+      - name: Set marketing version and build number
+        script: |
+          cd ios/App
+          agvtool new-marketing-version "$MARKETING_VERSION"
+          agvtool new-version -all "$(date +%Y%m%d%H%M)"
+
+      - name: Set up code signing
+        script: |
+          xcode-project use-profiles
+
+      - name: Build IPA
+        script: |
+          xcode-project build-ipa \
+            --workspace ios/App/App.xcworkspace \
+            --scheme App
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+
+    publishing:
+      app_store_connect:
+        api_key: $APP_STORE_CONNECT_API_KEY
+        submit_to_testflight: true
