@@ -1135,7 +1135,7 @@
 
   function planCardsHTML() {
     var plans = (state.api.config && state.api.config.plans) || {
-      day: { days: 1, cents: 399 }, week: { days: 7, cents: 1990 }, month: { days: 30, cents: 5990 }
+      day: { days: 1, cents: 399 }, week: { days: 7, cents: 1999 }, month: { days: 30, cents: 5999 }
     };
     var names = { day: t("sub.day"), week: t("sub.week"), month: t("sub.month") };
     return ["day", "week", "month"].map(function (id) {
@@ -1465,7 +1465,7 @@
     var user = state.api.user;
     var sub = state.api.subscription;
     var quota = state.api.quota;
-    var plans = (state.api.config && state.api.config.plans) || { day: { cents: 399 }, week: { cents: 1990 }, month: { cents: 5990 } };
+    var plans = (state.api.config && state.api.config.plans) || { day: { cents: 399 }, week: { cents: 1999 }, month: { cents: 5999 } };
     var dayPrice = "$" + ((plans.day || { cents: 399 }).cents / 100).toFixed(2);
     var weekPrice = "$" + (plans.week.cents / 100).toFixed(2);
     var monthPrice = "$" + (plans.month.cents / 100).toFixed(2);

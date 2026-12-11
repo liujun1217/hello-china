@@ -13,8 +13,8 @@ const ADMIN_SESSION_SECONDS = 12 * 3600;
 
 export const PLANS = {
   day: { id: "day", days: 1, cents: 399, currency: "USD", label: "1 day" },
-  week: { id: "week", days: 7, cents: 1990, currency: "USD", label: "7 days" },
-  month: { id: "month", days: 30, cents: 5990, currency: "USD", label: "30 days" }
+  week: { id: "week", days: 7, cents: 1999, currency: "USD", label: "7 days" },
+  month: { id: "month", days: 30, cents: 5999, currency: "USD", label: "30 days" }
 };
 
 export const APPLE_PRODUCT_IDS = {

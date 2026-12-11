@@ -88,8 +88,8 @@ try {
   let r = await api("/api/config");
   check(r.status === 200 && r.data.guestLimit === 5 && r.data.dailyLimit === 10,
     "config exposes guest=5 / daily=10", r.data);
-  check(r.data.plans.week.cents === 1990 && r.data.plans.month.cents === 5990,
-    "config exposes US$19.90 / US$59.90 plans", r.data.plans);
+  check(r.data.plans.week.cents === 1999 && r.data.plans.month.cents === 5999,
+    "config exposes US$19.99 / US$59.99 plans", r.data.plans);
 
   /* ---------- guest device quota ---------- */
   const guest = "guest_device_0001";
