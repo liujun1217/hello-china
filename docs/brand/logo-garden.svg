@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Chinese garden app icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#183A32"/>
+      <stop offset="0.55" stop-color="#0D241F"/>
+      <stop offset="1" stop-color="#06130F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.58">
+      <stop offset="0" stop-color="#D9C08A" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D9C08A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5EAD2"/>
+      <stop offset="0.5" stop-color="#E3D2AE"/>
+      <stop offset="1" stop-color="#BFA57A"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE0CB"/>
+      <stop offset="0.5" stop-color="#E9E2C8"/>
+      <stop offset="1" stop-color="#D8C9A6"/>
+    </linearGradient>
+    <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FB7A5"/>
+      <stop offset="1" stop-color="#3E6B5D"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5D7468"/>
+      <stop offset="1" stop-color="#2E453D"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CAE62"/>
+      <stop offset="1" stop-color="#4E6E3F"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F18A5C"/>
+      <stop offset="1" stop-color="#C43826"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E88356" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E88356" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="inner">
+      <circle cx="512" cy="512" r="298"/>
+    </clipPath>
+    <mask id="rockMask">
+      <rect x="0" y="0" width="1024" height="1024" fill="#fff"/>
+      <ellipse cx="372" cy="598" rx="24" ry="31" fill="#000"/>
+      <ellipse cx="402" cy="672" rx="17" ry="22" fill="#000"/>
+      <ellipse cx="346" cy="704" rx="13" ry="16" fill="#000"/>
+    </mask>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <g clip-path="url(#inner)">
+    <rect x="214" y="214" width="596" height="596" fill="url(#sky)"/>
+    <circle cx="512" cy="392" r="132" fill="url(#sunGlow)"/>
+    <circle cx="512" cy="392" r="58" fill="url(#sun)"/>
+
+    <path d="M 214 680 Q 330 646 450 672 T 810 668 L 810 810 L 214 810 Z" fill="url(#pond)"/>
+    <path d="M 260 716 Q 360 700 470 712 T 770 706" fill="none" stroke="#F5EAD2" stroke-opacity="0.28" stroke-width="3"/>
+    <path d="M 300 752 Q 400 738 520 748 T 748 742" fill="none" stroke="#F5EAD2" stroke-opacity="0.18" stroke-width="2"/>
+
+    <path d="M 318 810 L 306 700 L 326 612 L 366 536 L 404 500 L 438 534 L 454 604 L 436 684 L 458 810 Z"
+          fill="url(#rock)" mask="url(#rockMask)"/>
+    <path d="M 366 536 L 404 500 L 438 534 L 418 566 L 388 560 Z" fill="#819486" opacity="0.6"/>
+
+    <g fill="url(#bamboo)">
+      <rect x="676" y="430" width="15" height="380" rx="7.5"/>
+      <rect x="714" y="470" width="12" height="340" rx="6"/>
+      <path d="M 691 470 Q 636 438 602 452 Q 648 470 683 494 Z"/>
+      <path d="M 691 512 Q 742 480 772 494 Q 730 510 701 536 Z"/>
+      <path d="M 691 558 Q 646 530 616 544 Q 656 560 683 584 Z"/>
+      <path d="M 720 590 Q 764 566 790 578 Q 754 592 730 612 Z"/>
+    </g>
+    <g fill="#F5EAD2" opacity="0.82">
+      <rect x="483" y="790" width="58" height="13" rx="6.5"/>
+      <rect x="495" y="766" width="46" height="11" rx="5.5"/>
+      <rect x="516" y="744" width="36" height="9" rx="4.5"/>
+      <rect x="504" y="724" width="28" height="8" rx="4"/>
+      <rect x="514" y="706" width="20" height="6" rx="3"/>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="512" cy="512" r="340" fill="none" stroke="url(#stone)" stroke-width="84"/>
+  </g>
+  <circle cx="512" cy="512" r="298" fill="none" stroke="#FFF7E4" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="512" cy="512" r="386" fill="none" stroke="#E3D2AE" stroke-opacity="0.18" stroke-width="2"/>
+
+  <g transform="rotate(7 754 754)" filter="url(#shadow)">
+    <rect x="706" y="706" width="96" height="96" rx="16" fill="#B83226"/>
+    <rect x="706" y="706" width="96" height="96" rx="16" fill="none" stroke="#F5EAD2" stroke-width="4"/>
+    <rect x="728" y="722" width="52" height="64" rx="3" fill="none" stroke="#F5EAD2" stroke-width="6"/>
+    <rect x="751" y="712" width="6" height="84" rx="3" fill="#F5EAD2"/>
+  </g>
+</svg>
