@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="China Unlocked app icon with Great Wall">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1C2E36"/>
+      <stop offset="0.52" stop-color="#101C22"/>
+      <stop offset="1" stop-color="#070D11"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.44" r="0.58">
+      <stop offset="0" stop-color="#E9B45E" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#E9B45E" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E9B45E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9B5"/>
+      <stop offset="0.38" stop-color="#F4CB78"/>
+      <stop offset="0.72" stop-color="#DDAA4F"/>
+      <stop offset="1" stop-color="#B97827"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E45D43"/>
+      <stop offset="0.5" stop-color="#C63A2C"/>
+      <stop offset="1" stop-color="#961B17"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="30" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <circle cx="512" cy="512" r="436" fill="none" stroke="#F4CB78" stroke-opacity="0.07" stroke-width="2"/>
+
+  <g filter="url(#shadow)">
+    <path d="M 748.4 696.7 A 300 300 0 1 1 748.4 327.3"
+          fill="none" stroke="url(#gold)" stroke-width="200" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="362" y="362" width="300" height="300" rx="54" fill="url(#seal)"/>
+    <rect x="362" y="362" width="300" height="300" rx="54" fill="none" stroke="url(#gold)" stroke-width="8"/>
+    <rect x="380" y="380" width="264" height="264" rx="40" fill="none" stroke="#FFE9B5" stroke-opacity="0.30" stroke-width="2"/>
+
+    <path d="M 404 626 L 452 596 L 504 608 L 548 562 L 596 574 L 612 520"
+          fill="none" stroke="url(#gold)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 404 626 L 452 596 L 504 608 L 548 562 L 596 574 L 612 520"
+          fill="none" stroke="#FFE9B5" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g fill="url(#gold)">
+      <rect x="424" y="604" width="11" height="16" rx="2" transform="rotate(-28 424 604)"/>
+      <rect x="476" y="590" width="11" height="16" rx="2" transform="rotate(10 476 590)"/>
+      <rect x="526" y="584" width="11" height="16" rx="2" transform="rotate(-35 526 584)"/>
+      <rect x="572" y="556" width="11" height="16" rx="2" transform="rotate(12 572 556)"/>
+    </g>
+
+    <path d="M 578 470 Q 615 440 652 470 L 644 482 L 586 482 Z" fill="url(#gold)"/>
+    <rect x="592" y="480" width="48" height="42" fill="url(#gold)"/>
+    <rect x="596" y="486" width="8" height="9" fill="#C63A2C"/>
+    <rect x="610" y="486" width="8" height="9" fill="#C63A2C"/>
+    <rect x="624" y="486" width="8" height="9" fill="#C63A2C"/>
+    <path d="M 606 522 L 606 504 Q 616 494 626 504 L 626 522 Z" fill="#961B17"/>
+  </g>
+</svg>
