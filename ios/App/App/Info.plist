@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-        <string>Hello,China</string>
+        <string>中国行</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -46,9 +46,9 @@
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Hello,China uses the microphone for voice translation.</string>
+	<string>中国行 uses the microphone for voice translation.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Hello,China uses speech recognition to turn your spoken travel phrases into text.</string>
+	<string>中国行 uses speech recognition to turn your spoken travel phrases into text.</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>

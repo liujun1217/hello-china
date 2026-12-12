@@ -1,7 +1,7 @@
 {
-  "name": "Hello,China",
-  "short_name": "Hello,China",
-  "description": "旅行中文学习、实时语音翻译与城市景点指南，支持 8 种界面语言。",
+  "name": "中国行 · China Travel",
+  "short_name": "中国行",
+  "description": "中国行：旅行中文学习、实时语音翻译与城市景点指南，支持 8 种界面语言。",
   "lang": "zh-CN",
   "dir": "ltr",
   "start_url": "./index.html",

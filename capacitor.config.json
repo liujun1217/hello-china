@@ -1,6 +1,6 @@
 {
   "appId": "com.hellochina.app",
-  "appName": "Hello,China",
+  "appName": "中国行",
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {

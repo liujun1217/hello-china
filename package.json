@@ -6,7 +6,7 @@
   "engines": {
     "node": ">=24"
   },
-  "description": "Hello,China — travel Chinese learning, live translation and city guides",
+  "description": "中国行 China Travel — travel Chinese learning, live translation and city guides",
   "scripts": {
     "start": "node server/server.mjs",
     "dev": "node server/server.mjs",
