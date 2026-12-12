@@ -1,5 +1,4 @@
-/* ============================================================
-   浣犲ソ涓浗 路 Hello China - Design system
+/* 中国行 · China Travel — Design system
    ============================================================ */
 :root {
   color-scheme: light;
@@ -232,7 +231,7 @@ img, svg { display: block; }
   isolation: isolate;
 }
 .hero::after {
-  content: "浣?;
+  content: "中";
   position: absolute;
   inset-inline-end: -18px;
   bottom: -58px;

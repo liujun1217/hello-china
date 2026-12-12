@@ -1,4 +1,4 @@
-/* 你好中国 · Hello China — city guides: highlights, one/two-day routes, hotels.
+/* 中国行 · China Travel — city guides: highlights, one/two-day routes, hotels.
    All visitor-facing prose is provided in the 8 interface languages. */
 (function () {
   "use strict";

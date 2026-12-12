@@ -1,4 +1,4 @@
-/* 你好中国 · Hello China — app logic (vanilla JS, no build step) */
+/* 中国行 · China Travel — app logic (vanilla JS, no build step) */
 (function () {
   "use strict";
 
@@ -287,7 +287,7 @@
     var meta = langMeta(state.lang);
     document.documentElement.lang = state.lang;
     document.documentElement.dir = meta.dir;
-    document.title = "你好中国 · " + t("app.tagline");
+    document.title = "中国行 · " + t("app.tagline");
     var label = $("#langLabel");
     if (label) label.textContent = meta.short;
     var btn = $("#langBtn");

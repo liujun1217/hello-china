@@ -1,4 +1,4 @@
-/* 你好中国 · Hello China — inline SVG scene illustrations.
+/* 中国行 · China Travel — inline SVG scene illustrations.
    Small, dependency-free "travel poster" art used by the city and spot cards. */
 (function () {
   "use strict";

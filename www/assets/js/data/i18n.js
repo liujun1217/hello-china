@@ -1,4 +1,4 @@
-/* 你好中国 · Hello China — interface copy for 8 languages.
+/* 中国行 · China Travel — interface copy for 8 languages.
    Keys are flat; {n} and {total} are runtime placeholders. */
 (function () {
   "use strict";

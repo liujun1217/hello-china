@@ -1,4 +1,4 @@
-/* Hello,China — operations console */
+/* 中国行 · China Travel — operations console */
 (function () {
   "use strict";
 

@@ -1,4 +1,4 @@
-/* 你好中国 · Hello China — 7 travel scenes × 8 phrases.
+/* 中国行 · China Travel — 7 travel scenes × 8 phrases.
    Each phrase: id, zh, pinyin, tr {en, es, ja, ko, fr, de, ru, ar}. */
 (function () {
   "use strict";
