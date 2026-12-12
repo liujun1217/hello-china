@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Travel to know China app icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142A2C"/>
+      <stop offset="0.55" stop-color="#0B181A"/>
+      <stop offset="1" stop-color="#050D0E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#E9B45E" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E9B45E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9B5"/>
+      <stop offset="0.4" stop-color="#F4CB78"/>
+      <stop offset="0.75" stop-color="#D9A24A"/>
+      <stop offset="1" stop-color="#B97827"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123640"/>
+      <stop offset="0.38" stop-color="#3E716C"/>
+      <stop offset="0.62" stop-color="#C99A62"/>
+      <stop offset="0.82" stop-color="#E08B52"/>
+      <stop offset="1" stop-color="#8E3528"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFF3C9"/>
+      <stop offset="0.45" stop-color="#F6C96F"/>
+      <stop offset="1" stop-color="#D24A30"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6C96F" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#F6C96F" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F6C96F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mountainBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A6A62"/>
+      <stop offset="1" stop-color="#234842"/>
+    </linearGradient>
+    <linearGradient id="mountainMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24504A"/>
+      <stop offset="1" stop-color="#173A36"/>
+    </linearGradient>
+    <linearGradient id="mountainFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12302E"/>
+      <stop offset="1" stop-color="#0A1F1E"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E45D43"/>
+      <stop offset="1" stop-color="#961B17"/>
+    </linearGradient>
+    <clipPath id="inner">
+      <circle cx="512" cy="512" r="300"/>
+    </clipPath>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <circle cx="512" cy="512" r="404" fill="none" stroke="#F4CB78" stroke-opacity="0.10" stroke-width="2"/>
+
+  <g clip-path="url(#inner)">
+    <rect x="212" y="212" width="600" height="600" fill="url(#sky)"/>
+    <circle cx="512" cy="424" r="150" fill="url(#sunGlow)"/>
+    <circle cx="512" cy="424" r="68" fill="url(#sun)"/>
+
+    <path d="M 212 610 L 286 535 L 344 578 L 414 498 L 486 566 L 556 492 L 632 560 L 700 516 L 812 610 L 812 812 L 212 812 Z"
+          fill="url(#mountainBack)"/>
+    <path d="M 212 662 L 300 596 L 382 646 L 462 566 L 542 636 L 626 576 L 706 642 L 812 600 L 812 812 L 212 812 Z"
+          fill="url(#mountainMid)"/>
+    <path d="M 212 728 Q 318 666 420 706 T 620 692 T 812 722 L 812 812 L 212 812 Z"
+          fill="url(#mountainFront)"/>
+
+    <path d="M 212 700 Q 340 676 460 694 T 720 686 T 812 700 L 812 720 Q 700 706 600 712 T 360 716 T 212 720 Z"
+          fill="#FFF3C9" opacity="0.07"/>
+
+    <path d="M 504 812 C 474 742 556 692 522 624 C 498 576 512 552 512 520"
+          fill="none" stroke="#F4CB78" stroke-width="38" stroke-linecap="round" opacity="0.12"/>
+    <path d="M 504 812 C 474 742 556 692 522 624 C 498 576 512 552 512 520"
+          fill="none" stroke="#F4CB78" stroke-width="16" stroke-linecap="round" opacity="0.95"/>
+    <path d="M 504 812 C 474 742 556 692 522 624 C 498 576 512 552 512 520"
+          fill="none" stroke="#FFF3C9" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="512" cy="512" r="345" fill="none" stroke="url(#gold)" stroke-width="86"/>
+  </g>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#FFF3C9" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="512" cy="512" r="390" fill="none" stroke="#FFF3C9" stroke-opacity="0.10" stroke-width="2"/>
+
+  <g transform="rotate(8 754 754)" filter="url(#shadow)">
+    <rect x="706" y="706" width="96" height="96" rx="16" fill="url(#seal)"/>
+    <rect x="706" y="706" width="96" height="96" rx="16" fill="none" stroke="#F4CB78" stroke-width="4"/>
+    <rect x="728" y="778" width="52" height="7" rx="3.5" fill="#F4CB78"/>
+    <rect x="751" y="736" width="7" height="49" rx="3.5" fill="#F4CB78"/>
+    <rect x="730" y="750" width="7" height="35" rx="3.5" fill="#F4CB78"/>
+    <rect x="772" y="750" width="7" height="35" rx="3.5" fill="#F4CB78"/>
+  </g>
+</svg>
