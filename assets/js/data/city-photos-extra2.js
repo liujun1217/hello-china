@@ -13,7 +13,7 @@
     fuzhou: ["/uploads/real/new-fuzhou-1.jpg", "/uploads/real/new-fuzhou-2.jpg", "/uploads/real/new-fuzhou-3.jpg"],
     ningbo: ["/uploads/real/new-ningbo-1.jpg", "/uploads/real/new-ningbo-2.jpg", "/uploads/real/new-ningbo-3.jpg"],
     taiyuan: ["/uploads/real/new-taiyuan-1.jpg", "/uploads/real/new-taiyuan-2.jpg", "/uploads/real/new-taiyuan-3.jpg"],
-    hefei: ["/uploads/real/new-hefei-1.jpg", "/uploads/real/new-hefei-2.jpg", "/uploads/real/new-hefei-3.jpg"],
+    hefei: ["/uploads/real/new-hefei-v2-1.jpg", "/uploads/real/new-hefei-v2-2.jpg", "/uploads/real/new-hefei-v2-3.jpg"],
     nanchang: ["/uploads/real/new-nanchang-1.jpg", "/uploads/real/new-nanchang-2.jpg", "/uploads/real/new-nanchang-3.jpg"],
     gaoyou: ["/uploads/real/new-gaoyou-1.jpg", "/uploads/real/new-gaoyou-2.jpg", "/uploads/real/new-gaoyou-3.jpg"],
     jiuzhaigou: ["/uploads/real/new-jiuzhaigou-1.jpg", "/uploads/real/new-jiuzhaigou-2.jpg", "/uploads/real/new-jiuzhaigou-3.jpg"],

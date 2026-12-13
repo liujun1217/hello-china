@@ -3064,25 +3064,25 @@
     "/uploads/real/ty-vinegar-9.jpg", "/uploads/real/ty-vinegar-10.jpg"
   ],
   "hefei:baogong-temple": [
-    "/uploads/real/hf-baogong-1.jpg", "/uploads/real/hf-baogong-2.jpg",
-    "/uploads/real/hf-baogong-3.jpg", "/uploads/real/hf-baogong-4.jpg",
-    "/uploads/real/hf-baogong-5.jpg", "/uploads/real/hf-baogong-6.jpg",
-    "/uploads/real/hf-baogong-7.jpg", "/uploads/real/hf-baogong-8.jpg",
-    "/uploads/real/hf-baogong-9.jpg", "/uploads/real/hf-baogong-10.jpg"
+    "/uploads/real/hf-baogong-v2-1.jpg", "/uploads/real/hf-baogong-v2-2.jpg",
+    "/uploads/real/hf-baogong-v2-3.jpg", "/uploads/real/hf-baogong-v2-4.jpg",
+    "/uploads/real/hf-baogong-v2-5.jpg", "/uploads/real/hf-baogong-v2-6.jpg",
+    "/uploads/real/hf-baogong-v2-7.jpg", "/uploads/real/hf-baogong-v2-8.jpg",
+    "/uploads/real/hf-baogong-v2-9.jpg", "/uploads/real/hf-baogong-v2-10.jpg"
   ],
   "hefei:anhui-museum": [
-    "/uploads/real/hf-museum-1.jpg", "/uploads/real/hf-museum-2.jpg",
-    "/uploads/real/hf-museum-3.jpg", "/uploads/real/hf-museum-4.jpg",
-    "/uploads/real/hf-museum-5.jpg", "/uploads/real/hf-museum-6.jpg",
-    "/uploads/real/hf-museum-7.jpg", "/uploads/real/hf-museum-8.jpg",
-    "/uploads/real/hf-museum-9.jpg", "/uploads/real/hf-museum-10.jpg"
+    "/uploads/real/hf-museum-v2-1.jpg", "/uploads/real/hf-museum-v2-2.jpg",
+    "/uploads/real/hf-museum-v2-3.jpg", "/uploads/real/hf-museum-v2-4.jpg",
+    "/uploads/real/hf-museum-v2-5.jpg", "/uploads/real/hf-museum-v2-6.jpg",
+    "/uploads/real/hf-museum-v2-7.jpg", "/uploads/real/hf-museum-v2-8.jpg",
+    "/uploads/real/hf-museum-v2-9.jpg", "/uploads/real/hf-museum-v2-10.jpg"
   ],
   "hefei:sanhe-ancient-town": [
-    "/uploads/real/hf-sanhe-1.jpg", "/uploads/real/hf-sanhe-2.jpg",
-    "/uploads/real/hf-sanhe-3.jpg", "/uploads/real/hf-sanhe-4.jpg",
-    "/uploads/real/hf-sanhe-5.jpg", "/uploads/real/hf-sanhe-6.jpg",
-    "/uploads/real/hf-sanhe-7.jpg", "/uploads/real/hf-sanhe-8.jpg",
-    "/uploads/real/hf-sanhe-9.jpg", "/uploads/real/hf-sanhe-10.jpg"
+    "/uploads/real/hf-sanhe-v2-1.jpg", "/uploads/real/hf-sanhe-v2-2.jpg",
+    "/uploads/real/hf-sanhe-v2-3.jpg", "/uploads/real/hf-sanhe-v2-4.jpg",
+    "/uploads/real/hf-sanhe-v2-5.jpg", "/uploads/real/hf-sanhe-v2-6.jpg",
+    "/uploads/real/hf-sanhe-v2-7.jpg", "/uploads/real/hf-sanhe-v2-8.jpg",
+    "/uploads/real/hf-sanhe-v2-9.jpg", "/uploads/real/hf-sanhe-v2-10.jpg"
   ],
   "hefei:xiaoyaojin-park": [
     "/uploads/real/hf-xiaoyao-1.jpg", "/uploads/real/hf-xiaoyao-2.jpg",
@@ -4413,7 +4413,7 @@
       if (city.id === "ningbo" && ["dongqian-lake", "xuedou-mountain", "ningbo-museum", "cicheng", "xiangshan-studio", "zhaobaoshan"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "taiyuan" && ["yongzuo-temple", "tianlongshan-grottoes"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "taiyuan" && ["jinci-temple", "shanxi-museum", "mengshan-buddha", "taiyuan-ancient-county", "juweishan", "fenhe-park", "coal-museum", "donghu-vinegar"].includes(a.id)) a.photoCredit = "360 Images";
-      if (city.id === "hefei") a.photoCredit = "360 Images";
+      if (city.id === "hefei") a.photoCredit = "Baidu Images";
       if (city.id === "nanchang" && ["tengwang-pavilion", "bayi-square", "jiangxi-museum", "nanchang-star-wheel", "shengjin-tower", "wanshou-palace", "meiling", "poyang-lake-wetland"].includes(a.id)) a.photoCredit = "Bing Images";
       if (city.id === "nanchang" && ["haihunhou-museum", "badashanren"].includes(a.id)) a.photoCredit = "360 Images";
       if (city.id === "gaoyou") a.photoCredit = "360 Images";
