@@ -293,7 +293,12 @@ async function handleApi(req, res, url) {
   if (p === "/api/account" && method === "DELETE") {
     const user = requireUser(req);
     const body = await readBody(req, 4 * 1024);
-    return json(res, 200, core.deleteAccount(user, body.password));
+    try {
+      return json(res, 200, core.deleteAccount(user, body.password));
+    } catch (e) {
+      console.error("[delete-account]", e && (e.stack || e.message || e));
+      throw e;
+    }
   }
 
   if (p === "/api/cities" && method === "GET") {
