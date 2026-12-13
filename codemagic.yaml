@@ -25,7 +25,11 @@ workflows:
     scripts:
       - name: Install pnpm
         script: |
-          npm install -g pnpm
+          if command -v pnpm >/dev/null 2>&1; then
+            pnpm --version
+          else
+            npm install -g pnpm --force
+          fi
 
       - name: Install dependencies
         script: |
