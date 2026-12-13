@@ -1347,7 +1347,7 @@
     var list = $("#planList");
     if (list) list.innerHTML = planCardsHTML();
     var restore = $("#restoreBtn");
-    if (restore) restore.hidden = detectPlatform() === "web";
+    if (restore) restore.hidden = true;
     var note = $("#subNote");
     if (note) {
       var isMock = detectPlatform() === "web" && state.api.config && state.api.config.mockBilling;
@@ -1708,9 +1708,6 @@
         '<button class="sub-plan" type="button" data-action="open-sub" data-plan="month">' +
           '<span>' + esc(t("sub.month")) + '</span><b dir="ltr">' + monthPrice + "</b></button>" +
       "</div>" +
-      (user && detectPlatform() !== "web"
-        ? '<button class="mini-link sub-restore" type="button" data-action="restore">' + esc(t("sub.restore")) + "</button>"
-        : "") +
       '<p class="field-note">' + esc(t("sub.payNote")) + "</p>" +
     "</div>";
 
