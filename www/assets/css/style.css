@@ -774,7 +774,7 @@ html[dir="rtl"] .back-btn .ico { transform: rotate(180deg); }
 .switch[aria-checked="true"]::after { transform: translateX(19px); }
 html[dir="rtl"] .switch[aria-checked="true"]::after { transform: translateX(-19px); }
 
-.danger { color: var(--bad) !important; }
+.danger:not(.btn) { color: var(--bad) !important; }
 .about {
   margin-top: 16px;
   padding: 18px;

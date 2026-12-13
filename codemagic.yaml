@@ -16,7 +16,7 @@ workflows:
       cocoapods: default
       vars:
         COREPACK_ENABLE_PROJECT_SPEC: "0"
-        MARKETING_VERSION: "2.79"
+        MARKETING_VERSION: "2.80"
 
     cache:
       cache_paths:
