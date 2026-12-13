@@ -38,12 +38,34 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
-  function mediaURL(path) {
+  function mediaURL(path, size) {
     if (!path) return "";
     if (/^(https?:)?\/\//i.test(path) || path.indexOf("data:") === 0) return path;
     var base = window.HELLO_CHINA_API_BASE || "";
+    if (size && path.indexOf("/uploads/") === 0 && !/\.svg$/i.test(path)) {
+      var variant = path.replace(/^\/uploads\//, "/uploads/opt/").replace(/\.[^.\/]+$/, "") +
+        "-" + size + ".webp";
+      return base.replace(/\/+$/, "") + variant;
+    }
     return base.replace(/\/+$/, "") + (path.charAt(0) === "/" ? path : "/" + path);
   }
+
+  function mediaSrcSet(path) {
+    if (!path || /^(https?:)?\/\//i.test(path) || path.indexOf("data:") === 0 || /\.svg$/i.test(path)) return "";
+    var base = (window.HELLO_CHINA_API_BASE || "").replace(/\/+$/, "");
+    var stem = path.replace(/^\/uploads\//, "/uploads/opt/").replace(/\.[^.\/]+$/, "");
+    return base + stem + "-480.webp 480w, " + base + stem + "-800.webp 800w";
+  }
+
+  function imageFallback(img) {
+    if (!img || !img.dataset || !img.dataset.original) return;
+    if (img.dataset.fallbackDone) return;
+    img.dataset.fallbackDone = "1";
+    img.src = img.dataset.original;
+  }
+  document.addEventListener("error", function (e) {
+    if (e.target && e.target.tagName === "IMG") imageFallback(e.target);
+  }, true);
 
   function t(key, vars) {
     var pack = UI.strings[state.lang] || UI.strings.en;
@@ -1679,9 +1701,12 @@
 
   /* ---------------------------------------------------------- city guides */
   function cityCard(c) {
+    var pre = window.HELLO_CHINA_PRELOAD && window.HELLO_CHINA_PRELOAD.cities && window.HELLO_CHINA_PRELOAD.cities[c.id];
     var cover = c.heroPhoto
-      ? '<span class="city-art city-art-photo"><img src="' + esc(mediaURL(c.heroPhoto)) + '" alt="' +
-        esc(c.name[state.lang] || c.name.en) + '" loading="lazy" decoding="async"></span>'
+      ? '<span class="city-art city-art-photo"><img src="' + esc(pre || mediaURL(c.heroPhoto, 480)) + '"' +
+        (pre ? "" : ' srcset="' + esc(mediaSrcSet(c.heroPhoto)) + '" sizes="(max-width: 700px) 45vw, 220px"') +
+        ' data-original="' + esc(mediaURL(c.heroPhoto)) + '"' +
+        ' alt="' + esc(c.name[state.lang] || c.name.en) + '" loading="lazy" decoding="async"></span>'
       : '<span class="city-art">' + art(c.kind, c.palette) + "</span>";
     return '<button class="city-card" type="button" data-nav="city" data-city="' + c.id + '">' +
       cover +
@@ -1806,9 +1831,11 @@
       '<div class="city-grid">' + CITIES.map(cityCard).join("") + "</div>";
   }
 
-  function carouselHTML(a) {
+  function carouselHTML(a, cityId) {
     var name = (a.name && (a.name[state.lang] || a.name.en)) || "";
     var photos = a.photos || [];
+    var pre = window.HELLO_CHINA_PRELOAD && window.HELLO_CHINA_PRELOAD.spots &&
+      window.HELLO_CHINA_PRELOAD.spots[cityId + "/" + a.id];
     var controls = "";
     if (photos.length > 1) {
       controls = '<button class="carousel-btn prev" type="button" data-action="photo-prev" aria-label="Previous photo">‹</button>' +
@@ -1819,8 +1846,12 @@
     }
     return '<div class="spot-carousel">' +
       '<div class="spot-slides">' + photos.map(function (url, i) {
-        return '<img src="' + esc(mediaURL(url)) + '" alt="' + esc(name) + " " + (i + 1) +
-          '" loading="lazy">';
+        var usePre = i === 0 && pre;
+        return '<img src="' + esc(usePre ? pre : mediaURL(url, 800)) + '"' +
+          (usePre ? "" : ' srcset="' + esc(mediaSrcSet(url)) + '" sizes="(max-width: 700px) 100vw, 680px"') +
+          ' data-original="' + esc(mediaURL(url)) + '"' +
+          ' alt="' + esc(name) + " " + (i + 1) +
+          '" loading="lazy" decoding="async">';
       }).join("") + "</div>" + controls + "</div>";
   }
 
@@ -1844,7 +1875,7 @@
   function spotCard(c, a) {
     var ticket = !a.ticket || a.ticket === "free" ? t("spots.free") : a.ticket;
     var media = a.photos && a.photos.length
-      ? carouselHTML(a)
+      ? carouselHTML(a, c.id)
       : '<div class="spot-art">' + art(a.kind, a.palette) + "</div>";
     var credit = a.photos && a.photos.length && a.photoCredit
       ? '<p class="spot-credit">' + esc(a.photoCredit) + "</p>"
@@ -1929,8 +1960,11 @@
   function foodCardHTML(f) {
     var kind = foodImageFor(f);
     var src = f.image ? mediaURL(f.image) : mediaURL("/uploads/real/food-" + kind + ".jpg");
+    var thumb = f.image ? mediaURL(f.image, 480) : mediaURL("/uploads/real/food-" + kind + ".jpg", 480);
     return '<article class="food-card">' +
-      '<span class="food-photo"><img src="' + esc(src) + '" alt="" loading="eager" decoding="async"></span>' +
+      '<span class="food-photo"><img src="' + esc(thumb) + '"' +
+        ' data-original="' + esc(src) + '"' +
+        ' alt="" loading="lazy" decoding="async"></span>' +
       '<div class="food-body">' +
         '<div class="food-head"><h3>' + esc(f.en) + '</h3><span lang="zh-CN">' + esc(f.zh) + "</span></div>" +
         '<p>' + esc(f.desc) + "</p>" +
@@ -1953,9 +1987,12 @@
     var c = cityById(id);
     if (!c) { go("spots"); return; }
     var intro = c.intro[state.lang] || c.intro.en;
+    var pre = window.HELLO_CHINA_PRELOAD && window.HELLO_CHINA_PRELOAD.cities && window.HELLO_CHINA_PRELOAD.cities[c.id];
     var hero = c.heroPhoto
-      ? '<div class="city-hero city-hero-photo"><img src="' + esc(mediaURL(c.heroPhoto)) + '" alt="' +
-        esc(c.name[state.lang] || c.name.en) + '"></div>'
+      ? '<div class="city-hero city-hero-photo"><img src="' + esc(pre || mediaURL(c.heroPhoto, 800)) + '"' +
+        (pre ? "" : ' srcset="' + esc(mediaSrcSet(c.heroPhoto)) + '" sizes="100vw"') +
+        ' data-original="' + esc(mediaURL(c.heroPhoto)) + '"' +
+        ' alt="' + esc(c.name[state.lang] || c.name.en) + '" loading="eager" decoding="async"></div>'
       : '<div class="city-hero">' + art(c.kind, c.palette) + "</div>";
     var heroCredit = c.heroPhoto && c.heroPhotoCredit
       ? '<p class="city-credit">' + esc(c.heroPhotoCredit) + "</p>"

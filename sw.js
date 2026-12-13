@@ -1,5 +1,6 @@
 /* 中国行 · China Travel — offline cache */
-const CACHE = "hello-china-v195";
+const CACHE = "hello-china-v196";
+const IMAGE_CACHE = "hello-china-images-v1";
 const ASSETS = [
   "./",
   "./index.html",
@@ -110,6 +111,7 @@ const ASSETS = [
   "./assets/js/data/city-photos-extra.js",
   "./assets/js/data/city-photos-extra2.js",
   "./assets/js/data/city-photos-extra3.js",
+  "./assets/js/data/preload.js",
   "./assets/img/icon-192.png",
   "./assets/img/icon-512.png",
   "./assets/img/apple-touch-icon.png",
@@ -139,6 +141,22 @@ self.addEventListener("fetch", (event) => {
   // API responses must never be served from the cache.
   const scope = self.location.pathname.replace(/\/sw\.js$/, "");
   if (url.pathname.startsWith(scope + "/api/") || url.pathname.startsWith("/api/")) return;
+
+  if (url.pathname.includes("/uploads/")) {
+    event.respondWith((async () => {
+      const cache = await caches.open(IMAGE_CACHE);
+      const hit = await cache.match(req);
+      if (hit) return hit;
+      const res = await fetch(req);
+      if (res && res.ok) {
+        await cache.put(req, res.clone());
+        const keys = await cache.keys();
+        if (keys.length > 800) await cache.delete(keys[0]);
+      }
+      return res;
+    })());
+    return;
+  }
 
   event.respondWith(
     caches.match(req, { ignoreSearch: true }).then((hit) => {
