@@ -162,6 +162,7 @@
     api: { online: true, config: null, quota: null, user: null, subscription: null, loading: true },
     iapProducts: {},
     iapLoading: false,
+    iapError: "",
     authMode: "login",
     pendingVerifyEmail: "",
     subPlan: "day",
@@ -1256,6 +1257,11 @@
           jws: x.jws
         };
       });
+      if (!receipts.length) {
+        var empty = $("#subError");
+        if (empty) { empty.textContent = t("sub.restoreEmpty"); empty.hidden = false; }
+        return;
+      }
       var out = await api("/api/billing/restore", {
         method: "POST",
         body: { provider: platform === "ios" ? "apple" : "google", receipts: receipts }
@@ -1267,7 +1273,7 @@
       toast(t("sub.restoreDone"));
     } catch (e) {
       var err = $("#subError");
-      if (err) { err.textContent = t("sub.fail"); err.hidden = false; }
+      if (err) { err.textContent = subErrorText(e && (e.code || e.message)); err.hidden = false; }
     }
   }
 
@@ -1282,8 +1288,13 @@
 
   async function loadIAPProducts() {
     var bridge = iapBridge();
-    if (!bridge || typeof bridge.products !== "function" || state.iapLoading) return;
+    if (!bridge || typeof bridge.products !== "function") {
+      state.iapError = "bridge_missing";
+      return;
+    }
+    if (state.iapLoading) return;
     state.iapLoading = true;
+    state.iapError = "";
     try {
       var out = await bridge.products();
       var list = (out && out.products) || [];
@@ -1292,10 +1303,12 @@
         if (p && p.plan) map[p.plan] = p;
       });
       state.iapProducts = map;
+      if (!Object.keys(map).length) state.iapError = "products_empty";
       var box = $("#planList");
       if (box && !$("#subSheet").hidden) box.innerHTML = planCardsHTML();
     } catch (e) {
       state.iapProducts = {};
+      state.iapError = (e && (e.code || e.message)) || "products_failed";
     } finally {
       state.iapLoading = false;
     }
@@ -1347,7 +1360,22 @@
     $("#subSheet").hidden = false;
     $("#sheetBackdrop").hidden = false;
     $("#subSheet").focus();
-    if (detectPlatform() !== "web") loadIAPProducts();
+    if (detectPlatform() !== "web") {
+      loadIAPProducts().then(function () {
+        if (!state.iapError) return;
+        var error = $("#subError");
+        if (error) { error.textContent = subErrorText(state.iapError); error.hidden = false; }
+      });
+    }
+  }
+
+  function subErrorText(code) {
+    if (!code) return t("sub.fail");
+    if (code === "bridge_missing" || code === "native_bridge_missing") return t("sub.bridgeMissing");
+    if (code === "products_empty" || code === "products_failed" || code === "product_unavailable") return t("sub.storeUnavailable");
+    if (code === "purchase_cancelled") return t("sub.cancelled");
+    if (code === "purchase_pending") return t("sub.fail") + " (purchase_pending)";
+    return t("sub.fail") + (code ? " (" + code + ")" : "");
   }
 
   async function buySubscription() {
@@ -1399,7 +1427,7 @@
         } else if (err.code === "apple_not_configured" || err.code === "google_not_configured") {
           errEl.textContent = t("sub.fail") + " (" + err.code + ")";
         } else {
-          errEl.textContent = t("sub.fail");
+          errEl.textContent = subErrorText(err.code || err.message);
         }
         errEl.hidden = false;
       }

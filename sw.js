@@ -1,5 +1,5 @@
 /* 中国行 · China Travel — offline cache */
-const CACHE = "hello-china-v198";
+const CACHE = "hello-china-v199";
 const IMAGE_CACHE = "hello-china-images-v1";
 const ASSETS = [
   "./",
