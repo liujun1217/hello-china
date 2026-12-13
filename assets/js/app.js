@@ -29,6 +29,12 @@
     month: "com.hellochina.app.pass.day30.v2"
   };
 
+  function iapBridge() {
+    if (window.HelloChinaIAP) return window.HelloChinaIAP;
+    if (window.Capacitor && window.Capacitor.Plugins) return window.Capacitor.Plugins.HelloChinaIAP || null;
+    return null;
+  }
+
   /* ---------------------------------------------------------- utils */
   function $(sel, root) { return (root || document).querySelector(sel); }
 
@@ -154,6 +160,8 @@
     session: null,
     tr: { status: "idle", text: "", interim: "", result: null, errorKey: "", direction: "toZh" },
     api: { online: true, config: null, quota: null, user: null, subscription: null, loading: true },
+    iapProducts: {},
+    iapLoading: false,
     authMode: "login",
     pendingVerifyEmail: "",
     subPlan: "day",
@@ -1234,12 +1242,19 @@
     var platform = detectPlatform();
     if (platform === "web") { toast(t("sub.fail")); return; }
     try {
-      if (!window.HelloChinaIAP || typeof window.HelloChinaIAP.restore !== "function") {
+      var bridge = iapBridge();
+      if (!bridge || typeof bridge.restore !== "function") {
         throw new Error("bridge_missing");
       }
-      var items = await window.HelloChinaIAP.restore();
-      var receipts = (items || []).map(function (x) {
-        return { plan: x.plan, receipt: x.receipt || x.purchaseToken };
+      var restored = await bridge.restore();
+      var items = (restored && (restored.transactions || restored.items)) || restored || [];
+      var receipts = items.map(function (x) {
+        return {
+          plan: x.plan,
+          receipt: x.jws || x.receipt || x.purchaseToken || x.transactionId,
+          transactionId: x.transactionId,
+          jws: x.jws
+        };
       });
       var out = await api("/api/billing/restore", {
         method: "POST",
@@ -1265,6 +1280,27 @@
     return "web";
   }
 
+  async function loadIAPProducts() {
+    var bridge = iapBridge();
+    if (!bridge || typeof bridge.products !== "function" || state.iapLoading) return;
+    state.iapLoading = true;
+    try {
+      var out = await bridge.products();
+      var list = (out && out.products) || [];
+      var map = {};
+      list.forEach(function (p) {
+        if (p && p.plan) map[p.plan] = p;
+      });
+      state.iapProducts = map;
+      var box = $("#planList");
+      if (box && !$("#subSheet").hidden) box.innerHTML = planCardsHTML();
+    } catch (e) {
+      state.iapProducts = {};
+    } finally {
+      state.iapLoading = false;
+    }
+  }
+
   function planCardsHTML() {
     var plans = (state.api.config && state.api.config.plans) || {
       day: { days: 1, cents: 399 }, week: { days: 7, cents: 1999 }, month: { days: 30, cents: 5999 }
@@ -1273,11 +1309,12 @@
     return ["day", "week", "month"].map(function (id) {
       var p = plans[id];
       if (!p) return "";
-      var price = "$" + (p.cents / 100).toFixed(2);
+      var store = state.iapProducts[id];
+      var price = store && store.displayPrice ? store.displayPrice : "$" + (p.cents / 100).toFixed(2);
       return '<button class="plan-card" type="button" data-action="pick-plan" data-plan="' + id + '" aria-checked="' + (state.subPlan === id) + '">' +
         '<span class="plan-check">' + icon("check") + "</span>" +
         '<span class="plan-name">' + esc(names[id] || id) + "</span>" +
-        '<span class="plan-price" dir="ltr">' + price + "</span>" +
+        '<span class="plan-price" dir="ltr">' + esc(price) + "</span>" +
         '<span class="plan-note">' + esc(t("sub.sub")) + "</span>" +
       "</button>";
     }).join("");
@@ -1310,6 +1347,7 @@
     $("#subSheet").hidden = false;
     $("#sheetBackdrop").hidden = false;
     $("#subSheet").focus();
+    if (detectPlatform() !== "web") loadIAPProducts();
   }
 
   async function buySubscription() {
@@ -1321,25 +1359,34 @@
     try {
       var provider = "mock";
       var receipt = null;
+      var transactionId = null;
+      var bridge = iapBridge();
       var platform = detectPlatform();
       if (platform === "ios" || platform === "android") {
         provider = platform === "ios" ? "apple" : "google";
-        if (!window.HelloChinaIAP || typeof window.HelloChinaIAP.purchase !== "function") {
+        if (!bridge || typeof bridge.purchase !== "function") {
           throw new Error("native_bridge_missing");
         }
         if (!IAP_PRODUCT_IDS[state.subPlan]) throw new Error("invalid_plan");
-        var native = await window.HelloChinaIAP.purchase({
+        var native = await bridge.purchase({
           plan: state.subPlan,
           productId: IAP_PRODUCT_IDS[state.subPlan]
         });
-        receipt = native && (native.receipt || native.purchaseToken || native.transactionId);
-        if (!receipt) throw new Error("native_bridge_missing");
+        receipt = native && (native.jws || native.receipt || native.purchaseToken || native.transactionId);
+        transactionId = native && native.transactionId;
+        if (!receipt && !transactionId) throw new Error("native_bridge_missing");
       } else if (!(state.api.config && state.api.config.mockBilling)) {
         throw new Error("store_only");
       }
       var out = await api("/api/billing/purchase", {
-        method: "POST", body: { plan: state.subPlan, provider: provider, receipt: receipt }
+        method: "POST", body: {
+          plan: state.subPlan, provider: provider, receipt: receipt,
+          transactionId: transactionId, jws: native && native.jws
+        }
       });
+      if (transactionId && bridge && typeof bridge.finish === "function") {
+        try { await bridge.finish({ transactionId: transactionId }); } catch (finishErr) { /* retry on next launch */ }
+      }
       state.api.subscription = out.subscription;
       state.api.quota = out.quota;
       hideSubSheet();

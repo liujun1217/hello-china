@@ -1354,7 +1354,94 @@ export function createCore(options = {}) {
     };
   }
 
-  async function purchase({ user, plan, provider, receipt }) {
+  /* StoreKit 2 transaction verification through Apple's App Store Server API.
+     The client sends the transaction id (and optionally the signed JWS); Apple
+     remains the source of truth, so a forged client payload cannot grant access. */
+  function appleApiPrivateKey() {
+    if (process.env.APPLE_API_PRIVATE_KEY) return process.env.APPLE_API_PRIVATE_KEY.replace(/\\n/g, "\n");
+    const keyPath = process.env.APPLE_API_PRIVATE_KEY_PATH || "";
+    if (keyPath && fs.existsSync(keyPath)) return fs.readFileSync(keyPath, "utf8");
+    return "";
+  }
+
+  function b64urlJson(value) {
+    return Buffer.from(JSON.stringify(value)).toString("base64url");
+  }
+
+  function appleApiJwt() {
+    const keyId = process.env.APPLE_API_KEY_ID || "";
+    const issuer = process.env.APPLE_API_ISSUER_ID || "";
+    const privateKey = appleApiPrivateKey();
+    if (!keyId || !issuer || !privateKey) {
+      throw new AppError(501, "apple_not_configured", "Apple App Store Server API is not configured");
+    }
+    const now = Math.floor(Date.now() / 1000);
+    const header = b64urlJson({ alg: "ES256", kid: keyId, typ: "JWT" });
+    const payload = b64urlJson({
+      iss: issuer, iat: now, exp: now + 900, aud: "appstoreconnect-v1",
+      bid: process.env.APPLE_BUNDLE_ID || "com.hellocn.HelloChina"
+    });
+    const signature = crypto.sign("sha256", Buffer.from(header + "." + payload), {
+      key: crypto.createPrivateKey(privateKey),
+      dsaEncoding: "ieee-p1363"
+    }).toString("base64url");
+    return header + "." + payload + "." + signature;
+  }
+
+  function decodeJwsPayload(jws) {
+    const parts = String(jws || "").split(".");
+    if (parts.length !== 3) return null;
+    try {
+      const text = Buffer.from(parts[1], "base64url").toString("utf8");
+      const payload = JSON.parse(text);
+      return payload && typeof payload === "object" ? payload : null;
+    } catch {
+      return null;
+    }
+  }
+
+  async function verifyAppleTransaction({ transactionId, jws, plan }) {
+    let id = String(transactionId || "").trim();
+    if (!id && jws) {
+      const payload = decodeJwsPayload(jws);
+      id = payload && payload.transactionId ? String(payload.transactionId) : "";
+    }
+    if (!id) throw new AppError(400, "missing_transaction");
+    if (!APPLE_PRODUCT_IDS[plan]) throw new AppError(400, "invalid_plan");
+
+    const token = appleApiJwt();
+    const endpoints = [
+      process.env.APPLE_STOREKIT_URL || "https://api.storekit.itunes.apple.com",
+      process.env.APPLE_STOREKIT_SANDBOX_URL || "https://api.storekit-sandbox.itunes.apple.com"
+    ];
+    let signed = "";
+    let lastStatus = 0;
+    for (const endpoint of endpoints) {
+      const res = await fetch(endpoint + "/inApps/v1/transactions/" + encodeURIComponent(id), {
+        headers: { Authorization: "Bearer " + token }
+      });
+      lastStatus = res.status;
+      if (res.ok) {
+        const data = await res.json();
+        signed = data.signedTransactionInfo || "";
+        if (signed) break;
+      }
+    }
+    if (!signed) throw new AppError(402, "invalid_receipt", "Apple transaction " + id + " was not found (" + lastStatus + ")");
+    const tx = decodeJwsPayload(signed);
+    if (!tx) throw new AppError(402, "invalid_receipt");
+    if (tx.productId !== APPLE_PRODUCT_IDS[plan]) throw new AppError(402, "product_mismatch");
+    if (tx.revocationDate) throw new AppError(402, "transaction_revoked");
+    return {
+      transactionId: "apple_" + (tx.transactionId || id),
+      amountCents: PLANS[plan].cents,
+      currency: PLANS[plan].currency,
+      purchaseDateMs: Number(tx.purchaseDate) || 0,
+      environment: tx.environment || ""
+    };
+  }
+
+  async function purchase({ user, plan, provider, receipt, transactionId, jws }) {
     const p = PLANS[plan];
     if (!p) throw new AppError(400, "invalid_plan");
     if (!user) throw new AppError(401, "login_required");
@@ -1365,7 +1452,7 @@ export function createCore(options = {}) {
       if (!mockEnabled()) throw new AppError(403, "mock_disabled");
       verified = { transactionId: id("mock_"), amountCents: p.cents, currency: p.currency };
     } else if (provider === "apple") {
-      verified = await verifyApple(receipt, plan);
+      verified = await verifyAppleTransaction({ transactionId: transactionId || receipt, jws: jws || receipt, plan });
     } else if (provider === "google") {
       throw new AppError(501, "google_not_configured", "Google Play verification is not configured");
     } else {
@@ -1397,7 +1484,11 @@ export function createCore(options = {}) {
       const plan = item && PLANS[item.plan] ? item.plan : null;
       if (!plan || !item.receipt) continue;
       try {
-        const verified = await verifyApple(item.receipt, plan);
+        const verified = await verifyAppleTransaction({
+          transactionId: item.transactionId || item.receipt,
+          jws: item.jws || item.receipt,
+          plan
+        });
         const exists = db.prepare("SELECT id FROM subscriptions WHERE transaction_id = ?").get(verified.transactionId);
         if (exists) continue;
         grantDays(user.id, PLANS[plan].days, {
@@ -1594,7 +1685,7 @@ export function createCore(options = {}) {
       timezone: TZ,
       plans: PLANS,
       aiConfigured: !!(process.env.AI_BASE_URL && process.env.AI_API_KEY),
-      appleConfigured: !!process.env.APPLE_SHARED_SECRET,
+      appleConfigured: !!(process.env.APPLE_API_KEY_ID && process.env.APPLE_API_ISSUER_ID && appleApiPrivateKey()),
       mailConfigured: !!process.env.MAIL_API_URL,
       adminIpAllowlist: (process.env.ADMIN_IP_ALLOWLIST || "").split(",").map((s) => s.trim()).filter(Boolean)
     };

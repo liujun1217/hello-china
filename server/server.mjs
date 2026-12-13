@@ -348,7 +348,8 @@ async function handleApi(req, res, url) {
     const user = requireUser(req);
     const body = await readBody(req, 32 * 1024);
     const sub = await core.purchase({
-      user, plan: body.plan, provider: body.provider, receipt: body.receipt
+      user, plan: body.plan, provider: body.provider, receipt: body.receipt,
+      transactionId: body.transactionId, jws: body.jws
     });
     return json(res, 200, { subscription: sub, quota: core.quotaFor(user, "") });
   }
