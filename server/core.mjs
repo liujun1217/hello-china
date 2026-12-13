@@ -657,27 +657,46 @@ export function createCore(options = {}) {
   function verifyEmailCode(user, rawCode) {
     const row = getUserRow(user.id);
     if (!row || row.status !== "active") throw new AppError(401, "invalid_credentials");
-    if (row.email_verified) return publicUser(row);
+    return verifyCodeForRow(row, rawCode);
+  }
+
+  function verifyEmailCodeFor(email, rawCode) {
+    email = String(email || "").trim().toLowerCase();
+    const row = db.prepare("SELECT * FROM users WHERE email = ? AND status = 'active'").get(email);
+    if (!row) throw new AppError(400, "invalid_code");
+    return verifyCodeForRow(row, rawCode);
+  }
+
+  function verifyCodeForRow(row, rawCode) {
+    if (row.email_verified) return { user: publicUser(row), token: signToken(row) };
     const code = String(rawCode || "").trim();
     if (!/^\d{6}$/.test(code)) throw new AppError(400, "invalid_code");
     const tok = db.prepare(`SELECT * FROM email_tokens
       WHERE user_id = ? AND type = 'verify_code' AND used_at IS NULL AND expires_at > ?`)
-      .get(user.id, nowIso());
+      .get(row.id, nowIso());
     if (!tok) throw new AppError(400, "invalid_code");
     const a = Buffer.from(hashToken(code), "hex");
     const b = Buffer.from(tok.token_hash, "hex");
     if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
       throw new AppError(400, "invalid_code");
     }
-    db.prepare("UPDATE users SET email_verified = 1 WHERE id = ?").run(user.id);
+    db.prepare("UPDATE users SET email_verified = 1 WHERE id = ?").run(row.id);
     db.prepare("UPDATE email_tokens SET used_at = ? WHERE id = ?").run(nowIso(), tok.id);
-    return publicUser(getUserRow(user.id));
+    const updated = getUserRow(row.id);
+    return { user: publicUser(updated), token: signToken(updated) };
   }
 
   async function resendVerification(user) {
     const row = getUserRow(user.id);
     if (row.email_verified) return { ok: true, already: true };
     await sendVerificationEmail(row);
+    return { ok: true };
+  }
+
+  async function resendVerificationFor(email) {
+    email = String(email || "").trim().toLowerCase();
+    const row = db.prepare("SELECT * FROM users WHERE email = ? AND status = 'active'").get(email);
+    if (row && !row.email_verified) await sendVerificationEmail(row);
     return { ok: true };
   }
 
@@ -1554,7 +1573,7 @@ export function createCore(options = {}) {
     db, root, tz: TZ, appUrl: APP_URL,
     signToken, verifyToken, register, login, userFromToken,
     adminLogin, adminSecurity, adminUnlock,
-    verifyEmail, verifyEmailCode, resendVerification, forgotPassword, resetPassword, changePassword, deleteAccount,
+    verifyEmail, verifyEmailCode, verifyEmailCodeFor, resendVerification, resendVerificationFor, forgotPassword, resetPassword, changePassword, deleteAccount,
     quotaFor, translate, purchase, restorePurchases, subscriptionFor,
     refundSubscription, handleBillingNotification, sendExpiryReminders,
     adminOverview, adminUsers, adminSubscriptions, adminTranslations,

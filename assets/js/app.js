@@ -133,6 +133,7 @@
     tr: { status: "idle", text: "", interim: "", result: null, errorKey: "", direction: "toZh" },
     api: { online: true, config: null, quota: null, user: null, subscription: null, loading: true },
     authMode: "login",
+    pendingVerifyEmail: "",
     subPlan: "day",
     resetToken: ""
   });
@@ -963,10 +964,11 @@
     if (!anySheetOpen()) $("#sheetBackdrop").hidden = true;
   }
   function openVerifySheet() {
-    if (!state.api.user) { openAuth("login"); return; }
+    var email = (state.api.user && state.api.user.email) || state.pendingVerifyEmail || "";
+    if (!email) { openAuth("login"); return; }
     hideSheets();
     var hint = $("#verifyHint");
-    if (hint) hint.textContent = t("auth.verifyHint", { email: state.api.user.email });
+    if (hint) hint.textContent = t("auth.verifyHint", { email: email });
     var input = $("#verifyCode");
     if (input) input.value = "";
     var err = $("#verifyError");
@@ -980,16 +982,21 @@
     var input = $("#verifyCode");
     var err = $("#verifyError");
     var code = (input && input.value || "").trim();
+    var email = (state.api.user && state.api.user.email) || state.pendingVerifyEmail || "";
     if (!/^\d{6}$/.test(code)) {
       if (err) { err.textContent = t("auth.codeInvalid"); err.hidden = false; }
       return;
     }
+    if (!email) { openAuth("login"); return; }
     var btn = $("[data-action='confirm-verify']");
     if (btn) btn.disabled = true;
     try {
-      var out = await api("/api/auth/verify-code", { method: "POST", body: { code: code } });
+      var out = await api("/api/auth/verify-code", { method: "POST", body: { code: code, email: email } });
+      if (out.token) setToken(out.token);
       state.api.user = out.user;
+      state.pendingVerifyEmail = "";
       hideVerifySheet();
+      await refreshAccount();
       render();
       toast(t("auth.verified"));
     } catch (e) {
@@ -1050,12 +1057,18 @@
       var out = await api(state.authMode === "register" ? "/api/auth/register" : "/api/auth/login", {
         method: "POST", body: { email: email, password: password, name: name }
       });
+      if (state.authMode === "register") {
+        state.pendingVerifyEmail = email;
+        hideAuthSheet();
+        openVerifySheet();
+        toast(t("auth.verifySent"));
+        return;
+      }
       setToken(out.token);
       state.api.user = out.user;
       await refreshAccount();
       hideAuthSheet();
       render();
-      if (state.authMode === "register" && !out.user.email_verified) openVerifySheet();
       toast(out.user.email);
     } catch (err) {
       if (errEl) {
@@ -1139,8 +1152,9 @@
   }
 
   async function resendVerificationEmail() {
+    var email = (state.api.user && state.api.user.email) || state.pendingVerifyEmail || "";
     try {
-      await api("/api/auth/resend", { method: "POST", body: {} });
+      await api("/api/auth/resend", { method: "POST", body: { email: email } });
       toast(t("auth.verifySent"));
     } catch (e) {
       toast(t("api.error"));

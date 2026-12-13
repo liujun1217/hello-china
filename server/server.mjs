@@ -258,15 +258,20 @@ async function handleApi(req, res, url) {
 
   if (p === "/api/auth/verify-code" && method === "POST") {
     if (!checkRate("verify-code:" + req.socket.remoteAddress, 20).allowed) throw new AppError(429, "rate_limited");
-    const user = requireUser(req);
     const body = await readBody(req, 4 * 1024);
-    return json(res, 200, { user: core.verifyEmailCode(user, body.code) });
+    const user = optionalUser(req);
+    return json(res, 200, user ? core.verifyEmailCode(user, body.code) : core.verifyEmailCodeFor(body.email, body.code));
   }
 
   if (p === "/api/auth/resend" && method === "POST") {
-    const user = requireUser(req);
-    if (!checkRate("resend:" + user.id, 5).allowed) throw new AppError(429, "rate_limited");
-    return json(res, 200, await core.resendVerification(user));
+    const user = optionalUser(req);
+    const body = await readBody(req, 4 * 1024);
+    if (user) {
+      if (!checkRate("resend:" + user.id, 5).allowed) throw new AppError(429, "rate_limited");
+      return json(res, 200, await core.resendVerification(user));
+    }
+    if (!checkRate("resend:" + req.socket.remoteAddress, 10).allowed) throw new AppError(429, "rate_limited");
+    return json(res, 200, await core.resendVerificationFor(body.email));
   }
 
   if (p === "/api/auth/forgot" && method === "POST") {
