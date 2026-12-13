@@ -15,6 +15,7 @@ workflows:
       xcode: 26.4
       cocoapods: default
       vars:
+        COREPACK_ENABLE_PROJECT_SPEC: "0"
         MARKETING_VERSION: "2.75"
 
     cache:
@@ -25,9 +26,7 @@ workflows:
     scripts:
       - name: Install pnpm
         script: |
-          if command -v pnpm >/dev/null 2>&1; then
-            pnpm --version
-          else
+          if ! command -v pnpm >/dev/null 2>&1; then
             npm install -g pnpm --force
           fi
 
