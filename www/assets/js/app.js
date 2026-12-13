@@ -938,7 +938,7 @@
 
   /* ---------------------------------------------------------- account */
   function anySheetOpen() {
-    return ["#sheet", "#authSheet", "#subSheet", "#resetSheet", "#deleteSheet"]
+    return ["#sheet", "#authSheet", "#subSheet", "#resetSheet", "#deleteSheet", "#verifySheet"]
       .some(function (sel) { var el = $(sel); return el && !el.hidden; });
   }
 
@@ -957,6 +957,46 @@
   function hideDeleteSheet() {
     $("#deleteSheet").hidden = true;
     if (!anySheetOpen()) $("#sheetBackdrop").hidden = true;
+  }
+  function hideVerifySheet() {
+    $("#verifySheet").hidden = true;
+    if (!anySheetOpen()) $("#sheetBackdrop").hidden = true;
+  }
+  function openVerifySheet() {
+    if (!state.api.user) { openAuth("login"); return; }
+    hideSheets();
+    var hint = $("#verifyHint");
+    if (hint) hint.textContent = t("auth.verifyHint", { email: state.api.user.email });
+    var input = $("#verifyCode");
+    if (input) input.value = "";
+    var err = $("#verifyError");
+    if (err) err.hidden = true;
+    $("#verifySheet").hidden = false;
+    $("#sheetBackdrop").hidden = false;
+    $("#verifySheet").focus();
+    if (input) setTimeout(function () { input.focus(); }, 80);
+  }
+  async function submitVerifyCode() {
+    var input = $("#verifyCode");
+    var err = $("#verifyError");
+    var code = (input && input.value || "").trim();
+    if (!/^\d{6}$/.test(code)) {
+      if (err) { err.textContent = t("auth.codeInvalid"); err.hidden = false; }
+      return;
+    }
+    var btn = $("[data-action='confirm-verify']");
+    if (btn) btn.disabled = true;
+    try {
+      var out = await api("/api/auth/verify-code", { method: "POST", body: { code: code } });
+      state.api.user = out.user;
+      hideVerifySheet();
+      render();
+      toast(t("auth.verified"));
+    } catch (e) {
+      if (err) { err.textContent = t("auth.codeInvalid"); err.hidden = false; }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
   }
 
   function setAuthMode(mode) {
@@ -980,6 +1020,7 @@
     $("#subSheet").hidden = true;
     $("#resetSheet").hidden = true;
     $("#deleteSheet").hidden = true;
+    $("#verifySheet").hidden = true;
     setAuthMode(mode || "login");
     var form = $("#authForm");
     if (form) form.reset();
@@ -1014,6 +1055,7 @@
       await refreshAccount();
       hideAuthSheet();
       render();
+      if (state.authMode === "register" && !out.user.email_verified) openVerifySheet();
       toast(out.user.email);
     } catch (err) {
       if (errEl) {
@@ -1075,6 +1117,10 @@
   async function confirmDeleteAccount() {
     var pw = $("#deletePassword").value || "";
     var err = $("#deleteError");
+    if (!pw) {
+      if (err) { err.textContent = t("auth.enterPassword"); err.hidden = false; }
+      return;
+    }
     try {
       await api("/api/account", { method: "DELETE", body: { password: pw } });
       clearToken();
@@ -1085,7 +1131,10 @@
       render();
       toast(t("auth.deleted"));
     } catch (e) {
-      if (err) { err.textContent = t("auth.error"); err.hidden = false; }
+      if (err) {
+        err.textContent = e.status === 401 ? t("auth.wrongPassword") : t("api.error");
+        err.hidden = false;
+      }
     }
   }
 
@@ -1509,7 +1558,7 @@
 
     var verifyBanner = (user && !user.email_verified)
       ? '<div class="banner warn"><span>' + esc(t("auth.verifyBanner")) + "</span>" +
-        '<button type="button" data-action="resend-verify">' + esc(t("auth.resend")) + "</button></div>"
+        '<button type="button" data-action="open-verify">' + esc(t("auth.verify")) + "</button></div>"
       : "";
     var expiryBanner = (sub && sub.expiringSoon)
       ? '<div class="banner info">' + esc(t("sub.expiring", { n: sub.daysLeft })) + "</div>"
@@ -2054,6 +2103,7 @@
     $("#subSheet").hidden = true;
     $("#resetSheet").hidden = true;
     $("#deleteSheet").hidden = true;
+    $("#verifySheet").hidden = true;
     $("#sheetBackdrop").hidden = true;
   }
 
@@ -2181,6 +2231,9 @@
     if (action === "close-delete") { hideDeleteSheet(); return; }
     if (action === "confirm-delete") { confirmDeleteAccount(); return; }
     if (action === "open-delete") { openDeleteSheet(); return; }
+    if (action === "open-verify") { openVerifySheet(); return; }
+    if (action === "close-verify") { hideVerifySheet(); return; }
+    if (action === "confirm-verify") { submitVerifyCode(); return; }
     if (action === "resend-verify") { resendVerificationEmail(); return; }
     if (action === "restore") { restorePurchases(); return; }
     if (action === "auth-mode") { setAuthMode(el.getAttribute("data-mode")); return; }

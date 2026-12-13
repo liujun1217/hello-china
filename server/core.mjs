@@ -3,6 +3,8 @@ import { DatabaseSync } from "node:sqlite";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import tls from "node:tls";
+import readline from "node:readline";
 import vm from "node:vm";
 
 const DAY = 86400000;
@@ -334,9 +336,83 @@ export function createCore(options = {}) {
     return raw;
   }
 
+  async function smtpSendMail({ to, subject, body }) {
+    const host = process.env.MAIL_SMTP_HOST;
+    const port = parseInt(process.env.MAIL_SMTP_PORT || "465", 10);
+    const user = process.env.MAIL_SMTP_USER;
+    const pass = process.env.MAIL_SMTP_PASS;
+    const from = process.env.MAIL_FROM || ("China Travel <" + user + ">");
+    if (!host || !user || !pass) throw new Error("smtp_not_configured");
+
+    const socket = tls.connect({ host, port, servername: host, timeout: 20000 });
+    await new Promise((resolve, reject) => {
+      socket.once("secureConnect", resolve);
+      socket.once("error", reject);
+      socket.once("timeout", () => reject(new Error("smtp_timeout")));
+    });
+    socket.setTimeout(20000, () => socket.destroy(new Error("smtp_timeout")));
+
+    const rl = readline.createInterface({ input: socket });
+    const iterator = rl[Symbol.asyncIterator]();
+    async function readResponse() {
+      const lines = [];
+      while (true) {
+        const { value, done } = await iterator.next();
+        if (done) throw new Error("smtp_closed");
+        lines.push(value);
+        if (/^\d{3} /.test(value)) {
+          return { code: parseInt(value.slice(0, 3), 10), text: lines.join("\n") };
+        }
+      }
+    }
+    async function command(line) {
+      socket.write(line + "\r\n");
+      return readResponse();
+    }
+    function expect(res, code, step) {
+      if (res.code !== code) throw new Error("smtp_" + step + "_" + res.code);
+    }
+
+    try {
+      expect(await readResponse(), 220, "greeting");
+      expect(await command("EHLO china-travel.local"), 250, "ehlo");
+      expect(await command("AUTH LOGIN"), 334, "auth");
+      expect(await command(Buffer.from(user).toString("base64")), 334, "user");
+      expect(await command(Buffer.from(pass).toString("base64")), 235, "password");
+      expect(await command("MAIL FROM:<" + user + ">"), 250, "from");
+      expect(await command("RCPT TO:<" + to + ">"), 250, "to");
+      expect(await command("DATA"), 354, "data");
+
+      const subjectEncoded = "=?UTF-8?B?" + Buffer.from(subject, "utf8").toString("base64") + "?=";
+      const bodyEncoded = Buffer.from(body, "utf8").toString("base64").replace(/(.{76})/g, "$1\r\n");
+      const message = [
+        "From: " + from,
+        "To: <" + to + ">",
+        "Subject: " + subjectEncoded,
+        "MIME-Version: 1.0",
+        "Content-Type: text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding: base64",
+        "Date: " + new Date().toUTCString(),
+        "Message-ID: <" + crypto.randomUUID() + "@chinatravel.local>",
+        "",
+        bodyEncoded
+      ].join("\r\n");
+      socket.write(message + "\r\n.\r\n");
+      expect(await readResponse(), 250, "sent");
+      await command("QUIT").catch(() => {});
+    } finally {
+      rl.close();
+      socket.end();
+    }
+  }
+
   async function sendMail({ to, subject, body, kind }) {
     db.prepare("INSERT INTO emails(to_email,subject,body,kind,created_at) VALUES(?,?,?,?,?)")
       .run(to, subject, body, kind, nowIso());
+    if (process.env.MAIL_SMTP_HOST) {
+      await smtpSendMail({ to, subject, body });
+      return;
+    }
     const apiUrl = process.env.MAIL_API_URL || "";
     const apiKey = process.env.MAIL_API_KEY || "";
     if (apiUrl) {
@@ -360,14 +436,27 @@ export function createCore(options = {}) {
     }
   }
 
+  function issueVerificationCode(userId) {
+    const code = String(crypto.randomInt(100000, 1000000));
+    const now = nowIso();
+    db.prepare("UPDATE email_tokens SET used_at = ? WHERE user_id = ? AND type IN ('verify','verify_code') AND used_at IS NULL")
+      .run(now, userId);
+    db.prepare(`INSERT INTO email_tokens(id,user_id,type,token_hash,expires_at,used_at,created_at)
+      VALUES(?,?,?,?,?,NULL,?)`)
+      .run(id("tok_"), userId, "verify_code", hashToken(code), new Date(Date.now() + 15 * 60 * 1000).toISOString(), now);
+    return code;
+  }
+
   async function sendVerificationEmail(user) {
+    const code = issueVerificationCode(user.id);
     const token = issueEmailToken(user.id, "verify", 24 * 3600 * 1000);
     const link = APP_URL + "/?verify=" + encodeURIComponent(token);
     await sendMail({
       to: user.email,
-      subject: "Verify your Hello,China email",
-      body: "Welcome to Hello,China!\n\nConfirm your email address:\n" + link +
-        "\n\nThis link expires in 24 hours. If you didn't create an account, ignore this email.",
+      subject: "Your China Travel verification code",
+      body: "Your China Travel verification code is:\n\n" + code +
+        "\n\nOr confirm with this link:\n" + link +
+        "\n\nThe code expires in 15 minutes; the link expires in 24 hours.",
       kind: "verify"
     });
   }
@@ -563,6 +652,26 @@ export function createCore(options = {}) {
     db.prepare("UPDATE users SET email_verified = 1 WHERE id = ?").run(tok.user_id);
     db.prepare("UPDATE email_tokens SET used_at = ? WHERE id = ?").run(nowIso(), tok.id);
     return publicUser(getUserRow(tok.user_id));
+  }
+
+  function verifyEmailCode(user, rawCode) {
+    const row = getUserRow(user.id);
+    if (!row || row.status !== "active") throw new AppError(401, "invalid_credentials");
+    if (row.email_verified) return publicUser(row);
+    const code = String(rawCode || "").trim();
+    if (!/^\d{6}$/.test(code)) throw new AppError(400, "invalid_code");
+    const tok = db.prepare(`SELECT * FROM email_tokens
+      WHERE user_id = ? AND type = 'verify_code' AND used_at IS NULL AND expires_at > ?`)
+      .get(user.id, nowIso());
+    if (!tok) throw new AppError(400, "invalid_code");
+    const a = Buffer.from(hashToken(code), "hex");
+    const b = Buffer.from(tok.token_hash, "hex");
+    if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
+      throw new AppError(400, "invalid_code");
+    }
+    db.prepare("UPDATE users SET email_verified = 1 WHERE id = ?").run(user.id);
+    db.prepare("UPDATE email_tokens SET used_at = ? WHERE id = ?").run(nowIso(), tok.id);
+    return publicUser(getUserRow(user.id));
   }
 
   async function resendVerification(user) {
@@ -1445,7 +1554,7 @@ export function createCore(options = {}) {
     db, root, tz: TZ, appUrl: APP_URL,
     signToken, verifyToken, register, login, userFromToken,
     adminLogin, adminSecurity, adminUnlock,
-    verifyEmail, resendVerification, forgotPassword, resetPassword, changePassword, deleteAccount,
+    verifyEmail, verifyEmailCode, resendVerification, forgotPassword, resetPassword, changePassword, deleteAccount,
     quotaFor, translate, purchase, restorePurchases, subscriptionFor,
     refundSubscription, handleBillingNotification, sendExpiryReminders,
     adminOverview, adminUsers, adminSubscriptions, adminTranslations,

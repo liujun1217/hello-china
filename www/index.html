@@ -145,6 +145,24 @@
   <button class="btn danger block" type="button" data-action="confirm-delete" data-i18n="auth.deleteAccount">删除账户</button>
 </div>
 
+<div class="sheet" id="verifySheet" role="dialog" aria-modal="true" aria-labelledby="verifyTitle" tabindex="-1" hidden>
+  <div class="sheet-handle" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <h2 id="verifyTitle" data-i18n="auth.verifyTitle">验证邮箱</h2>
+    <button class="icon-btn" type="button" data-action="close-verify" aria-label="Close">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <p class="field-note" id="verifyHint" data-i18n="auth.verifyHint">输入发送到邮箱的 6 位验证码。</p>
+  <div class="field">
+    <label for="verifyCode" data-i18n="auth.code">验证码</label>
+    <input id="verifyCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="123456">
+  </div>
+  <p class="form-error" id="verifyError" hidden></p>
+  <button class="btn primary block" type="button" data-action="confirm-verify" data-i18n="auth.verify">验证</button>
+  <button class="mini-link block" type="button" data-action="resend-verify" data-i18n="auth.resend">重新发送验证码</button>
+</div>
+
 <div class="sheet" id="subSheet" role="dialog" aria-modal="true" aria-labelledby="subTitle" tabindex="-1" hidden>
   <div class="sheet-handle" aria-hidden="true"></div>
   <div class="sheet-head">
