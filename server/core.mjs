@@ -15,7 +15,7 @@ const ADMIN_SESSION_SECONDS = 12 * 3600;
 const REGISTRATION_CODE_REQUIRED = process.env.REQUIRE_REGISTRATION_CODE !== "0";
 
 export const PLANS = {
-  day: { id: "day", days: 1, cents: 399, currency: "USD", label: "1 day" },
+  day: { id: "day", days: 1, cents: 499, currency: "USD", label: "1 day" },
   week: { id: "week", days: 7, cents: 1999, currency: "USD", label: "7 days" },
   month: { id: "month", days: 30, cents: 5999, currency: "USD", label: "30 days" }
 };
