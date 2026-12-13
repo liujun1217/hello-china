@@ -12,6 +12,7 @@ const TZ = process.env.APP_TZ || "Asia/Shanghai";
 const TZ_OFFSET = process.env.APP_TZ_OFFSET || "+08:00";
 const APP_URL = (process.env.APP_URL || "http://127.0.0.1:8787").replace(/\/+$/, "");
 const ADMIN_SESSION_SECONDS = 12 * 3600;
+const REGISTRATION_CODE_REQUIRED = process.env.REQUIRE_REGISTRATION_CODE !== "0";
 
 export const PLANS = {
   day: { id: "day", days: 1, cents: 399, currency: "USD", label: "1 day" },
@@ -203,6 +204,13 @@ export function createCore(options = {}) {
       token_hash TEXT NOT NULL,
       expires_at TEXT NOT NULL,
       used_at TEXT,
+      created_at TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS registration_codes (
+      email TEXT PRIMARY KEY,
+      code_hash TEXT NOT NULL,
+      attempts INTEGER NOT NULL DEFAULT 0,
+      expires_at TEXT NOT NULL,
       created_at TEXT NOT NULL
     );
     CREATE TABLE IF NOT EXISTS emails (
@@ -481,25 +489,68 @@ export function createCore(options = {}) {
     return row || null;
   }
 
-  function register({ email, password, name }) {
+  async function sendRegistrationCode(email) {
+    email = String(email || "").trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new AppError(400, "invalid_email");
+    if (db.prepare("SELECT id FROM users WHERE email = ?").get(email)) {
+      throw new AppError(409, "email_exists");
+    }
+    const code = String(crypto.randomInt(100000, 1000000));
+    const now = nowIso();
+    db.prepare(`INSERT INTO registration_codes(email,code_hash,attempts,expires_at,created_at)
+      VALUES(?,?,0,?,?)
+      ON CONFLICT(email) DO UPDATE SET code_hash=excluded.code_hash, attempts=0, expires_at=excluded.expires_at, created_at=excluded.created_at`)
+      .run(email, hashToken(code), new Date(Date.now() + 10 * 60 * 1000).toISOString(), now);
+    await sendMail({
+      to: email,
+      subject: "Your China Travel verification code",
+      body: "Your China Travel verification code is:\n\n" + code +
+        "\n\nIt expires in 10 minutes. Enter it on the registration screen to finish creating your account.",
+      kind: "register"
+    }).catch((err) => {
+      console.error("[register-code] mail failed:", err.message);
+      throw new AppError(400, "email_unreachable");
+    });
+    return { ok: true, expiresIn: 600 };
+  }
+
+  function consumeRegistrationCode(email, rawCode) {
+    const code = String(rawCode || "").trim();
+    if (!/^\d{6}$/.test(code)) throw new AppError(400, "invalid_code");
+    const row = db.prepare("SELECT * FROM registration_codes WHERE email = ?").get(email);
+    if (!row || row.expires_at <= nowIso()) throw new AppError(400, "invalid_code");
+    if (row.attempts >= 5) throw new AppError(429, "too_many_attempts");
+    const a = Buffer.from(hashToken(code), "hex");
+    const b = Buffer.from(row.code_hash, "hex");
+    if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
+      db.prepare("UPDATE registration_codes SET attempts = attempts + 1 WHERE email = ?").run(email);
+      throw new AppError(400, "invalid_code");
+    }
+    db.prepare("DELETE FROM registration_codes WHERE email = ?").run(email);
+  }
+
+  function register({ email, password, name, code }) {
     email = String(email || "").trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new AppError(400, "invalid_email");
     if (!password || String(password).length < 6) throw new AppError(400, "invalid_password");
     if (db.prepare("SELECT id FROM users WHERE email = ?").get(email)) {
       throw new AppError(409, "email_exists");
     }
+    if (REGISTRATION_CODE_REQUIRED) consumeRegistrationCode(email, code);
     const { salt, hash } = hashPassword(password);
     const user = {
       id: id("usr_"), email, name: String(name || "").trim().slice(0, 60),
       role: "user", status: "active", created_at: nowIso(),
-      email_verified: 0, token_version: 0
+      email_verified: REGISTRATION_CODE_REQUIRED ? 1 : 0, token_version: 0
     };
     db.prepare(`INSERT INTO users(id,email,password_hash,salt,name,role,status,created_at,email_verified,token_version)
       VALUES(?,?,?,?,?,?,?,?,?,?)`)
-      .run(user.id, email, hash, salt, user.name, user.role, user.status, user.created_at, 0, 0);
+      .run(user.id, email, hash, salt, user.name, user.role, user.status, user.created_at, user.email_verified, 0);
     const row = getUserRow(user.id);
-    sendVerificationEmail(row).catch((err) => console.error("[mail] verification failed:", err.message));
-    return { user: publicUser(row), token: signToken(row), verificationSent: true };
+    if (!REGISTRATION_CODE_REQUIRED) {
+      sendVerificationEmail(row).catch((err) => console.error("[mail] verification failed:", err.message));
+    }
+    return { user: publicUser(row), token: signToken(row), verificationSent: !REGISTRATION_CODE_REQUIRED };
   }
 
   function login({ email, password }) {
@@ -1573,7 +1624,7 @@ export function createCore(options = {}) {
     db, root, tz: TZ, appUrl: APP_URL,
     signToken, verifyToken, register, login, userFromToken,
     adminLogin, adminSecurity, adminUnlock,
-    verifyEmail, verifyEmailCode, verifyEmailCodeFor, resendVerification, resendVerificationFor, forgotPassword, resetPassword, changePassword, deleteAccount,
+    sendRegistrationCode, verifyEmail, verifyEmailCode, verifyEmailCodeFor, resendVerification, resendVerificationFor, forgotPassword, resetPassword, changePassword, deleteAccount,
     quotaFor, translate, purchase, restorePurchases, subscriptionFor,
     refundSubscription, handleBillingNotification, sendExpiryReminders,
     adminOverview, adminUsers, adminSubscriptions, adminTranslations,

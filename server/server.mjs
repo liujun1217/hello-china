@@ -234,6 +234,12 @@ async function handleApi(req, res, url) {
   }
 
   /* ---------- auth ---------- */
+  if (p === "/api/auth/send-code" && method === "POST") {
+    if (!checkRate("send-code:" + req.socket.remoteAddress, 10).allowed) throw new AppError(429, "rate_limited");
+    const body = await readBody(req, 4 * 1024);
+    return json(res, 200, await core.sendRegistrationCode(body.email));
+  }
+
   if (p === "/api/auth/register" && method === "POST") {
     if (!checkRate("reg:" + req.socket.remoteAddress, 20).allowed) throw new AppError(429, "rate_limited");
     const body = await readBody(req);

@@ -33,7 +33,8 @@ const child = spawn(process.execPath, ["server/server.mjs"], {
     APP_URL: BASE,
     GUEST_IP_DAILY: "50",
     AI_BASE_URL: "",
-    AI_API_KEY: ""
+    AI_API_KEY: "",
+    REQUIRE_REGISTRATION_CODE: "0"
   },
   stdio: "ignore"
 });

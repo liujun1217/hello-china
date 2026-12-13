@@ -1011,6 +1011,13 @@
     var isReg = state.authMode === "register";
     var nameField = $("#authNameField");
     if (nameField) nameField.hidden = !isReg;
+    var codeField = $("#authCodeField");
+    if (codeField) codeField.hidden = !isReg;
+    var codeInput = $("#authCode");
+    if (codeInput) codeInput.value = "";
+    var sendBtn = $("[data-action='send-register-code']");
+    if (sendBtn) { sendBtn.disabled = false; sendBtn.textContent = t("auth.sendCode"); }
+    if (registerCodeTimer) { clearInterval(registerCodeTimer); registerCodeTimer = null; }
     var submit = $("#authSubmit");
     if (submit) submit.textContent = isReg ? t("auth.register") : t("auth.login");
     document.querySelectorAll("[data-action='auth-mode']").forEach(function (b) {
@@ -1040,6 +1047,45 @@
     }, 80);
   }
 
+  var registerCodeTimer = null;
+  async function sendRegisterCode() {
+    var email = ($("#authEmail").value || "").trim();
+    var err = $("#authError");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      if (err) { err.textContent = t("auth.email"); err.hidden = false; }
+      return;
+    }
+    var btn = $("[data-action='send-register-code']");
+    if (btn) btn.disabled = true;
+    try {
+      await api("/api/auth/send-code", { method: "POST", body: { email: email } });
+      if (err) err.hidden = true;
+      toast(t("auth.verifySent"));
+      var left = 60;
+      if (registerCodeTimer) clearInterval(registerCodeTimer);
+      var tick = function () {
+        if (btn) btn.textContent = left + "s";
+        if (left <= 0) {
+          clearInterval(registerCodeTimer);
+          registerCodeTimer = null;
+          if (btn) { btn.disabled = false; btn.textContent = t("auth.sendCode"); }
+          return;
+        }
+        left--;
+      };
+      tick();
+      registerCodeTimer = setInterval(tick, 1000);
+    } catch (e) {
+      if (err) {
+        err.textContent = e.code === "email_exists" ? t("auth.emailExists")
+          : e.code === "email_unreachable" ? t("auth.emailUnreachable")
+          : t("auth.error");
+        err.hidden = false;
+      }
+      if (btn) btn.disabled = false;
+    }
+  }
+
   async function submitAuth(e) {
     e.preventDefault();
     var errEl = $("#authError");
@@ -1047,23 +1093,21 @@
     var email = ($("#authEmail").value || "").trim();
     var password = $("#authPassword").value || "";
     var name = ($("#authName").value || "").trim();
+    var code = ($("#authCode").value || "").trim();
     if (!email || password.length < 6) {
       if (errEl) { errEl.textContent = t("auth.error"); errEl.hidden = false; }
+      return;
+    }
+    if (state.authMode === "register" && !/^\d{6}$/.test(code)) {
+      if (errEl) { errEl.textContent = t("auth.codeInvalid"); errEl.hidden = false; }
       return;
     }
     var btn = $("#authSubmit");
     if (btn) btn.disabled = true;
     try {
       var out = await api(state.authMode === "register" ? "/api/auth/register" : "/api/auth/login", {
-        method: "POST", body: { email: email, password: password, name: name }
+        method: "POST", body: { email: email, password: password, name: name, code: code }
       });
-      if (state.authMode === "register") {
-        state.pendingVerifyEmail = email;
-        hideAuthSheet();
-        openVerifySheet();
-        toast(t("auth.verifySent"));
-        return;
-      }
       setToken(out.token);
       state.api.user = out.user;
       await refreshAccount();
@@ -1072,7 +1116,10 @@
       toast(out.user.email);
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.code === "quota_exhausted" ? t("quota.exhaustedTitle") : t("auth.error");
+        errEl.textContent = err.code === "quota_exhausted" ? t("quota.exhaustedTitle")
+          : err.code === "email_exists" ? t("auth.emailExists")
+          : err.code === "invalid_code" ? t("auth.codeInvalid")
+          : t("auth.error");
         errEl.hidden = false;
       }
     } finally {
@@ -2251,6 +2298,7 @@
     if (action === "resend-verify") { resendVerificationEmail(); return; }
     if (action === "restore") { restorePurchases(); return; }
     if (action === "auth-mode") { setAuthMode(el.getAttribute("data-mode")); return; }
+    if (action === "send-register-code") { sendRegisterCode(); return; }
     if (action === "open-sub") { openSub(state.subPlan); return; }
     if (action === "close-sub") { hideSubSheet(); return; }
     if (action === "pick-plan") {
