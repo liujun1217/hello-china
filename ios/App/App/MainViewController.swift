@@ -2,8 +2,8 @@ import UIKit
 import Capacitor
 
 class MainViewController: CAPBridgeViewController {
-    override func viewDidLoad() {
-        super.viewDidLoad()
+    override func capacitorDidLoad() {
+        super.capacitorDidLoad()
         bridge?.registerPluginInstance(StoreKitIAPPlugin())
     }
 }
