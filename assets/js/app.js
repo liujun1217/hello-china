@@ -1388,6 +1388,7 @@
       var provider = "mock";
       var receipt = null;
       var transactionId = null;
+      var native = null;
       var bridge = iapBridge();
       var platform = detectPlatform();
       if (platform === "ios" || platform === "android") {
@@ -1396,7 +1397,11 @@
           throw new Error("native_bridge_missing");
         }
         if (!IAP_PRODUCT_IDS[state.subPlan]) throw new Error("invalid_plan");
-        var native = await bridge.purchase({
+        // Close the plan sheet before StoreKit takes over. If the purchase is
+        // cancelled or fails, the catch block reopens it with the reason.
+        hideSubSheet();
+        toast(t("sub.processing"));
+        native = await bridge.purchase({
           plan: state.subPlan,
           productId: IAP_PRODUCT_IDS[state.subPlan]
         });
@@ -1423,6 +1428,10 @@
       render();
       toast(t("sub.success", { date: out.subscription.lastDay }));
     } catch (err) {
+      if (platform !== "web" && $("#subSheet").hidden) {
+        openSub(state.subPlan);
+        errEl = $("#subError");
+      }
       if (errEl) {
         if (err.code === "email_unverified") {
           errEl.textContent = t("auth.verifyBanner");
