@@ -1401,30 +1401,43 @@ export function createCore(options = {}) {
   }
 
   async function verifyAppleTransaction({ transactionId, jws, plan }) {
+    const clientPayload = jws ? decodeJwsPayload(jws) : null;
     let id = String(transactionId || "").trim();
-    if (!id && jws) {
-      const payload = decodeJwsPayload(jws);
-      id = payload && payload.transactionId ? String(payload.transactionId) : "";
+    if (!id && clientPayload) {
+      id = clientPayload.transactionId ? String(clientPayload.transactionId) : "";
     }
     if (!id) throw new AppError(400, "missing_transaction");
     if (!APPLE_PRODUCT_IDS[plan]) throw new AppError(400, "invalid_plan");
 
     const token = appleApiJwt();
-    const endpoints = [
-      process.env.APPLE_STOREKIT_URL || "https://api.storekit.itunes.apple.com",
-      process.env.APPLE_STOREKIT_SANDBOX_URL || "https://api.storekit-sandbox.itunes.apple.com"
-    ];
+    const production = process.env.APPLE_STOREKIT_URL || "https://api.storekit.itunes.apple.com";
+    const sandbox = process.env.APPLE_STOREKIT_SANDBOX_URL || "https://api.storekit-sandbox.itunes.apple.com";
+    // StoreKit 2 includes the environment in the signed transaction. Use it
+    // first, so TestFlight/Sandbox purchases do not wait on the production API.
+    const environment = String((clientPayload && clientPayload.environment) || "").toLowerCase();
+    const endpoints = environment === "sandbox" ? [sandbox, production] : [production, sandbox];
+    const started = Date.now();
     let signed = "";
     let lastStatus = 0;
     for (const endpoint of endpoints) {
-      const res = await fetch(endpoint + "/inApps/v1/transactions/" + encodeURIComponent(id), {
-        headers: { Authorization: "Bearer " + token }
-      });
+      let res;
+      try {
+        res = await fetch(endpoint + "/inApps/v1/transactions/" + encodeURIComponent(id), {
+          headers: { Authorization: "Bearer " + token },
+          signal: AbortSignal.timeout(7000)
+        });
+      } catch {
+        lastStatus = "timeout";
+        continue;
+      }
       lastStatus = res.status;
       if (res.ok) {
         const data = await res.json();
         signed = data.signedTransactionInfo || "";
-        if (signed) break;
+        if (signed) {
+          console.log("[apple] verified", id, endpoint.includes("sandbox") ? "sandbox" : "production", Date.now() - started + "ms");
+          break;
+        }
       }
     }
     if (!signed) throw new AppError(402, "invalid_receipt", "Apple transaction " + id + " was not found (" + lastStatus + ")");

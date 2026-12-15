@@ -1413,7 +1413,9 @@
         }
       });
       if (transactionId && bridge && typeof bridge.finish === "function") {
-        try { await bridge.finish({ transactionId: transactionId }); } catch (finishErr) { /* retry on next launch */ }
+        // Do not make the user wait for StoreKit's finish handshake after the
+        // server has already granted the pass.
+        bridge.finish({ transactionId: transactionId }).catch(function () { /* retry on next launch */ });
       }
       state.api.subscription = out.subscription;
       state.api.quota = out.quota;
