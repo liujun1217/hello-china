@@ -14,6 +14,7 @@ public class StoreKitIAPPlugin: CAPPlugin, CAPBridgedPlugin {
     ]
 
     private var pendingTransactions: [UInt64: Transaction] = [:]
+    private var productCache: [String: Product] = [:]
 
     private let productIds: Set<String> = [
         "com.hellochina.app.pass.day1.v2",
@@ -34,6 +35,9 @@ public class StoreKitIAPPlugin: CAPPlugin, CAPBridgedPlugin {
         Task {
             do {
                 let products = try await Product.products(for: Array(productIds))
+                for product in products {
+                    productCache[product.id] = product
+                }
                 let payload = products.map { product -> [String: Any] in
                     [
                         "productId": product.id,
@@ -59,10 +63,17 @@ public class StoreKitIAPPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         Task {
             do {
-                let products = try await Product.products(for: [productId])
-                guard let product = products.first else {
-                    call.reject("Product unavailable", "product_unavailable")
-                    return
+                let product: Product
+                if let cached = productCache[productId] {
+                    product = cached
+                } else {
+                    let products = try await Product.products(for: [productId])
+                    guard let fetched = products.first else {
+                        call.reject("Product unavailable", "product_unavailable")
+                        return
+                    }
+                    productCache[productId] = fetched
+                    product = fetched
                 }
                 let result = try await product.purchase()
                 switch result {
