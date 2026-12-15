@@ -589,7 +589,7 @@ const server = tlsCert && tlsKey
   ? https.createServer({ cert: fs.readFileSync(tlsCert), key: fs.readFileSync(tlsKey) }, handleRequest)
   : http.createServer(handleRequest);
 
-server.listen(PORT, () => {
+server.listen(PORT, process.env.HOST || "127.0.0.1", () => {
   const scheme = tlsCert && tlsKey ? "https" : "http";
   console.log(`Hello,China listening on ${scheme}://127.0.0.1:${PORT}`);
   console.log(`  app   ${scheme}://127.0.0.1:${PORT}/`);
